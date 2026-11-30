@@ -63,10 +63,10 @@ describe("whats-new announcements", () => {
       .toThrow(/draft flag/);
   });
 
-  test("the Mile Marker entry is held until the paper launches", () => {
+  test("the Mile Marker entry is published", () => {
     const all = (whatsNewData as { entries: WhatsNewEntry[] }).entries;
-    expect(all.find((item) => item.id === "2026-11-22-the-mile-marker")?.draft).toBe(true);
-    expect(getWhatsNewEntries().some((item) => item.id === "2026-11-22-the-mile-marker")).toBe(false);
-    expect(whatsNewFeedXml("Test Site", "https://example.com")).not.toContain("the-mile-marker");
+    expect(all.find((item) => item.id === "2026-11-30-the-mile-marker")?.draft).toBeUndefined();
+    expect(getWhatsNewEntries().some((item) => item.id === "2026-11-30-the-mile-marker")).toBe(true);
+    expect(whatsNewFeedXml("Test Site", "https://example.com")).toContain("the-mile-marker");
   });
 });
