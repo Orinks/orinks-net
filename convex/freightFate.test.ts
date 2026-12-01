@@ -12,10 +12,12 @@ import {
   MAX_DIRECTORY_ROWS,
   MAX_DRIVER_EVENTS,
   PAUSED_ACTIVITY,
+  PRESENCE_REDATE_MS,
   PRESENCE_WRITE_LIMIT,
   SHARING_CONSENT_VERSION,
   withoutRadio,
 } from "./freightFate";
+import { stillOnDuty } from "../lib/freight-fate-presence";
 
 const modules = import.meta.glob("./**/*.ts");
 
@@ -2134,6 +2136,77 @@ describe("live drivers board", () => {
       .toEqual({ swept: 1 });
     expect(await presenceRow(t, driverId)).toBeNull();
     expect((await driverRow(t, driverId))?.lastOnDutyAt).toBe(pausedAgainAt);
+  });
+
+  test("a moving truck with an unchanged line stays on duty for hours; without the mark it ages off", async () => {
+    const t = setup();
+    const now = Date.now();
+    const rolling = await onDuty(t, SUBJECT, "Rolling Hauler", now);
+    const unmarked = await onDuty(t, OTHER, "Unmarked Hauler", now);
+    const beat = 150_000;
+    let at = now;
+    for (; at <= now + 2 * 60 * minute; at += beat) {
+      await t.mutation(api.freightFate.updatePresence, {
+        driverId: rolling.driverId, driverTokenHash: rolling.driverTokenHash,
+        activity: "Driving to Denver", detail: "reefer", alive: true, now: at,
+      });
+      await t.mutation(api.freightFate.updatePresence, {
+        driverId: unmarked.driverId, driverTokenHash: unmarked.driverTokenHash,
+        activity: "Driving to Denver", detail: "reefer", now: at,
+      });
+      if (at === now + 30 * minute) {
+        // Half an hour in, the unmarked line has aged off as idle, as today.
+        expect((await t.query(api.freightFate.getPresenceBoard, { now: at + 1 })).drivers)
+          .toMatchObject([{ displayName: "Rolling Hauler" }]);
+      }
+    }
+    const last = at - beat;
+
+    const board = await t.query(api.freightFate.getPresenceBoard, { now: last });
+    expect(board.drivers).toMatchObject([{ displayName: "Rolling Hauler" }]);
+    const live = await t.query(api.freightFate.getLivePresenceBoard, {});
+    const row = live.drivers.find((driver) => driver.displayName === "Rolling Hauler");
+    expect(row && stillOnDuty(row, last)).toBe(true);
+    expect(row!.changedAt).toBeGreaterThanOrEqual(last - PRESENCE_REDATE_MS);
+  });
+
+  test("a moving beat inside the re-date window leaves the board row alone", async () => {
+    const t = setup();
+    const now = Date.now();
+    const { driverId, driverTokenHash } = await onDuty(t, SUBJECT, "Rolling Hauler", now);
+    await t.mutation(api.freightFate.updatePresence, {
+      driverId, driverTokenHash, activity: "Driving to Denver", detail: "reefer", now,
+    });
+    const before = await presenceRow(t, driverId);
+    await t.mutation(api.freightFate.updatePresence, {
+      driverId, driverTokenHash, activity: "Driving to Denver", detail: "reefer", alive: true,
+      now: now + PRESENCE_REDATE_MS - 1,
+    });
+    const after = await presenceRow(t, driverId);
+    expect(after?.changedAt).toBe(now);
+    expect(after?._creationTime).toBe(before?._creationTime);
+    expect(after).toEqual(before);
+
+    // Past the window, the same beat re-dates it.
+    await t.mutation(api.freightFate.updatePresence, {
+      driverId, driverTokenHash, activity: "Driving to Denver", detail: "reefer", alive: true,
+      now: now + PRESENCE_REDATE_MS + 1,
+    });
+    expect((await presenceRow(t, driverId))?.changedAt).toBe(now + PRESENCE_REDATE_MS + 1);
+  });
+
+  test("a sign-off marked alive still clears the row", async () => {
+    const t = setup();
+    const now = Date.now();
+    const { driverId, driverTokenHash } = await onDuty(t, SUBJECT, "Rolling Hauler", now);
+    await t.mutation(api.freightFate.updatePresence, {
+      driverId, driverTokenHash, activity: "Driving to Denver", detail: "reefer", alive: true, now,
+    });
+    const result = await t.mutation(api.freightFate.updatePresence, {
+      driverId, driverTokenHash, activity: "", detail: "", alive: true, now: now + minute,
+    });
+    expect(result).toMatchObject({ ok: true, cleared: true });
+    expect(await presenceRow(t, driverId)).toBeNull();
   });
 
   test("the directory lists every public profile: on duty first, then by last on duty, then the unseen", async () => {

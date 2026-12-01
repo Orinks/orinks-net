@@ -37,9 +37,22 @@ export const PRESENCE_TTL_MS = 6 * 60_000;
 // so the TTL never expires it — the public surfaces just stop showing it. New
 // game builds sign themselves off on the same clock (IDLE_SIGNOFF_S in
 // online_presence.rs); this filter is what ages older builds off the board.
-// While actually driving the strings tick every five percent of progress, so
-// half an hour of no change really does mean a parked truck.
+// The strings tick only every five percent of progress, so a long run driven
+// in real time can roll for more than half an hour without a change. The game
+// therefore marks beats sent from a moving truck (`alive`), and those keep the
+// row dated (see PRESENCE_REDATE_MS). A beat without the mark is judged by the
+// text alone, so a parked truck and an older build still age off here.
 export const PRESENCE_IDLE_MS = 30 * 60_000;
+
+// How stale a board row's changedAt may get before a beat from a moving truck
+// re-dates it. Not every beat: the board row is the one table browsers
+// subscribe to, and the heartbeat split exists so a beat that changes nothing
+// a reader can see writes nothing there. Re-dating on every beat would wake
+// every open list every hundred and fifty seconds per driver. At ten minutes a
+// rolling driver costs at most one extra row write per ten minutes, and only
+// on stretches where the line was not changing by itself, while staying well
+// inside the thirty-minute idle window.
+export const PRESENCE_REDATE_MS = 10 * 60_000;
 
 // A paused game sends this activity once and then stops beating: a pause is
 // not the end of a shift, so the driver must not drop off the list (and get
@@ -693,6 +706,9 @@ export const updatePresence = mutation({
     // Live dispatch only (convex/freightFateDispatchTruck.ts): where a carrier
     // driver's truck is. Never shown on the board.
     truck: v.optional(truckStateValidator),
+    // The game sends `true` from a truck that is moving: a sign of life even
+    // when the board line has not changed (see PRESENCE_REDATE_MS).
+    alive: v.optional(v.boolean()),
     clientVersion: v.optional(v.string()),
     now: v.number(),
   },
@@ -804,6 +820,14 @@ export const updatePresence = mutation({
         changedAt: changed ? args.now : existing.changedAt ?? args.now,
         ...listing,
       });
+    } else if (
+      args.alive === true
+      && existing.changedAt !== undefined
+      && existing.changedAt < args.now - PRESENCE_REDATE_MS
+    ) {
+      // Nothing a reader sees changed, but the truck is rolling: keep the row
+      // out of the idle window, at most one write per PRESENCE_REDATE_MS.
+      await ctx.db.patch(existing._id, { changedAt: args.now });
     }
 
     const dispatch = await foldHeartbeatIntoDispatch(ctx, args.driverId, args.truck, args.now);

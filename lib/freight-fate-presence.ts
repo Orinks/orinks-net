@@ -26,7 +26,9 @@ export const PRESENCE_IDLE_MS = 30 * 60_000;
  *
  * `updatedAt` is when we last heard from the game at all and is present only
  * on the server's snapshot; the live subscription deliberately has no access
- * to it. `changedAt` is when the status itself last moved, and is what every
+ * to it. `changedAt` is when the status itself last moved, or, for a truck
+ * that is rolling with an unchanged line, a re-date the game's moving beats earn
+ * at most every ten minutes (PRESENCE_REDATE_MS). It is what every
  * "updated N minutes ago" phrase on the site measures.
  */
 export type FreightFatePresenceDriver = {

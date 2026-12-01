@@ -78,6 +78,8 @@ export type PresenceUpdateArgs = {
   activity: string;
   detail: string;
   truck?: PresenceTruck;
+  /** Present, and true, only on a beat from a moving truck. */
+  alive?: true;
   clientVersion?: string;
   now: number;
 };
@@ -149,6 +151,7 @@ export async function answerPresencePost(
     const driverToken = normalizeFreightFateToken(bearerToken(request), "Driver token");
     const body = (await request.json()) as {
       driverId?: unknown; activity?: unknown; detail?: unknown; truck?: unknown;
+      alive?: unknown;
     };
     const driverId = normalizeFreightFateDriverId(body.driverId);
     const activity = typeof body.activity === "string" ? body.activity : "";
@@ -163,6 +166,9 @@ export async function answerPresencePost(
       activity: activity.trim().replace(/\s+/g, " ").slice(0, 160),
       detail: detail.trim().replace(/\s+/g, " ").slice(0, 160),
       ...(truck ? { truck } : {}),
+      // Only the literal boolean counts, and the key is sent only when true,
+      // so a backend that predates it never sees it.
+      ...(body.alive === true ? { alive: true as const } : {}),
       ...(clientVersion ? { clientVersion } : {}),
       now: Date.now(),
     });
