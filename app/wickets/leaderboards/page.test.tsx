@@ -10,6 +10,8 @@ const live = vi.hoisted(() => ({ source: null as WicketsBoardSource | null, aske
 vi.mock("@/lib/wickets-leaderboards/live", () => ({ liveBoards: () => live.source }));
 import WicketsLeaderboardsPage, { metadata } from "./page";
 import WicketsGameLeaderboardsPage from "./[game]/page";
+import type { PickerGame } from "./board-picker";
+import { visibleGames } from "./tester-boards";
 
 /** What notFound() and redirect() throw, so a test can tell them apart. */
 const NOT_FOUND = expect.objectContaining({ digest: expect.stringContaining("404") });
@@ -114,9 +116,6 @@ describe("on the live site", () => {
     await page();
     expect(live.asked).toEqual([
       "belfry-daily-main",
-      "cold-snap-daily-main",
-      "dead-mans-hand-daily-main",
-      "dustfall-daily-main",
       "fireside-patience-daily-main",
       "grandmas-grudge-daily-main",
       "pebbles-daily-main",
@@ -183,9 +182,6 @@ describe("on the preview", () => {
     expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual([
       "All games",
       "Belfry",
-      "Cold Snap",
-      "Dead Man's Hand",
-      "Dustfall",
       "Fireside Patience",
       "Grandma's Grudge",
       "Pebbles",
@@ -227,6 +223,19 @@ describe("on the preview", () => {
     await page({ game: "riverboat-dice", board: "monthly" });
     expect(screen.getByRole("table", { name: "Riverboat Dice, this month" })).toBeInTheDocument();
     expect(screen.queryByRole("group", { name: "Pace" })).toBeNull();
+  });
+
+  test("games not out yet are listed only for their testers", async () => {
+    const games = [
+      { id: "belfry", name: "Belfry", tester: false },
+      { id: "dustfall", name: "Dustfall", tester: true },
+    ] as PickerGame[];
+    expect(visibleGames(games, false).map((g) => g.id)).toEqual(["belfry"]);
+    expect(visibleGames(games, true).map((g) => g.id)).toEqual(["belfry", "dustfall"]);
+    // Asked for by address, a game not listed shows the overview.
+    await page({ game: "dustfall" });
+    expect(screen.getByRole("combobox", { name: "Game" })).toHaveValue("all");
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("All games, today");
   });
 
   test("a game with no Relaxed board for a period shows no Pace there", async () => {

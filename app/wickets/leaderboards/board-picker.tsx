@@ -16,6 +16,8 @@ export type PickerGame = {
   pace: boolean;
   /** The periods with a Relaxed pace board. */
   relaxed: Period[];
+  /** Not out yet: listed only for its testers. */
+  tester: boolean;
   boards: Record<Period, Partial<Record<BoardPace, WicketsBoard>>>;
 };
 
@@ -56,8 +58,9 @@ function kindOf(game: string, period: Period, pace: BoardPace) {
 export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: Choice }) {
   const [choice, setChoice] = useState(initial);
   const [read, setRead] = useState<Record<string, Read>>({});
-  const all = choice.game === ALL_GAMES;
-  const game = all ? undefined : (games.find((g) => g.id === choice.game) ?? games[0]);
+  // A game not in the list (one not out yet, for a player who is not its
+  // tester) shows the overview.
+  const game = games.find((g) => g.id === choice.game);
   const paced = !!game && hasRelaxed(game, choice.period);
   const pace = paced ? choice.pace : "main";
   // The boards shown: one game's, or every game's main board for the overview.

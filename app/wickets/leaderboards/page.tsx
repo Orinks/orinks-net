@@ -13,7 +13,8 @@ import {
 } from "@/lib/wickets-leaderboards";
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
 import { ALL_GAMES, choiceFrom } from "@/lib/wickets-leaderboards/choice";
-import { BoardPicker, type PickerGame } from "./board-picker";
+import type { PickerGame } from "./board-picker";
+import { TesterBoards } from "./tester-boards";
 
 export const metadata: Metadata = {
   title: "Wicket's Leaderboards",
@@ -57,9 +58,11 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
                 (hasRelaxed(game, period) ? (["main", "relaxed"] as BoardPace[]) : (["main"] as BoardPace[]))
                   .filter(
                     (pace) =>
+                      // A game not out yet is read in the browser, for its testers.
                       !live ||
+                      (!game.tester &&
                       (period === initial.period &&
-                        (initial.game === ALL_GAMES ? pace === "main" : game.id === initial.game && pace === initial.pace)),
+                        (initial.game === ALL_GAMES ? pace === "main" : game.id === initial.game && pace === initial.pace))),
                   )
                   .map(async (pace) => [pace, await source.board(game.id, period, pace, now)]),
               ),
@@ -67,7 +70,7 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
           ]),
         ),
       ) as PickerGame["boards"];
-      return { id: game.id, name: game.name, pace: game.pace, relaxed: [...game.relaxed], boards };
+      return { id: game.id, name: game.name, pace: game.pace, relaxed: [...game.relaxed], tester: game.tester, boards };
     }),
   );
 
@@ -75,7 +78,7 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
     <>
       <PageHeader title="Wicket's Leaderboards" intro={live ? undefined : "Sample scores."} />
       <Section>
-        <BoardPicker games={games} initial={initial} />
+        <TesterBoards games={games} initial={initial} />
         <p className="mt-8">
           <Link href="/wickets">About Wicket&apos;s and its games</Link>
         </p>

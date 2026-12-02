@@ -5,25 +5,26 @@ export { PERIODS, periodEnd, periodKey, type Period } from "./periods";
 
 /** The games with ranked boards, by name. A game with `pace` has a Pace
  * setting: its Relaxed pace keeps a board of its own in each period listed
- * in `relaxed`, and Normal and Quick share the main one. */
+ * in `relaxed`, and Normal and Quick share the main one. A `tester` game is
+ * not out yet: the page lists it only for its testers. */
 const ALL_PERIODS = ["daily", "weekly", "monthly"] as const;
 const NO_PERIODS = [] as const;
 export const WICKETS_RANKED_GAMES = [
-  { id: "belfry", name: "Belfry", pace: false, relaxed: NO_PERIODS },
-  { id: "cold-snap", name: "Cold Snap", pace: true, relaxed: ALL_PERIODS },
-  { id: "dead-mans-hand", name: "Dead Man's Hand", pace: false, relaxed: NO_PERIODS },
-  { id: "dustfall", name: "Dustfall", pace: false, relaxed: NO_PERIODS },
-  { id: "fireside-patience", name: "Fireside Patience", pace: false, relaxed: NO_PERIODS },
-  { id: "grandmas-grudge", name: "Grandma's Grudge", pace: false, relaxed: NO_PERIODS },
-  { id: "pebbles", name: "Pebbles", pace: false, relaxed: NO_PERIODS },
-  { id: "riverboat-dice", name: "Riverboat Dice", pace: false, relaxed: NO_PERIODS },
-  { id: "safecracker", name: "Safecracker", pace: true, relaxed: ALL_PERIODS },
-  { id: "sleigh-night", name: "Sleigh Night", pace: true, relaxed: ALL_PERIODS },
-  { id: "more-snow", name: "Snow Duty", pace: false, relaxed: NO_PERIODS },
-  { id: "snowfall-skate", name: "Snowfall Skate", pace: false, relaxed: NO_PERIODS },
-  { id: "sonar-dive", name: "Sonar Dive", pace: true, relaxed: ALL_PERIODS },
+  { id: "belfry", name: "Belfry", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "cold-snap", name: "Cold Snap", pace: true, relaxed: ALL_PERIODS, tester: true },
+  { id: "dead-mans-hand", name: "Dead Man's Hand", pace: false, relaxed: NO_PERIODS, tester: true },
+  { id: "dustfall", name: "Dustfall", pace: false, relaxed: NO_PERIODS, tester: true },
+  { id: "fireside-patience", name: "Fireside Patience", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "grandmas-grudge", name: "Grandma's Grudge", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "pebbles", name: "Pebbles", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "riverboat-dice", name: "Riverboat Dice", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "safecracker", name: "Safecracker", pace: true, relaxed: ALL_PERIODS, tester: false },
+  { id: "sleigh-night", name: "Sleigh Night", pace: true, relaxed: ALL_PERIODS, tester: false },
+  { id: "more-snow", name: "Snow Duty", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "snowfall-skate", name: "Snowfall Skate", pace: false, relaxed: NO_PERIODS, tester: false },
+  { id: "sonar-dive", name: "Sonar Dive", pace: true, relaxed: ALL_PERIODS, tester: false },
   // The game keeps no Relaxed board for the month.
-  { id: "winter-wonderland", name: "Winter Wonderland", pace: true, relaxed: ["daily", "weekly"] as const },
+  { id: "winter-wonderland", name: "Winter Wonderland", pace: true, relaxed: ["daily", "weekly"] as const, tester: false },
 ] as const;
 
 /** Whether `game` keeps a Relaxed pace board for `period`. */
