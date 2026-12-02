@@ -100,7 +100,26 @@ describe("Wicket's", () => {
     // And two room kinds: matches between players, and the Parlor.
     expect(kinds).toContain("pebbles");
     expect(kinds).toContain("parlor");
-    expect(kinds).toHaveLength(23);
+    // The newer games, the all-time round boards, and the list of boards.
+    for (const kind of [
+      "pebbles-daily",
+      "dead-mans-hand-weekly",
+      "cold-snap-monthly-relaxed",
+      "grandmas-grudge-daily",
+      "more-snow-daily",
+      "sleigh-night-daily-relaxed",
+      "snowfall-skate-monthly",
+      "winter-wonderland-weekly-relaxed",
+      "dustfall-monthly",
+      "dustfall-raid",
+      "dustfall-sky",
+      "safecracker-best-relaxed",
+      "belfry-best",
+      "boards",
+    ]) {
+      expect(kinds).toContain(kind);
+    }
+    expect(kinds).toHaveLength(68);
   });
 
   test("cannot be built without its seed secret", () => {
