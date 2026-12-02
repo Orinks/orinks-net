@@ -6,8 +6,7 @@ regular rounds played from a seed the site signs (`<game>-best`), the list
 of open boards (`boards`), and the kinds of match played between players in
 rooms (`rooms.js`). Copied from `server/src/` in Wicket's private repository;
 the one change is `index.js` importing `../hearken-online/index.js` in
-place of `@hearken/online`. Update by copying those files again. Games
-not announced yet stay out of this public copy until they are.
+place of `@hearken/online`. Update by copying those files again.
 `index.d.ts` is written here, for TypeScript.
 
 - Seeds are HMAC-SHA256 of `WICKETS_SEED_SECRET` (32 characters or more,

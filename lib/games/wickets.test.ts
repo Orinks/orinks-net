@@ -110,13 +110,16 @@ describe("Wicket's", () => {
       "sleigh-night-daily-relaxed",
       "snowfall-skate-monthly",
       "winter-wonderland-weekly-relaxed",
+      "dustfall-monthly",
+      "dustfall-raid",
+      "dustfall-sky",
       "safecracker-best-relaxed",
       "belfry-best",
       "boards",
     ]) {
       expect(kinds).toContain(kind);
     }
-    expect(kinds).toHaveLength(63);
+    expect(kinds).toHaveLength(68);
   });
 
   test("cannot be built without its seed secret", () => {
