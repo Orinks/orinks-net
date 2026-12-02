@@ -34,6 +34,15 @@ const TOP_SCORE: Record<WicketsGameId, [number, number]> = {
   "fireside-patience": [6_000, 9_500],
   "riverboat-dice": [1_100, 1_900],
   "sonar-dive": [18_000, 27_000],
+  pebbles: [6, 9],
+  "dead-mans-hand": [60, 140],
+  "cold-snap": [3_000, 5_000],
+  dustfall: [1_500, 2_600],
+  "grandmas-grudge": [90, 160],
+  "more-snow": [180, 260],
+  "sleigh-night": [60, 90],
+  "snowfall-skate": [150, 240],
+  "winter-wonderland": [30_000, 60_000],
 };
 
 /** How many players a board holds: [fewest, most]. */

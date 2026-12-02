@@ -39,6 +39,8 @@ export function pageFrom(
 ): PlayerPage {
   const ranked: RankedRow[] = [];
   for (const game of WICKETS_RANKED_GAMES) {
+    // A public page: games not out yet stay off it.
+    if (game.tester) continue;
     for (const relaxed of game.pace ? [false, true] : [false]) {
       const score = (period: string) =>
         found?.ranked.find((r) => r.game === game.id && r.period === period && r.relaxed === relaxed)?.score ?? null;

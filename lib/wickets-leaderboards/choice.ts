@@ -1,4 +1,4 @@
-import { PERIODS, WICKETS_RANKED_GAMES, type BoardPace, type Period } from "./index";
+import { PERIODS, WICKETS_RANKED_GAMES, hasRelaxed, type BoardPace, type Period } from "./index";
 
 /** The game picker's value for every game at once, the overview. */
 export const ALL_GAMES = "all";
@@ -21,7 +21,7 @@ export function choiceFrom(search: Search): Choice {
   const period = (PERIODS as readonly string[]).includes(last(search.board) ?? "")
     ? (last(search.board) as Period)
     : "daily";
-  const pace: BoardPace = game?.pace && last(search.pace) === "relaxed" ? "relaxed" : "main";
+  const pace: BoardPace = game && hasRelaxed(game, period) && last(search.pace) === "relaxed" ? "relaxed" : "main";
   return { game: game?.id ?? ALL_GAMES, period, pace };
 }
 

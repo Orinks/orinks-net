@@ -42,6 +42,10 @@ describe("testers", () => {
     expect(set).toEqual({ name: "Ada", game: "wickets", tester: true });
     expect((await player("wickets", wickets))?.tester).toBe(true);
     expect(await t.query(internal.games.listTesters, { game: "wickets" })).toEqual(["Ada"]);
+    // The site's own pages see it too, for the account signed in.
+    expect((await t.withIdentity({ subject: "user_ada" }).query(api.games.getMyGamesPlayer, {}))?.testerGames).toEqual([
+      "wickets",
+    ]);
 
     const dash = await connect(t, "dash", "user_ada", "Ada");
     expect((await player("dash", dash))?.tester).toBeUndefined();

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type MouseEvent } from "react";
-import type { BoardPace, Period, WicketsBoard } from "@/lib/wickets-leaderboards";
+import { hasRelaxed, type BoardPace, type Period, type WicketsBoard } from "@/lib/wickets-leaderboards";
 import { periodEnd } from "@/lib/wickets-leaderboards/periods";
 import { ALL_GAMES, type Choice } from "@/lib/wickets-leaderboards/choice";
 import { overview } from "@/lib/wickets-leaderboards/overview";
@@ -14,6 +14,10 @@ export type PickerGame = {
   id: string;
   name: string;
   pace: boolean;
+  /** The periods with a Relaxed pace board. */
+  relaxed: Period[];
+  /** Not out yet: listed only for its testers. */
+  tester: boolean;
   boards: Record<Period, Partial<Record<BoardPace, WicketsBoard>>>;
 };
 
@@ -38,7 +42,7 @@ const pressedButton = `inline-flex min-h-10 items-center justify-center rounded-
 /** "Safecracker, today" or "Sonar Dive, this week, Relaxed pace". */
 export function boardTitle(game: PickerGame, period: Period, pace: BoardPace) {
   const when = PERIOD_LABELS[period].toLowerCase();
-  return game.pace && pace === "relaxed" ? `${game.name}, ${when}, Relaxed pace` : `${game.name}, ${when}`;
+  return hasRelaxed(game, period) && pace === "relaxed" ? `${game.name}, ${when}, Relaxed pace` : `${game.name}, ${when}`;
 }
 
 /** The game picker, the board buttons and the board they choose. It is a
@@ -54,9 +58,11 @@ function kindOf(game: string, period: Period, pace: BoardPace) {
 export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: Choice }) {
   const [choice, setChoice] = useState(initial);
   const [read, setRead] = useState<Record<string, Read>>({});
-  const all = choice.game === ALL_GAMES;
-  const game = all ? undefined : (games.find((g) => g.id === choice.game) ?? games[0]);
-  const pace = game?.pace ? choice.pace : "main";
+  // A game not in the list (one not out yet, for a player who is not its
+  // tester) shows the overview.
+  const game = games.find((g) => g.id === choice.game);
+  const paced = !!game && hasRelaxed(game, choice.period);
+  const pace = paced ? choice.pace : "main";
   // The boards shown: one game's, or every game's main board for the overview.
   const shown = (game ? [game] : games).map((g) => {
     const kind = kindOf(g.id, choice.period, pace);
@@ -110,7 +116,7 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
     setChoice(next);
     const params = new URLSearchParams(next.game === ALL_GAMES ? { board: next.period } : { game: next.game, board: next.period });
     const nextGame = games.find((g) => g.id === next.game);
-    if (nextGame?.pace && next.pace === "relaxed") params.set("pace", "relaxed");
+    if (nextGame && hasRelaxed(nextGame, next.period) && next.pace === "relaxed") params.set("pace", "relaxed");
     window.history.replaceState(null, "", `?${params}`);
   }
 
@@ -159,7 +165,7 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
             </button>
           ))}
         </div>
-        {game?.pace ? (
+        {game && paced ? (
           <div aria-label="Pace" className="flex flex-wrap gap-3" role="group">
             <input name="pace" type="hidden" value={pace} />
             {PACES.map((p) => (

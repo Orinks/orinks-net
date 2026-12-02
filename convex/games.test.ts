@@ -68,6 +68,7 @@ describe("connecting a game", () => {
     expect(await t.withIdentity({ subject: "user_ada" }).query(api.games.getMyGamesPlayer, {})).toEqual({
       displayName: "Ada Lovelace",
       profileHidden: false,
+      testerGames: [],
     });
   });
 

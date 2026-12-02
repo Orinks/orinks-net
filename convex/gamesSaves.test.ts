@@ -81,7 +81,7 @@ describe("the player page", () => {
     const me = t.withIdentity({ subject: "user_1" });
     expect(await me.mutation(api.games.setProfileHidden, { hidden: true })).toEqual({ ok: true, hidden: true });
     expect((await t.query(api.games.playerForPage, { secret: SECRET, name: "ada" }))?.hidden).toBe(true);
-    expect(await me.query(api.games.getMyGamesPlayer, {})).toEqual({ displayName: "Ada", profileHidden: true });
+    expect(await me.query(api.games.getMyGamesPlayer, {})).toEqual({ displayName: "Ada", profileHidden: true, testerGames: [] });
     expect(await t.mutation(api.games.setProfileHidden, { hidden: false })).toEqual({ ok: false });
     expect(await t.query(api.games.playerForPage, { secret: SECRET, name: "nobody" })).toBeNull();
   });

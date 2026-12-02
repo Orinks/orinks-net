@@ -182,7 +182,13 @@ export const getMyGamesPlayer = query({
       return null;
     }
     const player = await playerBySubject(ctx, identity.subject);
-    return player ? { displayName: player.displayName, profileHidden: player.profileHidden === true } : null;
+    return player
+      ? {
+          displayName: player.displayName,
+          profileHidden: player.profileHidden === true,
+          testerGames: player.testerGames ?? [],
+        }
+      : null;
   },
 });
 
