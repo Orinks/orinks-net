@@ -6,6 +6,7 @@ import { Section } from "@/components/Section";
 import {
   PERIODS,
   WICKETS_RANKED_GAMES,
+  hasRelaxed,
   onLiveSite,
   wicketsBoardSource,
   type BoardPace,
@@ -47,14 +48,13 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
 
   const games: PickerGame[] = await Promise.all(
     WICKETS_RANKED_GAMES.map(async (game) => {
-      const paces: BoardPace[] = game.pace ? ["main", "relaxed"] : ["main"];
       const boards = Object.fromEntries(
         await Promise.all(
           PERIODS.map(async (period) => [
             period,
             Object.fromEntries(
               await Promise.all(
-                paces
+                (hasRelaxed(game, period) ? (["main", "relaxed"] as BoardPace[]) : (["main"] as BoardPace[]))
                   .filter(
                     (pace) =>
                       !live ||
@@ -67,7 +67,7 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
           ]),
         ),
       ) as PickerGame["boards"];
-      return { id: game.id, name: game.name, pace: game.pace, boards };
+      return { id: game.id, name: game.name, pace: game.pace, relaxed: [...game.relaxed], boards };
     }),
   );
 

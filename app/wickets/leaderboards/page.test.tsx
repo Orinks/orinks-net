@@ -113,11 +113,20 @@ describe("on the live site", () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 503 })));
     await page();
     expect(live.asked).toEqual([
-      "safecracker-daily-main",
       "belfry-daily-main",
+      "cold-snap-daily-main",
+      "dead-mans-hand-daily-main",
+      "dustfall-daily-main",
       "fireside-patience-daily-main",
+      "grandmas-grudge-daily-main",
+      "pebbles-daily-main",
       "riverboat-dice-daily-main",
+      "safecracker-daily-main",
+      "sleigh-night-daily-main",
+      "more-snow-daily-main",
+      "snowfall-skate-daily-main",
       "sonar-dive-daily-main",
+      "winter-wonderland-daily-main",
     ]);
     const rows = within(screen.getByRole("table", { name: "All games, today" })).getAllByRole("row").slice(1);
     expect(rows.map((r) => r.textContent)).toEqual([
@@ -173,11 +182,20 @@ describe("on the preview", () => {
     const select = screen.getByRole("combobox", { name: "Game" });
     expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual([
       "All games",
-      "Safecracker",
       "Belfry",
+      "Cold Snap",
+      "Dead Man's Hand",
+      "Dustfall",
       "Fireside Patience",
+      "Grandma's Grudge",
+      "Pebbles",
       "Riverboat Dice",
+      "Safecracker",
+      "Sleigh Night",
+      "Snow Duty",
+      "Snowfall Skate",
       "Sonar Dive",
+      "Winter Wonderland",
     ]);
     expect(select).toHaveValue("safecracker");
     expect(pressed("Board")).toEqual(["Today"]);
@@ -209,6 +227,19 @@ describe("on the preview", () => {
     await page({ game: "riverboat-dice", board: "monthly" });
     expect(screen.getByRole("table", { name: "Riverboat Dice, this month" })).toBeInTheDocument();
     expect(screen.queryByRole("group", { name: "Pace" })).toBeNull();
+  });
+
+  test("a game with no Relaxed board for a period shows no Pace there", async () => {
+    expect(choiceFrom({ game: "winter-wonderland", board: "monthly", pace: "relaxed" })).toEqual({
+      game: "winter-wonderland",
+      period: "monthly",
+      pace: "main",
+    });
+    await page({ game: "winter-wonderland", board: "weekly", pace: "relaxed" });
+    expect(screen.getByRole("table", { name: "Winter Wonderland, this week, Relaxed pace" })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "This month" }));
+    expect(screen.queryByRole("group", { name: "Pace" })).toBeNull();
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent(/^Winter Wonderland, this month$/);
   });
 
   test("the buttons and the picker change the board in place, and the address follows", async () => {
