@@ -17,6 +17,8 @@ export interface Boards {
     of: number;
     you: { rank: number | null; score: number; held: boolean } | null;
   }>;
+  /** True the first time a regular round's seed is posted for `game`. */
+  claimSeed(game: string, seed: string, playerId: string): Promise<boolean>;
   rename(playerId: string, name: string): Promise<void>;
   move(fromId: string, toId: string, toName: string): Promise<void>;
 }
@@ -25,6 +27,14 @@ export const GAMES: Record<string, unknown>;
 /** The room kinds: matches between players, by kind. */
 export const ROOM_KINDS: Record<string, unknown>;
 export const GRACE_MS: number;
+/** The read route that lists the boards open now. */
+export const BOARDS: string;
+/** Hour 0 of a round seed. */
+export const ROUND_EPOCH: number;
+/** How long a round's seed can be posted from, after it was made. */
+export const ROUND_LIFE_MS: number;
+export function roundSeed(secret: string, game: string, ms: number, nonce?: number): Promise<string>;
+export function roundSeedMade(secret: string, game: string, seed: string, ms: number): Promise<number | null>;
 export const TOP: number;
 export function recordsBoards(records: GameRecords): Boards;
 export function memoryBoards(): Boards;
