@@ -96,7 +96,7 @@ describe("on the live site", () => {
     expect(fetched).toEqual(["/api/games/wickets/belfry-weekly/top"]);
     expect(document.body.textContent).toContain("2 players. Ends Monday, November 16, 00:00 UTC.");
     // A past board is read by its key.
-    fireEvent.click(screen.getByRole("button", { name: "Last week" }));
+    fireEvent.click(screen.getByRole("button", { name: "Previous week" }));
     expect(await screen.findByRole("table", { name: "Belfry, last week" })).toBeInTheDocument();
     expect(fetched).toEqual(["/api/games/wickets/belfry-weekly/top", "/api/games/wickets/belfry-weekly/top/2026-W45"]);
     expect(document.body.textContent).toContain("2 players. Ended Monday, November 9, 00:00 UTC.");
@@ -213,19 +213,19 @@ describe("on the preview", () => {
     expect(choiceFrom({ game: "sonar-dive", board: "weekly", pace: "relaxed" })).toEqual({
       game: "sonar-dive",
       period: "weekly",
-      past: false,
+      ago: 0,
       pace: "relaxed",
     });
     expect(choiceFrom({ game: "belfry", board: ["daily", "monthly"], pace: "relaxed" })).toEqual({
       game: "belfry",
       period: "monthly",
-      past: false,
+      ago: 0,
       pace: "main",
     });
     expect(choiceFrom({ game: "lantern-lake", board: "yearly" })).toEqual({
       game: "all",
       period: "daily",
-      past: false,
+      ago: 0,
       pace: "main",
     });
     await page({ game: "riverboat-dice", board: "monthly" });
@@ -246,29 +246,47 @@ describe("on the preview", () => {
     expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("All games, today");
   });
 
-  test("the board before the open one: yesterday, last week and last month", async () => {
-    expect(choiceFrom({ game: "belfry", board: "last-week" })).toEqual({
-      game: "belfry",
-      period: "weekly",
-      past: true,
-      pace: "main",
-    });
-    await page({ game: "belfry", board: "yesterday" });
-    expect(pressed("Board")).toEqual(["Yesterday"]);
+  test("Previous and Next move through a period's boards, back to the first month", async () => {
+    // Addresses from before the buttons still open the board before.
+    expect(choiceFrom({ game: "belfry", board: "last-week" })).toEqual({ game: "belfry", period: "weekly", ago: 1, pace: "main" });
+    // A pressed board button opens that period's open board; a pressed
+    // Previous or Next moves; nothing goes back past the first boards.
+    expect(choiceFrom({ board: ["daily", "weekly"], ago: "3" }).ago).toBe(0);
+    expect(choiceFrom({ board: "daily", ago: ["3", "4"] }).ago).toBe(4);
+    expect(choiceFrom({ board: "daily", ago: "40" }).ago).toBe(12);
+    expect(choiceFrom({ board: "monthly", ago: "-2" }).ago).toBe(0);
+
+    await page({ game: "belfry" });
+    const next = () => screen.getByRole("button", { name: "Next day" });
+    expect(next()).toHaveAttribute("aria-disabled", "true");
+    fireEvent.click(screen.getByRole("button", { name: "Previous day" }));
     expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, yesterday");
-    expect(document.body.textContent).toMatch(/Ended \w+day, /);
-    fireEvent.click(screen.getByRole("button", { name: "Last month" }));
-    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, last month");
-    expect(window.location.search).toBe("?game=belfry&board=last-month");
+    expect(pressed("Board")).toEqual([]);
+    expect(document.body.textContent).toMatch(/Ended \w+day, November 13/);
+    fireEvent.click(screen.getByRole("button", { name: "Previous day" }));
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, November 11");
+    expect(window.location.search).toBe("?game=belfry&board=daily&ago=2");
+    fireEvent.click(next());
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, yesterday");
     fireEvent.click(screen.getByRole("button", { name: "This month" }));
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, this month");
+    // November is the first month with boards.
+    expect(screen.getByRole("button", { name: "Previous month" })).toHaveAttribute("aria-disabled", "true");
     expect(document.body.textContent).toMatch(/Ends \w+day, /);
+  });
+
+  test("weeks and months further back are named by date", async () => {
+    await page({ game: "belfry", board: "weekly", ago: "1" });
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, last week");
+    fireEvent.click(screen.getByRole("button", { name: "Previous week" }));
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Belfry, week of October 26");
   });
 
   test("a game with no Relaxed board for a period shows no Pace there", async () => {
     expect(choiceFrom({ game: "winter-wonderland", board: "monthly", pace: "relaxed" })).toEqual({
       game: "winter-wonderland",
       period: "monthly",
-      past: false,
+      ago: 0,
       pace: "main",
     });
     await page({ game: "winter-wonderland", board: "weekly", pace: "relaxed" });
