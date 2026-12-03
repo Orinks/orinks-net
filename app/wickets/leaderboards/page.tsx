@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
 import {
+  PERIODS,
   WICKETS_RANKED_GAMES,
   hasRelaxed,
   onLiveSite,
@@ -11,7 +12,7 @@ import {
   type BoardPace,
 } from "@/lib/wickets-leaderboards";
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
-import { ALL_GAMES, BOARDS, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
+import { ALL_GAMES, boardId, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
 import type { PickerGame } from "./board-picker";
 import { TesterBoards } from "./tester-boards";
 
@@ -27,8 +28,8 @@ export const dynamic = "force-dynamic";
 type PageProps = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
 export default async function WicketsLeaderboardsPage({ searchParams }: PageProps) {
-  const initial = choiceFrom((await searchParams) ?? {});
   const now = Date.now();
+  const initial = choiceFrom((await searchParams) ?? {}, now);
   const live = onLiveSite();
   // The live site reads the board shown (every game's main board for the
   // overview), and the page reads others as they are chosen; the preview
@@ -48,10 +49,15 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
 
   const games: PickerGame[] = await Promise.all(
     WICKETS_RANKED_GAMES.map(async (game) => {
+      // The preview's sample boards: each period's open board and the one
+      // before, and whichever the address asks for.
+      const wanted = live
+        ? [initial]
+        : [...PERIODS.flatMap((period) => [0, 1].map((ago) => ({ period, ago }))), initial];
       const boards = Object.fromEntries(
         await Promise.all(
-          BOARDS.map(async (b) => [
-            b.value,
+          wanted.map(async (b) => [
+            boardId(b),
             Object.fromEntries(
               await Promise.all(
                 (hasRelaxed(game, b.period) ? (["main", "relaxed"] as BoardPace[]) : (["main"] as BoardPace[]))
@@ -60,8 +66,6 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
                       // A game not out yet is read in the browser, for its testers.
                       !live ||
                       (!game.tester &&
-                        b.period === initial.period &&
-                        b.past === initial.past &&
                         (initial.game === ALL_GAMES ? pace === "main" : game.id === initial.game && pace === initial.pace)),
                   )
                   .map(async (pace) => [pace, await source.board(game.id, b.period, pace, boardTime(b, now))]),
