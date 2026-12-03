@@ -2,8 +2,8 @@
 
 import { useEffect, useState, type MouseEvent } from "react";
 import { hasRelaxed, type BoardPace, type Period, type WicketsBoard } from "@/lib/wickets-leaderboards";
-import { periodEnd } from "@/lib/wickets-leaderboards/periods";
-import { ALL_GAMES, type Choice } from "@/lib/wickets-leaderboards/choice";
+import { periodEnd, periodKey } from "@/lib/wickets-leaderboards/periods";
+import { ALL_GAMES, BOARDS, boardOf, boardTime, type Choice } from "@/lib/wickets-leaderboards/choice";
 import { overview } from "@/lib/wickets-leaderboards/overview";
 import { BoardTable } from "./board-table";
 import { OverviewTable } from "./overview-table";
@@ -18,13 +18,8 @@ export type PickerGame = {
   relaxed: Period[];
   /** Not out yet: listed only for its testers. */
   tester: boolean;
-  boards: Record<Period, Partial<Record<BoardPace, WicketsBoard>>>;
-};
-
-export const PERIOD_LABELS: Record<Period, string> = {
-  daily: "Today",
-  weekly: "This week",
-  monthly: "This month",
+  /** By the board's address value ("daily", "yesterday" and so on). */
+  boards: Record<string, Partial<Record<BoardPace, WicketsBoard>>>;
 };
 
 export const PACE_LABELS: Record<BoardPace, string> = {
@@ -32,17 +27,16 @@ export const PACE_LABELS: Record<BoardPace, string> = {
   relaxed: "Relaxed",
 };
 
-const PERIODS = Object.keys(PERIOD_LABELS) as Period[];
 const PACES = Object.keys(PACE_LABELS) as BoardPace[];
 
 const focusRing = "focus:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2";
 const button = `inline-flex min-h-10 items-center justify-center rounded-md border border-line-strong px-4 py-2 font-semibold text-ink hover:bg-paper ${focusRing}`;
 const pressedButton = `inline-flex min-h-10 items-center justify-center rounded-md border border-action bg-action px-4 py-2 font-semibold text-white ${focusRing}`;
 
-/** "Safecracker, today" or "Sonar Dive, this week, Relaxed pace". */
-export function boardTitle(game: PickerGame, period: Period, pace: BoardPace) {
-  const when = PERIOD_LABELS[period].toLowerCase();
-  return hasRelaxed(game, period) && pace === "relaxed" ? `${game.name}, ${when}, Relaxed pace` : `${game.name}, ${when}`;
+/** "Safecracker, today" or "Sonar Dive, last week, Relaxed pace". */
+export function boardTitle(game: PickerGame, choice: { period: Period; past: boolean }, pace: BoardPace) {
+  const when = boardOf(choice).label.toLowerCase();
+  return hasRelaxed(game, choice.period) && pace === "relaxed" ? `${game.name}, ${when}, Relaxed pace` : `${game.name}, ${when}`;
 }
 
 /** The game picker, the board buttons and the board they choose. It is a
@@ -63,12 +57,17 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
   const game = games.find((g) => g.id === choice.game);
   const paced = !!game && hasRelaxed(game, choice.period);
   const pace = paced ? choice.pace : "main";
+  const board = boardOf(choice);
+  // Which period's board: the open one, or the one before. The key names it
+  // for the service, so a board read once is kept as the clock turns.
+  const key = periodKey(choice.period, boardTime(choice, Date.now()));
   // The boards shown: one game's, or every game's main board for the overview.
   const shown = (game ? [game] : games).map((g) => {
     const kind = kindOf(g.id, choice.period, pace);
-    return { game: g, kind, board: g.boards[choice.period][pace] ?? read[kind]?.board, failed: read[kind]?.failed };
+    const at = `${kind}/${key}`;
+    return { game: g, at, board: g.boards[board.value]?.[pace] ?? read[at]?.board, failed: read[at]?.failed };
   });
-  const missing = shown.filter((s) => !s.board && !s.failed).map((s) => s.kind);
+  const missing = shown.filter((s) => !s.board && !s.failed).map((s) => s.at);
   const failed = shown.some((s) => s.failed);
   const missingKey = missing.join(" ");
 
@@ -76,35 +75,39 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
   useEffect(() => {
     if (!missingKey) return;
     let gone = false;
-    for (const kind of missingKey.split(" ")) {
-      fetch(`/api/games/wickets/${kind}/top`)
+    const endsAt = periodEnd(choice.period, boardTime(choice, Date.now()));
+    for (const at of missingKey.split(" ")) {
+      // "safecracker-daily/2026-12-02": the open board is read without its
+      // key, as the service names it then.
+      const [kind, key] = at.split("/");
+      fetch(`/api/games/wickets/${kind}/top${choice.past ? `/${key}` : ""}`)
         .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
         .then((answer: { key: string; entries: WicketsBoard["entries"]; of: number }) => {
           if (gone) return;
-          const endsAt = periodEnd(choice.period, Date.now());
-          setRead((r) => ({ ...r, [kind]: { board: { key: answer.key, endsAt, entries: answer.entries, of: answer.of } } }));
+          setRead((r) => ({ ...r, [at]: { board: { key: answer.key, endsAt, entries: answer.entries, of: answer.of } } }));
         })
         .catch(() => {
-          if (!gone) setRead((r) => ({ ...r, [kind]: { failed: true } }));
+          if (!gone) setRead((r) => ({ ...r, [at]: { failed: true } }));
         });
     }
     return () => {
       gone = true;
     };
-  }, [missingKey, choice.period]);
+  }, [missingKey, choice.period, choice.past]);
 
-  const title = game ? boardTitle(game, choice.period, pace) : `All games, ${PERIOD_LABELS[choice.period].toLowerCase()}`;
+  const title = game ? boardTitle(game, choice, pace) : `All games, ${board.label.toLowerCase()}`;
   let body;
   if (failed) {
     body = <p>The scores could not be read. Try again later.</p>;
   } else if (missing.length > 0) {
     body = <p>Reading the scores…</p>;
   } else if (game) {
-    body = <BoardTable board={shown[0].board!} labelledBy="leaderboard-title" />;
+    body = <BoardTable board={shown[0].board!} ended={choice.past} labelledBy="leaderboard-title" />;
   } else {
     body = (
       <OverviewTable
         endsAt={shown[0].board!.endsAt}
+        ended={choice.past}
         labelledBy="leaderboard-title"
         names={Object.fromEntries(games.map((g) => [g.id, g.name]))}
         overview={overview(shown.map((s) => ({ game: s.game.id, board: s.board! })))}
@@ -114,7 +117,8 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
 
   function choose(next: Choice) {
     setChoice(next);
-    const params = new URLSearchParams(next.game === ALL_GAMES ? { board: next.period } : { game: next.game, board: next.period });
+    const value = boardOf(next).value;
+    const params = new URLSearchParams(next.game === ALL_GAMES ? { board: value } : { game: next.game, board: value });
     const nextGame = games.find((g) => g.id === next.game);
     if (nextGame && hasRelaxed(nextGame, next.period) && next.pace === "relaxed") params.set("pace", "relaxed");
     window.history.replaceState(null, "", `?${params}`);
@@ -149,19 +153,19 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
         </div>
         {/* Without scripts the pressed button's value comes after these, and
             the page reads the last value of each. */}
-        <input name="board" type="hidden" value={choice.period} />
+        <input name="board" type="hidden" value={board.value} />
         <div aria-label="Board" className="flex flex-wrap gap-3" role="group">
-          {PERIODS.map((period) => (
+          {BOARDS.map((b) => (
             <button
-              aria-pressed={choice.period === period}
-              className={choice.period === period ? pressedButton : button}
-              key={period}
+              aria-pressed={board.value === b.value}
+              className={board.value === b.value ? pressedButton : button}
+              key={b.value}
               name="board"
-              onClick={(event) => press(event, { ...choice, game: game?.id ?? ALL_GAMES, period })}
+              onClick={(event) => press(event, { ...choice, game: game?.id ?? ALL_GAMES, period: b.period, past: b.past })}
               type="submit"
-              value={period}
+              value={b.value}
             >
-              {PERIOD_LABELS[period]}
+              {b.label}
             </button>
           ))}
         </div>

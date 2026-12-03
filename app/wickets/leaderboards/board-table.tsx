@@ -7,21 +7,22 @@ function playersPhrase(board: WicketsBoard) {
   return board.of === 1 ? "1 player." : `${board.of} players.`;
 }
 
-function Ends({ at }: { at: number }) {
+/** When the board closes, or closed. */
+export function Ends({ at, ended }: { at: number; ended: boolean }) {
   return (
     <>
-      Ends <time dateTime={new Date(at).toISOString()}>{endsPhrase(at)}</time>.
+      {ended ? "Ended" : "Ends"} <time dateTime={new Date(at).toISOString()}>{endsPhrase(at)}</time>.
     </>
   );
 }
 
 /** One board: who is on it and when it closes, then the table, named by
  * the heading `labelledBy`. An empty board says so in place of the table. */
-export function BoardTable({ board, labelledBy }: { board: WicketsBoard; labelledBy: string }) {
+export function BoardTable({ board, ended, labelledBy }: { board: WicketsBoard; ended: boolean; labelledBy: string }) {
   if (board.entries.length === 0) {
     return (
       <p>
-        No scores yet. <Ends at={board.endsAt} />
+        {ended ? "No scores." : "No scores yet."} <Ends at={board.endsAt} ended={ended} />
       </p>
     );
   }
@@ -29,7 +30,7 @@ export function BoardTable({ board, labelledBy }: { board: WicketsBoard; labelle
   return (
     <>
       <p>
-        {playersPhrase(board)} <Ends at={board.endsAt} />
+        {playersPhrase(board)} <Ends at={board.endsAt} ended={ended} />
       </p>
       <table aria-labelledby={labelledBy} className="w-full max-w-2xl table-fixed border-collapse text-left">
         <thead>
