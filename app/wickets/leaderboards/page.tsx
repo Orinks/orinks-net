@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
 import {
-  PERIODS,
   WICKETS_RANKED_GAMES,
   hasRelaxed,
   onLiveSite,
@@ -12,7 +11,7 @@ import {
   type BoardPace,
 } from "@/lib/wickets-leaderboards";
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
-import { ALL_GAMES, choiceFrom } from "@/lib/wickets-leaderboards/choice";
+import { ALL_GAMES, BOARDS, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
 import type { PickerGame } from "./board-picker";
 import { TesterBoards } from "./tester-boards";
 
@@ -51,20 +50,21 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
     WICKETS_RANKED_GAMES.map(async (game) => {
       const boards = Object.fromEntries(
         await Promise.all(
-          PERIODS.map(async (period) => [
-            period,
+          BOARDS.map(async (b) => [
+            b.value,
             Object.fromEntries(
               await Promise.all(
-                (hasRelaxed(game, period) ? (["main", "relaxed"] as BoardPace[]) : (["main"] as BoardPace[]))
+                (hasRelaxed(game, b.period) ? (["main", "relaxed"] as BoardPace[]) : (["main"] as BoardPace[]))
                   .filter(
                     (pace) =>
                       // A game not out yet is read in the browser, for its testers.
                       !live ||
                       (!game.tester &&
-                      (period === initial.period &&
-                        (initial.game === ALL_GAMES ? pace === "main" : game.id === initial.game && pace === initial.pace))),
+                        b.period === initial.period &&
+                        b.past === initial.past &&
+                        (initial.game === ALL_GAMES ? pace === "main" : game.id === initial.game && pace === initial.pace)),
                   )
-                  .map(async (pace) => [pace, await source.board(game.id, period, pace, now)]),
+                  .map(async (pace) => [pace, await source.board(game.id, b.period, pace, boardTime(b, now))]),
               ),
             ),
           ]),
