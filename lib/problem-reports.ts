@@ -25,9 +25,14 @@ export const PER_DAY = 100;
  * Report forms opened from one client address in a day, and in all. Counted
  * apart from the reports above: opening the form sends no email, and a
  * player who opens it and closes it again has not used up a report.
+ *
+ * The count for everyone is a cost ceiling, not a guard against one
+ * player: each address has its own. At 300 it could lock every player out
+ * at once, and a player was turned away on 2026-12-03 with no report
+ * emailed that day.
  */
 export const OPENS_PER_ADDRESS_PER_DAY = 20;
-export const OPENS_PER_DAY = 300;
+export const OPENS_PER_DAY = 2000;
 
 export type Attachment = { name: string; text: string };
 /** One named fact about where the player was: `{ name: "Game", value: "Tightrope" }`. */

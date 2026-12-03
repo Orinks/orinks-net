@@ -35,7 +35,7 @@ import {
 //   browser opens the link, the player writes there, and the page posts to
 //   /api/problem-reports/<code>, which emails the report with the logs the
 //   game sent ahead (202) or says the link is gone (404). Opening the form
-//   has its own limits (429): twenty a day from one address, three hundred
+//   has its own limits (429): twenty a day from one address, two thousand
 //   in all.
 //
 // The game never holds a mail password, and this never emails anyone else:
