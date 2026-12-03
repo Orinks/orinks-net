@@ -18,6 +18,7 @@ export const WICKETS_RANKED_GAMES = [
   { id: "freewheel", name: "Freewheel", pace: true, relaxed: ALL_PERIODS, tester: false },
   { id: "grandmas-grudge", name: "Grandma's Grudge", pace: false, relaxed: NO_PERIODS, tester: false },
   { id: "neon-rail", name: "Neon Rail: Black Sky Run", pace: true, relaxed: ALL_PERIODS, tester: false },
+  { id: "order-up", name: "Order Up!", pace: true, relaxed: ALL_PERIODS, tester: false },
   { id: "pantry-mouse", name: "Pantry Mouse", pace: true, relaxed: ALL_PERIODS, tester: false },
   { id: "pebbles", name: "Pebbles", pace: false, relaxed: NO_PERIODS, tester: false },
   { id: "riverboat-dice", name: "Riverboat Dice", pace: false, relaxed: NO_PERIODS, tester: false },
