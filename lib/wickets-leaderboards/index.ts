@@ -13,7 +13,7 @@ export const WICKETS_RANKED_GAMES = [
   { id: "belfry", name: "Belfry", pace: false, relaxed: NO_PERIODS, tester: false },
   { id: "cold-snap", name: "Cold Snap", pace: true, relaxed: ALL_PERIODS, tester: true },
   { id: "dead-mans-hand", name: "Dead Man's Hand", pace: false, relaxed: NO_PERIODS, tester: true },
-  { id: "dustfall", name: "Dustfall", pace: false, relaxed: NO_PERIODS, tester: true },
+  { id: "dustfall", name: "Dustfall", pace: false, relaxed: NO_PERIODS, tester: false },
   { id: "fireside-patience", name: "Fireside Patience", pace: false, relaxed: NO_PERIODS, tester: false },
   { id: "freewheel", name: "Freewheel", pace: true, relaxed: ALL_PERIODS, tester: false },
   { id: "grandmas-grudge", name: "Grandma's Grudge", pace: false, relaxed: NO_PERIODS, tester: false },

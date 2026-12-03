@@ -121,6 +121,7 @@ describe("on the live site", () => {
     await page();
     expect(live.asked).toEqual([
       "belfry-daily-main",
+      "dustfall-daily-main",
       "fireside-patience-daily-main",
       "freewheel-daily-main",
       "grandmas-grudge-daily-main",
@@ -195,6 +196,7 @@ describe("on the preview", () => {
     expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual([
       "All games",
       "Belfry",
+      "Dustfall",
       "Fireside Patience",
       "Freewheel",
       "Grandma's Grudge",
@@ -252,12 +254,12 @@ describe("on the preview", () => {
   test("games not out yet are listed only for their testers", async () => {
     const games = [
       { id: "belfry", name: "Belfry", tester: false },
-      { id: "dustfall", name: "Dustfall", tester: true },
+      { id: "cold-snap", name: "Cold Snap", tester: true },
     ] as PickerGame[];
     expect(visibleGames(games, false).map((g) => g.id)).toEqual(["belfry"]);
-    expect(visibleGames(games, true).map((g) => g.id)).toEqual(["belfry", "dustfall"]);
+    expect(visibleGames(games, true).map((g) => g.id)).toEqual(["belfry", "cold-snap"]);
     // Asked for by address, a game not listed shows the overview.
-    await page({ game: "dustfall" });
+    await page({ game: "cold-snap" });
     expect(screen.getByRole("combobox", { name: "Game" })).toHaveValue("all");
     expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("All games, today");
   });
