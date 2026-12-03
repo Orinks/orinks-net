@@ -5,7 +5,6 @@ import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
 import {
   PERIODS,
-  WICKETS_RANKED_GAMES,
   hasRelaxed,
   onLiveSite,
   wicketsBoardSource,
@@ -13,6 +12,7 @@ import {
 } from "@/lib/wickets-leaderboards";
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
 import { ALL_GAMES, boardId, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
+import { openGames } from "@/lib/wickets-leaderboards/open";
 import type { PickerGame } from "./board-picker";
 import { TesterBoards } from "./tester-boards";
 
@@ -29,7 +29,9 @@ type PageProps = { searchParams: Promise<Record<string, string | string[] | unde
 
 export default async function WicketsLeaderboardsPage({ searchParams }: PageProps) {
   const now = Date.now();
-  const initial = choiceFrom((await searchParams) ?? {}, now);
+  // A holiday special is listed only while its season's boards are open.
+  const listed = openGames(now);
+  const initial = choiceFrom((await searchParams) ?? {}, now, listed);
   const live = onLiveSite();
   // The live site reads the board shown (every game's main board for the
   // overview), and the page reads others as they are chosen; the preview
@@ -48,7 +50,7 @@ export default async function WicketsLeaderboardsPage({ searchParams }: PageProp
   }
 
   const games: PickerGame[] = await Promise.all(
-    WICKETS_RANKED_GAMES.map(async (game) => {
+    listed.map(async (game) => {
       // The preview's sample boards: each period's open board and the one
       // before, and whichever the address asks for.
       const wanted = live

@@ -1,4 +1,4 @@
-import { PERIODS, WICKETS_RANKED_GAMES, hasRelaxed, type BoardPace, type Period } from "./index";
+import { PERIODS, WICKETS_RANKED_GAMES, hasRelaxed, type BoardPace, type Period, type WicketsRankedGame } from "./index";
 import { periodStart } from "./periods";
 
 /** The game picker's value for every game at once, the overview. */
@@ -54,9 +54,14 @@ const OLD_BOARDS: Record<string, [Period, number]> = {
 
 /** The board the address asks for, or today's overview of every game. A
  * pressed board button opens that period's open board; a pressed Previous
- * or Next button moves within the period. */
-export function choiceFrom(search: Search, now = Date.now()): Choice {
-  const game = WICKETS_RANKED_GAMES.find((g) => g.id === last(search.game));
+ * or Next button moves within the period. `games` are the games the page
+ * lists: an address naming any other game gets the overview. */
+export function choiceFrom(
+  search: Search,
+  now = Date.now(),
+  games: readonly WicketsRankedGame[] = WICKETS_RANKED_GAMES,
+): Choice {
+  const game = games.find((g) => g.id === last(search.game));
   const asked = last(search.board) ?? "";
   const [period, oldAgo] = (PERIODS as readonly string[]).includes(asked)
     ? [asked as Period, 0]
