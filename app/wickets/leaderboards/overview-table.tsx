@@ -1,4 +1,5 @@
-import { endsPhrase, scorePhrase } from "@/lib/wickets-leaderboards";
+import { scorePhrase } from "@/lib/wickets-leaderboards";
+import { Ends } from "./board-table";
 import {
   FIRST_PLACE_POINTS,
   TOP,
@@ -11,25 +12,23 @@ import {
 export function OverviewTable({
   overview,
   endsAt,
+  ended,
   names,
   labelledBy,
 }: {
   overview: Overview;
   endsAt: number;
+  ended: boolean;
   names: Record<string, string>;
   labelledBy: string;
 }) {
-  const ends = (
-    <>
-      Ends{" "}
-      <time dateTime={new Date(endsAt).toISOString()}>
-        {endsPhrase(endsAt)}
-      </time>
-      .
-    </>
-  );
+  const ends = <Ends at={endsAt} ended={ended} />;
   if (overview.entries.length === 0) {
-    return <p>No scores yet. {ends}</p>;
+    return (
+      <p>
+        {ended ? "No scores." : "No scores yet."} {ends}
+      </p>
+    );
   }
   const of = overview.entries.length;
   const shown = overview.entries.slice(0, TOP);
