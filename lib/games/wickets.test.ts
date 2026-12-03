@@ -116,13 +116,14 @@ describe("Wicket's", () => {
       "freewheel-daily-relaxed",
       "neon-rail-monthly",
       "the-echo-weekly",
+      "order-up-monthly-relaxed",
       "safecracker-best-relaxed",
       "belfry-best",
       "boards",
     ]) {
       expect(kinds).toContain(kind);
     }
-    expect(kinds).toHaveLength(107);
+    expect(kinds).toHaveLength(113);
   });
 
   test("cannot be built without its seed secret", () => {
