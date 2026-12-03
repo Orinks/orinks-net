@@ -251,6 +251,11 @@ function carrierRow(row: PaperEditionData["standings"][number]): PaperViewTable[
   };
 }
 
+/** A driver's place by miles: drivers on equal miles share it (1, 2, 2, 4). */
+export function standingPlace(rows: Array<{ miles: number }>, row: { miles: number }) {
+  return rows.findIndex((other) => other.miles === row.miles) + 1;
+}
+
 /**
  * The open period's standings, when they are about a period after the
  * edition's own and have a row. `sinceKey` is the Monday the section heading
@@ -270,8 +275,8 @@ export function standingsTables(edition: PaperEditionData, chrome: PaperChrome, 
       id: "paper-drivers-so-far-caption",
       caption: `${chrome.driversSoFar.caption}${since}`,
       columns: chrome.driversSoFar.columns,
-      rows: standings.drivers.map((row, index) => ({
-        lead: formatPaperNumber(index + 1),
+      rows: standings.drivers.map((row) => ({
+        lead: formatPaperNumber(standingPlace(standings.drivers, row)),
         header: { driverId: row.driverId, displayName: row.displayName },
         cells: [{ text: formatPaperNumber(row.miles) }, { text: formatPaperNumber(row.deliveries) }],
       })),

@@ -120,6 +120,16 @@ describe("the edition view", () => {
     expect(carriers.rows[0].cells).toEqual([{ text: "24,470" }, { text: "28" }, { text: "5" }, { text: "96.4%" }]);
   });
 
+  test("drivers on equal miles share a place", () => {
+    const tied = { ...edition, standingsSoFar: { ...edition.standingsSoFar!, drivers: [
+      { driverId: "mo-k", displayName: "Mo K", miles: 900, deliveries: 3 },
+      { driverId: "dana-rig", displayName: "Dana Rig", miles: 900, deliveries: 2 },
+      { driverId: "lee-ann", displayName: "Lee Ann", miles: 400, deliveries: 1 },
+    ] } };
+    const table = buildPaperView(tied, PAPER_CHROME, { latest: true }).sections[0].tables![0];
+    expect(table.rows.map((row) => row.lead)).toEqual(["1", "1", "3"]);
+  });
+
   test("standings left from the edition's own week, or with no rows, are not shown", () => {
     const stale = { ...edition, standingsSoFar: { ...edition.standingsSoFar!, periodStart: edition.periodStart } };
     expect(buildPaperView(stale, PAPER_CHROME, { latest: true }).sections[0].tables).toBeUndefined();

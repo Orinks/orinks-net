@@ -12,6 +12,7 @@ import {
   buildPaperView,
   paperPeriodText,
   paperRecordResult,
+  standingPlace,
   type PaperChrome,
   type PaperEditionData,
   type PaperViewSection,
@@ -106,7 +107,7 @@ function standingsSections(section: PaperViewSection, edition: PaperEditionData)
   if (!standings) return [];
   return (section.tables ?? []).flatMap((table) => {
     const lines = table.id === "paper-drivers-so-far-caption"
-      ? standings.drivers.map((row, index) => standingDriverLine(index + 1, row))
+      ? standings.drivers.map((row) => standingDriverLine(standingPlace(standings.drivers, row), row))
       : standings.carriers.map(standingLine);
     return lines.length > 0 ? [{ heading: paperSpeechText(table.caption), lines }] : [];
   });
