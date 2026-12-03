@@ -561,3 +561,66 @@ describe("firsts", () => {
     expect(firsts.every((row) => row.seeded && row.reported && row.driverId === undefined)).toBe(true);
   });
 });
+
+describe("daily standings", () => {
+  const OPEN_WEEK = Date.UTC(2026, 10, 16, 5);
+
+  test("the run that publishes an issue gives it the new week's standings, empty so far", async () => {
+    const { t, week2 } = await buildWorld();
+    expect(week2.standings).toMatchObject({ status: "done", issue: 1, drivers: 0, carriers: 0 });
+    const paper = await edition(t);
+    expect(paper!.standingsSoFar).toEqual({ periodStart: OPEN_WEEK, asOf: MON2, drivers: [], carriers: [] });
+  });
+
+  test("a weekday run ranks the open week from verified snapshots against the ledger", async () => {
+    const { t } = await buildWorld();
+    // Alice and Bob's ledgers moved with issue 1; Hank's is his baseline.
+    await setSnapshot(t, "alice", WEEK3, { deliveries: 105, milesDriven: 101_600, onTimeDeliveries: 100 });
+    await setSnapshot(t, "bob", WEEK3, { deliveries: 46, milesDriven: 54_800, onTimeDeliveries: 34 });
+    await setSnapshot(t, "hank", WEEK3, { deliveries: 21, milesDriven: 8_500, onTimeDeliveries: 21 });
+    // A different career sits the week out; hidden drivers are never read.
+    await setSnapshot(t, "gina-new", WEEK3, { sourceSaveName: "Second career", deliveries: 9, milesDriven: 20_000 });
+    for (const hidden of HIDDEN) {
+      await setSnapshot(t, hidden, WEEK3, { deliveries: 990, milesDriven: 990_000, onTimeDeliveries: 990 });
+    }
+    const daily = await run(t, WEEK3 + DAY);
+    expect(daily.weekly).toBeUndefined();
+    expect(daily.standings).toMatchObject({ status: "done", issue: 1, drivers: 3, carriers: 1 });
+
+    const paper = await edition(t);
+    expect(paper!.standingsSoFar).toEqual({
+      periodStart: OPEN_WEEK,
+      asOf: WEEK3 + DAY,
+      drivers: [
+        { driverId: "alice", displayName: "Alice Hauler", miles: 1_200, deliveries: 3 },
+        { driverId: "bob", displayName: "Bob Freight", miles: 800, deliveries: 2 },
+        { driverId: "hank", displayName: "Hank Steady", miles: 500, deliveries: 1 },
+      ],
+      carriers: [{
+        carrierKey: "northstar", carrier: "Northstar Freight Lines",
+        drivers: 3, loads: 6, miles: 2_500, onTimeRate: 83.3,
+      }],
+    });
+    const text = JSON.stringify(paper!.standingsSoFar);
+    for (const hidden of HIDDEN) expect(text).not.toContain(hidden);
+    expect(text).not.toContain("gina-new");
+    // The ledger is the weekly job's alone.
+    const ledger = (await dump(t)).freightFatePaperLedger as Array<Doc<"freightFatePaperLedger">>;
+    expect(ledger.find((row) => row.driverId === "alice")!.milesDriven).toBe(100_400);
+    const state = (await dump(t)).freightFatePaperState[0] as Doc<"freightFatePaperState">;
+    expect(state.standingsBuild).toBeUndefined();
+
+    // A driver who turns sharing off leaves the standings at once.
+    await patchDriver(t, "alice", { visibility: "private", sharingConsentVersion: undefined });
+    expect((await edition(t))!.standingsSoFar!.drivers.map((row) => row.driverId)).toEqual(["bob", "hank"]);
+  });
+
+  test("the standings never touch an edition while the paper is off", async () => {
+    const { t } = await buildWorld();
+    vi.stubEnv("FREIGHT_FATE_PAPER", "off");
+    await setSnapshot(t, "alice", WEEK3, { deliveries: 105, milesDriven: 101_600, onTimeDeliveries: 100 });
+    expect(await run(t, WEEK3 + DAY)).toEqual({ mode: "off", events: 0 });
+    vi.stubEnv("FREIGHT_FATE_PAPER", "on");
+    expect((await edition(t))!.standingsSoFar!.drivers).toEqual([]);
+  });
+});

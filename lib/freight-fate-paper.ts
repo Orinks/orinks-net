@@ -717,7 +717,16 @@ export type StoredPaperEdition = {
   standings: Array<{ carrierKey: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
   backPage: string[];
   sinceMonday?: { weekKey: string; asOf: number; drivers: number; loads: number; miles: number; tons: number };
+  standingsSoFar?: {
+    periodStart: number;
+    asOf: number;
+    drivers: Array<{ driverId: string; miles: number; deliveries: number }>;
+    carriers: Array<{ carrierKey: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
+  };
 };
+
+/** Drivers the standings print: the leaders who are still nameable. */
+export const STANDINGS_DRIVERS_SHOWN = 10;
 
 /**
  * The edition with its text. `names` holds the drivers who are nameable now
@@ -760,6 +769,19 @@ export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyM
       .filter((piece) => piece !== undefined)
       .map((piece) => ({ ...piece, kindLabel: PAPER_BACK_PAGE.kinds[piece.kind] })),
     sinceMonday: edition.sinceMonday ?? null,
+    standingsSoFar: edition.standingsSoFar
+      ? {
+        periodStart: edition.standingsSoFar.periodStart,
+        asOf: edition.standingsSoFar.asOf,
+        drivers: edition.standingsSoFar.drivers
+          .filter((row) => names.has(row.driverId))
+          .slice(0, STANDINGS_DRIVERS_SHOWN)
+          .map((row) => ({ ...row, displayName: names.get(row.driverId)! })),
+        carriers: edition.standingsSoFar.carriers
+          .filter((row) => ALL_LINES.carrierLabels[row.carrierKey])
+          .map((row) => ({ ...row, carrier: ALL_LINES.carrierLabels[row.carrierKey] })),
+      }
+      : null,
   };
 }
 

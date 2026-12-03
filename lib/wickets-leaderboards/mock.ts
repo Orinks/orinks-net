@@ -43,6 +43,13 @@ const TOP_SCORE: Record<WicketsGameId, [number, number]> = {
   "sleigh-night": [60, 90],
   "snowfall-skate": [150, 240],
   "winter-wonderland": [30_000, 60_000],
+  freewheel: [4_000, 7_000],
+  "neon-rail": [20_000, 40_000],
+  "pantry-mouse": [800, 1_400],
+  "signal-box": [1_500, 2_500],
+  "soft-landing": [2_000, 3_500],
+  "the-echo": [40, 90],
+  tightrope: [1_000, 2_000],
 };
 
 /** How many players a board holds: [fewest, most]. */

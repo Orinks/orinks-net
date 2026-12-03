@@ -352,6 +352,85 @@
       "loads": 118,
       "miles": 54210,
       "tons": 610
+    },
+    "standingsSoFar": {
+      "periodStart": 1795410000000,
+      "asOf": 1795608000000,
+      "drivers": [
+        {
+          "driverId": "mo-k",
+          "miles": 9120,
+          "deliveries": 11
+        },
+        {
+          "driverId": "dana-rig",
+          "miles": 8740,
+          "deliveries": 9
+        },
+        {
+          "driverId": "sam-hollis",
+          "miles": 6215,
+          "deliveries": 8
+        },
+        {
+          "driverId": "lee-ann",
+          "miles": 5980,
+          "deliveries": 7
+        },
+        {
+          "driverId": "jo-ray",
+          "miles": 4410,
+          "deliveries": 6
+        },
+        {
+          "driverId": "pat-q",
+          "miles": 3870,
+          "deliveries": 4
+        },
+        {
+          "driverId": "tomas-v",
+          "miles": 2950,
+          "deliveries": 4
+        },
+        {
+          "driverId": "rosa-m",
+          "miles": 2210,
+          "deliveries": 3
+        },
+        {
+          "driverId": "ike-t",
+          "miles": 1640,
+          "deliveries": 2
+        },
+        {
+          "driverId": "nan-b",
+          "miles": 880,
+          "deliveries": 1
+        }
+      ],
+      "carriers": [
+        {
+          "carrierKey": "northstar",
+          "drivers": 5,
+          "loads": 28,
+          "miles": 24470,
+          "onTimeRate": 96.4
+        },
+        {
+          "carrierKey": "prairie_link",
+          "drivers": 3,
+          "loads": 14,
+          "miles": 11190,
+          "onTimeRate": 92.9
+        },
+        {
+          "carrierKey": "summit_value",
+          "drivers": 2,
+          "loads": 7,
+          "miles": 4380,
+          "onTimeRate": 85.7
+        }
+      ]
     }
   }
 }

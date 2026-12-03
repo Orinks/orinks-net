@@ -43,7 +43,7 @@ describe("the paper as the game speaks it", () => {
 
   test("sections come in page order, with the back page last", () => {
     const headings = latest().sections.map((row) => row.heading);
-    expect(headings[0]).toBe("Front page");
+    expect(headings.slice(0, 3)).toEqual(["Drivers by miles since Monday", "Carriers by miles since Monday", "Front page"]);
     expect(headings.at(-1)).toBe("Back page: fiction");
     expect(headings.indexOf("Records")).toBeLessThan(headings.indexOf("Carrier standings"));
   });
@@ -62,6 +62,17 @@ describe("the paper as the game speaks it", () => {
     expect(standings.find((line) => line.startsWith("Summit Value Logistics"))).toBe(
       "Summit Value Logistics: 3,900 miles, 9 loads, 3 drivers on the road.",
     );
+  });
+
+  test("the open week's standings are a line per driver with the place first, on the latest issue only", () => {
+    const drivers = section("Drivers by miles since Monday");
+    expect(drivers[0]).toBe("1. Mo K: 9,120 miles, 11 loads.");
+    expect(drivers.at(-1)).toBe("10. Nan B: 880 miles, 1 load.");
+    expect(section("Carriers by miles since Monday")[0]).toBe(
+      "Northstar Freight Lines: 24,470 miles, 28 loads, 5 drivers on the road, 96.4 percent on time.",
+    );
+    const archived = paperSpeech(fixtureEdition()!, PAPER_CHROME, { latest: false });
+    expect(archived.sections.map((row) => row.heading)).not.toContain("Drivers by miles since Monday");
   });
 
   test("one of anything is singular", () => {

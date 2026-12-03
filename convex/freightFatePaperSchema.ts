@@ -71,6 +71,9 @@ export const paperLoadFacts = v.object({
 
 const countRow = v.object({ key: v.string(), count: v.number() });
 
+// One driver's miles and loads in the open period, for the daily standings.
+const paperStandingDriver = v.object({ driverId: v.string(), miles: v.number(), deliveries: v.number() });
+
 export const paperTables = {
   // One row, key "paper": where the daily job has read to, which weeks are
   // closed, the build in progress, and failures waiting for the digest.
@@ -95,6 +98,21 @@ export const paperTables = {
       done: v.boolean(),
       nameable: v.number(),
       startedAt: v.number(),
+    })),
+    // The daily standings scan in progress (freightFatePaperStandings.ts):
+    // the top drivers and the carrier totals of the pages read so far.
+    standingsBuild: v.optional(v.object({
+      periodStart: v.number(),
+      cursor: v.union(v.string(), v.null()),
+      done: v.boolean(),
+      drivers: v.array(paperStandingDriver),
+      carriers: v.array(v.object({
+        carrierKey: v.string(),
+        drivers: v.number(),
+        loads: v.number(),
+        miles: v.number(),
+        onTime: v.number(),
+      })),
     })),
     failures: v.array(v.object({
       at: v.number(),
@@ -169,6 +187,20 @@ export const paperTables = {
       loads: v.number(),
       miles: v.number(),
       tons: v.number(),
+    })),
+    // The open period's standings so far, refreshed by the daily job: the
+    // same numbers the next edition's records and carrier table will read.
+    standingsSoFar: v.optional(v.object({
+      periodStart: v.number(),
+      asOf: v.number(),
+      drivers: v.array(paperStandingDriver),
+      carriers: v.array(v.object({
+        carrierKey: v.string(),
+        drivers: v.number(),
+        loads: v.number(),
+        miles: v.number(),
+        onTimeRate: v.optional(v.number()),
+      })),
     })),
   })
     .index("by_issue", ["issue"])
