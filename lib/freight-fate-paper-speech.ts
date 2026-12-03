@@ -94,6 +94,24 @@ export function standingLine(row: PaperEditionData["standings"][number]) {
   return `${paperSpeechText(row.carrier)}: ${parts.join(", ")}.`;
 }
 
+/** "1. Dana Rig: 4,210 miles, 6 loads." */
+export function standingDriverLine(place: number, row: NonNullable<PaperEditionData["standingsSoFar"]>["drivers"][number]) {
+  return `${formatPaperNumber(place)}. ${paperSpeechText(row.displayName)}: `
+    + `${counted(row.miles, "mile", "miles")}, ${counted(row.deliveries, "load", "loads")}.`;
+}
+
+/** Since Monday's standings tables as spoken sections, captions as headings. */
+function standingsSections(section: PaperViewSection, edition: PaperEditionData): PaperSpeechSection[] {
+  const standings = edition.standingsSoFar;
+  if (!standings) return [];
+  return (section.tables ?? []).flatMap((table) => {
+    const lines = table.id === "paper-drivers-so-far-caption"
+      ? standings.drivers.map((row, index) => standingDriverLine(index + 1, row))
+      : standings.carriers.map(standingLine);
+    return lines.length > 0 ? [{ heading: paperSpeechText(table.caption), lines }] : [];
+  });
+}
+
 function sectionLines(section: PaperViewSection, edition: PaperEditionData): string[] {
   if (section.key === "records") return edition.records.map(recordLine);
   if (section.key === "carrier_standings") return edition.standings.map(standingLine);
@@ -113,11 +131,14 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
   for (const section of view.sections) {
     if (section.key === "since_monday") {
       const sentence = plain(section.paragraphs?.[0] ?? []);
-      if (!sentence) continue;
-      speech.sinceMonday = {
-        heading: paperSpeechText(`${section.heading}${section.headingDay ? `, ${section.headingDay.label}` : ""}`),
-        sentence: paperSpeechText(section.asOf ? `As of ${section.asOf.label}: ${sentence}` : sentence),
-      };
+      const asOf = section.asOf ? `As of ${section.asOf.label}` : "";
+      if (sentence || asOf) {
+        speech.sinceMonday = {
+          heading: paperSpeechText(`${section.heading}${section.headingDay ? `, ${section.headingDay.label}` : ""}`),
+          sentence: paperSpeechText(sentence ? (asOf ? `${asOf}: ${sentence}` : sentence) : `${asOf}.`),
+        };
+      }
+      speech.sections.push(...standingsSections(section, edition));
       continue;
     }
     const lines = sectionLines(section, edition).filter((line) => line !== "" && line !== ".");

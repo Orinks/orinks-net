@@ -2,6 +2,20 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-03-mile-marker-standings",
+      "date": "2026-12-03",
+      "project": "Site",
+      "title": "The Mile Marker now shows the week's standings before Monday",
+      "body": [
+        "The latest issue of The Mile Marker now opens with the week in progress: the top ten drivers by miles, and carriers by miles, loads, drivers on the road and on-time deliveries. The standings update every morning, and the Newspaper app in the game reads them too.",
+        "Only drivers with Profile sharing on are listed. The numbers come from the same verified career backups as the weekly records, so the standings and Monday's records count the same miles."
+      ],
+      "link": {
+        "href": "/freight-fate/news",
+        "label": "See this week's standings in The Mile Marker"
+      }
+    },
+    {
       "id": "2026-11-30-the-mile-marker",
       "date": "2026-11-30",
       "project": "Site",

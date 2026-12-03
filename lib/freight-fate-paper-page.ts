@@ -33,6 +33,11 @@ export const PAPER_CHROME: PaperChrome = {
     caption: PAPER_PHRASES.tables.carrier_standings.caption,
     columns: PAPER_PHRASES.tables.carrier_standings.columns,
   },
+  driversSoFar: { caption: "Drivers by miles", columns: ["Place", "Driver", "Miles", "Loads"] },
+  carriersSoFar: {
+    caption: PAPER_PHRASES.tables.carrier_standings.caption,
+    columns: PAPER_PHRASES.tables.carrier_standings.columns,
+  },
 };
 
 // --- Reads ---
@@ -74,6 +79,7 @@ export function fixtureEdition(issue?: number): PaperEditionData | null {
     periodEnd: weeksBack(stored.periodEnd, weeks),
     publishedAt: stored.publishedAt === undefined ? undefined : stored.publishedAt - weeks * WEEK_MS,
     sinceMonday: wanted === data.latestIssue ? stored.sinceMonday : undefined,
+    standingsSoFar: wanted === data.latestIssue ? stored.standingsSoFar : undefined,
   };
   return renderPaperEdition(edition, new Map(Object.entries(data.drivers))) as PaperEditionData;
 }

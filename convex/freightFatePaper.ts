@@ -12,7 +12,7 @@
 // and answers null; preview builds editions only the games admin can read;
 // on publishes. Rules shared with the page are in lib/freight-fate-paper.ts.
 import { internalAction, internalMutation, internalQuery, query } from "./_generated/server";
-import type { MutationCtx, QueryCtx } from "./_generated/server";
+import type { ActionCtx, MutationCtx, QueryCtx } from "./_generated/server";
 import type { Doc } from "./_generated/dataModel";
 import { internal } from "./_generated/api";
 import { v } from "convex/values";
@@ -395,7 +395,7 @@ async function latestStableRelease() {
  */
 export const runPaperSchedule = internalAction({
   args: { now: v.optional(v.number()), weekly: v.optional(v.boolean()) },
-  handler: async (ctx, args): Promise<{ mode: string; events: number; weekly?: unknown }> => {
+  handler: async (ctx, args): Promise<{ mode: string; events: number; weekly?: unknown; standings?: unknown }> => {
     const mode = paperModeNow();
     if (mode === "off") return { mode, events: 0 };
     const now = args.now ?? Date.now();
@@ -409,7 +409,9 @@ export const runPaperSchedule = internalAction({
       if (result.done) break;
     }
     await ctx.runMutation(internal.freightFatePaper.refreshSinceMondayNow, { now });
-    if (!(args.weekly ?? easternWeekday(now) === 1)) return { mode, events };
+    if (!(args.weekly ?? easternWeekday(now) === 1)) {
+      return { mode, events, standings: await runStandings(ctx, now) };
+    }
     let weekly: unknown;
     try {
       const begun = await ctx.runMutation(internal.freightFatePaperWeekly.beginWeek, { now });
@@ -429,9 +431,29 @@ export const runPaperSchedule = internalAction({
       await ctx.runMutation(internal.freightFatePaper.recordFailure, { now, message });
       weekly = { status: "failed", message };
     }
-    return { mode, events, weekly };
+    // After the weekly job, so a new edition carries the new period's standings.
+    return { mode, events, weekly, standings: await runStandings(ctx, now) };
   },
 });
+
+/**
+ * The open period's standings onto the newest edition. A failure leaves the
+ * last standings up and is only logged: the edition is unaffected.
+ */
+async function runStandings(ctx: ActionCtx, now: number): Promise<unknown> {
+  try {
+    const begun = await ctx.runMutation(internal.freightFatePaperStandings.beginStandings, { now });
+    if (begun.status !== "building") return begun;
+    for (let page = 0; page < 500; page += 1) {
+      if ((await ctx.runMutation(internal.freightFatePaperStandings.scanStandings, { now })).done) break;
+    }
+    return await ctx.runMutation(internal.freightFatePaperStandings.finishStandings, { now });
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error("Paper standings failed:", message);
+    return { status: "failed", message };
+  }
+}
 
 export const recordFailure = internalMutation({
   args: { now: v.number(), message: v.string() },
@@ -568,6 +590,7 @@ export async function renderEdition(ctx: QueryCtx, edition: Doc<"freightFatePape
   const ids = new Set<string>();
   for (const story of edition.stories) for (const id of story.driverIds) ids.add(id);
   for (const row of edition.records) ids.add(row.driverId);
+  for (const row of edition.standingsSoFar?.drivers ?? []) ids.add(row.driverId);
   const names = new Map<string, string>();
   for (const driverId of ids) {
     const driver = await ctx.db.query("freightFateDrivers")

@@ -228,6 +228,19 @@ test("the latest edition leads with Since Monday; a past one has none and links 
     .toHaveAttribute("href", "/freight-fate/news");
 });
 
+test("Since Monday's standings are two tables after its sentence, drivers in place order with a link each", async ({ page }) => {
+  await page.goto("/freight-fate/news");
+  const section = page.locator("main section").first();
+  const drivers = section.getByRole("table", { name: "Drivers by miles since Monday" });
+  await expect(drivers.locator("thead th")).toHaveText(["Place", "Driver", "Miles", "Loads"]);
+  await expect(drivers.locator("tbody tr")).toHaveCount(10);
+  const first = drivers.locator("tbody tr").first();
+  await expect(first.locator("td").first()).toHaveText("1");
+  await expect(first.getByRole("rowheader").getByRole("link", { name: "Mo K" })).toHaveAttribute("href", "/freight-fate/drivers/mo-k");
+  await expect(section.getByRole("table", { name: "Carriers by miles since Monday" })).toBeVisible();
+  await expect(section.locator("p").first()).toContainText("As of ");
+});
+
 test("the Road report prints after Freight, its headline-only stories with no paragraph", async ({ page }) => {
   await page.goto("/freight-fate/news");
   const h2s = await page.locator("main h2").allTextContents();
@@ -239,14 +252,16 @@ test("the Road report prints after Freight, its headline-only stories with no pa
   await expect(section.locator("p")).toHaveCount(1);
 });
 
-test("the standings table is a scrolling stop only while it overflows", async ({ page }) => {
+test("the carrier tables are scrolling stops only while they overflow", async ({ page }) => {
   await page.goto("/freight-fate/news");
   await expect(page.locator("main [role=region]")).toHaveCount(0);
   await expect(page.locator("main [tabindex='0']")).toHaveCount(0);
 
   await page.setViewportSize({ width: 320, height: 800 });
-  await expect(page.getByRole("region", { name: /^Carriers/ })).toHaveAttribute("tabindex", "0");
-  await expect(page.locator("main [role=region]")).toHaveCount(1);
+  for (const name of ["Carriers by miles since Monday", "Carriers by miles"]) {
+    await expect(page.getByRole("region", { name, exact: true })).toHaveAttribute("tabindex", "0");
+  }
+  await expect(page.locator("main [role=region]")).toHaveCount(2);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
   expect(overflow).toBe(false);
 });

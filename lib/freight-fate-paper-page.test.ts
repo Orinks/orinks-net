@@ -99,9 +99,50 @@ describe("the edition view", () => {
     const records = view.sections.find((section) => section.key === "records")!;
     expect(records.stories).toEqual([]);
     expect(records.table!.caption).toBe(PAPER_CHROME.records.caption);
-    expect(records.table!.rows.map((row) => row.header)).not.toContain("Most new cities");
+    expect(records.table!.rows.map((row) => row.header)).not.toContainEqual({ text: "Most new cities" });
     expect(records.table!.rows[0].cells).toEqual([
       { driverId: "dana-rig", displayName: "Dana Rig" }, { text: "4,210 miles" },
+    ]);
+  });
+
+  test("Since Monday carries the open week's standings: drivers by place, then carriers", () => {
+    const since = view.sections.find((section) => section.key === "since_monday")!;
+    expect(since.headingDay).toEqual({ iso: "2026-11-23", label: "November 23" });
+    const [drivers, carriers] = since.tables!;
+    expect(drivers.caption).toBe("Drivers by miles since Monday");
+    expect(drivers.columns).toEqual(["Place", "Driver", "Miles", "Loads"]);
+    expect(drivers.rows).toHaveLength(10);
+    expect(drivers.rows[0]).toEqual({
+      lead: "1", header: { driverId: "mo-k", displayName: "Mo K" }, cells: [{ text: "9,120" }, { text: "11" }],
+    });
+    expect(carriers.caption).toBe("Carriers by miles since Monday");
+    expect(carriers.rows[0].header).toEqual({ text: "Northstar Freight Lines" });
+    expect(carriers.rows[0].cells).toEqual([{ text: "24,470" }, { text: "28" }, { text: "5" }, { text: "96.4%" }]);
+  });
+
+  test("standings left from the edition's own week, or with no rows, are not shown", () => {
+    const stale = { ...edition, standingsSoFar: { ...edition.standingsSoFar!, periodStart: edition.periodStart } };
+    expect(buildPaperView(stale, PAPER_CHROME, { latest: true }).sections[0].tables).toBeUndefined();
+    const empty = { ...edition, standingsSoFar: { ...edition.standingsSoFar!, drivers: [], carriers: [] } };
+    expect(buildPaperView(empty, PAPER_CHROME, { latest: true }).sections[0].tables).toBeUndefined();
+    const none = { ...edition, sinceMonday: null };
+    const alone = buildPaperView(none, PAPER_CHROME, { latest: true }).sections[0];
+    // With no loads counted yet, the standings keep the section and its date.
+    expect(alone.key).toBe("since_monday");
+    expect(alone.paragraphs).toEqual([[]]);
+    expect(alone.tables).toHaveLength(2);
+  });
+
+  test("standings from before a skipped issue name their Monday in the captions", () => {
+    const earlier = Date.parse("2026-11-16T05:00:00Z");
+    const skipped = {
+      ...edition,
+      periodEnd: earlier,
+      standingsSoFar: { ...edition.standingsSoFar!, periodStart: earlier },
+    };
+    const since = buildPaperView(skipped, PAPER_CHROME, { latest: true }).sections[0];
+    expect(since.tables!.map((table) => table.caption)).toEqual([
+      "Drivers by miles since November 16", "Carriers by miles since November 16",
     ]);
   });
 

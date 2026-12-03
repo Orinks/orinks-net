@@ -37,8 +37,9 @@ function PaperTable({ table }: { table: PaperViewTable }) {
       </thead>
       <tbody>
         {table.rows.map((row) => (
-          <tr className="border-b border-line align-top" key={row.header}>
-            <th className="py-2 pr-2 font-semibold" scope="row">{row.header}</th>
+          <tr className="border-b border-line align-top" key={"text" in row.header ? row.header.text : row.header.driverId}>
+            {row.lead !== undefined ? <td className="py-2 pr-2">{row.lead}</td> : null}
+            <th className="py-2 pr-2 font-semibold" scope="row"><PaperSegments segments={[row.header]} /></th>
             {row.cells.map((cell, index) => (
               <td className="py-2 pr-2" key={index}><PaperSegments segments={[cell]} /></td>
             ))}
@@ -61,7 +62,7 @@ function PaperSection({ section }: { section: PaperViewSection }) {
         {section.paragraphs?.map((paragraph, index) => (
           <p key={index}>
             {section.asOf && index === 0
-              ? <>As of <time dateTime={section.asOf.iso}>{section.asOf.label}</time>: </>
+              ? <>As of <time dateTime={section.asOf.iso}>{section.asOf.label}</time>{paragraph.length > 0 ? ": " : "."}</>
               : null}
             <PaperSegments segments={paragraph} />
           </p>
@@ -69,6 +70,7 @@ function PaperSection({ section }: { section: PaperViewSection }) {
         {section.table
           ? <PaperTable table={section.table} />
           : null}
+        {section.tables?.map((table) => <PaperTable key={table.id} table={table} />)}
         {section.stories.map((story) => (
           <div key={story.id}>
             <h3><PaperSegments segments={story.headline} /></h3>

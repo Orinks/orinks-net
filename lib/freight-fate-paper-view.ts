@@ -32,6 +32,13 @@ export type PaperEditionData = {
   standings: Array<{ carrierKey: string; carrier: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
   backPage: Array<{ id: string; kind: string; kindLabel: string; title: string; body: string[] }>;
   sinceMonday: { weekKey: string; asOf: number; drivers: number; loads: number; miles: number; tons: number } | null;
+  /** Absent from answers built before the standings existed. */
+  standingsSoFar?: {
+    periodStart: number;
+    asOf: number;
+    drivers: Array<{ driverId: string; displayName: string; miles: number; deliveries: number }>;
+    carriers: Array<{ carrierKey: string; carrier: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
+  } | null;
 };
 
 export type PaperIssueListing = {
@@ -53,6 +60,10 @@ export type PaperChrome = {
   backPageHeading: string;
   records: PaperTableSpec;
   standings: PaperTableSpec;
+  /** The open period's leading drivers, under Since Monday. */
+  driversSoFar: PaperTableSpec;
+  /** The open period's carriers, under Since Monday. */
+  carriersSoFar: PaperTableSpec;
 };
 
 export type PaperViewStory = {
@@ -71,7 +82,12 @@ export type PaperViewTable = {
   id: string;
   caption: string;
   columns: string[];
-  rows: Array<{ header: string; cells: Array<PaperTextSegment> }>;
+  rows: Array<{
+    /** A cell before the row header: the place in the standings. */
+    lead?: string;
+    header: PaperTextSegment;
+    cells: Array<PaperTextSegment>;
+  }>;
 };
 
 export type PaperViewSection = {
@@ -79,6 +95,8 @@ export type PaperViewSection = {
   heading: string;
   stories: PaperViewStory[];
   table?: PaperViewTable;
+  /** Since Monday's standings, after its paragraph. */
+  tables?: PaperViewTable[];
   paragraphs?: PaperTextSegment[][];
   /** A date the heading ends with: "Since Monday, November 23". */
   headingDay?: PaperDay;
@@ -217,6 +235,59 @@ export function sinceMondayAsOf(asOf: number): PaperDay {
   return { iso: new Date(asOf).toISOString(), label: weekdayMonthDay.format(new Date(asOf)) };
 }
 
+/**
+ * A carrier's row, in the order of the wording file's columns: Carrier,
+ * Miles, Loads, Drivers on the road, On time.
+ */
+function carrierRow(row: PaperEditionData["standings"][number]): PaperViewTable["rows"][number] {
+  return {
+    header: { text: row.carrier },
+    cells: [
+      { text: formatPaperNumber(row.miles) },
+      { text: formatPaperNumber(row.loads) },
+      { text: formatPaperNumber(row.drivers) },
+      { text: paperOnTime(row.onTimeRate) },
+    ],
+  };
+}
+
+/**
+ * The open period's standings, when they are about a period after the
+ * edition's own and have a row. `sinceKey` is the Monday the section heading
+ * names (null when the heading names the standings' own Monday); standings
+ * that run from an earlier Monday (a skipped issue) give its date instead.
+ */
+export function standingsTables(edition: PaperEditionData, chrome: PaperChrome, sinceKey: string | null) {
+  const standings = edition.standingsSoFar;
+  if (!standings || standings.periodStart < edition.periodEnd) return [];
+  // "since Monday" under a heading that names that Monday; the date itself
+  // when the standings run from an earlier one.
+  const since = sinceKey === null || easternIsoDay(standings.periodStart) === sinceKey
+    ? " since Monday" : ` since ${monthDayOnly(standings.periodStart)}`;
+  const tables: PaperViewTable[] = [];
+  if (standings.drivers.length > 0) {
+    tables.push({
+      id: "paper-drivers-so-far-caption",
+      caption: `${chrome.driversSoFar.caption}${since}`,
+      columns: chrome.driversSoFar.columns,
+      rows: standings.drivers.map((row, index) => ({
+        lead: formatPaperNumber(index + 1),
+        header: { driverId: row.driverId, displayName: row.displayName },
+        cells: [{ text: formatPaperNumber(row.miles) }, { text: formatPaperNumber(row.deliveries) }],
+      })),
+    });
+  }
+  if (standings.carriers.length > 0) {
+    tables.push({
+      id: "paper-carriers-so-far-caption",
+      caption: `${chrome.carriersSoFar.caption}${since}`,
+      columns: chrome.carriersSoFar.columns,
+      rows: standings.carriers.map(carrierRow),
+    });
+  }
+  return tables;
+}
+
 // --- Links ---
 
 /**
@@ -265,17 +336,19 @@ export function buildPaperView(
   const brief = edition.sinceMonday;
   // The brief is about the open week, which is always after the week the
   // edition closed; a brief from the edition's own week is stale.
-  if (options.latest && brief && brief.weekKey > edition.weekKey) {
-    const sentence = sinceMondaySentence(brief);
-    if (sentence) {
-      const monday = Date.parse(`${brief.weekKey}T12:00:00Z`);
-      sections.push({
-        key: "since_monday", heading: chrome.sinceMondayHeading, stories: [],
-        headingDay: { iso: brief.weekKey, label: monthDayOnly(monday) },
-        asOf: sinceMondayAsOf(brief.asOf),
-        paragraphs: [[{ text: sentence }]],
-      });
-    }
+  const sentence = options.latest && brief && brief.weekKey > edition.weekKey ? sinceMondaySentence(brief) : null;
+  const tables = options.latest ? standingsTables(edition, chrome, sentence ? brief!.weekKey : null) : [];
+  if (sentence || tables.length > 0) {
+    // Without the brief, the heading names the Monday the standings run from.
+    const sinceKey = sentence ? brief!.weekKey : easternIsoDay(edition.standingsSoFar!.periodStart);
+    const monday = Date.parse(`${sinceKey}T12:00:00Z`);
+    sections.push({
+      key: "since_monday", heading: chrome.sinceMondayHeading, stories: [],
+      headingDay: { iso: sinceKey, label: monthDayOnly(monday) },
+      asOf: sinceMondayAsOf(sentence ? brief!.asOf : edition.standingsSoFar!.asOf),
+      paragraphs: [sentence ? [{ text: sentence }] : []],
+      ...(tables.length > 0 ? { tables } : {}),
+    });
   }
 
   for (const [key, heading] of Object.entries(edition.sections)) {
@@ -289,7 +362,7 @@ export function buildPaperView(
             caption: chrome.records.caption,
             columns: chrome.records.columns,
             rows: edition.records.map((row) => ({
-              header: row.label,
+              header: { text: row.label },
               cells: [
                 { driverId: row.driverId, displayName: row.displayName },
                 { text: paperRecordResult(row.record, row.value) },
@@ -308,17 +381,7 @@ export function buildPaperView(
             id: "paper-standings-caption",
             caption: chrome.standings.caption,
             columns: chrome.standings.columns,
-            rows: edition.standings.map((row) => ({
-              header: row.carrier,
-              // In the order of the wording file's columns: Carrier, Miles,
-              // Loads, Drivers on the road, On time.
-              cells: [
-                { text: formatPaperNumber(row.miles) },
-                { text: formatPaperNumber(row.loads) },
-                { text: formatPaperNumber(row.drivers) },
-                { text: paperOnTime(row.onTimeRate) },
-              ],
-            })),
+            rows: edition.standings.map(carrierRow),
           },
         });
       }
