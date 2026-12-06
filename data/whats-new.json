@@ -2,6 +2,19 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-06-delete-your-account",
+      "date": "2026-12-06",
+      "project": "Site",
+      "title": "Delete your orinks.net account",
+      "body": [
+        "You can now delete your orinks.net account from a dedicated page. Deletion also removes the online game data tied to that account. Careers saved on your devices stay there."
+      ],
+      "link": {
+        "href": "/account/delete",
+        "label": "Open the account deletion page"
+      }
+    },
+    {
       "id": "2026-12-03-mile-marker-standings",
       "date": "2026-12-03",
       "project": "Site",
