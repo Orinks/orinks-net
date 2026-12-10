@@ -470,6 +470,21 @@
         "body": ""
       }
     },
+    "road_driver_chain_law": {
+      "section": "road_report",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "{driver} runs a load under a chain law",
+        "body": ""
+      },
+      "other": {
+        "headline": "{driver} runs {count} loads under a chain law",
+        "body": ""
+      }
+    },
     "blotter_citations": {
       "section": "blotter",
       "always": [
@@ -525,6 +540,124 @@
         "headline": "{count} claims filed for damaged cargo",
         "body": ""
       }
+    },
+    "trouble_citations": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "{driver} picks up a citation",
+        "body": ""
+      },
+      "other": {
+        "headline": "{driver} picks up {count} citations",
+        "body": ""
+      }
+    },
+    "trouble_serious_violations": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "A serious violation goes on {driver}'s record",
+        "body": ""
+      },
+      "other": {
+        "headline": "{count} serious violations go on {driver}'s record",
+        "body": ""
+      }
+    },
+    "trouble_major_offenses": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "{driver} is booked for a major offense",
+        "body": ""
+      },
+      "other": {
+        "headline": "{driver} is booked for {count} major offenses",
+        "body": ""
+      }
+    },
+    "trouble_out_of_service": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "Inspectors put {driver} out of service",
+        "body": ""
+      },
+      "other": {
+        "headline": "Inspectors put {driver} out of service {count} times",
+        "body": ""
+      }
+    },
+    "trouble_crashes": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "{driver} goes on the accident register",
+        "body": ""
+      },
+      "other": {
+        "headline": "{driver} goes on the accident register {count} times",
+        "body": ""
+      }
+    },
+    "trouble_cargo_claims": {
+      "section": "blotter",
+      "always": [
+        "driver",
+        "count"
+      ],
+      "one": {
+        "headline": "A shipper files a claim on {driver}'s cargo",
+        "body": ""
+      },
+      "other": {
+        "headline": "Shippers file {count} claims on {driver}'s cargo",
+        "body": ""
+      }
+    },
+    "trouble_terminated": {
+      "section": "driver_news",
+      "always": [
+        "driver"
+      ],
+      "variants": [
+        {
+          "headline": "{driver} is let go",
+          "body": ""
+        },
+        {
+          "headline": "{carrier} lets {driver} go",
+          "body": ""
+        }
+      ]
+    },
+    "trouble_repossessed": {
+      "section": "driver_news",
+      "always": [
+        "driver"
+      ],
+      "variants": [
+        {
+          "headline": "A lender takes back {driver}'s truck",
+          "body": ""
+        }
+      ]
     },
     "stations_added": {
       "section": "on_the_dial",

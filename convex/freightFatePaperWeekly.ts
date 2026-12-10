@@ -132,6 +132,7 @@ function mergeTallies(tallies: DriverTally[]) {
     longest,
     heaviest,
     achievements: [...new Set(ordered.flatMap((tally) => tally.achievements))],
+    chainLaw: ordered.reduce((sum, tally) => sum + (tally.chainLaw ?? 0), 0),
   };
 }
 
@@ -178,6 +179,8 @@ export function driverWeek(args: {
     });
   }
 
+  if (merged.chainLaw > 0) stories.push({ kind: "road_driver_chain_law", facts: { count: merged.chainLaw } });
+
   let ledgerWrite: Ledger | undefined;
   let ledgerNext: Ledger | undefined;
   const keepFront = ledger?.lastFrontPageIssue;
@@ -222,6 +225,27 @@ export function driverWeek(args: {
         week.onTime = diff(before.onTimeDeliveries, fresh.onTimeDeliveries);
         week.newCities = diff(before.citiesVisited, fresh.citiesVisited);
         week.safety = safetyDiff;
+
+        // Trouble, by name. Serious violations and major offenses are kept
+        // out of the restore check above: only a rise is news.
+        const trouble = {
+          trouble_citations: safetyDiff.citations,
+          trouble_serious_violations: Math.max(0, diff(safetyBefore?.seriousViolations, safetyAfter?.seriousViolations)),
+          trouble_major_offenses: Math.max(0, diff(safetyBefore?.majorOffenses, safetyAfter?.majorOffenses)),
+          trouble_out_of_service: safetyDiff.outOfServiceOrders,
+          trouble_crashes: safetyDiff.crashes,
+          trouble_cargo_claims: safetyDiff.cargoClaims,
+        };
+        for (const [kind, count] of Object.entries(trouble)) {
+          if (count > 0) stories.push({ kind, facts: { count } });
+        }
+        const fromCarrierKey = carrierKeyFromLabel(before.carrierName);
+        if (diff(safetyBefore?.carrierTerminations, safetyAfter?.carrierTerminations) > 0) {
+          stories.push({ kind: "trouble_terminated", facts: fromCarrierKey ? { carrier: fromCarrierKey } : {} });
+        }
+        if (diff(safetyBefore?.repossessions, safetyAfter?.repossessions) > 0) {
+          stories.push({ kind: "trouble_repossessed", facts: {} });
+        }
 
         if (fresh.careerTitle !== before.careerTitle && fresh.level > before.level
           && knownCareerTitle(fresh.careerTitle)) {
@@ -564,7 +588,8 @@ export async function finishWeekRun(ctx: MutationCtx, now: number, release?: Pap
     stories.push({ kind: "week_totals", driverIds: [], facts: { drivers: deliveringDrivers, loads, miles } });
   }
 
-  // Blotter: counts only, never a driver.
+  // Blotter: the week's totals. Each driver's own trouble is a named story
+  // from their week (trouble_* kinds).
   const blotter = { citations: 0, outOfServiceOrders: 0, crashes: 0, cargoClaims: 0 };
   for (const draft of ranked) {
     for (const key of Object.keys(blotter) as Array<keyof typeof blotter>) blotter[key] += draft.week.safety[key];

@@ -272,14 +272,16 @@ describe("the front page", () => {
     expect(pickFrontPage(stories, new Map())).toEqual([]);
   });
 
-  test("ranked: a million miles, own authority, record week, a release, then trouble counts", () => {
+  test("ranked: a million miles, own authority, record week, a release, then serious trouble by name", () => {
     const million = { ...s("m", "mile_club", 100, "ann"), facts: { mark: 1_000_000 } };
     const stories = [
-      s("crash", "blotter_crashes", 10), s("oos", "blotter_out_of_service", 10), s("rel", "game_release", 10),
+      s("crash", "trouble_crashes", 10, "dee"), s("oos", "trouble_out_of_service", 10, "eve"),
+      s("major", "trouble_major_offenses", 10, "fay"), s("rel", "game_release", 10),
+      s("cite", "trouble_citations", 10, "gus"), s("counts", "blotter_out_of_service", 10),
       s("auth", "own_authority", 80, "bea"), million, s("rec", "record_week_miles", 70, "cy"),
     ];
     expect(pickFrontPage(stories, new Map()).map((story) => story.id)).toEqual(["m", "auth", "rec"]);
-    expect(pickFrontPage(stories.slice(0, 3), new Map()).map((story) => story.id)).toEqual(["rel", "oos", "crash"]);
+    expect(pickFrontPage(stories.slice(0, 6), new Map()).map((story) => story.id)).toEqual(["rel", "major", "oos"]);
   });
 
   test("one story per driver; ties go to whoever led least recently", () => {

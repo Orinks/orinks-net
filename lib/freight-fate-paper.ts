@@ -357,7 +357,19 @@ export const KIND_SLOTS: Record<string, Record<string, SlotType>> = {
   blotter_cargo_claims: { count: n },
   stations_added: { count: n, stations: "textList" },
   game_release: { version: "text" },
-  // Road report, from version 2 deliveries (task N4). Totals only, no drivers.
+  // Trouble, by name (owner, 2026-12-10: drivers with Profile sharing on are
+  // named in trouble stories too). From the weekly safety record difference.
+  trouble_citations: { driver: "driver", count: n },
+  trouble_serious_violations: { driver: "driver", count: n },
+  trouble_major_offenses: { driver: "driver", count: n },
+  trouble_out_of_service: { driver: "driver", count: n },
+  trouble_crashes: { driver: "driver", count: n },
+  trouble_cargo_claims: { driver: "driver", count: n },
+  trouble_terminated: { driver: "driver", carrier: "carrier" },
+  trouble_repossessed: { driver: "driver" },
+  // A driver's loads under a chain law, from version 2 deliveries.
+  road_driver_chain_law: { driver: "driver", count: n },
+  // Road report, from version 2 deliveries (task N4). Week totals.
   road_weather: { weather: "weather", count: n, loads: n },
   road_chain_law: { count: n, loads: n },
   road_work_zones: { count: n, loads: n },
@@ -837,16 +849,19 @@ export function storyRank(kind: string, facts: Record<string, FactValue>) {
 /**
  * The stories that can lead, highest first: a million-mile driver, a driver
  * getting their own authority, the paper's record week, a new release, and
- * the week's serious trouble as counts with no names (trucks put out of
- * service, crashes).
+ * the week's serious trouble by name: a major offense, a driver let go or a
+ * truck taken back, an out-of-service order, a crash.
  */
 export const FRONT_PAGE_RANK: Record<string, number> = {
   mile_club_million: 100,
   own_authority: 90,
   record_week_miles: 85,
   game_release: 80,
-  blotter_out_of_service: 70,
-  blotter_crashes: 60,
+  trouble_major_offenses: 75,
+  trouble_terminated: 72,
+  trouble_repossessed: 71,
+  trouble_out_of_service: 70,
+  trouble_crashes: 60,
 };
 
 function frontPageRank(story: Pick<PaperStory, "kind" | "facts">) {

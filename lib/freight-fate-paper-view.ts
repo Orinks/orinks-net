@@ -86,7 +86,7 @@ export const NEW_HIRES_AS_LIST = 4;
  * hundred stories, so each prints as a list item rather than a heading:
  * moving by heading then goes section to section.
  */
-export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "achievements"]);
+export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "road_report", "blotter", "achievements"]);
 
 export type PaperViewTable = {
   id: string;

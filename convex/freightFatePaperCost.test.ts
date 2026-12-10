@@ -111,8 +111,11 @@ function snapshot(driverId: string, index: number, time: number, grow: number) {
     truckName: "aero cruiser", truckIsCarrierAssigned: true, employmentStatus: "Company driver",
     lifetimeEarnings: 100_000 + grow * 9_000, citiesVisited: 30, statesVisited: 12, visitedPlaces: places(index),
     longestHaulMiles: 1_800,
+    // One driver in five picks up citations in a week: issue 2 of the live
+    // paper (2026-12-07) printed 23 citations across 113 delivering drivers.
+    // Each one is a named story now, and each named driver is a read.
     safetyRecord: {
-      citations: grow, seriousViolations: 0, majorOffenses: 0, outOfServiceOrders: 0, crashes: 0,
+      citations: index % 5 === 0 ? grow : 0, seriousViolations: 0, majorOffenses: 0, outOfServiceOrders: 0, crashes: 0,
       fatigueEvents: 2, cargoClaims: 0, preventableEquipmentDamage: 0, carrierTerminations: 0, repossessions: 0,
     },
     netWorth: 50_000, netWorthComplete: true, badgesEarned: 12,

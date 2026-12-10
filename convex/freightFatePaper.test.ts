@@ -78,6 +78,7 @@ let eventCounter = 0;
 async function deliver(t: T, driverId: string, time: number, load: {
   cargo?: string; origin: string; destination: string; miles: number; pounds: number; onTime?: boolean;
   version?: 2; keys?: { cargoKey: string; originKey: string; destinationKey: string };
+  conditions?: Record<string, unknown>;
 }) {
   eventCounter += 1;
   await at(time, () => t.run(async (ctx) => {
@@ -89,6 +90,7 @@ async function deliver(t: T, driverId: string, time: number, load: {
         origin: load.origin, destination: load.destination, distanceMiles: load.miles,
         onTime: load.onTime ?? true, notableCondition: "NOTABLE-NOTE",
         ...(load.keys ?? {}),
+        ...(load.conditions ? { conditions: load.conditions } : {}),
       },
       occurredAt: time, createdAt: time,
     });
@@ -277,7 +279,12 @@ describe("a full week", () => {
       "first_into_city:alice", "promotion:alice", "mile_club:alice", "delivery_club:alice",
       "best_on_time:alice", "most_deliveries:alice", "most_miles:bob", "longest_haul:bob",
       "heaviest_load:bob", "new_hires:gina-new", "blotter_citations:", "busiest_lane:", "week_totals:",
+      "trouble_citations:alice",
     ]));
+    // The week's total, then the driver by name.
+    const blotterKinds = paper!.stories.filter((story) => story.section === "blotter").map((story) => story.kind);
+    expect(blotterKinds).toEqual(["blotter_citations", "trouble_citations"]);
+    expect(paper!.stories.find((story) => story.kind === "trouble_citations")!.headline).toBe("{@alice} picks up a citation");
     // No big news this week (no million miles, own authority, record week,
     // release or out-of-service orders): the front page is the week's totals,
     // and the first into a city stays in Firsts.
@@ -475,6 +482,71 @@ describe("first loads", () => {
 
   test("a driver who already has deliveries on record does not", () => {
     expect(kinds(240)).not.toContain("first_delivery");
+  });
+});
+
+describe("trouble by name", () => {
+  const safety = (fields: Partial<Record<string, number>>) => ({
+    citations: 0, seriousViolations: 0, majorOffenses: 0, fatigueEvents: 0,
+    carrierTerminations: 0, repossessions: 0, crashes: 0, outOfServiceOrders: 0, cargoClaims: 0, ...fields,
+  });
+  const ledger = {
+    driverId: "d1", saveName: "Career", snapshotUpdatedAt: 1, deliveries: 10, milesDriven: 5_000, onTimeDeliveries: 10,
+    level: 3, careerTitle: "Solo Company Driver", carrierName: "Northstar Freight Lines", endorsements: [],
+    safety: safety({ seriousViolations: 2 }),
+  } as unknown as Doc<"freightFatePaperLedger">;
+  const snapshot = (fields: Partial<Record<string, number>>) => ({
+    driverId: "d1", saveName: "Career", sourceSaveName: "Career", updatedAt: 2, sourceRevision: 2, validatorVersion: 1,
+    deliveries: 12, milesDriven: 6_000, onTimeDeliveries: 12, level: 3, careerTitle: "Solo Company Driver",
+    carrierName: "Northstar Freight Lines", endorsements: [], safetyRecord: safety(fields),
+  }) as unknown as Doc<"freightFateProfileSnapshots">;
+  const week = (fields: Partial<Record<string, number>>, chainLaw = 0) => driverWeek({
+    driver: { driverId: "d1", createdAt: 0 } as Doc<"freightFateDrivers">,
+    snapshot: snapshot(fields), ledger,
+    tallies: [{ weekKey: "2026-11-30", driverId: "d1", deliveries: 2, achievements: [], chainLaw }] as unknown as
+      Array<Doc<"freightFatePaperDriverTallies">>,
+    weekKey: "2026-11-30", periodStart: 1, periodEnd: 2, now: 3,
+  }).draft!.stories;
+
+  test("each kind of trouble on the record is a story about the driver, with its count", () => {
+    const stories = week({
+      citations: 2, seriousViolations: 3, majorOffenses: 1, outOfServiceOrders: 1, crashes: 1, cargoClaims: 1,
+      carrierTerminations: 1, repossessions: 1,
+    });
+    expect(stories).toEqual(expect.arrayContaining([
+      { kind: "trouble_citations", facts: { count: 2 } },
+      { kind: "trouble_serious_violations", facts: { count: 1 } },
+      { kind: "trouble_major_offenses", facts: { count: 1 } },
+      { kind: "trouble_out_of_service", facts: { count: 1 } },
+      { kind: "trouble_crashes", facts: { count: 1 } },
+      { kind: "trouble_cargo_claims", facts: { count: 1 } },
+      { kind: "trouble_terminated", facts: { carrier: "northstar" } },
+      { kind: "trouble_repossessed", facts: {} },
+    ]));
+  });
+
+  test("a clean week has none, and a serious violation count that drops is not news", () => {
+    expect(week({ seriousViolations: 1 }).filter((story) => story.kind.startsWith("trouble_"))).toEqual([]);
+  });
+
+  test("loads under a chain law are counted per driver", async () => {
+    expect(week({}, 2)).toContainEqual({ kind: "road_driver_chain_law", facts: { count: 2 } });
+    expect(week({}).some((story) => story.kind === "road_driver_chain_law")).toBe(false);
+
+    vi.stubEnv("FREIGHT_FATE_PAPER", "on");
+    const t = setup();
+    await addDriver(t, "alice", "Alice Hauler");
+    await run(t, FIRST_RUN);
+    const conditions = { weather: ["snow"], chainLaw: true, workZones: 0, scales: 0, inspections: 0 };
+    for (const minute of [0, 1]) {
+      await deliver(t, "alice", WEEK1_EVENT + minute * 60_000, {
+        version: 2, origin: "a", destination: "b", miles: 100, pounds: 10_000, conditions,
+        keys: { cargoKey: "bulk", originKey: "chicago_il_us", destinationKey: "gary_in_us" },
+      });
+    }
+    await run(t, WEEK1_EVENT + DAY);
+    const tallies = (await dump(t)).freightFatePaperDriverTallies as Array<Doc<"freightFatePaperDriverTallies">>;
+    expect(tallies.find((row) => row.driverId === "alice")!.chainLaw).toBe(2);
   });
 });
 

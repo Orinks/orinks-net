@@ -135,6 +135,8 @@ export const paperTables = {
     longest: v.optional(paperLoadFacts),
     heaviest: v.optional(paperLoadFacts),
     achievements: v.array(v.string()),
+    // Version 2 deliveries that ran under a chain law.
+    chainLaw: v.optional(v.number()),
   })
     .index("by_week", ["weekKey"])
     .index("by_driver_week", ["driverId", "weekKey"]),

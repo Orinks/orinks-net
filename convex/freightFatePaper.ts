@@ -236,7 +236,10 @@ export async function runDailyBatch(ctx: MutationCtx, now: number) {
       }
       if (conditions) {
         week.conditions.loads += 1;
-        if (conditions.chainLaw === true) week.conditions.chainLaw += 1;
+        if (conditions.chainLaw === true) {
+          week.conditions.chainLaw += 1;
+          tally.chainLaw = (tally.chainLaw ?? 0) + 1;
+        }
         for (const field of ["workZones", "scales", "inspections"] as const) {
           const value = conditions[field];
           if (Number.isInteger(value) && (value as number) >= 0 && (value as number) <= 500) {
