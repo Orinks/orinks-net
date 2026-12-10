@@ -815,10 +815,10 @@ export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyM
 
 // --- Front page ---
 //
-// Ranking, highest first, from the design: a million-mile driver, a first
-// delivery into a city, own authority, a record week beating the paper's
-// all-time best, a promotion, the week's most miles. Everything else ranks
-// below those and reaches the front page only on a quiet week.
+// STORY_RANK orders stories inside their own sections. The front page is
+// narrower (owner, 2026-12-10: "Big news items", "serious citations"): only
+// the kinds in FRONT_PAGE_RANK can lead, and a quiet week leads with the
+// week's totals alone.
 
 export const STORY_RANK: Record<string, number> = {
   mile_club_million: 100,
@@ -835,11 +835,30 @@ export function storyRank(kind: string, facts: Record<string, FactValue>) {
 }
 
 /**
- * The top three named stories by rank, one per driver. A tie goes to the
- * driver whose last front-page story is oldest (never on the front page
- * counts as oldest), then to the story id, so the same names do not lead
- * every week. A driver with several top stories leads with one; the rest
- * stay in their own sections.
+ * The stories that can lead, highest first: a million-mile driver, a driver
+ * getting their own authority, the paper's record week, a new release, and
+ * the week's serious trouble as counts with no names (trucks put out of
+ * service, crashes).
+ */
+export const FRONT_PAGE_RANK: Record<string, number> = {
+  mile_club_million: 100,
+  own_authority: 90,
+  record_week_miles: 85,
+  game_release: 80,
+  blotter_out_of_service: 70,
+  blotter_crashes: 60,
+};
+
+function frontPageRank(story: Pick<PaperStory, "kind" | "facts">) {
+  if (story.kind === "mile_club") return story.facts.mark === 1_000_000 ? FRONT_PAGE_RANK.mile_club_million : undefined;
+  return FRONT_PAGE_RANK[story.kind];
+}
+
+/**
+ * Up to three front-page stories, by FRONT_PAGE_RANK, one per driver. A tie
+ * goes to the driver whose last front-page story is oldest (never on the
+ * front page counts as oldest), then to the story id, so the same names do
+ * not lead every week. Stories that cannot lead stay in their own sections.
  */
 export function pickFrontPage(
   stories: PaperStory[],
@@ -847,8 +866,8 @@ export function pickFrontPage(
   count = 3,
 ) {
   const ranked = stories
-    .filter((story) => story.driverIds.length > 0)
-    .sort((a, b) => b.rank - a.rank
+    .filter((story) => frontPageRank(story) !== undefined)
+    .sort((a, b) => frontPageRank(b)! - frontPageRank(a)!
       || (lastFrontPage.get(a.driverIds[0]) ?? 0) - (lastFrontPage.get(b.driverIds[0]) ?? 0)
       || a.id.localeCompare(b.id));
   const picked: PaperStory[] = [];

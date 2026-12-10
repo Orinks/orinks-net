@@ -278,10 +278,11 @@ describe("a full week", () => {
       "best_on_time:alice", "most_deliveries:alice", "most_miles:bob", "longest_haul:bob",
       "heaviest_load:bob", "new_hires:gina-new", "blotter_citations:", "busiest_lane:", "week_totals:",
     ]));
-    // The front page: by rank, one story per driver. Alice's promotion stays
-    // in Driver news because her first into a city leads.
-    expect(paper!.stories.slice(0, 3).map((story) => story.kind)).toEqual(["first_into_city", "most_miles", "new_hires"]);
-    expect(paper!.stories.slice(0, 3).every((story) => story.section === "front_page")).toBe(true);
+    // No big news this week (no million miles, own authority, record week,
+    // release or out-of-service orders): the front page is the week's totals,
+    // and the first into a city stays in Firsts.
+    expect(paper!.stories.filter((story) => story.section === "front_page").map((story) => story.kind)).toEqual(["week_totals"]);
+    expect(paper!.stories.find((story) => story.kind === "first_into_city")!.section).toBe("firsts");
 
     const first = paper!.stories.find((story) => story.kind === "first_into_city")!;
     expect(first.headline).toBe("{@alice} is first into Omaha, Nebraska");
