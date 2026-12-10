@@ -641,8 +641,12 @@ function slotText(type: SlotType, value: FactValue | undefined, driverIds: strin
       return ALL_LINES.achievementLabels[value as string];
     case "weather":
       return WEATHER_LABELS[value as string];
-    case "textList":
-      return joinPaperList(value as string[]);
+    case "textList": {
+      // A name with "and" in it ("K104.7 and 1400") would blur a list joined
+      // with "and", so such a list is joined with semicolons instead.
+      const items = value as string[];
+      return items.some((item) => / and /i.test(item)) ? items.join("; ") : joinPaperList(items);
+    }
   }
 }
 
@@ -725,6 +729,30 @@ export type StoredPaperEdition = {
   };
 };
 
+/** The order sections print in: the wording file's. */
+export const PAPER_SECTION_ORDER = Object.keys(PAPER_PHRASES.sections);
+
+/**
+ * The order stories print in. The front page keeps the order it was picked
+ * in. Every other story goes by section, then rank, then kind, then the
+ * driver's name as it reads now, so a long section reads alphabetically.
+ */
+export function paperStoryOrder<T extends Pick<PaperStory, "id" | "section" | "kind" | "rank" | "driverIds">>(
+  stories: T[],
+  names: ReadonlyMap<string, string>,
+) {
+  const name = (story: T) => (story.driverIds.length === 1 ? names.get(story.driverIds[0]) ?? "" : "");
+  const section = (story: T) => {
+    const index = PAPER_SECTION_ORDER.indexOf(story.section);
+    return index < 0 ? PAPER_SECTION_ORDER.length : index;
+  };
+  const front = stories.filter((story) => story.section === "front_page");
+  const rest = stories.filter((story) => story.section !== "front_page")
+    .sort((a, b) => section(a) - section(b) || b.rank - a.rank || a.kind.localeCompare(b.kind)
+      || name(a).localeCompare(name(b), "en", { sensitivity: "base" }) || a.id.localeCompare(b.id));
+  return [...front, ...rest];
+}
+
 /** Drivers the standings print: the leaders who are still nameable. */
 export const STANDINGS_DRIVERS_SHOWN = 10;
 
@@ -735,7 +763,7 @@ export const STANDINGS_DRIVERS_SHOWN = 10;
  */
 export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyMap<string, string>) {
   const when = whenPhrase(weeksCovered(edition.periodStart, edition.periodEnd));
-  const stories = edition.stories
+  const stories = paperStoryOrder(edition.stories, names)
     .map((story) => {
       const rendered = renderPaperStory(story, names, PAPER_PHRASES, when);
       const version = story.facts.version;
@@ -754,6 +782,9 @@ export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyM
     state: edition.state,
     publishedAt: edition.publishedAt ?? null,
     sections: PAPER_PHRASES.sections,
+    // The backend sorts an object's keys on the way out, so the order the
+    // sections print in travels as a list.
+    sectionOrder: PAPER_SECTION_ORDER,
     stories,
     records: edition.records
       .filter((row) => names.has(row.driverId) && recordLabels[row.record])
@@ -807,19 +838,29 @@ export function storyRank(kind: string, facts: Record<string, FactValue>) {
 }
 
 /**
- * The top three named stories by rank. A tie goes to the driver whose last
- * front-page story is oldest (never on the front page counts as oldest), then
- * to the story id, so the same names do not lead every week.
+ * The top three named stories by rank, one per driver. A tie goes to the
+ * driver whose last front-page story is oldest (never on the front page
+ * counts as oldest), then to the story id, so the same names do not lead
+ * every week. A driver with several top stories leads with one; the rest
+ * stay in their own sections.
  */
 export function pickFrontPage(
   stories: PaperStory[],
   lastFrontPage: ReadonlyMap<string, number>,
   count = 3,
 ) {
-  return stories
+  const ranked = stories
     .filter((story) => story.driverIds.length > 0)
     .sort((a, b) => b.rank - a.rank
       || (lastFrontPage.get(a.driverIds[0]) ?? 0) - (lastFrontPage.get(b.driverIds[0]) ?? 0)
-      || a.id.localeCompare(b.id))
-    .slice(0, count);
+      || a.id.localeCompare(b.id));
+  const picked: PaperStory[] = [];
+  const drivers = new Set<string>();
+  for (const story of ranked) {
+    if (picked.length >= count) break;
+    if (story.driverIds.some((id) => drivers.has(id))) continue;
+    picked.push(story);
+    for (const id of story.driverIds) drivers.add(id);
+  }
+  return picked;
 }

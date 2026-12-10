@@ -163,7 +163,10 @@ export function driverWeek(args: {
     safety: { ...ZERO_SAFETY },
   };
 
-  if (merged.firstDelivery) {
+  // The game marks the first delivery of each career, so a driver who starts
+  // another career sends it again. The paper prints it only for a driver with
+  // no deliveries on its record yet.
+  if (merged.firstDelivery && !((ledger?.deliveries ?? 0) > 0)) {
     const load = merged.firstLoad;
     stories.push({
       kind: "first_delivery",

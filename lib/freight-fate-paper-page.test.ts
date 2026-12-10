@@ -16,6 +16,7 @@ import {
 } from "./freight-fate-paper-page";
 import {
   buildPaperView,
+  LIST_SECTIONS,
   earlierIssues,
   frontPageHeadlines,
   paperIssueLabel,
@@ -81,6 +82,20 @@ describe("the edition view", () => {
     expect(keys).not.toContain("firsts");
     for (const section of view.sections) {
       expect(section.stories.length + (section.table ? 1 : 0) + (section.paragraphs?.length ?? 0)).toBeGreaterThan(0);
+    }
+  });
+
+  test("sections keep the wording file's order when the backend sends their keys sorted", () => {
+    const sorted = Object.fromEntries(Object.entries(edition.sections).sort(([a], [b]) => a.localeCompare(b)));
+    const sent = buildPaperView({ ...edition, sections: sorted }, PAPER_CHROME, { latest: true });
+    expect(sent.sections.map((section) => section.key)).toEqual(view.sections.map((section) => section.key));
+    const keys = sent.sections.map((section) => section.key);
+    expect(keys.indexOf("front_page")).toBeLessThan(keys.indexOf("driver_news"));
+  });
+
+  test("the long per-driver sections print as lists; the rest keep a heading per story", () => {
+    for (const section of view.sections) {
+      expect(section.asList === true).toBe(LIST_SECTIONS.has(section.key));
     }
   });
 

@@ -17,6 +17,7 @@ import {
   paperMode,
   paperTextPlain,
   paperTextSegments,
+  paperStoryOrder,
   pickFrontPage,
   renderPaperStory,
   roadReportStories,
@@ -269,6 +270,44 @@ describe("the front page", () => {
     ];
     const picked = pickFrontPage(stories, new Map([["ann", 4], ["bea", 2]])).map((story) => story.id);
     expect(picked).toEqual(["d", "b", "a"]);
+  });
+
+  test("one story per driver: a driver with three firsts leads with one", () => {
+    const stories = [
+      s("a1", "first_into_city", 90, "ann"), s("a2", "first_into_city", 90, "ann"), s("a3", "first_into_city", 90, "ann"),
+      s("b", "first_into_city", 90, "bea"), s("c", "promotion", 60, "cy"),
+    ];
+    expect(pickFrontPage(stories, new Map()).map((story) => story.id)).toEqual(["a1", "b", "c"]);
+  });
+});
+
+describe("story order", () => {
+  const s = (id: string, section: string, kind: string, rank: number, driver: string): PaperStory => ({
+    id, section, kind, driverIds: [driver], facts: {}, variant: 0, rank,
+  });
+
+  test("the front page keeps its order; the rest go by section, rank, kind, then the name as it reads now", () => {
+    const names = new Map([["d-zed", "Abe"], ["d-amy", "zoe"], ["d-mid", "Moe"]]);
+    const stories = [
+      s("f", "front_page", "promotion", 60, "d-mid"),
+      s("x1", "achievements", "rare_achievement", 10, "d-amy"),
+      s("x2", "achievements", "rare_achievement", 10, "d-zed"),
+      s("n1", "driver_news", "states_mark", 10, "d-amy"),
+      s("n2", "driver_news", "endorsement", 10, "d-zed"),
+      s("n3", "driver_news", "endorsement", 10, "d-amy"),
+      s("n4", "driver_news", "promotion", 60, "d-zed"),
+    ];
+    expect(paperStoryOrder(stories, names).map((story) => story.id)).toEqual(["f", "n4", "n2", "n3", "n1", "x2", "x1"]);
+  });
+
+  test("a list of station names with \"and\" in one is joined with semicolons", () => {
+    const names = new Map<string, string>();
+    const station = (stations: string[]) => renderPaperStory({
+      id: "s", section: "on_the_dial", kind: "stations_added", driverIds: [],
+      facts: { count: stations.length, stations }, variant: 0, rank: 10,
+    }, names)!.body;
+    expect(station(["K104.7 and 1400", "93.3 KLIN"])).toBe("K104.7 and 1400; 93.3 KLIN.");
+    expect(station(["WAAA", "WBBB", "WCCC"])).toBe("WAAA, WBBB and WCCC.");
   });
 });
 

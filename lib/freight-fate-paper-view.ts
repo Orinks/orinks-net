@@ -27,6 +27,8 @@ export type PaperEditionData = {
   state: string;
   publishedAt: number | null;
   sections: Record<string, string>;
+  /** The order sections print in. Absent from answers built before it was sent. */
+  sectionOrder?: string[];
   stories: PaperRenderedStory[];
   records: Array<{ record: string; label: string; value: number; driverId: string; displayName: string }>;
   standings: Array<{ carrierKey: string; carrier: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
@@ -78,6 +80,13 @@ export type PaperViewStory = {
 
 export const NEW_HIRES_AS_LIST = 4;
 
+/**
+ * Sections of one-line stories about single drivers. They can run to a
+ * hundred stories, so each prints as a list item rather than a heading:
+ * moving by heading then goes section to section.
+ */
+export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "achievements"]);
+
 export type PaperViewTable = {
   id: string;
   caption: string;
@@ -97,6 +106,8 @@ export type PaperViewSection = {
   table?: PaperViewTable;
   /** Since Monday's standings, after its paragraph. */
   tables?: PaperViewTable[];
+  /** Each story prints as one list item ("Headline. Body.") instead of a heading. */
+  asList?: boolean;
   paragraphs?: PaperTextSegment[][];
   /** A date the heading ends with: "Since Monday, November 23". */
   headingDay?: PaperDay;
@@ -356,8 +367,10 @@ export function buildPaperView(
     });
   }
 
-  for (const [key, heading] of Object.entries(edition.sections)) {
-    if (key === "back_page") continue;
+  const order = edition.sectionOrder ?? Object.keys(edition.sections);
+  for (const key of order) {
+    const heading = edition.sections[key];
+    if (heading === undefined || key === "back_page") continue;
     if (key === "records") {
       if (edition.records.length > 0) {
         sections.push({
@@ -394,7 +407,7 @@ export function buildPaperView(
     }
     const stories: PaperViewStory[] = edition.stories.filter((story) => story.section === key)
       .map((story) => viewStory(story));
-    if (stories.length > 0) sections.push({ key, heading, stories });
+    if (stories.length > 0) sections.push({ key, heading, stories, ...(LIST_SECTIONS.has(key) ? { asList: true } : {}) });
   }
 
   const { firstDay, lastDay } = paperPeriodDays(edition.periodStart, edition.periodEnd);
