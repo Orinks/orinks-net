@@ -336,13 +336,10 @@
       "section": "achievements",
       "always": [
         "driver",
-        "achievement"
+        "achievement",
+        "holders"
       ],
       "variants": [
-        {
-          "headline": "{driver} earns {achievement}",
-          "body": ""
-        },
         {
           "headline": "{driver} earns {achievement}",
           "body": "Drivers who hold it: {holders}."

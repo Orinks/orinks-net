@@ -7,7 +7,10 @@ import type { PaperView, PaperViewSection, PaperViewTable } from "@/lib/freight-
 // One edition of the driver newspaper, as a document: the masthead is the
 // page's h1, each section an h2, each story an h3 and its paragraph. No
 // article elements, no table of contents, one column (accessibility review,
-// 2026-11-22). Pure markup, so the owner's preview can draw it in the browser.
+// 2026-11-22). The long per-driver sections (LIST_SECTIONS) print one list
+// item per story instead, so moving by heading is not a walk through every
+// driver (owner, 2026-12-10). Pure markup, so the owner's preview can draw it
+// in the browser.
 
 export function PaperSegments({ segments }: { segments: PaperTextSegment[] }) {
   return (
@@ -21,6 +24,13 @@ export function PaperSegments({ segments }: { segments: PaperTextSegment[] }) {
         )))}
     </>
   );
+}
+
+/** Whether a headline already ends a sentence, so a list item adds no period. */
+function endsSentence(segments: PaperTextSegment[]) {
+  const last = segments.at(-1);
+  const text = last ? ("text" in last ? last.text : last.displayName) : "";
+  return /[.!?]$/.test(text.trimEnd());
 }
 
 // The three-column records table fits a 320px screen; the five-column
@@ -71,7 +81,17 @@ function PaperSection({ section }: { section: PaperViewSection }) {
           ? <PaperTable table={section.table} />
           : null}
         {section.tables?.map((table) => <PaperTable key={table.id} table={table} />)}
-        {section.stories.map((story) => (
+        {section.asList ? (
+          <ul>
+            {section.stories.map((story) => (
+              <li key={story.id}>
+                <PaperSegments segments={story.headline} />
+                {endsSentence(story.headline) ? null : "."}
+                {story.body.length > 0 ? <>{" "}<PaperSegments segments={story.body} /></> : null}
+              </li>
+            ))}
+          </ul>
+        ) : section.stories.map((story) => (
           <div key={story.id}>
             <h3><PaperSegments segments={story.headline} /></h3>
             {story.body.length > 0 || story.link ? (

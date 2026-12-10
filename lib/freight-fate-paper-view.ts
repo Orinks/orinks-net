@@ -26,6 +26,7 @@ export type PaperEditionData = {
   periodEnd: number;
   state: string;
   publishedAt: number | null;
+  /** Section headings by key. The backend sends an object's keys sorted, so the order comes from the chrome. */
   sections: Record<string, string>;
   stories: PaperRenderedStory[];
   records: Array<{ record: string; label: string; value: number; driverId: string; displayName: string }>;
@@ -55,6 +56,8 @@ export type PaperTableSpec = { caption: string; columns: string[] };
 /** The fixed words around an edition, read on the server from the wording files. */
 export type PaperChrome = {
   masthead: string;
+  /** Section keys in the order they print: the wording file's. */
+  sectionOrder: string[];
   /** "Since Monday", followed on the page by the Monday's date. */
   sinceMondayHeading: string;
   backPageHeading: string;
@@ -78,6 +81,13 @@ export type PaperViewStory = {
 
 export const NEW_HIRES_AS_LIST = 4;
 
+/**
+ * Sections of one-line stories about single drivers. They can run to a
+ * hundred stories, so each prints as a list item rather than a heading:
+ * moving by heading then goes section to section.
+ */
+export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "achievements"]);
+
 export type PaperViewTable = {
   id: string;
   caption: string;
@@ -97,6 +107,8 @@ export type PaperViewSection = {
   table?: PaperViewTable;
   /** Since Monday's standings, after its paragraph. */
   tables?: PaperViewTable[];
+  /** Each story prints as one list item ("Headline. Body.") instead of a heading. */
+  asList?: boolean;
   paragraphs?: PaperTextSegment[][];
   /** A date the heading ends with: "Since Monday, November 23". */
   headingDay?: PaperDay;
@@ -356,8 +368,11 @@ export function buildPaperView(
     });
   }
 
-  for (const [key, heading] of Object.entries(edition.sections)) {
-    if (key === "back_page") continue;
+  // Sections the chrome does not know yet go last, in the order they came.
+  const order = [...chrome.sectionOrder, ...Object.keys(edition.sections).filter((key) => !chrome.sectionOrder.includes(key))];
+  for (const key of order) {
+    const heading = edition.sections[key];
+    if (heading === undefined || key === "back_page") continue;
     if (key === "records") {
       if (edition.records.length > 0) {
         sections.push({
@@ -394,7 +409,7 @@ export function buildPaperView(
     }
     const stories: PaperViewStory[] = edition.stories.filter((story) => story.section === key)
       .map((story) => viewStory(story));
-    if (stories.length > 0) sections.push({ key, heading, stories });
+    if (stories.length > 0) sections.push({ key, heading, stories, ...(LIST_SECTIONS.has(key) ? { asList: true } : {}) });
   }
 
   const { firstDay, lastDay } = paperPeriodDays(edition.periodStart, edition.periodEnd);

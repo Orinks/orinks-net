@@ -7,6 +7,7 @@ import type { Doc } from "./_generated/dataModel";
 import { SHARING_CONSENT_VERSION } from "./freightFate";
 import { PAPER_SHARING_CONSENT_VERSION, paperNameable } from "./freightFatePaper";
 import { purgeDriver } from "./accountDeletion";
+import { driverWeek } from "./freightFatePaperWeekly";
 
 const modules = import.meta.glob("./**/*.ts");
 
@@ -277,8 +278,9 @@ describe("a full week", () => {
       "best_on_time:alice", "most_deliveries:alice", "most_miles:bob", "longest_haul:bob",
       "heaviest_load:bob", "new_hires:gina-new", "blotter_citations:", "busiest_lane:", "week_totals:",
     ]));
-    // The front page: first into a city, promotion, most miles, by rank.
-    expect(paper!.stories.slice(0, 3).map((story) => story.kind)).toEqual(["first_into_city", "promotion", "most_miles"]);
+    // The front page: by rank, one story per driver. Alice's promotion stays
+    // in Driver news because her first into a city leads.
+    expect(paper!.stories.slice(0, 3).map((story) => story.kind)).toEqual(["first_into_city", "most_miles", "new_hires"]);
     expect(paper!.stories.slice(0, 3).every((story) => story.section === "front_page")).toBe(true);
 
     const first = paper!.stories.find((story) => story.kind === "first_into_city")!;
@@ -447,6 +449,31 @@ describe("careers that changed under the paper", () => {
     const ledger = (await dump(t)).freightFatePaperLedger as Array<Doc<"freightFatePaperLedger">>;
     expect(ledger.find((row) => row.driverId === "alice")).toMatchObject({ saveName: "Second career", milesDriven: 900_000 });
     expect(ledger.find((row) => row.driverId === "bob")).toMatchObject({ milesDriven: 45_000 });
+  });
+});
+
+describe("first loads", () => {
+  // The game marks the first delivery of every career, so a driver who
+  // starts a second one sends it again.
+  const args = (ledgerDeliveries: number | null) => ({
+    driver: { driverId: "d1", createdAt: 0 } as Doc<"freightFateDrivers">,
+    snapshot: null,
+    ledger: ledgerDeliveries === null ? null
+      : { driverId: "d1", saveName: "Career", deliveries: ledgerDeliveries } as Doc<"freightFatePaperLedger">,
+    tallies: [{ weekKey: "2026-11-30", driverId: "d1", deliveries: 1, firstDelivery: true, achievements: [] }] as unknown as
+      Array<Doc<"freightFatePaperDriverTallies">>,
+    weekKey: "2026-11-30", periodStart: 1, periodEnd: 2, now: 3,
+  });
+  const kinds = (ledgerDeliveries: number | null) =>
+    driverWeek(args(ledgerDeliveries)).draft?.stories.map((story) => story.kind) ?? [];
+
+  test("a driver with no deliveries on record gets the story", () => {
+    expect(kinds(null)).toContain("first_delivery");
+    expect(kinds(0)).toContain("first_delivery");
+  });
+
+  test("a driver who already has deliveries on record does not", () => {
+    expect(kinds(240)).not.toContain("first_delivery");
   });
 });
 
