@@ -6,6 +6,7 @@
 import {
   PAPER_BACK_PAGE,
   PAPER_PHRASES,
+  PAPER_SECTION_ORDER,
   renderPaperEdition,
   weekStartMs,
   type StoredPaperEdition,
@@ -26,6 +27,7 @@ export const PAPER_NAME = "The Mile Marker";
 
 export const PAPER_CHROME: PaperChrome = {
   masthead: PAPER_NAME,
+  sectionOrder: PAPER_SECTION_ORDER,
   sinceMondayHeading: "Since Monday",
   backPageHeading: PAPER_BACK_PAGE.heading,
   records: { caption: PAPER_PHRASES.tables.records.caption, columns: PAPER_PHRASES.tables.records.columns },

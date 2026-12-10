@@ -782,9 +782,6 @@ export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyM
     state: edition.state,
     publishedAt: edition.publishedAt ?? null,
     sections: PAPER_PHRASES.sections,
-    // The backend sorts an object's keys on the way out, so the order the
-    // sections print in travels as a list.
-    sectionOrder: PAPER_SECTION_ORDER,
     stories,
     records: edition.records
       .filter((row) => names.has(row.driverId) && recordLabels[row.record])

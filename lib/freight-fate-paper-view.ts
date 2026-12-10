@@ -26,9 +26,8 @@ export type PaperEditionData = {
   periodEnd: number;
   state: string;
   publishedAt: number | null;
+  /** Section headings by key. The backend sends an object's keys sorted, so the order comes from the chrome. */
   sections: Record<string, string>;
-  /** The order sections print in. Absent from answers built before it was sent. */
-  sectionOrder?: string[];
   stories: PaperRenderedStory[];
   records: Array<{ record: string; label: string; value: number; driverId: string; displayName: string }>;
   standings: Array<{ carrierKey: string; carrier: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
@@ -57,6 +56,8 @@ export type PaperTableSpec = { caption: string; columns: string[] };
 /** The fixed words around an edition, read on the server from the wording files. */
 export type PaperChrome = {
   masthead: string;
+  /** Section keys in the order they print: the wording file's. */
+  sectionOrder: string[];
   /** "Since Monday", followed on the page by the Monday's date. */
   sinceMondayHeading: string;
   backPageHeading: string;
@@ -367,7 +368,8 @@ export function buildPaperView(
     });
   }
 
-  const order = edition.sectionOrder ?? Object.keys(edition.sections);
+  // Sections the chrome does not know yet go last, in the order they came.
+  const order = [...chrome.sectionOrder, ...Object.keys(edition.sections).filter((key) => !chrome.sectionOrder.includes(key))];
   for (const key of order) {
     const heading = edition.sections[key];
     if (heading === undefined || key === "back_page") continue;
