@@ -1,0 +1,114 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "Relatar um problema"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "Relatar um problema"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "Relatar um problema com {app}"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "Este link expirou ou o relatório já foi enviado. Para enviar um novo, escolha Relatar um problema no jogo de novo ou <contact>escreva pelo formulário de contato</contact>."
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "Versão {version}."
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "Versão {version}, que fechou inesperadamente da última vez que foi usada."
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "O que aconteceu"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "O que você fez e o que esperava que acontecesse?"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "O que você estava fazendo quando fechou?"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "Seu e-mail"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Usado só para responder a você."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Obrigatório."
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "Registros enviados com o relatório"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "Conte o que aconteceu."
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "Reduza o que aconteceu para até {limit} caracteres. Agora são {count}."
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Digite seu e-mail para que a resposta chegue até você."
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "Digite um e-mail como nome@example.com."
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "Não é possível entregar e-mails nesse endereço. Confira."
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "Tente de novo daqui a pouco."
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "A conexão provavelmente caiu. Tente de novo."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this report",
+    "t": "Há {count} problema neste relatório"
+  },
+  "summary.problems#many": {
+    "en": "There are {count} problems with this report",
+    "t": "Há {count} problemas neste relatório"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "Há {count} problemas neste relatório"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "Não foi possível enviar este relatório"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "Enviar relatório"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "Enviando seu relatório."
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "Seu relatório foi enviado"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "Qualquer resposta vai para {address}. Você já pode fechar esta aba."
+  }
+}

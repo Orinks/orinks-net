@@ -1,0 +1,110 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "Sorun bildir"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "Sorun bildir"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "{app} ile ilgili sorun bildir"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "Bu bağlantının süresi doldu ya da rapor zaten gönderildi. Yeni bir rapor göndermek için oyunda yeniden Sorun bildir’i seçin ya da <contact>iletişim formundan yazın</contact>."
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "Sürüm {version}."
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "Sürüm {version}. Son çalıştığında beklenmedik şekilde kapandı."
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "Ne oldu"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "Ne yaptınız ve bunun yerine ne olmasını bekliyordunuz?"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "Kapandığında ne yapıyordunuz?"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "E-posta adresiniz"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Yalnızca size yanıt vermek için kullanılır."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Zorunlu."
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "Raporla gönderilecek günlükler"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "Ne olduğunu yazın."
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "Açıklamayı en fazla {limit} karaktere kısaltın. Şu an {count} karakter."
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Yanıtın size ulaşması için e-posta adresinizi yazın."
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "ad@example.com gibi bir e-posta adresi yazın."
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "Bu adrese e-posta teslim edilemiyor. Adresi kontrol edin."
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "Biraz sonra yeniden deneyin."
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "Bağlantı büyük olasılıkla koptu. Yeniden deneyin."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this report",
+    "t": "Bu raporda {count} sorun var"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "Bu raporda {count} sorun var"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "Bu rapor gönderilemedi"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "Raporu gönder"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "Raporunuz gönderiliyor."
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "Raporunuz gönderildi"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "Olası yanıtlar {address} adresine gelecek. Bu sekmeyi kapatabilirsiniz."
+  }
+}

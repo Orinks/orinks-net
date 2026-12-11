@@ -1,0 +1,238 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Empresas de transporte de Freight Fate"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Las empresas de transporte para las que puede trabajar un conductor de empresa en Freight Fate: planes de sueldo, despacho, equipo y formación."
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}: empresa de transporte de Freight Fate"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Empresas de transporte de Freight Fate"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "En Freight Fate, cada conductor de empresa trabaja para una de estas empresas de transporte, que se elige al empezar la carrera. Todas ponen el camión y pagan sus gastos de uso. Se diferencian en cómo reparten el plan de sueldo y en los trabajos que te manda despacho."
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "Compara las empresas"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "Plan de sueldo y despacho de cada empresa"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "Empresa"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "Participación en el pago"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "Mínimo por milla"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "Pago por parada"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "Prima por puntualidad"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "Despacho"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "Cada carga paga lo que sea mayor: el sueldo mínimo o la participación en el pago. <pay>Cómo se cobra en una empresa</pay>."
+  },
+  "value.percent#many": {
+    "en": "{count} percent",
+    "t": "{count} por ciento"
+  },
+  "value.percent#one": {
+    "en": "{count} percent",
+    "t": "{count} por ciento"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "{count} por ciento"
+  },
+  "value.centsPerMile#many": {
+    "en": "{count} cents a mile",
+    "t": "{count} centavos por milla"
+  },
+  "value.centsPerMile#one": {
+    "en": "{count} cent a mile",
+    "t": "{count} centavo por milla"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "{count} centavos por milla"
+  },
+  "value.dollarsPerMile#many": {
+    "en": "{count} dollars a mile",
+    "t": "{count} dólares por milla"
+  },
+  "value.dollarsPerMile#one": {
+    "en": "{count} dollar a mile",
+    "t": "{count} dólar por milla"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "{count} dólares por milla"
+  },
+  "value.stopPay#many": {
+    "en": "{count} dollars a load",
+    "t": "{count} dólares por carga"
+  },
+  "value.stopPay#one": {
+    "en": "{count} dollar a load",
+    "t": "{count} dólar por carga"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "{count} dólares por carga"
+  },
+  "value.shareOfEachLoad#many": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} por ciento de lo que paga cada carga"
+  },
+  "value.shareOfEachLoad#one": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} por ciento de lo que paga cada carga"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} por ciento de lo que paga cada carga"
+  },
+  "value.shareOfTheLoad#many": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} por ciento de lo que paga la carga"
+  },
+  "value.shareOfTheLoad#one": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} por ciento de lo que paga la carga"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} por ciento de lo que paga la carga"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "Compara todas las empresas de transporte de Freight Fate"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "Plan de sueldo"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}."
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "El tablón de trabajos da preferencia a estas cargas: {freight}."
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "Con esta empresa, el menú de terminal base empieza en {city}, y puedes elegir cualquier ciudad."
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "Cómo se cobra en una empresa"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "Cada carga paga la mayor de dos cantidades: el sueldo mínimo, que es el pago por parada más el mínimo por milla por cada milla recorrida, o la participación en el pago, un porcentaje de lo que paga la propia carga. Si entregas a tiempo, la prima por puntualidad se suma encima."
+  },
+  "pay.reputation#many": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confianza de despacho también paga. Una reputación por encima de la inicial te da hasta un {count} por ciento más del pago de la carga, y la cantidad completa con una reputación de 100."
+  },
+  "pay.reputation#one": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confianza de despacho también paga. Una reputación por encima de la inicial te da hasta un {count} por ciento más del pago de la carga, y la cantidad completa con una reputación de 100."
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confianza de despacho también paga. Una reputación por encima de la inicial te da hasta un {count} por ciento más del pago de la carga, y la cantidad completa con una reputación de 100."
+  },
+  "pay.reposition#many": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Cuando despacho te manda vacío a otra ciudad, ese traslado paga el {count} por ciento de tu mínimo por milla. Ir sin remolque a una ciudad cercana por tu cuenta no paga nada."
+  },
+  "pay.reposition#one": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Cuando despacho te manda vacío a otra ciudad, ese traslado paga el {count} por ciento de tu mínimo por milla. Ir sin remolque a una ciudad cercana por tu cuenta no paga nada."
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Cuando despacho te manda vacío a otra ciudad, ese traslado paga el {count} por ciento de tu mínimo por milla. Ir sin remolque a una ciudad cercana por tu cuenta no paga nada."
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "Qué cubre la empresa"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "La empresa pone el tractor, el combustible, las reparaciones, el remolque, la autorización y el seguro. Tus liquidaciones son tu sueldo y tus primas."
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "El equipo según tu nivel"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "No eliges el tractor. La empresa te asigna uno de la categoría de flota que te da tu nivel:"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "Desde el nivel {level}: {tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "Un mal historial de conducción, un problema con la licencia o una deuda pueden dejar tu equipo por debajo de la categoría de tu nivel hasta que se resuelva."
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "Formación pagada por la empresa"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "Tu empresa paga estos cursos cuando llegas al nivel:"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "Nivel {level}: {credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "Puedes pagar tú mismo uno de estos cursos para tenerlo antes."
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "Estos nunca llegan con el nivel, solo con su propio curso: {credentials}."
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "Pasar a conductor propietario"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "Desde el nivel {level} puedes comprar tu camión y pasar a conductor propietario, bajo contrato con tu empresa, o seguir como conductor de empresa si lo prefieres. El conductor propietario es dueño del camión y paga sus gastos de uso."
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "Una carrera también puede empezar como conductor propietario desde el primer día, bajo contrato con {carriers}."
+  }
+}

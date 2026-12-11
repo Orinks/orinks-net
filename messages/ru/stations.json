@@ -1,0 +1,506 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "Предложить радиостанцию для Freight Fate"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "Предложить радиостанцию"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "Отправьте станцию команде Freight Fate на проверку."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Загружаем вашу учётную запись…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "Есть водитель? Сначала <setup>подключите его на странице онлайн-настройки</setup>."
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "Есть водитель? Сначала войдите в его учётную запись."
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "Войдите, чтобы предложить станцию"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "Используйте учётную запись, через которую входит ваш водитель."
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "Сначала настройте водителя"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>Создайте водителя на странице онлайн-настройки</setup>, а потом вернитесь сюда."
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "Это предложение не отправлено"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "Ошибка:"
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "(необязательно)"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "Как она вещает?"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "В AM или FM и в интернете"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "Только в интернете"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "Название станции"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "Адрес потока"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "Позывной"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "Штат или провинция"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "Город"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "Частота"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "Формат"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "Что ещё нам стоит знать"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "Прямая ссылка на аудиопоток, часто с окончанием .mp3, .aac, .pls или .m3u. Сайт станции не подойдёт."
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "Например, WXYZ или KABC-FM."
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "Например, 101.5 или 1090."
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "Например, классическое кантри или новости и ток-шоу."
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "До 280 символов."
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "Найти адрес потока станции"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "Выберите штат или провинцию"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "Соединённые Штаты"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "Канада"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "Проверка на человека"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "Проверка на человека не загрузилась."
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "Проверка на человека не загрузилась, поэтому без входа отправить нельзя."
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Подтвердите флажком, что вы человек, и отправьте ещё раз."
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "Выберите хотя бы одну станцию."
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Не удалось отправить предложение. Обычно это значит, что прервалось соединение. Попробуйте ещё раз."
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "Отправить предложение"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "Отправить станции"
+  },
+  "button.sendCount#few": {
+    "en": "Send {count} stations",
+    "t": "Отправить {count} станции"
+  },
+  "button.sendCount#many": {
+    "en": "Send {count} stations",
+    "t": "Отправить {count} станций"
+  },
+  "button.sendCount#one": {
+    "en": "Send {count} station",
+    "t": "Отправить {count} станцию"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "Отправить {count} станции"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "Проверяем поток..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "Проверяем поток."
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "Предложение отправлено"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "Предложить ещё одну станцию"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "Ни одна станция не отправлена"
+  },
+  "results.allSent#few": {
+    "en": "{count} stations sent",
+    "t": "Отправлено {count} станции"
+  },
+  "results.allSent#many": {
+    "en": "{count} stations sent",
+    "t": "Отправлено {count} станций"
+  },
+  "results.allSent#one": {
+    "en": "{count} station sent",
+    "t": "Отправлена {count} станция"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "Отправлено {count} станции"
+  },
+  "results.someSent#few": {
+    "en": "{sent} of {count} stations sent",
+    "t": "Отправлено {sent} из {count} станций"
+  },
+  "results.someSent#many": {
+    "en": "{sent} of {count} stations sent",
+    "t": "Отправлено {sent} из {count} станций"
+  },
+  "results.someSent#one": {
+    "en": "{sent} of {count} stations sent",
+    "t": "Отправлено {sent} из {count} станции"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "Отправлено {sent} из {count} станции"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}: {outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "отправлена"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "не отправлена"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "уже есть в игре"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "уже предложена"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "уже отклонена"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "дневной лимит исчерпан"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "дневной лимит исчерпан"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "название станции не найдено"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "это веб-страница, а не поток"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "это не звук, который может играть радио"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "это ещё один список станций"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "проверить нельзя"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "попробуйте чуть позже"
+  },
+  "picker.heading#few": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Выберите до {limit} из {count} станций"
+  },
+  "picker.heading#many": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Выберите до {limit} из {count} станций"
+  },
+  "picker.heading#one": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Выберите до {limit} из {count} станции"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Выберите до {limit} из {count} станции"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "Больше не осталось"
+  },
+  "picker.left#few": {
+    "en": "{count} left",
+    "t": "Осталось {count}"
+  },
+  "picker.left#many": {
+    "en": "{count} left",
+    "t": "Осталось {count}"
+  },
+  "picker.left#one": {
+    "en": "{count} left",
+    "t": "Осталась {count}"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "Осталось {count}"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "Выбрать все"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "Послушать"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "Остановить"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} не заиграла."
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} не заиграла: {why}."
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "звук так и не пришёл"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "этот браузер не умеет играть такой поток"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "часть потока не загрузилась"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "часть потока не загрузилась (ошибка {code})"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "браузер не смог его декодировать"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "сервер станции ответил ошибкой {code}"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "сервер станции не ответил"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "не удалось прочитать плейлист станции"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "сервер станции прислал {type} вместо звука"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "сервер станции прислал что-то другое вместо звука"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "Выберите, вещает ли станция в AM или FM или только в интернете."
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "Укажите название станции."
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "Название станции может быть не длиннее 60 символов."
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "Формат может быть не длиннее 40 символов."
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "Город может быть не длиннее 60 символов."
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "Заметка может быть не длиннее 280 символов."
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "Адрес потока должен начинаться с http или https."
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "Для станции AM или FM нужен позывной, например WXYZ или KABC-FM."
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "Частота должна быть числом на шкале AM или FM, например 101.5 или 1090."
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "Для станции AM или FM нужен штат или провинция, откуда она вещает."
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "Этот адрес потока отсюда проверить нельзя."
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "Этот поток не ответил. Проверьте адрес и попробуйте ещё раз."
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "Этот адрес ведёт на веб-страницу, а не на поток. Найдите прямую ссылку на поток станции."
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "Этот адрес ответил, но не звуком, который может играть радио."
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "Этот адрес ведёт на список из нескольких станций. Предложите каждую станцию с её собственным адресом потока."
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "Этот плейлист сегодня отправить нельзя: ваши 5 предложений закончились. Попробуйте завтра."
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "Этот плейлист сегодня отправить нельзя: предложения для посетителей закончились. Если войти с водителем, у вас будет 5 своих."
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "Название станции не найдено."
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "Эта станция уже есть в игре."
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "Эту станцию уже предложили."
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "Эту станцию уже предлагали, и её отклонили."
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "На сегодня предложения закончились. Попробуйте завтра."
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "На сегодня предложения без входа закончились. Войдите или попробуйте завтра."
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Подтвердите флажком, что вы человек, и отправьте ещё раз."
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "Подождите немного и попробуйте ещё раз."
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Ваш водитель не вошёл на этом компьютере."
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Ваш водитель не вошёл на этом компьютере."
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "Предлагать станции сейчас нельзя."
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "Спасибо. Поток прошёл проверку, и ваше предложение ждёт рассмотрения."
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "Спасибо. Отсюда нам не удалось достучаться до потока, поэтому его проверят вручную при рассмотрении."
+  }
+}

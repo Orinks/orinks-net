@@ -1,0 +1,198 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "Kontakt"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "Kontakt"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "Formularz kontaktowy nie jest jeszcze włączony. Do tego czasu napisz na <mail>{email}</mail>."
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "Twoje imię"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "Jak mamy się do ciebie zwracać w odpowiedzi?"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "Twój adres e-mail"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Służy tylko do odpowiedzi."
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "Temat"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "Kilka słów o tym, czego dotyczy wiadomość."
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "Wiadomość"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "Do {limit} znaków."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Wymagane."
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "Błąd:"
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "Wpisz swoje imię."
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "Imię jest za długie. Użyj najwyżej {limit} znaków."
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "Imię nie może zawierać podziałów wiersza."
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Wpisz adres e-mail, żeby odpowiedź do ciebie dotarła."
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "Ten adres e-mail jest za długi. Użyj najwyżej {limit} znaków."
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "Wpisz pełny adres e-mail, na przykład nazwa@example.com."
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "Wpisz temat."
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "Temat jest za długi. Użyj najwyżej {limit} znaków."
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "Temat nie może zawierać podziałów wiersza."
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "Wpisz wiadomość."
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "Wiadomość jest za długa. Użyj najwyżej {limit} znaków."
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "Weryfikacja człowieka"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "Potwierdź polem wyboru poniżej, że jesteś człowiekiem, i wyślij ponownie."
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "Weryfikacja człowieka się nie wczytała, więc formularz nie może wysłać wiadomości. Napisz na {email}."
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "Weryfikacja człowieka się nie wczytała. Napisz na {email}."
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "(Błąd Cloudflare {code}.)"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "Nie udało się odczytać tego żądania."
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "Przed wysłaniem trzeba poprawić niektóre dane."
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "Potwierdź, że jesteś człowiekiem, i wyślij ponownie."
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "Formularz kontaktowy nie jest jeszcze skonfigurowany. Napisz na {email}."
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "Weryfikacja człowieka wygasła. Potwierdź ponownie, że jesteś człowiekiem, i wyślij."
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "Nie udało się potwierdzić weryfikacji człowieka. Spróbuj ponownie."
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "Nie udało się teraz wysłać wiadomości. Spróbuj ponownie za chwilę."
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "Nie udało się wysłać wiadomości. Spróbuj ponownie."
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Nie udało się wysłać wiadomości. Zwykle oznacza to, że zerwało połączenie. Spróbuj ponownie."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this form",
+    "t": "W formularzu jest {count} problem"
+  },
+  "summary.problems#few": {
+    "en": "There are {count} problems with this form",
+    "t": "W formularzu są {count} problemy"
+  },
+  "summary.problems#many": {
+    "en": "There are {count} problems with this form",
+    "t": "W formularzu jest {count} problemów"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "W formularzu jest {count} problemu"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "Nie udało się wysłać tej wiadomości"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "Wyślij wiadomość"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "Wysyłanie..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "Wysyłanie wiadomości."
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "Wiadomość została wysłana"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "Dziękujemy za wiadomość. Odpowiedź trafi na podany adres."
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "Wyślij kolejną wiadomość"
+  }
+}

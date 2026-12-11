@@ -1,0 +1,58 @@
+{
+  "meta.title": {
+    "en": "Games",
+    "t": "游戏"
+  },
+  "title": {
+    "en": "Games",
+    "t": "游戏"
+  },
+  "intro": {
+    "en": "Games in the browser and on the desktop for blind and visually impaired players.",
+    "t": "面向盲人和视障玩家的浏览器游戏和桌面游戏。"
+  },
+  "card.play": {
+    "en": "Play now: {game}",
+    "t": "立即开玩：{game}"
+  },
+  "card.preview": {
+    "en": "Play preview: {game}",
+    "t": "试玩预览版：{game}"
+  },
+  "card.downloads": {
+    "en": "Downloads: {game}",
+    "t": "下载：{game}"
+  },
+  "card.details": {
+    "en": "View {game} details",
+    "t": "{game} 详情"
+  },
+  "card.link": {
+    "en": "{game}: {link}",
+    "t": "{game}：{link}"
+  },
+  "card.inEnglish": {
+    "en": "The game is in English.",
+    "t": "游戏为英文。"
+  },
+  "midnightSignal.summary": {
+    "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    "t": "一款面向盲人和视障玩家的音频音乐问答 Roguelite 游戏，信号来自 99 频道之外的某个地方。熬过一轮轮问答，找回母带，让信号保持温热。直接在浏览器里玩。"
+  },
+  "spaceColony.summary": {
+    "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    "t": "一款音频游戏，把《太空侵略者》式的射击和资源管理玩法混在了一起。"
+  },
+  "spaceColony.links.prototype": {
+    "en": "Syngen prototype source",
+    "t": "Syngen 原型源代码"
+  },
+  "spaceColony.links.original": {
+    "en": "Original project",
+    "t": "原始项目"
+  },
+  "spaceColony.links.syngen": {
+    "en": "Syngen on GitHub",
+    "t": "GitHub 上的 Syngen"
+  }
+}

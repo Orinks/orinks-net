@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "Un départ pratique dans une flotte école. La paie par arrêt est meilleure sur les chargements courts, et le dispatch privilégie le travail de formation court avec un peu plus de marge sur le délai de livraison. Le matériel et les frais courants restent payés par le transporteur. Au niveau 4, avec une confiance du dispatch au maximum, Situation de l'entreprise vous permet de changer de transporteur."
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "plus de courts chargements de formation, plus de marge sur les rendez-vous"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "Un parcours salarié équilibré. Le transporteur attribue et entretient le tracteur, paie le carburant et les réparations courantes, et verse un salaire régulier sans spécialité."
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "dispatch équilibré"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "Un départ salarié axé sur les miles. Le plancher de salaire par mile est plus élevé, mais la paie par arrêt est plus basse, ce qui favorise un kilométrage régional régulier plutôt que les sauts de puce. Le dispatch privilégie les céréales et le vrac dans la même région. Le transporteur attribue et entretient toujours le tracteur."
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "plus de lignes dans la même région, plus de lignes longues"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "Un départ salarié qui récompense la performance. Les trajets à l'heure paient mieux, mais le plancher garanti est plus bas. Le dispatch privilégie les lignes plus longues et de plus grande valeur. Le transporteur fournit toujours le matériel, la licence, l'assurance, le carburant et les réparations."
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "plus de lignes longues"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "mention doubles"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "certificat d'arrimage sur plateau"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "mention matières dangereuses"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "certificat de transport lourd"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "certificat de fret de grande valeur"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "certificat LCV"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "formation boîte manuelle"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "certificat frigorifique"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "mention véhicule citerne"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "carte portuaire TWIC"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "standard du dépôt"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "flotte premium"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "premier choix au dépôt"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "flotte régionale"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "flotte longue distance"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "pièces automobiles"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "matériaux en vrac"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "électronique"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "intrants agricoles"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "céréales"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "colis"
+  }
+}

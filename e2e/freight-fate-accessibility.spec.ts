@@ -18,6 +18,21 @@ for (const path of [
   "/es/freight-fate/drivers",
   "/ja/freight-fate/updates",
   "/fr/freight-fate/drivers/missing-driver-1234",
+  "/es/games",
+  "/ja/freight-fate-dispatch",
+  "/ru/saltwake/downloads",
+  "/fr/wickets/leaderboards",
+  "/zh-cn/wickets",
+  "/es/contact",
+  "/ja/contact",
+  "/pt-br/report/0000000000000000000000000000000000000000",
+  "/es/accessiweather",
+  "/ja/whats-new",
+  "/ru/playlists",
+  "/tr/portkeydrop/downloads",
+  "/es/freight-fate/carriers",
+  "/ja/freight-fate/carriers/northstar",
+  "/ru/freight-fate/suggest-a-station",
 ]) {
   test(`${path} has no automated WCAG A/AA violations`, async ({ page }) => {
     await page.goto(path);

@@ -1,0 +1,174 @@
+{
+  "about.title": {
+    "en": "About",
+    "t": "Hakkımda"
+  },
+  "about.who": {
+    "en": "Welcome to the digital domain of Joshua Tubbs. Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs’ın dijital köşesine hoş geldiniz. Joshua Tubbs bir <youtube>YouTuber</youtube> ve <twitch>Twitch yayıncısı</twitch>; arada bir de <stories>hikâye yazar</stories>."
+  },
+  "about.platforms": {
+    "en": "You can also find him on these platforms:",
+    "t": "Onu şu platformlarda da bulabilirsiniz:"
+  },
+  "gameMods.title": {
+    "en": "Game Mods",
+    "t": "Oyun modları"
+  },
+  "gameMods.intro": {
+    "en": "Mods that change existing games, including Eurofly Enhanced Mod.",
+    "t": "Var olan oyunları değiştiren modlar; Eurofly Enhanced Mod da bunlardan biri."
+  },
+  "gameMods.eurofly": {
+    "en": "Changes Eurofly's menu voice, alerts, reverser tone, and aircraft-system text.",
+    "t": "Eurofly’ın menü sesini, uyarılarını, ters itki sesini ve uçak sistemi metinlerini değiştirir."
+  },
+  "eurofly.intro": {
+    "en": "Are you tired of some of the audio and string choices that were made in the base download of <eurofly>Eurofly</eurofly>, the number one arcade flight simulator for the blind? You are not alone. Eurofly Enhanced Mod changes a number of the default audio and strings to be more realistic.",
+    "t": "Görme engelliler için bir numaralı arcade uçuş simülatörü <eurofly>Eurofly</eurofly>’ın temel indirmesindeki bazı ses ve metin seçimlerinden sıkıldınız mı? Yalnız değilsiniz. Eurofly Enhanced Mod, varsayılan ses ve metinlerin birçoğunu daha gerçekçi olacak şekilde değiştirir."
+  },
+  "eurofly.highlights": {
+    "en": "Feature highlights",
+    "t": "Öne çıkan özellikler"
+  },
+  "eurofly.feature.1": {
+    "en": "Changed the menu files to use a different voice.",
+    "t": "Menü dosyaları farklı bir ses kullanıyor."
+  },
+  "eurofly.feature.2": {
+    "en": "Removed the reverser tone.",
+    "t": "Ters itki sesi kaldırıldı."
+  },
+  "eurofly.feature.3": {
+    "en": "Changed a number of alerts to be less verbose.",
+    "t": "Birçok uyarı daha kısa hâle getirildi."
+  },
+  "eurofly.feature.4": {
+    "en": "Changed aircraft-related strings to better reflect real world aircraft systems.",
+    "t": "Uçakla ilgili metinler gerçek uçak sistemlerini daha iyi yansıtıyor."
+  },
+  "eurofly.changelog": {
+    "en": "Changelog",
+    "t": "Değişiklik günlüğü"
+  },
+  "eurofly.changelogBody": {
+    "en": "In this recovered backup, the old tasks folder used for translation was removed. Most of those tasks have been added to the English version of the game. A number of tasks in the main campaign still contain typos, but the mod is available again for those who missed the original release.",
+    "t": "Kurtarılan bu yedekte, çeviri için kullanılan eski görevler klasörü kaldırıldı. Bu görevlerin çoğu oyunun İngilizce sürümüne eklendi. Ana kampanyadaki bazı görevlerde hâlâ yazım hataları var, ama ilk yayını kaçıranlar için mod yeniden sunuluyor."
+  },
+  "eurofly.download": {
+    "en": "Download",
+    "t": "İndirme"
+  },
+  "eurofly.downloadLink": {
+    "en": "Download Eurofly Enhanced Mod V1.4",
+    "t": "Eurofly Enhanced Mod V1.4’ü indirin"
+  },
+  "playlists.title": {
+    "en": "Playlists",
+    "t": "Çalma listeleri"
+  },
+  "playlists.intro": {
+    "en": "Spotify playlists I want to share, including personal favorites, LastFM-generated listening snapshots, and selected collaborations.",
+    "t": "Paylaşmak istediğim Spotify çalma listeleri: kişisel favoriler, LastFM’in oluşturduğu dinleme anlık görüntüleri ve bazı ortak listeler."
+  },
+  "playlists.updatesIntro": {
+    "en": "Songs recently added to the Spotify playlists shared on this page.",
+    "t": "Bu sayfadaki Spotify çalma listelerine son eklenen şarkılar."
+  },
+  "playlists.open": {
+    "en": "Open <name>{title}</name> on Spotify",
+    "t": "<name>{title}</name> listesini Spotify’da açın"
+  },
+  "playlists.embedTitle": {
+    "en": "{title} Spotify playlist",
+    "t": "{title} Spotify çalma listesi"
+  },
+  "playlists.snapshots.title": {
+    "en": "Short-window charts",
+    "t": "Kısa dönem listeleri"
+  },
+  "playlists.snapshots.intro": {
+    "en": "These rotate more often, so they are linked separately instead of taking over the page with several similar embeds.",
+    "t": "Bunlar daha sık değişiyor, bu yüzden sayfayı birbirine benzeyen oynatıcılarla doldurmak yerine ayrı bağlantılarla veriliyor."
+  },
+  "whatsNew.title": {
+    "en": "What's New",
+    "t": "Yenilikler"
+  },
+  "whatsNew.description": {
+    "en": "Announcements and recent activity across the site, the games, and the featured projects.",
+    "t": "Site, oyunlar ve öne çıkan projelerdeki duyurular ve son etkinlikler."
+  },
+  "whatsNew.intro": {
+    "en": "What changed lately: announcements for the site and its games, followed by public activity from the featured project repositories.",
+    "t": "Son zamanlarda neler değişti: site ve oyunlarıyla ilgili duyurular, ardından öne çıkan projelerin depolarındaki herkese açık etkinlikler."
+  },
+  "whatsNew.feed": {
+    "en": "Prefer a feed reader? <feed>Subscribe to the What's New RSS feed</feed>.",
+    "t": "Akış okuyucu mu kullanıyorsunuz? <feed>Yenilikler RSS akışına abone olun (İngilizce)</feed>."
+  },
+  "whatsNew.announcements": {
+    "en": "Announcements",
+    "t": "Duyurular"
+  },
+  "whatsNew.older": {
+    "en": "Older announcements ({count})",
+    "t": "Eski duyurular ({count})"
+  },
+  "whatsNew.repos.title": {
+    "en": "From the repositories",
+    "t": "Depolardan"
+  },
+  "whatsNew.repos.intro": {
+    "en": "Releases and commits from the featured project repositories — the same feed the homepage follows.",
+    "t": "Öne çıkan projelerin depolarındaki sürümler ve commit’ler; ana sayfanın izlediği akışın aynısı."
+  },
+  "playlist.3nDfYlTVy4D1jmxrQfelKS": {
+    "en": "The real trucker-song references behind Freight Fate achievements, ordered by Spotify popularity.",
+    "t": "Freight Fate başarımlarının gönderme yaptığı gerçek kamyoncu şarkıları, Spotify’daki popülerliğe göre sıralı."
+  },
+  "playlist.0WcVpFqMZoLyXWsQRu1is5": {
+    "en": "A playlist for underground country discoveries and favorites.",
+    "t": "Underground country keşifleri ve favorileri için bir liste."
+  },
+  "playlist.51EbaH9V4D4wdOANgUdrSA": {
+    "en": "A LastFM-generated snapshot of my high school-era listening history.",
+    "t": "Lise yıllarımda dinlediklerimin LastFM’in oluşturduğu bir anlık görüntüsü."
+  },
+  "playlist.3BOXda0s6NOkJn7F3Hy8FJ": {
+    "en": "A LastFM-generated playlist covering my college-years top tracks.",
+    "t": "Üniversite yıllarımda en çok dinlediğim şarkılarla LastFM’in oluşturduğu bir liste."
+  },
+  "playlist.4IaGadLelNoV74kraVC2fg": {
+    "en": "A longer-window LastFM playlist for the past year of listening.",
+    "t": "Daha uzun dönemli bir LastFM listesi: son bir yılda dinlediklerim."
+  },
+  "playlist.04ZdQaaTb50pt8yI6gTKuB": {
+    "en": "My personal country favorites playlist.",
+    "t": "Kişisel country favorilerim listesi."
+  },
+  "playlist.0T4QH6Cb3FgvBnwyRAsReP": {
+    "en": "A personal favorites playlist with a wider mix of styles.",
+    "t": "Daha geniş bir tarz karışımıyla kişisel favoriler listesi."
+  },
+  "playlist.5Q4oUBSzxuTBFEheV1V6lL": {
+    "en": "My playlist for favorite cover versions.",
+    "t": "En sevdiğim cover’ların listesi."
+  },
+  "playlist.1Q2GN18r7TIGjvzlFdDVOx": {
+    "en": "My role reversal / vanilla femdom playlist.",
+    "t": "Rol değişimi / yumuşak femdom listem."
+  },
+  "playlist.31BThqfdbj6F6fYsfTMc9A": {
+    "en": "A weekly LastFM track chart snapshot.",
+    "t": "Haftalık LastFM şarkı listesinin anlık görüntüsü."
+  },
+  "playlist.0b57pSlgQ07vgfOLFWYUw2": {
+    "en": "A short-window LastFM snapshot for the past 30 days.",
+    "t": "Kısa dönemli bir LastFM anlık görüntüsü: son 30 gün."
+  },
+  "playlist.4ze8nETp2sFK08RTTpkYmp": {
+    "en": "A current-week LastFM snapshot for the past 7 days.",
+    "t": "Bu haftanın LastFM anlık görüntüsü: son 7 gün."
+  }
+}

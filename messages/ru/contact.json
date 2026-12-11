@@ -1,0 +1,198 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "Связаться"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "Связаться"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "Форма обратной связи пока не включена. А пока пишите на <mail>{email}</mail>."
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "Ваше имя"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "Как к вам обращаться в ответе?"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "Ваш адрес электронной почты"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Нужен только для ответа вам."
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "Тема"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "Пара слов о том, чего касается письмо."
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "Сообщение"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "Не больше {limit} символов."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Обязательное поле."
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "Ошибка:"
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "Введите имя."
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "Имя слишком длинное. Используйте не больше {limit} символов."
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "Имя не может содержать переносы строк."
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Введите адрес электронной почты, чтобы ответ до вас дошёл."
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "Этот адрес слишком длинный. Используйте не больше {limit} символов."
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "Введите полный адрес электронной почты, например name@example.com."
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "Введите тему."
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "Тема слишком длинная. Используйте не больше {limit} символов."
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "Тема не может содержать переносы строк."
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "Введите сообщение."
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "Сообщение слишком длинное. Используйте не больше {limit} символов."
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "Проверка на человека"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "Подтвердите, что вы человек, флажком ниже, и отправьте ещё раз."
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "Проверка на человека не загрузилась, поэтому форма не может отправить сообщение. Напишите на {email}."
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "Проверка на человека не загрузилась. Напишите на {email}."
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "(Ошибка Cloudflare {code}.)"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "Не удалось прочитать запрос."
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "Перед отправкой нужно исправить некоторые поля."
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "Подтвердите, что вы человек, и отправьте ещё раз."
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "Форма обратной связи пока не настроена. Напишите на {email}."
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "Проверка на человека устарела. Подтвердите ещё раз, что вы человек, и отправьте."
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "Не удалось подтвердить проверку на человека. Попробуйте ещё раз."
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "Сейчас не удалось отправить сообщение. Попробуйте ещё раз чуть позже."
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "Не удалось отправить сообщение. Попробуйте ещё раз."
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Не удалось отправить сообщение. Обычно это значит, что прервалось соединение. Попробуйте ещё раз."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this form",
+    "t": "В форме {count} ошибка"
+  },
+  "summary.problems#few": {
+    "en": "There are {count} problems with this form",
+    "t": "В форме {count} ошибки"
+  },
+  "summary.problems#many": {
+    "en": "There are {count} problems with this form",
+    "t": "В форме {count} ошибок"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "В форме {count} ошибки"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "Не удалось отправить сообщение"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "Отправить сообщение"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "Отправка..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "Сообщение отправляется."
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "Сообщение отправлено"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "Спасибо за письмо. Ответ придёт на указанный вами адрес."
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "Отправить ещё одно сообщение"
+  }
+}

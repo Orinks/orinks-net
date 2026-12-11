@@ -1,0 +1,126 @@
+{
+  "tagline": {
+    "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
+    "t": "坐镇一家货运承运商的调度台。每辆卡车、每批货、每个电话都归你处理。"
+  },
+  "summary": {
+    "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
+    "t": "Freight Fate: Dispatch 是一款面向盲人和视障玩家的音频经营游戏，支持 Windows、macOS 和 Linux。你坐镇一家新承运商的调度台：决定谁拉什么货，留住客户，留住司机，别让公司亏损。"
+  },
+  "intro.1": {
+    "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
+    "t": "Freight Fate: Dispatch 是一款面向盲人和视障玩家的音频游戏。你坐上一家苦苦支撑的承运商的“热座”，每一声电话铃、每一场突发危机、每一次误送，都可能让你关门大吉。"
+  },
+  "intro.2": {
+    "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
+    "t": "推动游戏的是干脆利落的文字、音乐，以及宣告每件新事的刺耳办公室电话铃。这里没有街机式的倒计时，也不用疯狂点击。只有你行动时时间才会流逝，剩下的只有你的咖啡、你的记录和你的决定。"
+  },
+  "download": {
+    "en": "Download Freight Fate: Dispatch",
+    "t": "下载 Freight Fate: Dispatch"
+  },
+  "platforms": {
+    "en": "Windows, macOS, Linux",
+    "t": "Windows、macOS、Linux"
+  },
+  "inEnglish": {
+    "en": "The game is in English.",
+    "t": "游戏为英文。"
+  },
+  "cover.title": {
+    "en": "Cover the Freight",
+    "t": "接住货源"
+  },
+  "cover.body": {
+    "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
+    "t": "合同客户会提前一天发来第二天的货，而且他们记性很好，绝不轻易原谅。"
+  },
+  "cover.commitments": {
+    "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
+    "t": "<b>说到做到：</b>按时送达，他们就会以不错的运价给你稳定的货源。拒单或错过时间窗口，他们就会悄悄收回货量，最后干脆撤走整个账户。"
+  },
+  "cover.spot": {
+    "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
+    "t": "<b>闯一闯现货市场：</b>货运经纪人会用便宜的现货单和一身脾气填满调度板的其余位置。压一压价，也许能多赚点利润，也可能眼看着货被一家走投无路、愿意贱价拉货的承运商抢走。"
+  },
+  "drivers.title": {
+    "en": "Know Your Drivers",
+    "t": "了解你的司机"
+  },
+  "drivers.body": {
+    "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
+    "t": "没有两个司机是一样的，他们的毛病往往要等到困在三个州以外时你才知道。有人总是开得飞快，日志里记着时速 80 英里，把超速罚单当纪念品收集。有人稳当得像座教堂，却能一连十二个小时联系不上。有人死活不去东北部，有人不拉冷藏挂车。给他们公平的里程，让他们回家陪家人，他们就会对你忠心耿耿。把他们累垮，或者让他们干等着没钱拿，到周日晚上你就会收到一份提前两周的辞职通知。"
+  },
+  "legal.title": {
+    "en": "Stay Legal (Or Gamble at the Scales)",
+    "t": "守法经营（或者到称重站赌一把）"
+  },
+  "legal.body": {
+    "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
+    "t": "驾驶工时规定都是真实的：每天最多驾驶 11 小时，工作日最长 14 小时，8 天内最多 70 小时。当司机工时用完，而一单时间很紧的货悬而未决时，由你来选：让他停下来认赔，或者让他照样开，祈祷能躲过称重站。检查、日志违规和吊销的驾照都会给你的安全评分加分。分数涨得太高，DOT 的审计员就会拿着夹板、带着坏消息上门。"
+  },
+  "phone.title": {
+    "en": "Answer the Phone",
+    "t": "接电话"
+  },
+  "phone.body": {
+    "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
+    "t": "早上的调度计划到中午就作废了。办公室电话一响，就是新一轮的混乱：一辆卡车在 I-80 的暴风雪里抛锚，一个发货方把你的司机扣在月台上，白白等了好几个小时，或者一个经纪人打来电话，有一单又急又赚钱的货，马上就要一辆车。每次打断都要你做决定，每个回答都有代价。"
+  },
+  "money.title": {
+    "en": "Make the Money Work",
+    "t": "让钱转起来"
+  },
+  "money.body": {
+    "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
+    "t": "货送到当天拿不到钱。经纪人和客户要三十天甚至更久才结清发票。可是柴油、司机工资、每月的卡车贷款、保险和场站租金都不会等。"
+  },
+  "money.factor": {
+    "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
+    "t": "把发票卖给保理公司，第二天就能拿到现金，代价是每张发票都被抽走一部分。"
+  },
+  "money.hold": {
+    "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
+    "t": "等全额回款，同时靠银行的信用额度撑过这段空档。只是别让额度整整一个月都处于用满状态，不然银行会收回贷款，给你的大门上锁。"
+  },
+  "grow.title": {
+    "en": "Grow the Carrier",
+    "t": "壮大公司"
+  },
+  "grow.body": {
+    "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
+    "t": "每个周日都以你的周报收尾。随着你的声誉一点点往上爬，大发货方开始接你的销售电话，忠实客户会给你利润丰厚的专线，你终于能在新城市开第二个场站。"
+  },
+  "grow.crew": {
+    "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
+    "t": "<b>带上你的人马：</b>已经在 <ff>Freight Fate</ff> 里跑过车？直接从现有的职业存档导入你的老司机，作为新调度团队的骨干。"
+  },
+  "links.title": {
+    "en": "Links",
+    "t": "链接"
+  },
+  "links.freightFate": {
+    "en": "Freight Fate, the driving game",
+    "t": "Freight Fate 驾驶游戏"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub 仓库"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "报告问题"
+  },
+  "downloads.title": {
+    "en": "Freight Fate: Dispatch Downloads",
+    "t": "Freight Fate: Dispatch 下载"
+  },
+  "downloads.description": {
+    "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
+    "t": "下载适用于 Windows、Apple 芯片 macOS 或 Linux 的 Freight Fate: Dispatch。"
+  },
+  "downloads.unzip": {
+    "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
+    "t": "在 Windows 上，请把游戏解压到 Program Files 以外的位置。游戏会把职业存档放在自己的文件夹里，而 Windows 不允许它往那里写入。"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Các hãng vận tải trong Freight Fate"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Các hãng vận tải mà tài xế hãng trong Freight Fate có thể làm việc: chế độ lương, điều phối, xe và đào tạo."
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}: hãng vận tải trong Freight Fate"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Các hãng vận tải trong Freight Fate"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "Trong Freight Fate, mỗi tài xế hãng làm việc cho một trong các hãng vận tải này, chọn lúc bắt đầu sự nghiệp. Hãng nào cũng cấp xe và trả chi phí vận hành. Điểm khác nhau là cách chia chế độ lương và loại việc mà điều phối giao cho bạn."
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "So sánh các hãng"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "Chế độ lương và điều phối của từng hãng"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "Hãng vận tải"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "Phần chia cước"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "Sàn mỗi dặm"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "Phụ cấp điểm dừng"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "Thưởng đúng giờ"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "Điều phối"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "Mỗi chuyến hàng trả khoản cao hơn giữa lương sàn và phần chia cước. <pay>Cách tính lương tài xế hãng</pay>."
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "{count} phần trăm"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "{count} xu mỗi dặm"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "{count} đô la mỗi dặm"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "{count} đô la mỗi chuyến hàng"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} phần trăm cước của mỗi chuyến hàng"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} phần trăm cước của chuyến hàng"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "So sánh tất cả hãng vận tải trong Freight Fate"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "Chế độ lương"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}."
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "Bảng đơn hàng ưu tiên các loại hàng này: {freight}."
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "Với hãng này, menu trạm chính bắt đầu ở {city}, và bạn có thể chọn bất kỳ thành phố nào."
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "Cách tính lương tài xế hãng"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "Mỗi chuyến hàng trả khoản cao hơn trong hai khoản: lương sàn, tức phụ cấp điểm dừng cộng sàn mỗi dặm cho từng dặm đã chạy, hoặc phần chia cước, tức một tỷ lệ phần trăm của tiền cước chính chuyến hàng đó. Giao đúng giờ thì được cộng thêm thưởng đúng giờ."
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Tín nhiệm điều phối cũng ra tiền. Uy tín cao hơn mức lúc bắt đầu giúp bạn nhận thêm tối đa {count} phần trăm tiền cước, nhận đủ khi uy tín đạt 100."
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Khi điều phối cho bạn chạy xe không hàng sang thành phố khác, chuyến điều xe đó được trả {count} phần trăm sàn mỗi dặm của bạn. Tự chạy xe không thùng sang thành phố gần đó thì không được trả gì."
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "Hãng chi trả những gì"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "Hãng cấp đầu kéo, nhiên liệu, sửa chữa, rơ moóc, giấy phép khai thác và bảo hiểm. Khoản quyết toán chuyến của bạn là lương và tiền thưởng."
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "Xe theo cấp độ"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "Bạn không tự chọn đầu kéo. Hãng giao cho bạn một chiếc thuộc hạng đội xe mà cấp độ của bạn đã đạt:"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "Từ cấp độ {level} trở lên: {tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "Hồ sơ lái xe kém, trục trặc về bằng lái hoặc nợ tiền có thể giữ xe của bạn ở dưới hạng ứng với cấp độ cho đến khi giải quyết xong."
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "Đào tạo do hãng chi trả"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "Hãng của bạn trả tiền các khóa học này khi bạn đạt cấp độ:"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "Cấp độ {level}: {credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "Bạn có thể tự trả tiền một trong các khóa này để có sớm hơn."
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "Những thứ sau không bao giờ đến theo cấp độ, chỉ có qua khóa học riêng: {credentials}."
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "Trở thành tài xế chủ xe"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "Từ cấp độ {level}, bạn có thể mua xe để thành tài xế chủ xe hợp đồng cho hãng của mình, hoặc chọn ở lại làm tài xế hãng. Tài xế chủ xe sở hữu xe và tự trả chi phí vận hành."
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "Sự nghiệp cũng có thể bắt đầu là tài xế chủ xe ngay từ ngày đầu, hợp đồng cho {carriers}."
+  }
+}

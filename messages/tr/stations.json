@@ -1,0 +1,466 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "Freight Fate için radyo istasyonu önerin"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "Radyo istasyonu önerin"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "Bir istasyonu incelenmesi için Freight Fate ekibine gönderin."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Hesabınız yükleniyor…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "Şoförünüz var mı? Önce <setup>çevrim içi kurulum sayfasında bağlayın</setup>."
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "Şoförünüz var mı? Önce onun hesabıyla oturum açın."
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "İstasyon önermek için oturum açın"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "Şoförünüzün oturum açtığı hesabı kullanın."
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "Önce şoförünüzü kurun"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>Şoförünüzü çevrim içi kurulum sayfasında oluşturun</setup>, sonra buraya dönün."
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "Bu öneri gönderilmedi"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "Hata:"
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "(isteğe bağlı)"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "Nasıl yayın yapıyor?"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "AM ya da FM'de ve internette"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "Yalnızca internette"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "İstasyon adı"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "Yayın adresi"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "Çağrı işareti"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "Eyalet ya da il"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "Şehir"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "Frekans"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "Tür"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "Bilmemiz gereken başka bir şey"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "Ses yayınının doğrudan bağlantısı; çoğu zaman .mp3, .aac, .pls ya da .m3u ile biter. İstasyonun web sayfası işe yaramaz."
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "Örneğin WXYZ ya da KABC-FM."
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "Örneğin 101.5 ya da 1090."
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "Örneğin klasik country ya da haber ve sohbet."
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "En fazla 280 karakter."
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "Bir istasyonun yayın adresini bulun"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "Bir eyalet ya da il seçin"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "Amerika Birleşik Devletleri"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "Kanada"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "İnsan doğrulaması"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "İnsan doğrulaması yüklenemedi."
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "İnsan doğrulaması yüklenemedi, bu yüzden oturum açmadan gönderilemez."
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Onay kutusuyla insan olduğunuzu doğrulayın, sonra yeniden gönderin."
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "En az bir istasyon seçin."
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Öneriniz gönderilemedi. Bu genellikle bağlantının koptuğu anlamına gelir. Lütfen yeniden deneyin."
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "Öneriyi gönder"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "İstasyonları gönder"
+  },
+  "button.sendCount#one": {
+    "en": "Send {count} station",
+    "t": "{count} istasyonu gönder"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "{count} istasyonu gönder"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "Yayın kontrol ediliyor..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "Yayın kontrol ediliyor."
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "Öneri gönderildi"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "Başka bir istasyon önerin"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "Hiç istasyon gönderilmedi"
+  },
+  "results.allSent#one": {
+    "en": "{count} station sent",
+    "t": "{count} istasyon gönderildi"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "{count} istasyon gönderildi"
+  },
+  "results.someSent#one": {
+    "en": "{sent} of {count} stations sent",
+    "t": "{count} istasyondan {sent} tanesi gönderildi"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "{count} istasyondan {sent} tanesi gönderildi"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}: {outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "gönderildi"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "gönderilmedi"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "oyunda zaten var"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "zaten önerildi"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "zaten reddedildi"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "günlük sınıra ulaşıldı"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "günlük sınıra ulaşıldı"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "istasyon adı bulunamadı"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "yayın değil, web sayfası"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "radyonun çalabileceği bir ses değil"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "başka bir istasyon listesi"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "kontrol edilemiyor"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "birazdan yeniden deneyin"
+  },
+  "picker.heading#one": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "{count} istasyondan en fazla {limit} tanesini seçin"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "{count} istasyondan en fazla {limit} tanesini seçin"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "Hiç kalmadı"
+  },
+  "picker.left#one": {
+    "en": "{count} left",
+    "t": "{count} kaldı"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "{count} kaldı"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "Tümünü seç"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "Dinle"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "Durdur"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} çalmadı."
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} çalmadı: {why}."
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "hiç ses gelmedi"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "bu tarayıcı bu tür bir yayını çalamıyor"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "yayının bir kısmı yüklenmedi"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "yayının bir kısmı yüklenmedi (hata {code})"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "tarayıcı çözümleyemedi"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "istasyonun sunucusu {code} hatasıyla yanıt verdi"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "istasyonun sunucusu yanıt vermedi"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "istasyonun çalma listesi okunamadı"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "istasyonun sunucusu ses yerine {type} gönderdi"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "istasyonun sunucusu ses yerine başka bir şey gönderdi"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "İstasyonun AM ya da FM'de mi yayın yaptığını, yoksa yalnızca internette mi çaldığını seçin."
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "İstasyonun adını yazın."
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "İstasyon adı en fazla 60 karakter olabilir."
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "Tür en fazla 40 karakter olabilir."
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "Şehir en fazla 60 karakter olabilir."
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "Not en fazla 280 karakter olabilir."
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "Yayın adresi http ya da https ile başlamalı."
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "AM ya da FM istasyonunun çağrı işareti gerekir, örneğin WXYZ ya da KABC-FM."
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "Frekans, AM ya da FM kadranında bir sayı olmalı, örneğin 101.5 ya da 1090."
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "AM ya da FM istasyonunun yayın yaptığı eyalet ya da il gerekir."
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "Bu yayın adresi buradan kontrol edilemiyor."
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "Bu yayın yanıt vermedi. Adresi kontrol edip yeniden deneyin."
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "Bu adres bir yayın değil, web sayfası. İstasyonun doğrudan yayın bağlantısını arayın."
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "Bu adres yanıt verdi ama radyonun çalabileceği bir sesle değil."
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "Bu adres birkaç istasyonluk bir liste. Her istasyonu kendi yayın adresiyle önerin."
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "Bu çalma listesi bugün gönderilemez; 5 öneri hakkınız doldu. Yarın yeniden deneyin."
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "Bu çalma listesi bugün gönderilemez; ziyaretçi önerileri doldu. Bir şoförle oturum açarsanız 5 öneri hakkınız olur."
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "İstasyon adı bulunamadı."
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "Bu istasyon oyunda zaten var."
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "Bu istasyon zaten önerildi."
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "Bu istasyon zaten önerildi ve reddedildi."
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "Bugünkü öneriler bu kadar. Yarın yeniden deneyin."
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "Oturum açmadan yapılan bugünkü öneriler bu kadar. Oturum açın ya da yarın yeniden deneyin."
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Onay kutusuyla insan olduğunuzu doğrulayın, sonra yeniden gönderin."
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "Biraz bekleyip yeniden deneyin."
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Şoförünüz bu bilgisayarda oturum açmamış."
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Şoförünüz bu bilgisayarda oturum açmamış."
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "İstasyon önerileri şu an kullanılamıyor."
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "Teşekkürler. Yayın kontrolden geçti ve öneriniz incelemeyi bekliyor."
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "Teşekkürler. Yayına buradan ulaşamadık, bu yüzden inceleme sırasında elle kontrol edilecek."
+  }
+}

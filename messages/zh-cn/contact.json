@@ -1,0 +1,186 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "联系"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "联系"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "联系表单还没有开启。在此之前，请发邮件到 <mail>{email}</mail>。"
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "你的名字"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "回复时怎么称呼你？"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "你的邮箱地址"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "只用于回复你。"
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "主题"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "用几个字说明是关于什么的。"
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "内容"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "最多 {limit} 个字符。"
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "必填。"
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "错误："
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "请填写你的名字。"
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "名字太长了。请不要超过 {limit} 个字符。"
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "名字里不能有换行。"
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "请填写邮箱地址，这样回复才能送到你手里。"
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "这个邮箱地址太长了。请不要超过 {limit} 个字符。"
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "请填写完整的邮箱地址，例如 name@example.com。"
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "请填写主题。"
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "主题太长了。请不要超过 {limit} 个字符。"
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "主题里不能有换行。"
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "请填写内容。"
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "内容太长了。请不要超过 {limit} 个字符。"
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "人机验证"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "请勾选下面的复选框，确认你是真人，然后重新发送。"
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "人机验证没能加载，所以表单无法发送。请改为发邮件到 {email}。"
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "人机验证没能加载。请改为发邮件到 {email}。"
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "（Cloudflare 错误 {code}。）"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "无法读取这个请求。"
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "有些内容需要修改后才能发送。"
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "请确认你是真人，然后重新发送。"
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "联系表单还没有设置好。请改为发邮件到 {email}。"
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "人机验证已过期。请再次确认你是真人，然后发送。"
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "人机验证没能通过确认。请再试一次。"
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "你的消息暂时没能发出。请稍后再试。"
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "你的消息没能发出。请再试一次。"
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "你的消息没能发出，通常是因为网络连接断了。请再试一次。"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "这个表单有 {count} 个问题"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "这条消息没能发出"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "发送消息"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "正在发送..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "正在发送你的消息。"
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "你的消息已发出"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "感谢来信。回复会发到你填写的地址。"
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "再发一条消息"
+  }
+}

@@ -123,6 +123,25 @@ describe("POST /api/contact", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
+  it("names each refusal with a code beside its English text, for the translated form", async () => {
+    vi.stubGlobal("fetch", mockFetch({}));
+
+    const payload = await (await POST(post({ ...valid, email: "nope", message: "" }))).json();
+
+    expect(payload).toEqual({
+      code: "fields",
+      error: "Some details need fixing before this can send.",
+      fieldCodes: { email: "email.shape", message: "message.missing" },
+      fieldErrors: {
+        email: "Enter a complete email address, for example name@example.com.",
+        message: "Enter your message.",
+      },
+    });
+
+    const noToken = await (await POST(post({ ...valid, turnstileToken: "" }))).json();
+    expect(noToken).toEqual({ captcha: true, code: "captchaMissing", error: "Confirm you are human, then send again." });
+  });
+
   it("re-validates on the server even when the client would have passed", async () => {
     const fetchMock = mockFetch({});
     vi.stubGlobal("fetch", fetchMock);
@@ -162,6 +181,7 @@ describe("POST /api/contact", () => {
     const payload = await (await POST(post(valid))).json();
 
     expect(payload.captcha).toBe(true);
+    expect(payload.code).toBe("captchaExpired");
     expect(payload.error).toContain("expired");
   });
 
@@ -173,7 +193,8 @@ describe("POST /api/contact", () => {
 
     expect(response.status).toBe(503);
     await expect(response.json()).resolves.toMatchObject({
-      error: expect.stringContaining("orin8722@gmail.com"),
+      code: "unconfigured",
+      error: "The contact form is not configured yet. Please email orin8722@gmail.com instead.",
     });
   });
 

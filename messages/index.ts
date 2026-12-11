@@ -13,6 +13,12 @@ import enClerk from "./en/clerk.json";
 import enFfDrivers from "./en/ff-drivers.json";
 import enFfBoard from "./en/ff-board.json";
 import enFfGameWords from "./en/ff-game-words.json";
+import enCarriers from "./en/carriers.json";
+import enCarrierWords from "./en/carrier-words.json";
+import enStations from "./en/stations.json";
+import enContact from "./en/contact.json";
+import enReport from "./en/report.json";
+import enSitePages from "./en/site-pages.json";
 
 import esCommon from "./es/common.json";
 import esClient from "./es/client.json";
@@ -24,6 +30,12 @@ import esClerk from "./es/clerk.json";
 import esFfDrivers from "./es/ff-drivers.json";
 import esFfBoard from "./es/ff-board.json";
 import esFfGameWords from "./es/ff-game-words.json";
+import esCarriers from "./es/carriers.json";
+import esCarrierWords from "./es/carrier-words.json";
+import esStations from "./es/stations.json";
+import esContact from "./es/contact.json";
+import esReport from "./es/report.json";
+import esSitePages from "./es/site-pages.json";
 import frCommon from "./fr/common.json";
 import frClient from "./fr/client.json";
 import frHome from "./fr/home.json";
@@ -34,6 +46,12 @@ import frClerk from "./fr/clerk.json";
 import frFfDrivers from "./fr/ff-drivers.json";
 import frFfBoard from "./fr/ff-board.json";
 import frFfGameWords from "./fr/ff-game-words.json";
+import frCarriers from "./fr/carriers.json";
+import frCarrierWords from "./fr/carrier-words.json";
+import frStations from "./fr/stations.json";
+import frContact from "./fr/contact.json";
+import frReport from "./fr/report.json";
+import frSitePages from "./fr/site-pages.json";
 import deCommon from "./de/common.json";
 import deClient from "./de/client.json";
 import deHome from "./de/home.json";
@@ -44,6 +62,12 @@ import deClerk from "./de/clerk.json";
 import deFfDrivers from "./de/ff-drivers.json";
 import deFfBoard from "./de/ff-board.json";
 import deFfGameWords from "./de/ff-game-words.json";
+import deCarriers from "./de/carriers.json";
+import deCarrierWords from "./de/carrier-words.json";
+import deStations from "./de/stations.json";
+import deContact from "./de/contact.json";
+import deReport from "./de/report.json";
+import deSitePages from "./de/site-pages.json";
 import ptBrCommon from "./pt-br/common.json";
 import ptBrClient from "./pt-br/client.json";
 import ptBrHome from "./pt-br/home.json";
@@ -54,6 +78,12 @@ import ptBrClerk from "./pt-br/clerk.json";
 import ptBrFfDrivers from "./pt-br/ff-drivers.json";
 import ptBrFfBoard from "./pt-br/ff-board.json";
 import ptBrFfGameWords from "./pt-br/ff-game-words.json";
+import ptBrCarriers from "./pt-br/carriers.json";
+import ptBrCarrierWords from "./pt-br/carrier-words.json";
+import ptBrStations from "./pt-br/stations.json";
+import ptBrContact from "./pt-br/contact.json";
+import ptBrReport from "./pt-br/report.json";
+import ptBrSitePages from "./pt-br/site-pages.json";
 import itCommon from "./it/common.json";
 import itClient from "./it/client.json";
 import itHome from "./it/home.json";
@@ -64,6 +94,12 @@ import itClerk from "./it/clerk.json";
 import itFfDrivers from "./it/ff-drivers.json";
 import itFfBoard from "./it/ff-board.json";
 import itFfGameWords from "./it/ff-game-words.json";
+import itCarriers from "./it/carriers.json";
+import itCarrierWords from "./it/carrier-words.json";
+import itStations from "./it/stations.json";
+import itContact from "./it/contact.json";
+import itReport from "./it/report.json";
+import itSitePages from "./it/site-pages.json";
 import ruCommon from "./ru/common.json";
 import ruClient from "./ru/client.json";
 import ruHome from "./ru/home.json";
@@ -74,6 +110,12 @@ import ruClerk from "./ru/clerk.json";
 import ruFfDrivers from "./ru/ff-drivers.json";
 import ruFfBoard from "./ru/ff-board.json";
 import ruFfGameWords from "./ru/ff-game-words.json";
+import ruCarriers from "./ru/carriers.json";
+import ruCarrierWords from "./ru/carrier-words.json";
+import ruStations from "./ru/stations.json";
+import ruContact from "./ru/contact.json";
+import ruReport from "./ru/report.json";
+import ruSitePages from "./ru/site-pages.json";
 import plCommon from "./pl/common.json";
 import plClient from "./pl/client.json";
 import plHome from "./pl/home.json";
@@ -84,6 +126,12 @@ import plClerk from "./pl/clerk.json";
 import plFfDrivers from "./pl/ff-drivers.json";
 import plFfBoard from "./pl/ff-board.json";
 import plFfGameWords from "./pl/ff-game-words.json";
+import plCarriers from "./pl/carriers.json";
+import plCarrierWords from "./pl/carrier-words.json";
+import plStations from "./pl/stations.json";
+import plContact from "./pl/contact.json";
+import plReport from "./pl/report.json";
+import plSitePages from "./pl/site-pages.json";
 import zhCnCommon from "./zh-cn/common.json";
 import zhCnClient from "./zh-cn/client.json";
 import zhCnHome from "./zh-cn/home.json";
@@ -94,6 +142,12 @@ import zhCnClerk from "./zh-cn/clerk.json";
 import zhCnFfDrivers from "./zh-cn/ff-drivers.json";
 import zhCnFfBoard from "./zh-cn/ff-board.json";
 import zhCnFfGameWords from "./zh-cn/ff-game-words.json";
+import zhCnCarriers from "./zh-cn/carriers.json";
+import zhCnCarrierWords from "./zh-cn/carrier-words.json";
+import zhCnStations from "./zh-cn/stations.json";
+import zhCnContact from "./zh-cn/contact.json";
+import zhCnReport from "./zh-cn/report.json";
+import zhCnSitePages from "./zh-cn/site-pages.json";
 import jaCommon from "./ja/common.json";
 import jaClient from "./ja/client.json";
 import jaHome from "./ja/home.json";
@@ -104,6 +158,12 @@ import jaClerk from "./ja/clerk.json";
 import jaFfDrivers from "./ja/ff-drivers.json";
 import jaFfBoard from "./ja/ff-board.json";
 import jaFfGameWords from "./ja/ff-game-words.json";
+import jaCarriers from "./ja/carriers.json";
+import jaCarrierWords from "./ja/carrier-words.json";
+import jaStations from "./ja/stations.json";
+import jaContact from "./ja/contact.json";
+import jaReport from "./ja/report.json";
+import jaSitePages from "./ja/site-pages.json";
 import trCommon from "./tr/common.json";
 import trClient from "./tr/client.json";
 import trHome from "./tr/home.json";
@@ -114,6 +174,12 @@ import trClerk from "./tr/clerk.json";
 import trFfDrivers from "./tr/ff-drivers.json";
 import trFfBoard from "./tr/ff-board.json";
 import trFfGameWords from "./tr/ff-game-words.json";
+import trCarriers from "./tr/carriers.json";
+import trCarrierWords from "./tr/carrier-words.json";
+import trStations from "./tr/stations.json";
+import trContact from "./tr/contact.json";
+import trReport from "./tr/report.json";
+import trSitePages from "./tr/site-pages.json";
 import viCommon from "./vi/common.json";
 import viClient from "./vi/client.json";
 import viHome from "./vi/home.json";
@@ -124,6 +190,64 @@ import viClerk from "./vi/clerk.json";
 import viFfDrivers from "./vi/ff-drivers.json";
 import viFfBoard from "./vi/ff-board.json";
 import viFfGameWords from "./vi/ff-game-words.json";
+import viCarriers from "./vi/carriers.json";
+import viCarrierWords from "./vi/carrier-words.json";
+import viStations from "./vi/stations.json";
+import viContact from "./vi/contact.json";
+import viReport from "./vi/report.json";
+import viSitePages from "./vi/site-pages.json";
+
+import enGames from "./en/games.json";
+import esGames from "./es/games.json";
+import frGames from "./fr/games.json";
+import deGames from "./de/games.json";
+import ptBrGames from "./pt-br/games.json";
+import itGames from "./it/games.json";
+import ruGames from "./ru/games.json";
+import plGames from "./pl/games.json";
+import zhCnGames from "./zh-cn/games.json";
+import jaGames from "./ja/games.json";
+import trGames from "./tr/games.json";
+import viGames from "./vi/games.json";
+
+import enDispatch from "./en/dispatch.json";
+import esDispatch from "./es/dispatch.json";
+import frDispatch from "./fr/dispatch.json";
+import deDispatch from "./de/dispatch.json";
+import ptBrDispatch from "./pt-br/dispatch.json";
+import itDispatch from "./it/dispatch.json";
+import ruDispatch from "./ru/dispatch.json";
+import plDispatch from "./pl/dispatch.json";
+import zhCnDispatch from "./zh-cn/dispatch.json";
+import jaDispatch from "./ja/dispatch.json";
+import trDispatch from "./tr/dispatch.json";
+import viDispatch from "./vi/dispatch.json";
+
+import enSaltwake from "./en/saltwake.json";
+import esSaltwake from "./es/saltwake.json";
+import frSaltwake from "./fr/saltwake.json";
+import deSaltwake from "./de/saltwake.json";
+import ptBrSaltwake from "./pt-br/saltwake.json";
+import itSaltwake from "./it/saltwake.json";
+import ruSaltwake from "./ru/saltwake.json";
+import plSaltwake from "./pl/saltwake.json";
+import zhCnSaltwake from "./zh-cn/saltwake.json";
+import jaSaltwake from "./ja/saltwake.json";
+import trSaltwake from "./tr/saltwake.json";
+import viSaltwake from "./vi/saltwake.json";
+
+import enWickets from "./en/wickets.json";
+import esWickets from "./es/wickets.json";
+import frWickets from "./fr/wickets.json";
+import deWickets from "./de/wickets.json";
+import ptBrWickets from "./pt-br/wickets.json";
+import itWickets from "./it/wickets.json";
+import ruWickets from "./ru/wickets.json";
+import plWickets from "./pl/wickets.json";
+import zhCnWickets from "./zh-cn/wickets.json";
+import jaWickets from "./ja/wickets.json";
+import trWickets from "./tr/wickets.json";
+import viWickets from "./vi/wickets.json";
 
 export const english = {
   "common": enCommon,
@@ -136,6 +260,16 @@ export const english = {
   "ff-drivers": enFfDrivers,
   "ff-board": enFfBoard,
   "ff-game-words": enFfGameWords,
+  "carriers": enCarriers,
+  "carrier-words": enCarrierWords,
+  "stations": enStations,
+  "games": enGames,
+  "dispatch": enDispatch,
+  "saltwake": enSaltwake,
+  "wickets": enWickets,
+  "contact": enContact,
+  "report": enReport,
+  "site-pages": enSitePages,
 };
 
 export type Namespace = keyof typeof english;
@@ -155,6 +289,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": esFfDrivers,
     "ff-board": esFfBoard,
     "ff-game-words": esFfGameWords,
+    "carriers": esCarriers,
+    "carrier-words": esCarrierWords,
+    "stations": esStations,
+    "games": esGames,
+    "dispatch": esDispatch,
+    "saltwake": esSaltwake,
+    "wickets": esWickets,
+    "contact": esContact,
+    "report": esReport,
+    "site-pages": esSitePages,
   },
   "fr": {
     "common": frCommon,
@@ -167,6 +311,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": frFfDrivers,
     "ff-board": frFfBoard,
     "ff-game-words": frFfGameWords,
+    "carriers": frCarriers,
+    "carrier-words": frCarrierWords,
+    "stations": frStations,
+    "games": frGames,
+    "dispatch": frDispatch,
+    "saltwake": frSaltwake,
+    "wickets": frWickets,
+    "contact": frContact,
+    "report": frReport,
+    "site-pages": frSitePages,
   },
   "de": {
     "common": deCommon,
@@ -179,6 +333,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": deFfDrivers,
     "ff-board": deFfBoard,
     "ff-game-words": deFfGameWords,
+    "carriers": deCarriers,
+    "carrier-words": deCarrierWords,
+    "stations": deStations,
+    "games": deGames,
+    "dispatch": deDispatch,
+    "saltwake": deSaltwake,
+    "wickets": deWickets,
+    "contact": deContact,
+    "report": deReport,
+    "site-pages": deSitePages,
   },
   "pt-br": {
     "common": ptBrCommon,
@@ -191,6 +355,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": ptBrFfDrivers,
     "ff-board": ptBrFfBoard,
     "ff-game-words": ptBrFfGameWords,
+    "carriers": ptBrCarriers,
+    "carrier-words": ptBrCarrierWords,
+    "stations": ptBrStations,
+    "games": ptBrGames,
+    "dispatch": ptBrDispatch,
+    "saltwake": ptBrSaltwake,
+    "wickets": ptBrWickets,
+    "contact": ptBrContact,
+    "report": ptBrReport,
+    "site-pages": ptBrSitePages,
   },
   "it": {
     "common": itCommon,
@@ -203,6 +377,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": itFfDrivers,
     "ff-board": itFfBoard,
     "ff-game-words": itFfGameWords,
+    "carriers": itCarriers,
+    "carrier-words": itCarrierWords,
+    "stations": itStations,
+    "games": itGames,
+    "dispatch": itDispatch,
+    "saltwake": itSaltwake,
+    "wickets": itWickets,
+    "contact": itContact,
+    "report": itReport,
+    "site-pages": itSitePages,
   },
   "ru": {
     "common": ruCommon,
@@ -215,6 +399,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": ruFfDrivers,
     "ff-board": ruFfBoard,
     "ff-game-words": ruFfGameWords,
+    "carriers": ruCarriers,
+    "carrier-words": ruCarrierWords,
+    "stations": ruStations,
+    "games": ruGames,
+    "dispatch": ruDispatch,
+    "saltwake": ruSaltwake,
+    "wickets": ruWickets,
+    "contact": ruContact,
+    "report": ruReport,
+    "site-pages": ruSitePages,
   },
   "pl": {
     "common": plCommon,
@@ -227,6 +421,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": plFfDrivers,
     "ff-board": plFfBoard,
     "ff-game-words": plFfGameWords,
+    "carriers": plCarriers,
+    "carrier-words": plCarrierWords,
+    "stations": plStations,
+    "games": plGames,
+    "dispatch": plDispatch,
+    "saltwake": plSaltwake,
+    "wickets": plWickets,
+    "contact": plContact,
+    "report": plReport,
+    "site-pages": plSitePages,
   },
   "zh-cn": {
     "common": zhCnCommon,
@@ -239,6 +443,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": zhCnFfDrivers,
     "ff-board": zhCnFfBoard,
     "ff-game-words": zhCnFfGameWords,
+    "carriers": zhCnCarriers,
+    "carrier-words": zhCnCarrierWords,
+    "stations": zhCnStations,
+    "games": zhCnGames,
+    "dispatch": zhCnDispatch,
+    "saltwake": zhCnSaltwake,
+    "wickets": zhCnWickets,
+    "contact": zhCnContact,
+    "report": zhCnReport,
+    "site-pages": zhCnSitePages,
   },
   "ja": {
     "common": jaCommon,
@@ -251,6 +465,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": jaFfDrivers,
     "ff-board": jaFfBoard,
     "ff-game-words": jaFfGameWords,
+    "carriers": jaCarriers,
+    "carrier-words": jaCarrierWords,
+    "stations": jaStations,
+    "games": jaGames,
+    "dispatch": jaDispatch,
+    "saltwake": jaSaltwake,
+    "wickets": jaWickets,
+    "contact": jaContact,
+    "report": jaReport,
+    "site-pages": jaSitePages,
   },
   "tr": {
     "common": trCommon,
@@ -263,6 +487,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": trFfDrivers,
     "ff-board": trFfBoard,
     "ff-game-words": trFfGameWords,
+    "carriers": trCarriers,
+    "carrier-words": trCarrierWords,
+    "stations": trStations,
+    "games": trGames,
+    "dispatch": trDispatch,
+    "saltwake": trSaltwake,
+    "wickets": trWickets,
+    "contact": trContact,
+    "report": trReport,
+    "site-pages": trSitePages,
   },
   "vi": {
     "common": viCommon,
@@ -275,5 +509,15 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": viFfDrivers,
     "ff-board": viFfBoard,
     "ff-game-words": viFfGameWords,
+    "carriers": viCarriers,
+    "carrier-words": viCarrierWords,
+    "stations": viStations,
+    "games": viGames,
+    "dispatch": viDispatch,
+    "saltwake": viSaltwake,
+    "wickets": viWickets,
+    "contact": viContact,
+    "report": viReport,
+    "site-pages": viSitePages,
   },
 };

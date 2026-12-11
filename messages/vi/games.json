@@ -1,0 +1,58 @@
+{
+  "meta.title": {
+    "en": "Games",
+    "t": "Trò chơi"
+  },
+  "title": {
+    "en": "Games",
+    "t": "Trò chơi"
+  },
+  "intro": {
+    "en": "Games in the browser and on the desktop for blind and visually impaired players.",
+    "t": "Trò chơi trên trình duyệt và trên máy tính dành cho người chơi mù và khiếm thị."
+  },
+  "card.play": {
+    "en": "Play now: {game}",
+    "t": "Chơi ngay: {game}"
+  },
+  "card.preview": {
+    "en": "Play preview: {game}",
+    "t": "Chơi bản xem trước: {game}"
+  },
+  "card.downloads": {
+    "en": "Downloads: {game}",
+    "t": "Tải về: {game}"
+  },
+  "card.details": {
+    "en": "View {game} details",
+    "t": "Chi tiết về {game}"
+  },
+  "card.link": {
+    "en": "{game}: {link}",
+    "t": "{game}: {link}"
+  },
+  "card.inEnglish": {
+    "en": "The game is in English.",
+    "t": "Trò chơi bằng tiếng Anh."
+  },
+  "midnightSignal.summary": {
+    "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    "t": "Một trò chơi roguelite đố vui âm nhạc bằng âm thanh dành cho người chơi mù và khiếm thị, phát sóng từ đâu đó bên kia kênh 99. Vượt qua các vòng, lấy lại những cuộn băng gốc và giữ cho tín hiệu luôn ấm. Chơi ngay trong trình duyệt."
+  },
+  "spaceColony.summary": {
+    "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    "t": "Một trò chơi âm thanh pha trộn lối chơi kiểu Space Invaders với trò chơi quản lý tài nguyên."
+  },
+  "spaceColony.links.prototype": {
+    "en": "Syngen prototype source",
+    "t": "Mã nguồn bản mẫu trên Syngen"
+  },
+  "spaceColony.links.original": {
+    "en": "Original project",
+    "t": "Dự án gốc"
+  },
+  "spaceColony.links.syngen": {
+    "en": "Syngen on GitHub",
+    "t": "Syngen trên GitHub"
+  }
+}

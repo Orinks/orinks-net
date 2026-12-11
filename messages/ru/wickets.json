@@ -1,0 +1,386 @@
+{
+  "meta.description": {
+    "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
+    "t": "Сборник аудиоигр для незрячих и слабовидящих игроков: экшен, головоломки, спокойные занятия и настольные игры для Windows, macOS и Linux."
+  },
+  "intro": {
+    "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
+    "t": "Сборник аудиоигр для незрячих и слабовидящих игроков: экшен, головоломки, спокойные занятия и настольные игры для Windows, macOS и Linux."
+  },
+  "games": {
+    "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
+    "t": "Wicket's — сборник игр, в который входят <g>Lantern Lake</g>, где вы гребёте к звенящим фонарикам; <g>Neon Rail: Black Sky Run</g>, погоня на глиссере по трём полосам; <g>Belfry</g>, головоломка с последовательностями колоколов; и <g>Rooftop Garden</g>, где вы ухаживаете за растениями, которые играют вместе."
+  },
+  "story": {
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "Необязательная сюжетная линия рассказывает, как салон, двенадцать лет простоявший в темноте, снова открывается под новым управлением. Играйте в предложенные игры, чтобы зажечь свет в <g>Long Hall</g> и познакомиться с завсегдатаями, или выбирайте игры сами в разделе <g>Play</g>."
+  },
+  "challenges": {
+    "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
+    "t": "Ежедневные, еженедельные и ежемесячные испытания добавляют новые цели в знакомые игры, а сезонные игры — занятия к праздникам и особым датам."
+  },
+  "free": {
+    "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
+    "t": "Wicket's бесплатен для Windows, macOS на Apple Silicon и Linux."
+  },
+  "inEnglish": {
+    "en": "The games are in English.",
+    "t": "Игры на английском языке."
+  },
+  "download": {
+    "en": "Download Wicket's",
+    "t": "Скачать Wicket's"
+  },
+  "leaderboards": {
+    "en": "Leaderboards",
+    "t": "Таблицы рекордов"
+  },
+  "releases": {
+    "en": "Wicket's releases on GitHub",
+    "t": "Версии Wicket's на GitHub"
+  },
+  "credits": {
+    "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
+    "t": "Сделано Orinks с помощью ИИ-помощника по программированию; для синтеза звука используются genny и Klang."
+  },
+  "downloads.title": {
+    "en": "Wicket's Downloads",
+    "t": "Загрузки Wicket's"
+  },
+  "downloads.description": {
+    "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
+    "t": "Скачайте Wicket's для Windows, macOS на Apple Silicon или Linux. Здесь же описано, как сохранить прогресс при обновлении."
+  },
+  "downloads.intro": {
+    "en": "Releases of Wicket's for Windows, macOS and Linux.",
+    "t": "Версии Wicket's для Windows, macOS и Linux."
+  },
+  "downloads.unpack": {
+    "en": "Download the package for your system and unpack it. No installer is required.",
+    "t": "Скачайте пакет для своей системы и распакуйте его. Установщик не нужен."
+  },
+  "downloads.windows": {
+    "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
+    "t": "<b>Windows:</b> распакуйте загрузку и запустите Wicket's."
+  },
+  "downloads.mac": {
+    "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
+    "t": "<b>macOS:</b> версия работает на Mac с Apple Silicon. Распакуйте загрузку и откройте Wicket's.app."
+  },
+  "downloads.linux": {
+    "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
+    "t": "<b>Linux:</b> распакуйте архив tar и запустите программу wickets внутри."
+  },
+  "downloads.updating": {
+    "en": "Updating and keeping your saves",
+    "t": "Как обновиться и сохранить прогресс"
+  },
+  "downloads.saves": {
+    "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
+    "t": "В Windows и Linux настройки и сохранения лежат в папке <code>saves</code> рядом с игрой. Распакуйте новую версию поверх старой или перенесите старую папку <code>saves</code> в новую копию до первого запуска."
+  },
+  "downloads.macSaves": {
+    "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
+    "t": "В macOS замените приложение. Настройки и сохранения останутся в <code>~/Library/Application Support/Wickets</code>."
+  },
+  "about": {
+    "en": "About Wicket's and its games",
+    "t": "О Wicket's и его играх"
+  },
+  "boards.title": {
+    "en": "Wicket's Leaderboards",
+    "t": "Таблицы рекордов Wicket's"
+  },
+  "boards.description": {
+    "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
+    "t": "Таблицы рекордов ежедневных, еженедельных и ежемесячных испытаний Wicket's."
+  },
+  "boards.unavailable": {
+    "en": "The leaderboards are unavailable right now. Try again later.",
+    "t": "Таблицы рекордов сейчас недоступны. Попробуйте позже."
+  },
+  "boards.sample": {
+    "en": "Sample scores.",
+    "t": "Примерные результаты."
+  },
+  "player.title": {
+    "en": "{name} in Wicket's",
+    "t": "{name} в Wicket's"
+  },
+  "player.hidden": {
+    "en": "This player's page is hidden.",
+    "t": "Страница этого игрока скрыта."
+  },
+  "player.boards": {
+    "en": "Wicket's leaderboards",
+    "t": "Таблицы рекордов Wicket's"
+  },
+  "player.ranked": {
+    "en": "Ranked bests",
+    "t": "Лучшие результаты в рейтинге"
+  },
+  "player.noRanked": {
+    "en": "No ranked scores yet.",
+    "t": "Результатов в рейтинге пока нет."
+  },
+  "player.game": {
+    "en": "Game",
+    "t": "Игра"
+  },
+  "player.daily": {
+    "en": "Daily",
+    "t": "За день"
+  },
+  "player.weekly": {
+    "en": "Weekly",
+    "t": "За неделю"
+  },
+  "player.monthly": {
+    "en": "Monthly",
+    "t": "За месяц"
+  },
+  "player.none": {
+    "en": "None",
+    "t": "Нет"
+  },
+  "player.specials": {
+    "en": "Holiday specials beaten",
+    "t": "Пройденные праздничные испытания"
+  },
+  "player.fromGame": {
+    "en": "From the game",
+    "t": "Из игры"
+  },
+  "player.fromGameNote": {
+    "en": "Sent by the player's game, not checked.",
+    "t": "Прислано игрой игрока, не проверено."
+  },
+  "player.best": {
+    "en": "Best",
+    "t": "Лучший"
+  },
+  "player.unlocks": {
+    "en": "Unlocks",
+    "t": "Открыто"
+  },
+  "board.game": {
+    "en": "Game",
+    "t": "Игра"
+  },
+  "board.allGames": {
+    "en": "All games",
+    "t": "Все игры"
+  },
+  "board.group": {
+    "en": "Board",
+    "t": "Таблица"
+  },
+  "board.earlier": {
+    "en": "Earlier boards",
+    "t": "Прошлые таблицы"
+  },
+  "board.pace": {
+    "en": "Pace",
+    "t": "Темп"
+  },
+  "board.period.daily": {
+    "en": "Today",
+    "t": "Сегодня"
+  },
+  "board.period.weekly": {
+    "en": "This week",
+    "t": "Эта неделя"
+  },
+  "board.period.monthly": {
+    "en": "This month",
+    "t": "Этот месяц"
+  },
+  "board.pace.main": {
+    "en": "Normal and Quick",
+    "t": "Обычный и быстрый"
+  },
+  "board.pace.relaxed": {
+    "en": "Relaxed",
+    "t": "Спокойный"
+  },
+  "board.previous.daily": {
+    "en": "Previous day",
+    "t": "Предыдущий день"
+  },
+  "board.previous.weekly": {
+    "en": "Previous week",
+    "t": "Предыдущая неделя"
+  },
+  "board.previous.monthly": {
+    "en": "Previous month",
+    "t": "Предыдущий месяц"
+  },
+  "board.next.daily": {
+    "en": "Next day",
+    "t": "Следующий день"
+  },
+  "board.next.weekly": {
+    "en": "Next week",
+    "t": "Следующая неделя"
+  },
+  "board.next.monthly": {
+    "en": "Next month",
+    "t": "Следующий месяц"
+  },
+  "board.title": {
+    "en": "<g>{game}</g>, {when}",
+    "t": "<g>{game}</g>, {when}"
+  },
+  "board.titleRelaxed": {
+    "en": "<g>{game}</g>, {when}, Relaxed pace",
+    "t": "<g>{game}</g>, {when}, спокойный темп"
+  },
+  "board.titleAll": {
+    "en": "All games, {when}",
+    "t": "Все игры, {when}"
+  },
+  "board.when.daily.0": {
+    "en": "today",
+    "t": "сегодня"
+  },
+  "board.when.daily.1": {
+    "en": "yesterday",
+    "t": "вчера"
+  },
+  "board.when.weekly.0": {
+    "en": "this week",
+    "t": "эта неделя"
+  },
+  "board.when.weekly.1": {
+    "en": "last week",
+    "t": "прошлая неделя"
+  },
+  "board.when.monthly.0": {
+    "en": "this month",
+    "t": "этот месяц"
+  },
+  "board.when.monthly.1": {
+    "en": "last month",
+    "t": "прошлый месяц"
+  },
+  "board.when.weekOf": {
+    "en": "week of {date}",
+    "t": "неделя с {date}"
+  },
+  "board.failed": {
+    "en": "The scores could not be read. Try again later.",
+    "t": "Не удалось прочитать результаты. Попробуйте позже."
+  },
+  "board.reading": {
+    "en": "Reading the scores…",
+    "t": "Читаем результаты…"
+  },
+  "board.noScores": {
+    "en": "No scores.",
+    "t": "Результатов нет."
+  },
+  "board.noScoresYet": {
+    "en": "No scores yet.",
+    "t": "Результатов пока нет."
+  },
+  "board.ends": {
+    "en": "Ends <time>{date}</time>.",
+    "t": "Окончание: <time>{date}</time>."
+  },
+  "board.ended": {
+    "en": "Ended <time>{date}</time>.",
+    "t": "Закончилась: <time>{date}</time>."
+  },
+  "board.players#few": {
+    "en": "{count} players.",
+    "t": "{count} игрока."
+  },
+  "board.players#many": {
+    "en": "{count} players.",
+    "t": "{count} игроков."
+  },
+  "board.players#one": {
+    "en": "{count} player.",
+    "t": "{count} игрок."
+  },
+  "board.players#other": {
+    "en": "{count} players.",
+    "t": "{count} игрока."
+  },
+  "board.top#few": {
+    "en": "Top {shown} of {count} players.",
+    "t": "Первые {shown} из {count} игроков."
+  },
+  "board.top#many": {
+    "en": "Top {shown} of {count} players.",
+    "t": "Первые {shown} из {count} игроков."
+  },
+  "board.top#one": {
+    "en": "Top {shown} of {count} player.",
+    "t": "Первые {shown} из {count} игрока."
+  },
+  "board.top#other": {
+    "en": "Top {shown} of {count} players.",
+    "t": "Первые {shown} из {count} игрока."
+  },
+  "board.points": {
+    "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
+    "t": "Очки за место в каждой игре: {points} за первое, и так до 1 за десятое."
+  },
+  "board.rank": {
+    "en": "Rank",
+    "t": "Место"
+  },
+  "board.player": {
+    "en": "Player",
+    "t": "Игрок"
+  },
+  "board.pointsColumn": {
+    "en": "Points",
+    "t": "Очки"
+  },
+  "board.places": {
+    "en": "Places",
+    "t": "Места"
+  },
+  "board.score": {
+    "en": "Score",
+    "t": "Результат"
+  },
+  "board.placing": {
+    "en": "{place} in <g>{game}</g>",
+    "t": "<g>{game}</g>: {place}"
+  },
+  "board.place": {
+    "en": "{rank}",
+    "t": "{rank}-е место"
+  },
+  "board.separator": {
+    "en": ", ",
+    "t": "; "
+  },
+  "hide.title": {
+    "en": "Your page",
+    "t": "Ваша страница"
+  },
+  "hide.label": {
+    "en": "Hide my page",
+    "t": "Скрыть мою страницу"
+  },
+  "hide.signIn": {
+    "en": "Sign in again, then try again.",
+    "t": "Войдите снова и попробуйте ещё раз."
+  },
+  "hide.failed": {
+    "en": "That did not save. Try again.",
+    "t": "Не удалось сохранить. Попробуйте ещё раз."
+  },
+  "player.row": {
+    "en": "<g>{game}</g>",
+    "t": "<g>{game}</g>"
+  },
+  "player.relaxedRow": {
+    "en": "<g>{game}</g>, Relaxed pace",
+    "t": "<g>{game}</g>, спокойный темп"
+  }
+}
