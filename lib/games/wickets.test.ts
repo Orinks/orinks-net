@@ -2,7 +2,7 @@
 // boards, with the stores in memory. Replaying real runs is tested where
 // the rules are built, in Wicket's own repository; the published modules
 // arrive here with each release.
-import { afterEach, beforeEach, describe, expect, test } from "vitest";
+import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { isGuestName } from "@/lib/hearken-online";
 import type { Accounts, Claim, Player } from "@/lib/hearken-online";
 import { memoryRecords, recordsBoards } from "@/lib/wickets-online";
@@ -91,7 +91,12 @@ afterEach(() => {
 describe("Wicket's", () => {
   test("is a game on the route, with a kind per board", () => {
     expect(GAMES.wickets.title).toBe("Wicket's");
+    // Holiday specials' boards open only in season: count them in December,
+    // when the Christmas ones are open and Graveyard Shuffle's are closed.
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(Date.UTC(2026, 11, 11, 12));
     const kinds = Object.keys(GAMES.wickets.handlers(memoryRecords()));
+    vi.useRealTimers();
     expect(kinds).toContain("safecracker-daily");
     expect(kinds).toContain("sonar-dive-monthly");
     // Safecracker and Sonar Dive also keep relaxed boards.
@@ -119,11 +124,17 @@ describe("Wicket's", () => {
       "order-up-monthly-relaxed",
       "safecracker-best-relaxed",
       "belfry-best",
+      "midnight-lanes-daily",
+      "clover-jig-weekly",
+      "cupids-quiver-monthly",
+      "dragon-dance-daily",
+      "liberty-lights-monthly",
       "boards",
     ]) {
       expect(kinds).toContain(kind);
     }
-    expect(kinds).toHaveLength(113);
+    expect(kinds).not.toContain("graveyard-shuffle-daily");
+    expect(kinds).toHaveLength(128);
   });
 
   test("cannot be built without its seed secret", () => {

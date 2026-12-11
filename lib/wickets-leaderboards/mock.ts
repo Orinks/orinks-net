@@ -51,6 +51,12 @@ const TOP_SCORE: Record<WicketsGameId, [number, number]> = {
   "the-echo": [40, 90],
   tightrope: [1_000, 2_000],
   "order-up": [300, 700],
+  "midnight-lanes": [180, 260],
+  "clover-jig": [300, 700],
+  "graveyard-shuffle": [300, 700],
+  "cupids-quiver": [600, 1_200],
+  "dragon-dance": [3_000, 6_000],
+  "liberty-lights": [5_000, 9_000],
 };
 
 /** How many players a board holds: [fewest, most]. */
