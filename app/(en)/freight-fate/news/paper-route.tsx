@@ -11,8 +11,11 @@ import { PAPER_HREF, buildPaperView, earlierIssues } from "@/lib/freight-fate-pa
 
 // Shared by /freight-fate/news (the latest edition) and /freight-fate/news/N.
 
+// A plain address, not Next's { url, title } list form: vinext's streamed
+// head (every per-request page) fails on the list form and drops the whole
+// head, title included.
 export const PAPER_FEED_ALTERNATE = {
-  types: { "application/rss+xml": [{ url: "/freight-fate/news/feed.xml", title: PAPER_NAME }] },
+  types: { "application/rss+xml": "/freight-fate/news/feed.xml" },
 };
 
 /** "12" is an issue; anything else, including "012", is not. */
