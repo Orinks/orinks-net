@@ -8,7 +8,7 @@ import { getConvexClient } from "@/lib/convex";
 import { convexRecords } from "@/lib/games/records";
 import { gamesServerSecret } from "@/lib/games/stores";
 import { readPlayerPage, type PlayerPage } from "@/lib/wickets-profile";
-import { GamesProviders } from "@/app/games/connect/providers";
+import { GamesProviders } from "@/app/(en)/games/connect/providers";
 import { HidePage } from "./hide-page";
 import { PlayerPageView } from "./player-page-view";
 
