@@ -35,7 +35,10 @@ const PORCH = piece("opinion", "wendell", ["Biscuit slept through the rain.", "C
 function answer(pieces: StoredPaperPiece[], admin = false): PaperEditionData {
   const base = fixtureEdition()!;
   const applied = applyPaperPieces(renderPaperEditionWithArticles(STORED, NAMES), STORED, NAMES, pieces, { print: true, admin });
-  return { ...base, articles: applied.articles, ...(applied.disclosure ? { disclosure: applied.disclosure } : {}) };
+  return {
+    ...base, articles: applied.articles,
+    ...(applied.disclosure ? { disclosure: applied.disclosure, disclosureTitle: applied.disclosureTitle } : {}),
+  };
 }
 
 describe("the view with writers' pieces", () => {
@@ -96,10 +99,11 @@ describe("the game's reader with writers' pieces", () => {
     expect(road.lines.slice(0, 2)).toEqual(["By Ruth Calloway.", "Heavy rain met 9 loads."]);
   });
 
-  test("From the Porch is read before the back page, and the disclosure is the issue's last line", () => {
+  test("From the Porch is read before the back page, and the disclosure is a final section of its own", () => {
     const speech = paperSpeech(answer([PORCH]), PAPER_CHROME, { latest: true });
     const headings = speech.sections.map((section) => section.heading);
     expect(headings.indexOf("From the Porch")).toBe(headings.indexOf("Back page: fiction") - 1);
+    expect(speech.sections.at(-1)).toEqual({ heading: "About the writers", lines: [DISCLOSURE] });
     expect(speech.sections.find((section) => section.heading === "From the Porch")!.lines)
       .toEqual(["By Wendell Akers.", "Biscuit slept through the rain.", "Coffee was hot."]);
     expect(speech.sections.at(-1)!.lines.at(-1)).toBe(DISCLOSURE);
@@ -115,7 +119,7 @@ describe("the game's reader with writers' pieces", () => {
     const speech = paperSpeech(long, PAPER_CHROME, { latest: true });
     const lines = speech.sections.reduce((sum, section) => sum + section.lines.length, 0) + (speech.sinceMonday ? 1 : 0);
     expect(lines).toBeLessThanOrEqual(PAPER_SPEECH_MAX_LINES);
-    expect(speech.sections.at(-1)!.lines.at(-1)).toBe(DISCLOSURE);
+    expect(speech.sections.at(-1)).toEqual({ heading: "About the writers", lines: [DISCLOSURE] });
   });
 
   test("no disclosure and no byline line without the new fields", () => {
@@ -123,5 +127,6 @@ describe("the game's reader with writers' pieces", () => {
     const all = speech.sections.flatMap((section) => section.lines);
     expect(all).not.toContain(DISCLOSURE);
     expect(all.some((line) => line.startsWith("By "))).toBe(false);
+    expect(speech.sections.map((section) => section.heading)).not.toContain("About the writers");
   });
 });

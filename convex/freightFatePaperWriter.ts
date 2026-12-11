@@ -92,7 +92,9 @@ export const writeInputs = internalQuery({
     return {
       edition: storedEdition(edition),
       driverIds: [...names.keys()],
-      pieces: pieces.map((piece) => ({ article: piece.article, fingerprint: piece.fingerprint, pulled: piece.pulled })),
+      pieces: pieces.map((piece) => ({
+        article: piece.article, state: piece.state, fingerprint: piece.fingerprint, pulled: piece.pulled,
+      })),
     };
   },
 });
@@ -168,8 +170,9 @@ class LimitReached extends Error {}
 const TAG = /\[D\d+\]/g;
 
 /**
- * Writes the issue's pieces in order. A piece is skipped when its stored row
- * has the same fingerprint, or was pulled, unless `rewrite` is true. A run
+ * Writes the issue's pieces in order. A piece is skipped when it was pulled,
+ * or was written from the same facts, unless `rewrite` is true. A failed
+ * piece gets another try on any run (director, 2026-12-11). A run
  * stops at the per-run or per-day limit; the pieces it did not reach stay
  * unwritten.
  */
@@ -219,7 +222,8 @@ export const writeIssue = internalAction({
     for (const { sheet, drivers } of sheets) {
       const fingerprint = sheetFingerprint(sheet);
       const earlier = stored.get(sheet.article);
-      if (earlier && !args.rewrite && (earlier.pulled || earlier.fingerprint === fingerprint)) continue;
+      if (earlier && !args.rewrite
+        && (earlier.pulled || (earlier.state === "written" && earlier.fingerprint === fingerprint))) continue;
       const writer = PAPER_WRITERS.pieces[sheet.article].writer;
       let result;
       try {

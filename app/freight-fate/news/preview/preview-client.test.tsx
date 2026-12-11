@@ -13,7 +13,7 @@ vi.mock("convex/react", () => ({
     convex.queryArgs.push(args);
     return convex.edition;
   },
-  useMutation: () => convex.write,
+  useMutation: () => (args: unknown) => convex.write(args),
 }));
 
 import { PaperPreviewClient } from "./preview-client";
@@ -82,7 +82,8 @@ describe("the owner's preview", () => {
     expect(button.compareDocumentPosition(status) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     await act(async () => { fireEvent.click(button); });
     expect(convex.write).toHaveBeenCalledWith({ issue: 4 });
-    expect(status.textContent).toBe("Writing started.");
+    expect(status.textContent).toBe("Writing started. It takes a minute or two.");
+    expect(screen.getByText("Only you can see the writers' pieces.")).toBeTruthy();
     expect(button.getAttribute("aria-disabled")).toBe("true");
     expect(button.hasAttribute("disabled")).toBe(false);
     await act(async () => { fireEvent.click(button); });
@@ -96,7 +97,7 @@ describe("the owner's preview", () => {
     const button = screen.getByRole("button", { name: "Write this issue's pieces" });
     await act(async () => { fireEvent.click(button); });
     expect(button.getAttribute("aria-disabled")).toBeNull();
-    expect(screen.getByRole("status").textContent).toBe("");
+    expect(screen.getByRole("status").textContent).toBe("The writers could not be started.");
   });
 
   test("a press that fails leaves the button as it was", async () => {
@@ -106,6 +107,19 @@ describe("the owner's preview", () => {
     const button = screen.getByRole("button", { name: "Write this issue's pieces" });
     await act(async () => { fireEvent.click(button); });
     expect(button.getAttribute("aria-disabled")).toBeNull();
-    expect(screen.getByRole("status").textContent).toBe("");
+    const status = screen.getByRole("status");
+    expect(status.textContent).toBe("The writers could not be started.");
+    expect(button.getAttribute("aria-describedby")).toBe("paper-writers-mode");
+    // A second press clears the line before it answers, so the failure is said again.
+    let finish: () => void = () => undefined;
+    convex.write = vi.fn(() => new Promise((_, reject) => { finish = () => reject(new Error("offline")); }));
+    await act(async () => { fireEvent.click(button); });
+    expect(status.textContent).toBe("");
+    await act(async () => { finish(); });
+    expect(status.textContent).toBe("The writers could not be started.");
+    expect(screen.getByRole("status")).toBe(status);
+    expect(screen.getByText("Readers can see the writers' pieces.")).toBeTruthy();
+    // The mode line sits right before the button.
+    expect(screen.getByText("Readers can see the writers' pieces.").nextElementSibling).toBe(button);
   });
 });

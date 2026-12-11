@@ -61,6 +61,8 @@ export type PaperWriters = {
   paper: string;
   frame: string;
   disclosure: string;
+  /** The heading the game's reader gives the disclosure. */
+  disclosure_title: string;
   writers: Record<string, PaperWriter>;
   pieces: Record<string, PaperPiece>;
   rules: string[];
@@ -177,6 +179,7 @@ export function validatePaperWriters(raw: unknown): PaperWriters {
     paper: text(file.paper, "paper"),
     frame: text(file.frame, "frame"),
     disclosure: text(file.disclosure, "disclosure"),
+    disclosure_title: text(file.disclosure_title, "disclosure_title"),
     writers,
     pieces,
     rules: texts(file.rules, "rules"),
@@ -536,6 +539,10 @@ export function checkWriterPiece(sheet: WriterSheet, rawParagraphs: string[], op
     ...sources.flatMap((s) => s.words.map(baseWord)),
   ]);
   const nameAllowed = (word: string) => I_WORDS.has(word) || allowedWords.has(baseWord(word));
+  // A catalog word the instructions and facts also use in lower case is an
+  // ordinary word, so it may open a sentence (director, 2026-12-11).
+  const ordinaryWords = new Set(writerMessages(sheet, undefined, writers)
+    .flatMap((message) => wordsOf(message.content)).filter((word) => !capitalized(word)));
   for (const sentence of sentences) {
     const tokens = tokensOf(sentence);
     tokens.forEach((token, i) => {
@@ -547,7 +554,8 @@ export function checkWriterPiece(sheet: WriterSheet, rawParagraphs: string[], op
       const next = tokens[i + 1];
       if (next && !next.tag && !next.start && capitalized(next.word)) {
         if (!nameAllowed(token.word)) add(`The name ${baseWord(token.word)} is not in the facts.`);
-      } else if (options.catalogWords.has(baseWord(token.word)) && !nameAllowed(token.word)) {
+      } else if (options.catalogWords.has(baseWord(token.word)) && !nameAllowed(token.word)
+        && !ordinaryWords.has(baseWord(token.word).toLowerCase())) {
         add(`The name ${baseWord(token.word)} is not in the facts.`);
       }
     });

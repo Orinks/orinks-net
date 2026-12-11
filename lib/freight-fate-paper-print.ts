@@ -49,7 +49,7 @@ export function applyPaperPieces<T extends EditionWithArticles>(
   names: ReadonlyMap<string, string>,
   pieces: StoredPaperPiece[],
   options: PaperPrintOptions,
-): T & { disclosure?: string } {
+): T & { disclosure?: string; disclosureTitle?: string } {
   if (pieces.length === 0 || (!options.print && !options.admin)) return rendered;
   const fingerprints = new Map(buildPaperSheets(edition, names)
     .map(({ sheet }) => [sheet.article, sheetFingerprint(sheet)]));
@@ -109,6 +109,6 @@ export function applyPaperPieces<T extends EditionWithArticles>(
   return {
     ...rendered,
     articles,
-    ...(printedAny ? { disclosure: PAPER_WRITERS.disclosure } : {}),
+    ...(printedAny ? { disclosure: PAPER_WRITERS.disclosure, disclosureTitle: PAPER_WRITERS.disclosure_title } : {}),
   };
 }

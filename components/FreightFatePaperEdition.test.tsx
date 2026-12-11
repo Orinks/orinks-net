@@ -8,6 +8,8 @@ const WORDS: PaperTrialWords = {
   whyHeading: (writer) => `Why ${writer}'s piece did not print`,
   stale: "The issue's facts changed after it was written.",
   pulled: "It was pulled.",
+  checksSaid: "The checks said:",
+  noReason: "No reason was recorded.",
 };
 
 const DISCLOSURE = "The writers and the people they quote are made up. An AI model writes their pieces from the week's records.";
@@ -81,19 +83,20 @@ describe("the edition with writers' pieces", () => {
   test("the preview puts each note at the end of its section, after the stories and table", () => {
     const html = renderToStaticMarkup(<FreightFatePaperEdition title="t" trialWords={WORDS} view={view()} />);
     order(html, "Nan B drove under a chain law", "<h3>Plain version</h3><p>The plain paragraph.</p>", "Blotter</h2>");
-    expect(html).toContain("<h3>Why Gus Bracken&#x27;s piece did not print</h3><ul><li>Do not use dashes.</li><li>Too long.</li></ul>");
+    expect(html).toContain("<h3>Why Gus Bracken&#x27;s piece did not print</h3><p>The checks said:</p><ul><li>Do not use dashes.</li><li>Too long.</li></ul>");
     order(html, "<th", "<h3>Why Mickey Duval&#x27;s piece did not print</h3><p>The issue&#x27;s facts changed after it was written.</p>");
     // From the Porch keeps its own heading, before the back page.
     order(html, "From the Porch</h2>", "<h3>Why Wendell Akers&#x27;s piece did not print</h3><p>It was pulled.</p>", "Back page: fiction");
   });
 
-  test("a failure with no reasons, or a printed piece with no plain paragraphs, draws no note", () => {
+  test("a failure with no reasons says so; a printed piece with no plain paragraphs draws no note", () => {
     const empty = view();
     empty.sections[0].article!.trial = { writer: "Ruth Calloway", state: "printed", plain: [] };
     empty.sections[1].article!.trial = { writer: "Gus Bracken", state: "failed", reasons: [] };
     const html = renderToStaticMarkup(<FreightFatePaperEdition title="t" trialWords={WORDS} view={empty} />);
     expect(html).not.toContain("Plain version");
-    expect(html).not.toContain("Gus Bracken");
+    expect(html).toContain("<h3>Why Gus Bracken&#x27;s piece did not print</h3><p>No reason was recorded.</p>");
+    expect(html).not.toContain("The checks said:");
   });
 
   test("an edition with no bylines or disclosure draws as before", () => {

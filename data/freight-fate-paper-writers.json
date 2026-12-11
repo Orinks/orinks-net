@@ -1,9 +1,10 @@
 {
   "note": "The Mile Marker's writers, written by the director thread on 2026-12-10. The site keeps a copy at data/freight-fate-paper-writers.json in orinks-net. Each writer is made up and based on nobody real. 'voice' lines go to the model as the writer's character. 'props' are the only things about their own life a writer may mention, at most one in a piece. 'words' and 'numbers' are what those props add to the fact check's allowed lists. 'pieces' says who writes each article and how long it runs. 'rules' go to the model with every piece. A piece marked big news also gets 'quote_rules' and the 'sources' list, and every other piece gets 'no_quote_rule'. 'sources' are the only people a piece may quote. They are made up, and they come from the game: its radio, its co-drivers and its advertisers. A driver is never quoted. 'banned' is checked after the model answers: a piece holding any of them is sent back once, then dropped for the plain version. An entry in 'banned' matches whole words, in any letter case. Do not reword without the director: this text decides what players read.",
-  "version": 1,
+  "version": 2,
   "paper": "The Mile Marker",
   "frame": "You write for The Mile Marker, a weekly newspaper about truck drivers and the freight carriers they drive for. The drivers play a trucking game called Freight Fate, but the paper never lets on. It writes as if the roads, the loads and the carriers are real.",
   "disclosure": "The writers and the people they quote are made up. An AI model writes their pieces from the week's records.",
+  "disclosure_title": "About the writers",
   "writers": {
     "ruth": {
       "name": "Ruth Calloway",
@@ -30,7 +31,7 @@
     },
     "wendell": {
       "name": "Wendell Akers",
-      "title": "From the Porch",
+      "title": "columnist",
       "voice": [
         "You hauled steel on flatbeds for 31 years and retired to a porch.",
         "You talk plain and slow. You are dry, kind and hard to impress.",

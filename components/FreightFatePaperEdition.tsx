@@ -10,6 +10,10 @@ export type PaperTrialWords = {
   whyHeading: (writer: string) => string;
   stale: string;
   pulled: string;
+  /** Before a failed piece's reasons. */
+  checksSaid: string;
+  /** A failed piece with no reasons. */
+  noReason: string;
 };
 
 // One edition of the driver newspaper, as a document: the masthead is the
@@ -85,14 +89,17 @@ function PaperTrialNote({ trial, words }: { trial: NonNullable<PaperViewArticle[
       </>
     );
   }
-  // A failure with no reasons has nothing to say under its heading.
-  if (trial.state === "failed" && (!trial.reasons || trial.reasons.length === 0)) return null;
+  const reasons = trial.reasons ?? [];
   return (
     <>
       <h3>{words.whyHeading(trial.writer)}</h3>
-      {trial.state === "failed" && trial.reasons && trial.reasons.length > 0
-        ? <ul>{trial.reasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
-        : null}
+      {trial.state === "failed" && reasons.length > 0 ? (
+        <>
+          <p>{words.checksSaid}</p>
+          <ul>{reasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
+        </>
+      ) : null}
+      {trial.state === "failed" && reasons.length === 0 ? <p>{words.noReason}</p> : null}
       {trial.state === "stale" ? <p>{words.stale}</p> : null}
       {trial.state === "pulled" ? <p>{words.pulled}</p> : null}
     </>

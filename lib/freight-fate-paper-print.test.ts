@@ -50,6 +50,7 @@ describe("printing a stored piece", () => {
     expect(lead.absorbs).toEqual(plain.absorbs);
     expect(lead.link).toEqual(plain.link);
     expect(answer.disclosure).toBe(DISCLOSURE);
+    expect(answer.disclosureTitle).toBe("About the writers");
   });
 
   test("the public answer in preview is the plain article, with no trial and no disclosure", () => {

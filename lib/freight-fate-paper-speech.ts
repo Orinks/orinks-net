@@ -196,12 +196,17 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
     ]);
     if (lines.length > 0) speech.sections.push({ heading: paperSpeechText(view.backPage.heading), lines });
   }
-  const fitted = fitPaperSpeech(speech, view.disclosure ? 1 : 0);
-  // The disclosure is the issue's last line, after the budget cut, on
-  // whichever section ends up last (design consult, 2026-12-11).
+  // The disclosure is the one line of a final section of its own, added
+  // after the cut so it is never dropped (director, 2026-12-11).
   const disclosure = view.disclosure ? paperSpeechText(view.disclosure) : "";
-  const last = fitted.sections.at(-1);
-  if (disclosure && last) last.lines.push(disclosure.slice(0, PAPER_SPEECH_MAX_LINE));
+  const title = view.disclosureTitle ? paperSpeechText(view.disclosureTitle) : "";
+  const fitted = fitPaperSpeech(speech, disclosure && title ? 1 : 0);
+  if (disclosure && title) {
+    fitted.sections.push({
+      heading: title.slice(0, PAPER_SPEECH_MAX_LINE),
+      lines: [disclosure.slice(0, PAPER_SPEECH_MAX_LINE)],
+    });
+  }
   return fitted;
 }
 

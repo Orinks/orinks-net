@@ -151,10 +151,15 @@ describe("a run", () => {
     expect(blotter.driverIds).toEqual(["pat-q"]);
   });
 
-  test("a second run skips pieces already stored for the same facts; rewrite writes them again", async () => {
+  test("a second run skips a written piece and tries a failed one again; rewrite writes them all", async () => {
     const t = await world();
     await t.action(internal.freightFatePaperWriter.writeIssue, { issue: 25 });
-    expect((await t.action(internal.freightFatePaperWriter.writeIssue, { issue: 25 })).calls).toBe(0);
+    roadOnly();
+    const second = await t.action(internal.freightFatePaperWriter.writeIssue, { issue: 25 });
+    expect(second.written).toEqual([]);
+    expect(second.failed).toEqual(["lead", "driver_of_the_week", "carrier_beat", "blotter", "opinion"]);
+    expect(second.calls).toBe(10);
+    expect(calls.some((call) => call.body.includes("heavy rain") && !call.body.includes("Other facts"))).toBe(false);
     roadOnly();
     const again = await t.action(internal.freightFatePaperWriter.writeIssue, { issue: 25, rewrite: true });
     expect(again.calls).toBe(11);
@@ -171,7 +176,8 @@ describe("a run", () => {
     });
     roadOnly();
     const result = await t.action(internal.freightFatePaperWriter.writeIssue, { issue: 25 });
-    expect(result.failed).toEqual(["lead"]);
+    expect(result.written).toEqual([]);
+    expect(result.failed).not.toContain("road_and_weather");
     expect((await pieces(t)).find((row) => row.article === "road_and_weather")!.pulled).toBe(true);
   });
 

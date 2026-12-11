@@ -68,6 +68,8 @@ export type PaperEditionData = {
   articles?: PaperRenderedArticle[];
   /** Present when any writer's piece prints. */
   disclosure?: string;
+  /** The heading the game's reader gives the disclosure. */
+  disclosureTitle?: string;
   /** Only in the games admin's answer, while the writers are on. */
   writerMode?: string;
 };
@@ -174,6 +176,8 @@ export type PaperView = {
   backPage: { heading: string; pieces: Array<{ id: string; title: string; body: string[] }> } | null;
   /** The line saying the writers are made up, when any writer's piece prints. */
   disclosure?: string;
+  /** Its heading in the game's reader; the page prints none. */
+  disclosureTitle?: string;
 };
 
 // --- Eastern dates ---
@@ -520,6 +524,7 @@ export function buildPaperView(
       }
       : null,
     ...(edition.disclosure ? { disclosure: edition.disclosure } : {}),
+    ...(edition.disclosure && edition.disclosureTitle ? { disclosureTitle: edition.disclosureTitle } : {}),
   };
 }
 

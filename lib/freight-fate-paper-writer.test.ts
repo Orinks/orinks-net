@@ -129,6 +129,14 @@ describe("the writers file", () => {
     );
   });
 
+  it("needs the disclosure's title", () => {
+    expect(PAPER_WRITERS.version).toBe(2);
+    expect(PAPER_WRITERS.disclosure_title).toBe("About the writers");
+    const bad = structuredClone(rawWriters) as Record<string, unknown>;
+    delete bad.disclosure_title;
+    expect(() => validatePaperWriters(bad)).toThrow(/disclosure_title/);
+  });
+
   it("refuses a piece whose writer does not exist", () => {
     const bad = structuredClone(rawWriters) as { pieces: Record<string, { writer: string }> };
     bad.pieces.lead.writer = "nobody";
@@ -207,6 +215,19 @@ describe("each check fails what it should", () => {
     const piece = blotterWith("Denver had the most of it.");
     expect(reasons(BLOTTER, piece)).toEqual([]);
     expect(reasons(BLOTTER, piece, { catalog: DENVER })).toContain("The name Denver is not in the facts.");
+  });
+
+  it("a catalog word the instructions use in lower case may open a sentence", () => {
+    const plain = sheet({
+      article: "blotter",
+      must: ["Troopers wrote 23 citations this week.", "Inspectors put 17 trucks out of service."],
+    });
+    const catalog = new Set(["A", "In", "The", "One", "Akron"]);
+    const base = "Troopers wrote 23 citations this week. Inspectors put 17 trucks out of service.";
+    for (const opener of ["A scale stayed open late.", "In town the lines ran long.", "The scales kept busy.", "One scale stayed open late."]) {
+      expect(reasons(plain, [`${base} ${opener}`], { catalog })).toEqual([]);
+    }
+    expect(reasons(plain, [`${base} Akron took the week.`], { catalog })).toContain("The name Akron is not in the facts.");
   });
 
   it("two capitalized words opening a sentence", () => {
