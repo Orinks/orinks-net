@@ -3,7 +3,7 @@
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { anyApi } from "convex/server";
 import { useEffect, useState } from "react";
-import { FreightFatePaperEdition, type PaperTrialWords } from "@/components/FreightFatePaperEdition";
+import { FreightFatePaperEdition, paperSectionId, type PaperTrialWords } from "@/components/FreightFatePaperEdition";
 import {
   buildPaperView,
   type PaperChrome,
@@ -15,7 +15,7 @@ import {
 // arrives. The edition then replaces the heading in one render, with no live
 // region for that swap (accessibility review, 2026-11-22). Writers' pieces
 // arrive the same way, through the live query, with no announcement of their
-// own. The writers' button has its own status line.
+// own. The Writers block's status line is the page's only live region.
 
 const TRIAL_WORDS: PaperTrialWords = {
   plainHeading: "Plain version",
@@ -31,24 +31,36 @@ const MODE_LINES: Record<string, string> = {
   on: "Readers can see the writers' pieces.",
 };
 
+const PIECE_STATE: Record<string, (writer: string) => string> = {
+  printed: (writer) => `written by ${writer}.`,
+  failed: () => "did not print.",
+  stale: () => "did not print.",
+  pulled: () => "did not print.",
+  none: () => "not written yet.",
+};
+
 /**
- * The writers' button. After a press it stays focusable with aria-disabled,
- * and the status line, in the page from the first render, says writing
- * started (design consult, 2026-12-11). A press that fails or is refused
- * says so and leaves the button enabled.
+ * The Writers block, right after the header: the mode line, the button and
+ * its status line, then one line per piece (director, 2026-12-11). After a
+ * press the button stays focusable with aria-disabled, and the status line,
+ * in the page from the first render, is the block's only live region. A
+ * press that fails or is refused says so and leaves the button enabled. The
+ * list follows the live query with no announcement. Section names are plain
+ * links to the section's h2, so the browser moves the reading point there.
  */
-function WritePiecesButton({ issue, mode }: { issue: number; mode: string }) {
+function WritersBlock({ edition, onPage }: { edition: PaperEditionData; onPage: ReadonlySet<string> }) {
   const requestWrite = useMutation(anyApi.freightFatePaperWriter.requestWrite);
   const [started, setStarted] = useState(false);
   const [failed, setFailed] = useState(false);
   const [busy, setBusy] = useState(false);
+  const mode = edition.writerMode ?? "";
   const press = async () => {
     if (started || busy) return;
     // Cleared first, so a second failure is announced again.
     setFailed(false);
     setBusy(true);
     try {
-      const result = await requestWrite({ issue }) as { ok: boolean } | null;
+      const result = await requestWrite({ issue: edition.issue }) as { ok: boolean } | null;
       setStarted(result?.ok === true);
       setFailed(result?.ok !== true);
     } catch {
@@ -57,25 +69,42 @@ function WritePiecesButton({ issue, mode }: { issue: number; mode: string }) {
       setBusy(false);
     }
   };
+  const pieces = edition.writerPieces ?? [];
   return (
-    <>
-      <hr className="border-line" />
-      <div className="py-8">
-        {MODE_LINES[mode] ? <p className="mb-4" id="paper-writers-mode">{MODE_LINES[mode]}</p> : null}
-        <button
-          aria-describedby={MODE_LINES[mode] ? "paper-writers-mode" : undefined}
-          aria-disabled={started || busy ? "true" : undefined}
-          className="rounded-md bg-action px-4 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
-          onClick={() => void press()}
-          type="button"
-        >
-          Write this issue&apos;s pieces
-        </button>
-        <p className="mt-4" role="status">
+    <section className="py-8">
+      <h2 className="mb-4 text-2xl font-bold text-ink">Writers</h2>
+      <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold">
+        {MODE_LINES[mode] ? <p id="paper-writers-mode">{MODE_LINES[mode]}</p> : null}
+        <p>
+          <button
+            aria-describedby={MODE_LINES[mode] ? "paper-writers-mode" : undefined}
+            aria-disabled={started || busy ? "true" : undefined}
+            className="not-prose rounded-md bg-action px-4 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
+            onClick={() => void press()}
+            type="button"
+          >
+            Write this issue&apos;s pieces
+          </button>
+        </p>
+        <p role="status">
           {started ? "Writing started. It takes a minute or two." : failed ? "The writers could not be started." : ""}
         </p>
+        {pieces.length > 0 ? (
+          <ul>
+            {pieces.map((piece) => {
+              const name = edition.sections[piece.section] ?? piece.section;
+              const said = (PIECE_STATE[piece.state] ?? PIECE_STATE.none)(piece.writer);
+              return (
+                <li key={piece.section}>
+                  {onPage.has(piece.section) ? <a href={`#${paperSectionId(piece.section)}`}>{name}</a> : name}
+                  {`: ${said}`}
+                </li>
+              );
+            })}
+          </ul>
+        ) : null}
       </div>
-    </>
+    </section>
   );
 }
 
@@ -92,14 +121,17 @@ export function PaperPreviewClient({ chrome, siteName, issue }: { chrome: PaperC
   }, [title, siteName]);
 
   if (edition) {
+    const view = buildPaperView(edition, chrome, { latest: issue === undefined });
+    const onPage = new Set(view.sections.map((section) => section.key));
     return (
       <FreightFatePaperEdition
+        beforeSections={edition.writerMode
+          ? <WritersBlock edition={edition} key={edition.issue} onPage={onPage} />
+          : null}
         title={title}
         trialWords={TRIAL_WORDS}
-        view={buildPaperView(edition, chrome, { latest: issue === undefined })}
-      >
-        {edition.writerMode ? <WritePiecesButton issue={edition.issue} mode={edition.writerMode} /> : null}
-      </FreightFatePaperEdition>
+        view={view}
+      />
     );
   }
   const finished = !isLoading && (!isAuthenticated || edition === null);

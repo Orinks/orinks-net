@@ -253,6 +253,12 @@ describe("reading the paper with pieces stored", () => {
     const admin = await t.withIdentity(ADMIN).query(api.freightFatePaper.getEdition, {});
     expect(road(admin).trial).toMatchObject({ state: "printed", writer: "Ruth Calloway" });
     expect(admin).toMatchObject({ writerMode: "on" });
+    const list = (admin as unknown as { writerPieces: Array<{ article: string; state: string }> }).writerPieces;
+    expect(list.map((row) => row.article))
+      .toEqual(["lead", "driver_of_the_week", "carrier_beat", "road_and_weather", "blotter", "opinion"]);
+    expect(list.find((row) => row.article === "road_and_weather")!.state).toBe("printed");
+    expect(list.find((row) => row.article === "lead")!.state).toBe("failed");
+    expect(publicAnswer).not.toHaveProperty("writerPieces");
   });
 
   test("preview: the public gets the plain article; the admin gets the piece", async () => {
@@ -270,6 +276,7 @@ describe("reading the paper with pieces stored", () => {
     const admin = await t.withIdentity(ADMIN).query(api.freightFatePaper.getEdition, {});
     expect(road(admin).byline).toBeUndefined();
     expect(admin).not.toHaveProperty("writerMode");
+    expect(admin).not.toHaveProperty("writerPieces");
     expect(admin).not.toHaveProperty("disclosure");
   });
 });

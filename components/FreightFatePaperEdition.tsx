@@ -18,7 +18,9 @@ export type PaperTrialWords = {
 
 // One edition of the driver newspaper, as a document: the masthead is the
 // page's h1, each section an h2, each story an h3 and its paragraph. No
-// article elements, no table of contents, one column (accessibility review,
+// article elements, one column, and no table of contents on the public page;
+// the owner's preview adds only its Writers list (design consult,
+// 2026-12-11) (accessibility review,
 // 2026-11-22). The long per-driver sections (LIST_SECTIONS) print one list
 // item per story instead, so moving by heading is not a walk through every
 // driver (owner, 2026-12-10). A section's article is plain paragraphs right
@@ -106,10 +108,15 @@ function PaperTrialNote({ trial, words }: { trial: NonNullable<PaperViewArticle[
   );
 }
 
+/** The id of a section's h2, which the preview's Writers list links to. */
+export function paperSectionId(key: string) {
+  return `paper-section-${key}`;
+}
+
 function PaperSection({ section, trialWords }: { section: PaperViewSection; trialWords?: PaperTrialWords }) {
   return (
     <section className="py-8">
-      <h2 className="mb-4 text-2xl font-bold text-ink">
+      <h2 className="mb-4 text-2xl font-bold text-ink" id={paperSectionId(section.key)}>
         {section.heading}
         {section.headingDay ? <>, <time dateTime={section.headingDay.iso}>{section.headingDay.label}</time></> : null}
       </h2>
@@ -161,10 +168,12 @@ function PaperSection({ section, trialWords }: { section: PaperViewSection; tria
   );
 }
 
-export function FreightFatePaperEdition({ view, title, children, trialWords }: {
+export function FreightFatePaperEdition({ view, title, children, trialWords, beforeSections }: {
   view: PaperView;
   title: string;
   children?: ReactNode;
+  /** Drawn after the header, before the first section: the preview's Writers block. */
+  beforeSections?: ReactNode;
   /** The owner's preview: how each writer's piece fared. */
   trialWords?: PaperTrialWords;
 }) {
@@ -178,6 +187,7 @@ export function FreightFatePaperEdition({ view, title, children, trialWords }: {
           <time dateTime={view.lastDay.iso}>{view.lastDay.label}</time>
         </p>
       </header>
+      {beforeSections}
       {view.sections.map((section) => <PaperSection key={section.key} section={section} trialWords={trialWords} />)}
       {view.backPage ? (
         <section className="py-8">

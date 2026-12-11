@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import fixture from "../test-fixtures/freight-fate-paper-edition.json";
 import type { StoredPaperEdition } from "./freight-fate-paper";
 import { renderPaperEditionWithArticles } from "./freight-fate-paper-articles";
-import { applyPaperPieces, type StoredPaperPiece } from "./freight-fate-paper-print";
+import { applyPaperPieces, paperWriterPieces, type StoredPaperPiece } from "./freight-fate-paper-print";
 import { buildPaperSheets } from "./freight-fate-paper-sheets";
 import { PAPER_WRITERS, sheetFingerprint } from "./freight-fate-paper-writer";
 
@@ -121,5 +121,21 @@ describe("printing a stored piece", () => {
     expect(render([], { print: true, admin: true }).disclosure).toBeUndefined();
     const failed = piece("lead", { state: "failed", paragraphs: [], reasons: ["x"] });
     expect(render([failed], { print: true, admin: true }).disclosure).toBeUndefined();
+  });
+});
+
+describe("the admin's list of pieces", () => {
+  test("one entry per sheet, in sheet order, with none for a piece not stored", () => {
+    const failed = piece("blotter", { state: "failed", paragraphs: [], reasons: ["x"] });
+    const stale = piece("carrier_beat", { fingerprint: "0000000000000000" });
+    const pulled = piece("road_and_weather", { pulled: true });
+    expect(paperWriterPieces(STORED, NAMES, [failed, piece("lead"), stale, pulled])).toEqual([
+      { article: "lead", section: "front_page", writer: "Ruth Calloway", state: "printed" },
+      { article: "driver_of_the_week", section: "driver_of_the_week", writer: "Lottie Bainbridge", state: "none" },
+      { article: "carrier_beat", section: "carrier_standings", writer: "Mickey Duval", state: "stale" },
+      { article: "road_and_weather", section: "road_report", writer: "Ruth Calloway", state: "pulled" },
+      { article: "blotter", section: "blotter", writer: "Gus Bracken", state: "failed" },
+      { article: "opinion", section: "opinion", writer: "Wendell Akers", state: "none" },
+    ]);
   });
 });

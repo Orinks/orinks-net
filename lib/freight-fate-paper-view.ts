@@ -72,6 +72,8 @@ export type PaperEditionData = {
   disclosureTitle?: string;
   /** Only in the games admin's answer, while the writers are on. */
   writerMode?: string;
+  /** Only in the games admin's answer: every piece that can be written now, and how it stands. */
+  writerPieces?: Array<{ article: string; section: string; writer: string; state: string }>;
 };
 
 export type PaperIssueListing = {

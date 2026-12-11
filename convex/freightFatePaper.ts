@@ -40,7 +40,7 @@ import {
   type EditionState,
 } from "../lib/freight-fate-paper";
 import { renderPaperEditionWithArticles } from "../lib/freight-fate-paper-articles";
-import { applyPaperPieces } from "../lib/freight-fate-paper-print";
+import { applyPaperPieces, paperWriterPieces } from "../lib/freight-fate-paper-print";
 import { issuePieces, paperWriterModeNow } from "./freightFatePaperWriter";
 
 // The paper's own copy of the sharing consent version (freightFate.ts
@@ -639,7 +639,9 @@ export async function renderEdition(ctx: QueryCtx, edition: Doc<"freightFatePape
     print: writer === "on" || admin,
     admin,
   });
-  return admin ? { ...printed, writerMode: writer } : printed;
+  return admin
+    ? { ...printed, writerMode: writer, writerPieces: paperWriterPieces(edition, names, pieces) }
+    : printed;
 }
 
 /** The latest edition a reader may see, or one by number; null when there is none. */

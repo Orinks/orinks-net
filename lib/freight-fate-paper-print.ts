@@ -3,7 +3,7 @@
 // driver it names is still nameable; otherwise the plain article comes back.
 // Pure, so the backend's renderEdition and the tests share it.
 import type { StoredPaperEdition } from "./freight-fate-paper";
-import type { RenderedArticle } from "./freight-fate-paper-articles";
+import { PAPER_ARTICLES, type RenderedArticle } from "./freight-fate-paper-articles";
 import { buildPaperSheets } from "./freight-fate-paper-sheets";
 import { PAPER_WRITERS, sheetFingerprint } from "./freight-fate-paper-writer";
 
@@ -31,10 +31,55 @@ export type PaperPrintOptions = {
 
 type EditionWithArticles = { articles: RenderedArticle[] };
 
-function writerName(piece: StoredPaperPiece) {
+/** One line of the preview's Writers list. */
+export type PaperWriterPiece = {
+  article: string;
+  /** The section key the piece prints in. */
+  section: string;
+  writer: string;
+  state: PaperTrialState | "none";
+};
+
+function writerName(piece: Pick<StoredPaperPiece, "writer" | "article">) {
   return PAPER_WRITERS.writers[piece.writer]?.name
     ?? PAPER_WRITERS.writers[PAPER_WRITERS.pieces[piece.article]?.writer]?.name
     ?? piece.writer;
+}
+
+/** How a stored piece stands now, before the setting decides who sees it. */
+function pieceState(
+  piece: StoredPaperPiece,
+  fingerprints: ReadonlyMap<string, string>,
+  names: ReadonlyMap<string, string>,
+): PaperTrialState {
+  if (piece.pulled) return "pulled";
+  if (piece.state === "failed") return "failed";
+  const fresh = fingerprints.get(piece.article) === piece.fingerprint
+    && piece.driverIds.every((driverId) => names.has(driverId));
+  return fresh ? "printed" : "stale";
+}
+
+/**
+ * The games admin's list of the issue's pieces: one entry per sheet that can
+ * be built now, in sheet order, with `none` where nothing is stored.
+ */
+export function paperWriterPieces(
+  edition: StoredPaperEdition,
+  names: ReadonlyMap<string, string>,
+  pieces: StoredPaperPiece[],
+): PaperWriterPiece[] {
+  const sheets = buildPaperSheets(edition, names);
+  const fingerprints = new Map(sheets.map(({ sheet }) => [sheet.article, sheetFingerprint(sheet)]));
+  const stored = new Map(pieces.map((piece) => [piece.article, piece]));
+  return sheets.map(({ sheet }) => {
+    const article = sheet.article;
+    const piece = stored.get(article);
+    const section = article === "opinion"
+      ? "opinion"
+      : PAPER_ARTICLES.articles[article as keyof typeof PAPER_ARTICLES.articles]?.section ?? article;
+    const writer = writerName({ article, writer: piece?.writer ?? PAPER_WRITERS.pieces[article]?.writer ?? "" });
+    return { article, section, writer, state: piece ? pieceState(piece, fingerprints, names) : "none" };
+  });
 }
 
 /**
@@ -58,11 +103,7 @@ export function applyPaperPieces<T extends EditionWithArticles>(
 
   for (const piece of pieces) {
     const writer = writerName(piece);
-    const fresh = fingerprints.get(piece.article) === piece.fingerprint
-      && piece.driverIds.every((driverId) => names.has(driverId));
-    const state: PaperTrialState = piece.pulled ? "pulled"
-      : piece.state === "failed" ? "failed"
-        : fresh ? "printed" : "stale";
+    const state = pieceState(piece, fingerprints, names);
     const prints = state === "printed" && options.print;
     const drivers = (ids: string[]) => ids.filter((id) => names.has(id))
       .map((driverId) => ({ driverId, displayName: names.get(driverId)! }));
