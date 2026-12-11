@@ -55,6 +55,7 @@ describe("translateMessage", () => {
     expect(messages[0]).toEqual({ role: "system", content: TRANSLATE_SYSTEM_PROMPT });
     expect(messages[1].content).toContain("Hola, la radio se para en Texas.");
     expect(calls[0].inputs.temperature).toBe(0);
+    expect(calls[0].inputs.chat_template_kwargs).toEqual({ enable_thinking: false });
   });
 
   it("reads a Japanese answer wrapped in a code fence in the `response` shape", async () => {

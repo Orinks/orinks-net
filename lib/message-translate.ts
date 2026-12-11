@@ -12,8 +12,10 @@
  * out of the box, with a 256,000-token window. Chosen on 2026-12-11 from
  * the Workers AI catalog over the paper writers' Llama 3.3 70B, whose
  * official languages leave out Japanese, Chinese, Vietnamese, Russian,
- * Polish and Turkish. It is also cheaper per token. Thinking stays off
- * because the system prompt does not start with Gemma's think token.
+ * Polish and Turkish. It is also cheaper per token. Workers AI turns its
+ * thinking on unless `chat_template_kwargs.enable_thinking` is false (its
+ * own Gemma 4 example sets it); with thinking on, a short Spanish message
+ * took over 10 seconds on the preview Worker on 2026-12-11.
  */
 export const TRANSLATE_MODEL = "@cf/google/gemma-4-26b-a4b-it";
 
@@ -161,6 +163,7 @@ export async function translateMessage(
       ],
       max_completion_tokens: MAX_COMPLETION_TOKENS,
       temperature: 0,
+      chat_template_kwargs: { enable_thinking: false },
     });
     // A late answer must not surface as an unhandled rejection.
     call.catch(() => {});
