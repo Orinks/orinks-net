@@ -19,6 +19,7 @@ import {
   type NameError,
 } from "@/lib/freight-fate-driver-name";
 import { formatMessage, type MessageValues } from "@/lib/i18n/format";
+import { sentenceJoiner } from "@/lib/freight-fate-presence-text";
 import { localeHref } from "@/lib/i18n/pages";
 import english from "@/messages/en/online.json";
 
@@ -456,7 +457,7 @@ function DriverSetup() {
   // The driver profile may not exist in the page's language yet; then the
   // link goes to the English page and says so, like every such link.
   const profileLink = localeHref(t.locale, `/freight-fate/drivers/${myDriver?.driverId ?? ""}`);
-  const profileLabel = myDriver?.visibility === "unlisted" ? t("setup.viewUnlisted") : t("setup.viewPublic");
+  const profileKey = myDriver?.visibility === "unlisted" ? "setup.viewUnlistedLink" : "setup.viewPublicLink";
 
   const nameDescribedBy =
     [nameError ? "displayName-error" : null, "displayName-hint"].filter(Boolean).join(" ") ||
@@ -542,7 +543,7 @@ function DriverSetup() {
                     <span className="font-semibold text-ink">{row.label}</span>
                     <p className="text-sm text-slate-600">
                       {row.createdAt !== null
-                        ? `${t("setup.added", { date: computerDate(row.createdAt, props.lang) })} `
+                        ? `${t("setup.added", { date: computerDate(row.createdAt, props.lang) })}${sentenceJoiner(props.lang)}`
                         : ""}
                       {row.legacy
                         ? t("setup.legacyNote")
@@ -720,11 +721,11 @@ function DriverSetup() {
                   </label>
                 </div>
                 <p className="text-sm text-slate-700" id="profile-sharing-help">
-                  {t("setup.sharingHelp")}{" "}
-                  <Link href={localeHref(t.locale, "/freight-fate/online/privacy").href}>
-                    {t("setup.sharingDetailsLink")}
-                  </Link>
-                  .
+                  {t("setup.sharingHelp")}
+                  {sentenceJoiner(t.lang)}
+                  {t.rich("setup.sharingDetails", {
+                    link: (text) => <Link href={localeHref(t.locale, "/freight-fate/online/privacy").href}>{text}</Link>,
+                  })}
                 </p>
               </div>
             </fieldset>
@@ -756,12 +757,13 @@ function DriverSetup() {
                 <p className="text-slate-700">{t("setup.sharingOff")}</p>
               ) : (
                 <p>
-                  <Link href={profileLink.href}>
-                    {profileLink.english
-                      ? shellT("inEnglish", { label: profileLabel })
-                      : profileLabel}
-                  </Link>
-                  .
+                  {t.rich(profileKey, {
+                    link: (text) => (
+                      <Link href={profileLink.href}>
+                        {profileLink.english && typeof text === "string" ? shellT("inEnglish", { label: text }) : text}
+                      </Link>
+                    ),
+                  })}
                 </p>
               )}
 

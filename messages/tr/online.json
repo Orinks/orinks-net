@@ -375,9 +375,9 @@
     "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
     "t": "Şoför profilinizi, görev durumunuzu, yol günlüğü yazılarınızı ve başarımlarınızı orinks.net'te gösterir. Kariyer istatistikleri kabul edilmiş bir bulut yedeğinden gelir. Kapatırsanız bunlar herkese açık sayfalardan kaldırılır."
   },
-  "setup.sharingDetailsLink": {
-    "en": "Profile sharing and Cloud Backup details",
-    "t": "Profil paylaşımı ve bulut yedeği ayrıntıları"
+  "setup.sharingDetails": {
+    "en": "<link>Profile sharing and Cloud Backup details</link>.",
+    "t": "<link>Profil paylaşımı ve bulut yedeği ayrıntıları</link>."
   },
   "setup.savingButton": {
     "en": "Saving…",
@@ -399,12 +399,12 @@
     "en": "Profile sharing is off.",
     "t": "Profil paylaşımı kapalı."
   },
-  "setup.viewUnlisted": {
-    "en": "View your shared-by-link driver profile",
-    "t": "Bağlantıyla paylaşılan şoför profilinizi görün"
+  "setup.viewUnlistedLink": {
+    "en": "<link>View your shared-by-link driver profile</link>.",
+    "t": "<link>Bağlantıyla paylaşılan şoför profilinizi görün</link>."
   },
-  "setup.viewPublic": {
-    "en": "View your public driver profile",
-    "t": "Herkese açık şoför profilinizi görün"
+  "setup.viewPublicLink": {
+    "en": "<link>View your public driver profile</link>.",
+    "t": "<link>Herkese açık şoför profilinizi görün</link>."
   }
 }

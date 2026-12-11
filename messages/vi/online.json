@@ -375,9 +375,9 @@
     "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
     "t": "Hiển thị hồ sơ tài xế, trạng thái làm việc, các bài nhật ký hành trình và thành tích của bạn trên orinks.net. Số liệu sự nghiệp lấy từ một bản sao lưu đám mây đã được chấp nhận. Nếu tắt, những thứ này sẽ bị gỡ khỏi các trang công khai."
   },
-  "setup.sharingDetailsLink": {
-    "en": "Profile sharing and Cloud Backup details",
-    "t": "Chi tiết về Chia sẻ hồ sơ và Sao lưu đám mây"
+  "setup.sharingDetails": {
+    "en": "<link>Profile sharing and Cloud Backup details</link>.",
+    "t": "<link>Chi tiết về Chia sẻ hồ sơ và Sao lưu đám mây</link>."
   },
   "setup.savingButton": {
     "en": "Saving…",
@@ -399,12 +399,12 @@
     "en": "Profile sharing is off.",
     "t": "Chia sẻ hồ sơ đang tắt."
   },
-  "setup.viewUnlisted": {
-    "en": "View your shared-by-link driver profile",
-    "t": "Xem hồ sơ tài xế được chia sẻ qua liên kết của bạn"
+  "setup.viewUnlistedLink": {
+    "en": "<link>View your shared-by-link driver profile</link>.",
+    "t": "<link>Xem hồ sơ tài xế được chia sẻ qua liên kết của bạn</link>."
   },
-  "setup.viewPublic": {
-    "en": "View your public driver profile",
-    "t": "Xem hồ sơ tài xế công khai của bạn"
+  "setup.viewPublicLink": {
+    "en": "<link>View your public driver profile</link>.",
+    "t": "<link>Xem hồ sơ tài xế công khai của bạn</link>."
   }
 }

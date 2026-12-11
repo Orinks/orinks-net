@@ -115,12 +115,14 @@ export function SpectraDownloadsPage({ locale = "en" }: PageProps) {
 }
 
 function AccessiSkyLinks({ t, releaseFirst }: { t: ProjectsT; releaseFirst: boolean }) {
+  const repo = linkTo(t.locale, "https://github.com/Orinks/AccessiSky", t("accessisky.repo"));
+  const release = linkTo(t.locale, "https://github.com/Orinks/AccessiSky/releases/tag/v0.2.0", t("accessisky.release"));
   const links = [
     <li key="repo">
-      <a href="https://github.com/Orinks/AccessiSky">{t("accessisky.repo")}</a>
+      <a href={repo.href}>{repo.label}</a>
     </li>,
     <li key="release">
-      <a href="https://github.com/Orinks/AccessiSky/releases/tag/v0.2.0">{t("accessisky.release")}</a>
+      <a href={release.href}>{release.label}</a>
     </li>,
   ];
   return <ul>{releaseFirst ? links.reverse() : links}</ul>;

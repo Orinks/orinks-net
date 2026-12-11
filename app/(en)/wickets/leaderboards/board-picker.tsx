@@ -4,8 +4,8 @@ import { useEffect, useState, type MouseEvent } from "react";
 import { hasRelaxed, type BoardPace, type Period, type WicketsBoard } from "@/lib/wickets-leaderboards";
 import { periodEnd, periodKey } from "@/lib/wickets-leaderboards/periods";
 import { ALL_GAMES, boardId, boardTime, oldest, type Choice } from "@/lib/wickets-leaderboards/choice";
-import { overview } from "@/lib/wickets-leaderboards/overview";
-import { BoardTable } from "./board-table";
+import { overview, TOP } from "@/lib/wickets-leaderboards/overview";
+import { BoardTable, playersPhrase } from "./board-table";
 import { useBoardT, type BoardKey, type BoardTranslator } from "./board-text";
 import { OverviewTable } from "./overview-table";
 
@@ -66,6 +66,8 @@ export function BoardPicker({
   const bt = useBoardT();
   const [choice, setChoice] = useState(initial);
   const [read, setRead] = useState<Record<string, Read>>({});
+  // Set by the first change of board, so the status line stays quiet on load.
+  const [switched, setSwitched] = useState(false);
   // A game not in the list (one not out yet, for a player who is not its
   // tester) shows the overview.
   const game = games.find((g) => g.id === choice.game);
@@ -133,8 +135,27 @@ export function BoardPicker({
     );
   }
 
+  // What the status line says once a changed board is in: its title, then who
+  // is on it, or that it could not be read. Two lines, not one built sentence.
+  let status = null;
+  if (switched && failed) {
+    status = <p>{bt.t("board.failed")}</p>;
+  } else if (switched && missing.length === 0) {
+    // The same count the board's own line gives (BoardTable, OverviewTable).
+    const all = game ? null : overview(shown.map((s) => ({ game: s.game.id, board: s.board! }))).entries.length;
+    const listed = all === null ? shown[0].board!.entries.length : Math.min(all, TOP);
+    const of = all === null ? shown[0].board!.of : all;
+    status = (
+      <>
+        <p>{title}</p>
+        <p>{listed === 0 ? bt.t(ended ? "board.noScores" : "board.noScoresYet") : playersPhrase(bt, listed, of)}</p>
+      </>
+    );
+  }
+
   function choose(next: Choice) {
     setChoice(next);
+    setSwitched(true);
     const params = new URLSearchParams(
       next.game === ALL_GAMES ? { board: next.period } : { game: next.game, board: next.period },
     );
@@ -222,6 +243,9 @@ export function BoardPicker({
             ))}
           </div>
         ) : null}
+      </div>
+      <div aria-live="polite" className="sr-only" role="status">
+        {status}
       </div>
       <h2 className="mb-4 mt-8 text-2xl font-bold text-ink" id="leaderboard-title">
         {title}

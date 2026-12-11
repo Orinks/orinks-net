@@ -301,6 +301,8 @@ export async function DriverProfileView({ driverId: raw, section, cursor, achiev
   const root = `/freight-fate/drivers/${driver.driverId}`;
   const carrierHref = snapshot?.carrierName ? freightFateCarrierHrefForName(snapshot.carrierName) : undefined;
   const carrierLink = carrierHref && snapshot?.carrierName ? linkTo(locale, carrierHref, snapshot.carrierName) : undefined;
+  // Its label is the game's word for the tier, or the English one marked
+  // English when the game has none.
   const fleetLink = carrierHref && snapshot?.fleetTier ? linkTo(locale, carrierHref, String(words.word("fleet", snapshot.fleetTier) ?? snapshot.fleetTier)) : undefined;
   const rich = (key: Parameters<T>[0], path: string) => t.rich(key, {
     link: (chunks) => <Link className={inlineLinkClass} href={href(t, path)}>{chunks}</Link>,
@@ -323,7 +325,7 @@ export async function DriverProfileView({ driverId: raw, section, cursor, achiev
               [t("profile.driverLevel"), snapshot.level.toLocaleString(intlLang(t))],
               [t("profile.careerTitle"), careerTitle(t, words, snapshot.careerTitle, snapshot.level)],
               ...(snapshot.truckName ? [[t("profile.tractor"), tractor(t, words, snapshot.truckName, snapshot.truckIsCarrierAssigned)] as [string, ReactNode]] : []),
-              ...(snapshot.fleetTier ? [[t("profile.fleetTier"), fleetLink ? <FreightFateEventLink className={inlineLinkClass} fragment="equipment" href={fleetLink.href} key="fleet-tier">{fleetLink.label}</FreightFateEventLink> : word(t, words, "fleet", snapshot.fleetTier)] as [string, ReactNode]] : []),
+              ...(snapshot.fleetTier ? [[t("profile.fleetTier"), fleetLink ? <FreightFateEventLink className={inlineLinkClass} fragment="equipment" href={fleetLink.href} key="fleet-tier">{fleetLink.english ? fleetLink.label : word(t, words, "fleet", snapshot.fleetTier)}</FreightFateEventLink> : word(t, words, "fleet", snapshot.fleetTier)] as [string, ReactNode]] : []),
             ]} /> : <p>{t("profile.noCareer")}</p>}
             {profile.presence
               ? <p className="mt-4"><OnDutyStatus presence={profile.presence} t={t} /></p>

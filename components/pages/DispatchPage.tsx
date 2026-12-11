@@ -64,11 +64,14 @@ export function DispatchPage({ locale = "en" }: { locale?: Locale }) {
         <ul>
           {project.links
             .filter((link) => link.href.startsWith("https://"))
-            .map((link) => (
-              <li key={link.href}>
-                <a href={link.href}>{link.key ? t(link.key as "links.github") : link.label}</a>
-              </li>
-            ))}
+            .map((link) => {
+              const target = linkTo(locale, link.href, link.key ? t(link.key as "links.github") : link.label);
+              return (
+                <li key={link.href}>
+                  <a href={target.href}>{target.label}</a>
+                </li>
+              );
+            })}
         </ul>
       </Section>
     </>

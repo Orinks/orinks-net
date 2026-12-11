@@ -9,6 +9,10 @@ export type LocalizedLinkProps = {
   english: boolean;
 };
 
+// Other sites that are only in English, so a link to one says so the same
+// way: GitHub's pages, issues and releases.
+const ENGLISH_SITES = /^https:\/\/github\.com\//;
+
 /**
  * A link from a page in `locale`: the address in that language when the
  * target has one, otherwise the English address with a label that says, in
@@ -19,7 +23,8 @@ export type LocalizedLinkProps = {
  */
 export function linkTo(locale: Locale, href: string, label: string): LocalizedLinkProps {
   const target = localeHref(locale, href);
-  if (!target.english) return { href: target.href, label, english: false };
+  const englishSite = locale !== "en" && ENGLISH_SITES.test(href);
+  if (!target.english && !englishSite) return { href: target.href, label, english: false };
   const t = getTranslator(locale, "common");
   return { href: target.href, label: t("inEnglish", { label }), english: true };
 }

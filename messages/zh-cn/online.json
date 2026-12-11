@@ -375,9 +375,9 @@
     "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
     "t": "在 orinks.net 上显示你的司机主页、值班状态、行车日志文章和成就。职业统计来自一个已被接受的云备份。关闭后，这些内容会从公开页面上移除。"
   },
-  "setup.sharingDetailsLink": {
-    "en": "Profile sharing and Cloud Backup details",
-    "t": "主页分享和云备份详情"
+  "setup.sharingDetails": {
+    "en": "<link>Profile sharing and Cloud Backup details</link>.",
+    "t": "<link>主页分享和云备份详情</link>"
   },
   "setup.savingButton": {
     "en": "Saving…",
@@ -399,12 +399,12 @@
     "en": "Profile sharing is off.",
     "t": "主页分享已关闭。"
   },
-  "setup.viewUnlisted": {
-    "en": "View your shared-by-link driver profile",
-    "t": "查看你通过链接分享的司机主页"
+  "setup.viewUnlistedLink": {
+    "en": "<link>View your shared-by-link driver profile</link>.",
+    "t": "<link>查看你通过链接分享的司机主页</link>"
   },
-  "setup.viewPublic": {
-    "en": "View your public driver profile",
-    "t": "查看你的公开司机主页"
+  "setup.viewPublicLink": {
+    "en": "<link>View your public driver profile</link>.",
+    "t": "<link>查看你的公开司机主页</link>"
   }
 }

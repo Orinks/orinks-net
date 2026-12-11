@@ -86,11 +86,20 @@ function patchAblePlayer(proto: Able) {
     if (!this.initializing) this.$nowPlayingDiv?.attr("aria-live", "polite");
     // Able puts focus back on Next or Previous itself. If focus was on any
     // other control, it is lost to the page; put it on Play/Pause.
-    if (this.$ableWrapper?.[0]?.contains(document.activeElement)) {
+    const focusInside = this.$ableWrapper?.[0]?.contains(document.activeElement);
+    // On a translated page the song titles are English, but Able writes
+    // "Selected Track:" and the title into one unmarked line.
+    const titleLang: string | undefined = this.$playlist?.eq(index).children("button").attr("lang");
+    if (focusInside || titleLang) {
       this.recreatePlayer = function (this: Able) {
         const done = proto.recreatePlayer.call(this);
         done?.then(() => {
-          if (document.activeElement === document.body) this.$ableWrapper.find(".able-button-handler-play").trigger("focus");
+          if (focusInside && document.activeElement === document.body) {
+            this.$ableWrapper.find(".able-button-handler-play").trigger("focus");
+          }
+          // Runs before Able's own step that writes the line, so the title
+          // is marked before the line reaches the page: one announcement.
+          if (titleLang && this.$nowPlayingDiv) markNowPlayingTitle(this.$nowPlayingDiv, titleLang);
         });
         return done;
       };
@@ -100,6 +109,28 @@ function patchAblePlayer(proto: Able) {
     } finally {
       delete this.recreatePlayer;
     }
+  };
+}
+
+// Able writes the now-playing line as <span><span>Selected Track:</span>Title</span>
+// through this element's html(). Wraps everything after the label in `lang`.
+function markNowPlayingTitle(div: Able, lang: string) {
+  // The element can outlive one song; patch it once and keep the language.
+  const patchedAlready = div.titleLang !== undefined;
+  div.titleLang = lang;
+  if (patchedAlready) return;
+  const html = div.html;
+  div.html = function (this: Able, ...args: unknown[]) {
+    const content = args[0] as { jquery?: string; 0?: Element } | undefined;
+    const line = content?.jquery ? content[0] : undefined;
+    const label = line?.firstElementChild;
+    if (line && label && label.nextSibling) {
+      const mark = document.createElement("span");
+      mark.lang = div.titleLang;
+      while (label.nextSibling) mark.append(label.nextSibling);
+      line.append(mark);
+    }
+    return html.apply(this, args);
   };
 }
 

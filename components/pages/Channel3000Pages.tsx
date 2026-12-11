@@ -8,6 +8,7 @@ import { audioPath as segmentAudio, cast as hoursCast, segments, sources as hour
 import { transcripts } from "@/lib/after-hours-transcripts";
 import { audioPath as songAudio, cast as songCast, songs, sources as songSources, triviaKeys } from "@/lib/grimatonics";
 import { lyrics } from "@/lib/grimatonics-lyrics";
+import { sentenceJoiner } from "@/lib/freight-fate-presence-text";
 import { localeHref } from "@/lib/i18n/pages";
 import type { Locale } from "@/lib/i18n/locales";
 import { formatNumber, getTranslator, type MessageKey } from "@/lib/i18n/messages";
@@ -31,6 +32,22 @@ function size(locale: Locale, megabytes: string) {
   return locale === "en" ? megabytes : formatNumber(locale, Number(megabytes));
 }
 
+/**
+ * The quotations in a show note, tagged in the message files. <fr> and <de>
+ * are French and German on every page. <q> is a quotation that is English in
+ * the English note: on a translated page it is marked English when the
+ * translation kept it in English, and left alone when it was translated.
+ */
+function quoteTags(locale: Locale, english: string) {
+  const plain = english.replace(/<\/?[A-Za-z]+>/g, "");
+  return {
+    fr: (text: React.ReactNode) => <span lang="fr">{text}</span>,
+    de: (text: React.ReactNode) => <span lang="de">{text}</span>,
+    q: (text: React.ReactNode) =>
+      locale !== "en" && typeof text === "string" && plain.includes(text) ? <span lang="en">{text}</span> : text,
+  };
+}
+
 /** Only set on translated pages, so the English HTML stays as it was. */
 const enLang = (locale: Locale) => (locale === "en" ? undefined : "en");
 
@@ -45,7 +62,8 @@ export function Channel3000Page({ locale = "en" }: Props) {
 
       <Section title={name("After Hours")}>
         <p>
-          {t("afterHours.body")}{" "}
+          {t("afterHours.body")}
+          {sentenceJoiner(t.lang)}
           {t.plural("afterHours.length", segments.length, { minutes: minutes(segments.map((s) => s.duration)) })}
         </p>
         <p>
@@ -55,7 +73,8 @@ export function Channel3000Page({ locale = "en" }: Props) {
 
       <Section title={name("Grimatonics")}>
         <p>
-          {t("grimatonics.body")}{" "}
+          {t("grimatonics.body")}
+          {sentenceJoiner(t.lang)}
           {t.plural("grimatonics.length", songs.length, { minutes: minutes(songs.map((s) => s.duration)) })}
         </p>
         <p>
@@ -127,6 +146,9 @@ export function AfterHoursPage({ locale = "en" }: Props) {
   const hub = getTranslator(locale, "channel-3000");
   const t = getTranslator(locale, "after-hours");
   const line = (key: string) => t(key as MessageKey<"after-hours">);
+  const english = getTranslator("en", "after-hours");
+  const note = (key: string) =>
+    t.rich(key as MessageKey<"after-hours">, quoteTags(locale, english(key as MessageKey<"after-hours">)));
   const title = englishName(locale);
   return (
     <>
@@ -155,9 +177,9 @@ export function AfterHoursPage({ locale = "en" }: Props) {
                 {t("line", { tv: line(`${segment.slug}.tv`), duration: segment.duration })}
               </p>
               <div className="mt-4 grid gap-4">
-                <Note title={t("note.story")}>{line(`${segment.slug}.story`)}</Note>
-                <Note title={t("note.music")}>{line(`${segment.slug}.music`)}</Note>
-                <Note title={t("note.cast")}>{line(`${segment.slug}.cast`)}</Note>
+                <Note title={t("note.story")}>{note(`${segment.slug}.story`)}</Note>
+                <Note title={t("note.music")}>{note(`${segment.slug}.music`)}</Note>
+                <Note title={t("note.cast")}>{note(`${segment.slug}.cast`)}</Note>
                 <Note title={t("note.transcript")}>
                   <details>
                     <summary className="cursor-pointer font-semibold text-action">
@@ -207,6 +229,9 @@ export function GrimatonicsPage({ locale = "en" }: Props) {
   const hub = getTranslator(locale, "channel-3000");
   const t = getTranslator(locale, "grimatonics");
   const line = (key: string) => t(key as MessageKey<"grimatonics">);
+  const english = getTranslator("en", "grimatonics");
+  const note = (key: string) =>
+    t.rich(key as MessageKey<"grimatonics">, quoteTags(locale, english(key as MessageKey<"grimatonics">)));
   const title = englishName(locale);
   return (
     <>
@@ -240,18 +265,18 @@ export function GrimatonicsPage({ locale = "en" }: Props) {
                 })}
               </p>
               <div className="mt-4 grid gap-4">
-                <Note title={t("note.tune")}>{line(`${song.slug}.tune`)}</Note>
-                <Note title={t("note.onRecord")}>{line(`${song.slug}.onRecord`)}</Note>
-                <Note title={t("note.folklore")}>{line(`${song.slug}.folklore`)}</Note>
-                <Note title={t("note.modern")}>{line(`${song.slug}.modern`)}</Note>
+                <Note title={t("note.tune")}>{note(`${song.slug}.tune`)}</Note>
+                <Note title={t("note.onRecord")}>{note(`${song.slug}.onRecord`)}</Note>
+                <Note title={t("note.folklore")}>{note(`${song.slug}.folklore`)}</Note>
+                <Note title={t("note.modern")}>{note(`${song.slug}.modern`)}</Note>
                 <Note title={t("note.trivia")}>
                   <ul className="list-disc space-y-1 pl-6">
                     {triviaKeys(song.slug).map((key) => (
-                      <li key={key}>{line(key)}</li>
+                      <li key={key}>{note(key)}</li>
                     ))}
                   </ul>
                 </Note>
-                <Note title={t("note.singers")}>{line(`${song.slug}.singers`)}</Note>
+                <Note title={t("note.singers")}>{note(`${song.slug}.singers`)}</Note>
                 <Note title={t("note.lyrics")}>
                   <details>
                     <summary className="cursor-pointer font-semibold text-action">

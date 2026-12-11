@@ -93,12 +93,12 @@
   "setup.sharingLegend": "Profile sharing",
   "setup.sharingLabel": "Profile sharing",
   "setup.sharingHelp": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
-  "setup.sharingDetailsLink": "Profile sharing and Cloud Backup details",
+  "setup.sharingDetails": "<link>Profile sharing and Cloud Backup details</link>.",
   "setup.savingButton": "Saving…",
   "setup.settingUpButton": "Setting up…",
   "setup.saveButton": "Save changes",
   "setup.setUpButton": "Set up driver",
   "setup.sharingOff": "Profile sharing is off.",
-  "setup.viewUnlisted": "View your shared-by-link driver profile",
-  "setup.viewPublic": "View your public driver profile"
+  "setup.viewUnlistedLink": "<link>View your shared-by-link driver profile</link>.",
+  "setup.viewPublicLink": "<link>View your public driver profile</link>."
 }

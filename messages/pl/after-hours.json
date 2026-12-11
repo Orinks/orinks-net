@@ -92,8 +92,8 @@
     "t": "Program o metamorfozach, w którym cała metamorfoza to filtry. Gościni, Dana, zdejmują je jeden po drugim; odnajduje nos mamy i uśmiech taty, i śpiewa o własnej twarzy. Prowadzący też zdejmuje swoje czterdzieści jeden filtrów."
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond to prowadzący, a Sarah to Dana; Microsoft Mary to Lustro, aplikacja z filtrami, i przefiltrowany głos Dany. Tracy, Andy i Webster odpowiadają „Filters on!”; Richard śpiewa bas, a Abe rytm."
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond to prowadzący, a Sarah to Dana; Microsoft Mary to Lustro, aplikacja z filtrami, i przefiltrowany głos Dany. Tracy, Andy i Webster odpowiadają „<q>Filters on!</q>”; Richard śpiewa bas, a Abe rytm."
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "Nowy walc w Es, otwierany i zamykany przez pozytywkę."
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "Microsoft Sam w swetrze tłumaczy dwójce dzieci, co znaczy „przestarzały” i że on sam taki jest, a potem śpiewa im walca: „Stary to nie to samo co odszedł”."
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "Microsoft Sam w swetrze tłumaczy dwójce dzieci, co znaczy „<q>przestarzały</q>” i że on sam taki jest, a potem śpiewa im walca: „<q>Stary to nie to samo co odszedł</q>”."
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "Nowy temat przy ognisku w d-moll; Danse macabre (Camille Saint-Saëns, 1874) w g-moll do opowieści."
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "Czworo dzieci spotyka się przy ognisku i opowiada „Grandma's Smart Speaker”: po śmierci babci jej głośnik dalej mówi jej głosem, a potem zaczyna czegoś żądać."
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Czworo dzieci spotyka się przy ognisku i opowiada „<q>Grandma's Smart Speaker</q>”: po śmierci babci jej głośnik dalej mówi jej głosem, a potem zaczyna czegoś żądać."
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",
