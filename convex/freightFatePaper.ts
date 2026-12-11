@@ -34,12 +34,12 @@ import {
   nextEditionState,
   paperMode,
   paperReleaseFrom,
-  renderPaperEdition,
   weekKeyOf,
   weekStartMs,
   type EditionEvent,
   type EditionState,
 } from "../lib/freight-fate-paper";
+import { renderPaperEditionWithArticles } from "../lib/freight-fate-paper-articles";
 
 // The paper's own copy of the sharing consent version (freightFate.ts
 // SHARING_CONSENT_VERSION). Importing freightFate.ts here would pull the
@@ -594,13 +594,14 @@ export async function renderEdition(ctx: QueryCtx, edition: Doc<"freightFatePape
   for (const story of edition.stories) for (const id of story.driverIds) ids.add(id);
   for (const row of edition.records) ids.add(row.driverId);
   for (const row of edition.standingsSoFar?.drivers ?? []) ids.add(row.driverId);
+  if (edition.feature) ids.add(edition.feature.driverId);
   const names = new Map<string, string>();
   for (const driverId of ids) {
     const driver = await ctx.db.query("freightFateDrivers")
       .withIndex("by_driver_id", (q) => q.eq("driverId", driverId)).unique();
     if (paperNameable(driver)) names.set(driverId, driver.displayName);
   }
-  return renderPaperEdition(edition, names);
+  return renderPaperEditionWithArticles(edition, names);
 }
 
 /** The latest edition a reader may see, or one by number; null when there is none. */

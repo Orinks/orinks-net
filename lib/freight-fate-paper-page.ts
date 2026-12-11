@@ -7,10 +7,10 @@ import {
   PAPER_BACK_PAGE,
   PAPER_PHRASES,
   PAPER_SECTION_ORDER,
-  renderPaperEdition,
   weekStartMs,
   type StoredPaperEdition,
 } from "./freight-fate-paper";
+import { renderPaperEditionWithArticles } from "./freight-fate-paper-articles";
 import { getFreightFatePaperEdition, getFreightFatePaperEditions } from "./freight-fate-online";
 import {
   frontPageHeadlines,
@@ -83,7 +83,7 @@ export function fixtureEdition(issue?: number): PaperEditionData | null {
     sinceMonday: wanted === data.latestIssue ? stored.sinceMonday : undefined,
     standingsSoFar: wanted === data.latestIssue ? stored.standingsSoFar : undefined,
   };
-  return renderPaperEdition(edition, new Map(Object.entries(data.drivers))) as PaperEditionData;
+  return renderPaperEditionWithArticles(edition, new Map(Object.entries(data.drivers))) as PaperEditionData;
 }
 
 export function fixtureListings(): PaperIssueListing[] {

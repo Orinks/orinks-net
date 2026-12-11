@@ -113,10 +113,50 @@ function standingsSections(section: PaperViewSection, edition: PaperEditionData)
   });
 }
 
+// Short words a period follows inside a sentence: "St. Louis".
+const ABBREVIATION = /(?:^|\s)(?:St|Ste|Mt|Ft|Pt|Jr|Sr|Dr|Mr|Mrs|Ms|No|Inc|Co)\.$/;
+
+/** A paragraph's sentences: a break is a sentence end followed by a space and a capital or a digit. */
+export function paperSentences(text: string) {
+  const sentences: string[] = [];
+  let start = 0;
+  for (const match of text.matchAll(/[.!?](\s+)(?=[A-Z0-9])/g)) {
+    const end = match.index + 1;
+    if (ABBREVIATION.test(text.slice(start, end))) continue;
+    sentences.push(text.slice(start, end));
+    start = end + match[1].length;
+  }
+  sentences.push(text.slice(start));
+  return sentences.filter((sentence) => sentence !== "");
+}
+
+/**
+ * An article paragraph as spoken lines: one line when it fits, otherwise
+ * whole sentences packed into lines up to PAPER_SPEECH_MAX_LINE, so nothing
+ * is cut mid-paragraph (design consult, 2026-12-10). A single sentence past
+ * the limit is cut by fitPaperSpeech.
+ */
+export function articleLines(paragraph: string) {
+  const text = paperSpeechText(paragraph);
+  if (text.length <= PAPER_SPEECH_MAX_LINE) return text ? [text] : [];
+  const lines: string[] = [];
+  for (const sentence of paperSentences(text)) {
+    const last = lines.at(-1);
+    if (last !== undefined && last.length + 1 + sentence.length <= PAPER_SPEECH_MAX_LINE) {
+      lines[lines.length - 1] = `${last} ${sentence}`;
+    } else {
+      lines.push(sentence);
+    }
+  }
+  return lines;
+}
+
 function sectionLines(section: PaperViewSection, edition: PaperEditionData): string[] {
-  if (section.key === "records") return edition.records.map(recordLine);
-  if (section.key === "carrier_standings") return edition.standings.map(standingLine);
-  return section.stories.flatMap((story) => storyLines(section.key, story));
+  // The article comes first. Its release notes link is a web link, not spoken.
+  const article = (section.article?.paragraphs ?? []).flatMap((paragraph) => articleLines(plain(paragraph)));
+  if (section.key === "records") return [...article, ...edition.records.map(recordLine)];
+  if (section.key === "carrier_standings") return [...article, ...edition.standings.map(standingLine)];
+  return [...article, ...section.stories.flatMap((story) => storyLines(section.key, story))];
 }
 
 /** One edition as the game's spoken body. `latest` as for the page: only the latest carries Since Monday. */

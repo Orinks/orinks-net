@@ -45,6 +45,7 @@ import {
   type PaperStory,
 } from "../lib/freight-fate-paper";
 import type { RoadConditions } from "../lib/freight-fate-paper";
+import { featureOf, pickFeatureDriver } from "../lib/freight-fate-paper-articles";
 import {
   ensurePaperState,
   moveEdition,
@@ -66,6 +67,7 @@ export function ledgerFromSnapshot(
   snapshot: Doc<"freightFateProfileSnapshots">,
   now: number,
   lastFrontPageIssue?: number,
+  lastFeatureIssue?: number,
 ): Ledger {
   const safety = snapshot.safetyRecord;
   return {
@@ -102,6 +104,7 @@ export function ledgerFromSnapshot(
       },
     } : {}),
     ...(lastFrontPageIssue === undefined ? {} : { lastFrontPageIssue }),
+    ...(lastFeatureIssue === undefined ? {} : { lastFeatureIssue }),
     updatedAt: now,
   };
 }
@@ -184,11 +187,12 @@ export function driverWeek(args: {
   let ledgerWrite: Ledger | undefined;
   let ledgerNext: Ledger | undefined;
   const keepFront = ledger?.lastFrontPageIssue;
+  const keepFeature = ledger?.lastFeatureIssue;
   if (snapshot && !ledger) {
     // The first week sets the baseline.
     ledgerWrite = ledgerFromSnapshot(driver.driverId, snapshot, now);
   } else if (snapshot && ledger) {
-    const fresh = ledgerFromSnapshot(driver.driverId, snapshot, now, keepFront);
+    const fresh = ledgerFromSnapshot(driver.driverId, snapshot, now, keepFront, keepFeature);
     if (ledger.saveName !== fresh.saveName) {
       // A different career: no rankings this week.
       ledgerWrite = fresh;
@@ -318,6 +322,7 @@ export function driverWeek(args: {
       week,
       achievements: merged.achievements,
       ...(keepFront === undefined ? {} : { lastFrontPageIssue: keepFront }),
+      ...(keepFeature === undefined ? {} : { lastFeatureIssue: keepFeature }),
       ...(ledgerNext ? { ledgerNext } : {}),
     },
   };
@@ -705,6 +710,10 @@ export async function finishWeekRun(ctx: MutationCtx, now: number, release?: Pap
         || b.rank - a.rank || a.id.localeCompare(b.id)),
   ];
 
+  // Driver of the week: picked once, stored with the edition.
+  const pick = pickFeatureDriver(drafts, finished, state.lastFeatureDriverId);
+  const feature = pick ? featureOf(pick) : undefined;
+
   const editionId = await ctx.db.insert("freightFatePaperEditions", {
     issue,
     weekKey: build.weekKey,
@@ -716,21 +725,28 @@ export async function finishWeekRun(ctx: MutationCtx, now: number, release?: Pap
     records,
     standings,
     backPage: backPageFor(issue),
+    ...(feature ? { feature } : {}),
   });
   await moveEdition(ctx, (await ctx.db.get(editionId))!, mode === "on" ? "finish_public" : "finish_preview", now);
 
   const frontDrivers = new Set(front.flatMap((story) => story.driverIds));
   for (const draft of drafts) {
-    if (!draft.ledgerNext && !frontDrivers.has(draft.driverId)) continue;
+    const featured = feature?.driverId === draft.driverId;
+    if (!draft.ledgerNext && !frontDrivers.has(draft.driverId) && !featured) continue;
     const ledger = await ctx.db.query("freightFatePaperLedger")
       .withIndex("by_driver", (q) => q.eq("driverId", draft.driverId)).unique();
     const lastFrontPageIssue = frontDrivers.has(draft.driverId) ? issue : draft.lastFrontPageIssue;
+    const lastFeatureIssue = featured ? issue : draft.lastFeatureIssue;
+    const marks = {
+      ...(lastFrontPageIssue === undefined ? {} : { lastFrontPageIssue }),
+      ...(lastFeatureIssue === undefined ? {} : { lastFeatureIssue }),
+    };
     if (draft.ledgerNext) {
-      const next = { ...draft.ledgerNext, ...(lastFrontPageIssue === undefined ? {} : { lastFrontPageIssue }) };
+      const next = { ...draft.ledgerNext, ...marks };
       if (ledger) await ctx.db.replace(ledger._id, next);
       else await ctx.db.insert("freightFatePaperLedger", next);
     } else if (ledger) {
-      await ctx.db.patch(ledger._id, { lastFrontPageIssue: issue });
+      await ctx.db.patch(ledger._id, marks);
     }
   }
   for (const first of firsts) await ctx.db.patch(first._id, { reported: true, issue });
@@ -741,6 +757,8 @@ export async function finishWeekRun(ctx: MutationCtx, now: number, release?: Pap
     periodStart: build.periodEnd,
     build: undefined,
     ...(bestWeekMiles ? { bestWeekMiles } : {}),
+    // Only last issue's driver is skipped: an issue with no pick clears it.
+    lastFeatureDriverId: feature?.driverId,
     updatedAt: now,
   });
   await dropSpentTallies(ctx, easternDateKey(build.periodEnd));

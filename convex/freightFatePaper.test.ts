@@ -435,6 +435,59 @@ describe("the period an edition covers", () => {
   });
 });
 
+describe("the Driver of the week", () => {
+  async function editionRow(t: T, issue: number) {
+    const rows = (await dump(t)).freightFatePaperEditions as Array<Doc<"freightFatePaperEditions">>;
+    return rows.find((row) => row.issue === issue)!;
+  }
+  async function hankWeek(t: T, snapAt: number, deliveries: number, miles: number, monday: number, crashes = 0) {
+    await setSnapshot(t, "hank", snapAt, {
+      deliveries, milesDriven: miles, onTimeDeliveries: deliveries,
+      safetyRecord: {
+        citations: 0, seriousViolations: 0, majorOffenses: 0, fatigueEvents: 0,
+        carrierTerminations: 0, repossessions: 0, crashes, outOfServiceOrders: 0, cargoClaims: 0,
+      },
+    });
+    return run(t, monday);
+  }
+
+  test("is picked once, stored with the edition, and never the same driver two issues running", async () => {
+    const { t } = await buildWorld();
+    // Issue 1: Alice has the most to her name.
+    expect((await editionRow(t, 1)).feature).toEqual({
+      driverId: "alice", miles: 900, deliveries: 7, onTime: 7, newCities: 1, carrierKey: "northstar",
+    });
+    const paper = await edition(t);
+    const article = paper!.articles.find((row) => row.key === "driver_of_the_week")!;
+    expect(article.section).toBe("driver_of_the_week");
+    expect(article.paragraphs[0]).toMatch(/^\{@alice\} /);
+    expect(article.drivers).toEqual([{ driverId: "alice", displayName: "Alice Hauler" }]);
+    let state = (await dump(t)).freightFatePaperState[0] as Doc<"freightFatePaperState">;
+    expect(state.lastFeatureDriverId).toBe("alice");
+    const ledger = ((await dump(t)).freightFatePaperLedger as Array<Doc<"freightFatePaperLedger">>)
+      .find((row) => row.driverId === "alice")!;
+    expect(ledger.lastFeatureIssue).toBe(1);
+
+    // Issue 2: Hank. Issue 3: Hank again, so nobody. Issue 4: Hank once more.
+    await hankWeek(t, SNAP3, 26, 10_000, MON3);
+    expect((await editionRow(t, 2)).feature?.driverId).toBe("hank");
+    await hankWeek(t, SNAP3 + 7 * DAY, 32, 13_000, MON3 + 7 * DAY);
+    expect((await editionRow(t, 3)).feature).toBeUndefined();
+    expect((await edition(t))!.articles.some((row) => row.key === "driver_of_the_week")).toBe(false);
+    state = (await dump(t)).freightFatePaperState[0] as Doc<"freightFatePaperState">;
+    expect(state.lastFeatureDriverId).toBeUndefined();
+    await hankWeek(t, SNAP3 + 14 * DAY, 38, 16_000, MON3 + 14 * DAY);
+    expect((await editionRow(t, 4)).feature?.driverId).toBe("hank");
+  });
+
+  test("a driver with serious trouble that week is skipped", async () => {
+    const { t } = await buildWorld();
+    expect((await hankWeek(t, SNAP3, 26, 10_000, MON3, 1)).weekly).toMatchObject({ status: "published", issue: 2 });
+    expect((await editionRow(t, 2)).stories.some((story) => story.kind === "trouble_crashes")).toBe(true);
+    expect((await editionRow(t, 2)).feature).toBeUndefined();
+  });
+});
+
 describe("careers that changed under the paper", () => {
   test("a career switch and a restore from an older backup make no records", async () => {
     const { t } = await buildWorld();

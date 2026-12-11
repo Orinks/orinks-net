@@ -553,7 +553,7 @@ export type PaperStory = {
   pulled?: boolean;
 };
 
-function fnv1a(text: string) {
+export function fnv1a(text: string) {
   let hash = 0x811c9dc5;
   for (let index = 0; index < text.length; index += 1) {
     hash ^= text.charCodeAt(index);
@@ -563,7 +563,7 @@ function fnv1a(text: string) {
 }
 
 /** Whether a fact resolves to printable text for its slot type. */
-function factResolves(type: SlotType, value: FactValue | undefined) {
+export function factResolves(type: SlotType, value: FactValue | undefined) {
   switch (type) {
     case "driver":
     case "driverList":
@@ -628,7 +628,7 @@ export function driverMarker(driverId: string) {
   return `{@${driverId}}`;
 }
 
-function slotText(type: SlotType, value: FactValue | undefined, driverIds: string[]) {
+export function slotText(type: SlotType, value: FactValue | undefined, driverIds: string[]) {
   switch (type) {
     case "driver":
       return driverMarker(driverIds[0]);
@@ -738,6 +738,10 @@ export type StoredPaperEdition = {
     asOf: number;
     drivers: Array<{ driverId: string; miles: number; deliveries: number }>;
     carriers: Array<{ carrierKey: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
+  };
+  /** The Driver of the week, picked by the weekly job. Editions built before it have none. */
+  feature?: {
+    driverId: string; miles: number; deliveries: number; onTime: number; newCities: number; carrierKey?: string;
   };
 };
 

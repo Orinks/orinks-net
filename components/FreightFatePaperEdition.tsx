@@ -9,8 +9,9 @@ import type { PaperView, PaperViewSection, PaperViewTable } from "@/lib/freight-
 // article elements, no table of contents, one column (accessibility review,
 // 2026-11-22). The long per-driver sections (LIST_SECTIONS) print one list
 // item per story instead, so moving by heading is not a walk through every
-// driver (owner, 2026-12-10). Pure markup, so the owner's preview can draw it
-// in the browser.
+// driver (owner, 2026-12-10). A section's article is plain paragraphs right
+// after its h2, with no heading of its own (design consult, 2026-12-10). Pure
+// markup, so the owner's preview can draw it in the browser.
 
 export function PaperSegments({ segments }: { segments: PaperTextSegment[] }) {
   return (
@@ -69,6 +70,10 @@ function PaperSection({ section }: { section: PaperViewSection }) {
         {section.headingDay ? <>, <time dateTime={section.headingDay.iso}>{section.headingDay.label}</time></> : null}
       </h2>
       <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold">
+        {section.article?.paragraphs.map((paragraph, index) => (
+          <p key={`article-${index}`}><PaperSegments segments={paragraph} /></p>
+        ))}
+        {section.article?.link ? <p><a href={section.article.link.href}>{section.article.link.label}</a></p> : null}
         {section.paragraphs?.map((paragraph, index) => (
           <p key={index}>
             {section.asOf && index === 0
@@ -81,7 +86,7 @@ function PaperSection({ section }: { section: PaperViewSection }) {
           ? <PaperTable table={section.table} />
           : null}
         {section.tables?.map((table) => <PaperTable key={table.id} table={table} />)}
-        {section.asList ? (
+        {section.asList ? (section.stories.length > 0 ? (
           <ul>
             {section.stories.map((story) => (
               <li key={story.id}>
@@ -91,7 +96,7 @@ function PaperSection({ section }: { section: PaperViewSection }) {
               </li>
             ))}
           </ul>
-        ) : section.stories.map((story) => (
+        ) : null) : section.stories.map((story) => (
           <div key={story.id}>
             <h3><PaperSegments segments={story.headline} /></h3>
             {story.body.length > 0 || story.link ? (
