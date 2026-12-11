@@ -1,0 +1,66 @@
+{
+  "meta.description": {
+    "en": "A television station where every voice is a computer's.",
+    "t": "一家所有声音都来自电脑的电视台。"
+  },
+  "intro": {
+    "en": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+    "t": "一家所有声音都来自电脑的电视台：VocalWriter 的歌手、DECtalk、SSI-263 芯片，以及 Microsoft Sam、Mike 和 Mary。"
+  },
+  "afterHours.body": {
+    "en": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+    "t": "从开播到收台的一整夜电视：一部情景喜剧、几部动画片、一部纪录片、一个爱情故事、新闻、一个鬼故事和一部太空剧。"
+  },
+  "afterHours.length#other": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "共 {count} 段，{minutes} 分钟。"
+  },
+  "afterHours.listen": {
+    "en": "Listen to <name>After Hours</name>",
+    "t": "收听 <name>After Hours</name>"
+  },
+  "grimatonics.body": {
+    "en": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+    "t": "黑暗的童谣，以无伴奏合唱演唱，每一首都从它自己的年代被带到我们的年代。"
+  },
+  "grimatonics.length#other": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "共 {count} 首，{minutes} 分钟。"
+  },
+  "grimatonics.listen": {
+    "en": "Listen to <name>Grimatonics</name>",
+    "t": "收听 <name>Grimatonics</name>"
+  },
+  "player": {
+    "en": "Player",
+    "t": "播放器"
+  },
+  "player.help": {
+    "en": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+    "t": "按 Tab 移到时间轴，也就是播放器的第一个控件。读屏软件会在那里切换到焦点模式，普通按键就能用：Left 和 Right 后退和前进 10 秒，Page Up 和 Page Down 后退和前进 30 秒，Home 和 End 跳到开头和结尾，Space 播放或暂停。如果是浏览时读到那里，请自己打开焦点模式（NVDA+Space）。"
+  },
+  "player.notes": {
+    "en": "Notes for <title>{title}</title>",
+    "t": "<title>{title}</title> 的介绍"
+  },
+  "cast": {
+    "en": "Cast",
+    "t": "演员表"
+  },
+  "credits": {
+    "en": "Credits",
+    "t": "制作"
+  },
+  "sources": {
+    "en": "Sources",
+    "t": "资料来源"
+  },
+  "download": {
+    "en": "Download <title>{title}</title> (MP3, {size} MB)",
+    "t": "下载 <title>{title}</title>（MP3，{size} MB）"
+  },
+  "castLine": {
+    "en": "<voice>{name}:</voice> {roles}",
+    "t": "<voice>{name}：</voice>{roles}"
+  }
+}

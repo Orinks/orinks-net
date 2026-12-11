@@ -1,0 +1,20 @@
+{
+  "meta.description": "A television station where every voice is a computer's.",
+  "intro": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+  "afterHours.body": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+  "afterHours.length#one": "{count} segment, {minutes} minutes.",
+  "afterHours.length#other": "{count} segments, {minutes} minutes.",
+  "afterHours.listen": "Listen to <name>After Hours</name>",
+  "grimatonics.body": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+  "grimatonics.length#one": "{count} song, {minutes} minutes.",
+  "grimatonics.length#other": "{count} songs, {minutes} minutes.",
+  "grimatonics.listen": "Listen to <name>Grimatonics</name>",
+  "player": "Player",
+  "player.help": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+  "player.notes": "Notes for <title>{title}</title>",
+  "cast": "Cast",
+  "credits": "Credits",
+  "sources": "Sources",
+  "download": "Download <title>{title}</title> (MP3, {size} MB)",
+  "castLine": "<voice>{name}:</voice> {roles}"
+}

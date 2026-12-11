@@ -177,6 +177,45 @@ import jaWickets from "./ja/wickets.json";
 import trWickets from "./tr/wickets.json";
 import viWickets from "./vi/wickets.json";
 
+import enChannel3000 from "./en/channel-3000.json";
+import esChannel3000 from "./es/channel-3000.json";
+import frChannel3000 from "./fr/channel-3000.json";
+import deChannel3000 from "./de/channel-3000.json";
+import ptBrChannel3000 from "./pt-br/channel-3000.json";
+import itChannel3000 from "./it/channel-3000.json";
+import ruChannel3000 from "./ru/channel-3000.json";
+import plChannel3000 from "./pl/channel-3000.json";
+import zhCnChannel3000 from "./zh-cn/channel-3000.json";
+import jaChannel3000 from "./ja/channel-3000.json";
+import trChannel3000 from "./tr/channel-3000.json";
+import viChannel3000 from "./vi/channel-3000.json";
+
+import enAfterHours from "./en/after-hours.json";
+import esAfterHours from "./es/after-hours.json";
+import frAfterHours from "./fr/after-hours.json";
+import deAfterHours from "./de/after-hours.json";
+import ptBrAfterHours from "./pt-br/after-hours.json";
+import itAfterHours from "./it/after-hours.json";
+import ruAfterHours from "./ru/after-hours.json";
+import plAfterHours from "./pl/after-hours.json";
+import zhCnAfterHours from "./zh-cn/after-hours.json";
+import jaAfterHours from "./ja/after-hours.json";
+import trAfterHours from "./tr/after-hours.json";
+import viAfterHours from "./vi/after-hours.json";
+
+import enGrimatonics from "./en/grimatonics.json";
+import esGrimatonics from "./es/grimatonics.json";
+import frGrimatonics from "./fr/grimatonics.json";
+import deGrimatonics from "./de/grimatonics.json";
+import ptBrGrimatonics from "./pt-br/grimatonics.json";
+import itGrimatonics from "./it/grimatonics.json";
+import ruGrimatonics from "./ru/grimatonics.json";
+import plGrimatonics from "./pl/grimatonics.json";
+import zhCnGrimatonics from "./zh-cn/grimatonics.json";
+import jaGrimatonics from "./ja/grimatonics.json";
+import trGrimatonics from "./tr/grimatonics.json";
+import viGrimatonics from "./vi/grimatonics.json";
+
 export const english = {
   "common": enCommon,
   "client": enClient,
@@ -192,6 +231,9 @@ export const english = {
   "contact": enContact,
   "report": enReport,
   "site-pages": enSitePages,
+  "channel-3000": enChannel3000,
+  "after-hours": enAfterHours,
+  "grimatonics": enGrimatonics,
 };
 
 export type Namespace = keyof typeof english;
@@ -215,6 +257,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": esContact,
     "report": esReport,
     "site-pages": esSitePages,
+    "channel-3000": esChannel3000,
+    "after-hours": esAfterHours,
+    "grimatonics": esGrimatonics,
   },
   "fr": {
     "common": frCommon,
@@ -231,6 +276,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": frContact,
     "report": frReport,
     "site-pages": frSitePages,
+    "channel-3000": frChannel3000,
+    "after-hours": frAfterHours,
+    "grimatonics": frGrimatonics,
   },
   "de": {
     "common": deCommon,
@@ -247,6 +295,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": deContact,
     "report": deReport,
     "site-pages": deSitePages,
+    "channel-3000": deChannel3000,
+    "after-hours": deAfterHours,
+    "grimatonics": deGrimatonics,
   },
   "pt-br": {
     "common": ptBrCommon,
@@ -263,6 +314,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": ptBrContact,
     "report": ptBrReport,
     "site-pages": ptBrSitePages,
+    "channel-3000": ptBrChannel3000,
+    "after-hours": ptBrAfterHours,
+    "grimatonics": ptBrGrimatonics,
   },
   "it": {
     "common": itCommon,
@@ -279,6 +333,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": itContact,
     "report": itReport,
     "site-pages": itSitePages,
+    "channel-3000": itChannel3000,
+    "after-hours": itAfterHours,
+    "grimatonics": itGrimatonics,
   },
   "ru": {
     "common": ruCommon,
@@ -295,6 +352,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": ruContact,
     "report": ruReport,
     "site-pages": ruSitePages,
+    "channel-3000": ruChannel3000,
+    "after-hours": ruAfterHours,
+    "grimatonics": ruGrimatonics,
   },
   "pl": {
     "common": plCommon,
@@ -311,6 +371,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": plContact,
     "report": plReport,
     "site-pages": plSitePages,
+    "channel-3000": plChannel3000,
+    "after-hours": plAfterHours,
+    "grimatonics": plGrimatonics,
   },
   "zh-cn": {
     "common": zhCnCommon,
@@ -327,6 +390,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": zhCnContact,
     "report": zhCnReport,
     "site-pages": zhCnSitePages,
+    "channel-3000": zhCnChannel3000,
+    "after-hours": zhCnAfterHours,
+    "grimatonics": zhCnGrimatonics,
   },
   "ja": {
     "common": jaCommon,
@@ -343,6 +409,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": jaContact,
     "report": jaReport,
     "site-pages": jaSitePages,
+    "channel-3000": jaChannel3000,
+    "after-hours": jaAfterHours,
+    "grimatonics": jaGrimatonics,
   },
   "tr": {
     "common": trCommon,
@@ -359,6 +428,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": trContact,
     "report": trReport,
     "site-pages": trSitePages,
+    "channel-3000": trChannel3000,
+    "after-hours": trAfterHours,
+    "grimatonics": trGrimatonics,
   },
   "vi": {
     "common": viCommon,
@@ -375,5 +447,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "contact": viContact,
     "report": viReport,
     "site-pages": viSitePages,
+    "channel-3000": viChannel3000,
+    "after-hours": viAfterHours,
+    "grimatonics": viGrimatonics,
   },
 };

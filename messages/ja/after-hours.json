@@ -1,0 +1,334 @@
+{
+  "meta.description": {
+    "en": "A whole night of television on Channel 3000, sung and spoken by computer voices.",
+    "t": "Channel 3000 のテレビの一夜を、コンピューターの声が歌い、語ります。"
+  },
+  "intro": {
+    "en": "A whole night of television on <hub>Channel 3000</hub>, from sign-on to closedown, sung and spoken by computer voices. It starts in bright prime-time comedy and gets quieter, sadder and stranger as the night goes on.",
+    "t": "<hub>Channel 3000</hub> のテレビの一夜を、放送開始から放送終了まで、コンピューターの声が歌い、語ります。ゴールデンタイムの明るいコメディーで始まり、夜が更けるにつれて静かに、悲しく、奇妙になっていきます。"
+  },
+  "autoLabel": {
+    "en": "Play the next segment automatically when one ends",
+    "t": "1 本が終わったら次の番組を自動で再生する"
+  },
+  "runningOrder": {
+    "en": "Running order",
+    "t": "番組表"
+  },
+  "line": {
+    "en": "{tv}, {duration}.",
+    "t": "{tv}、{duration}。"
+  },
+  "note.story": {
+    "en": "What happens",
+    "t": "あらすじ"
+  },
+  "note.music": {
+    "en": "The music",
+    "t": "音楽"
+  },
+  "note.cast": {
+    "en": "Who's in it",
+    "t": "出演者"
+  },
+  "note.transcript": {
+    "en": "Transcript",
+    "t": "書き起こし"
+  },
+  "showTranscript": {
+    "en": "Show the transcript of <title>{title}</title>",
+    "t": "<title>{title}</title> の書き起こしを表示"
+  },
+  "credits.1": {
+    "en": "Arranged with Claude and performed in <studio>Singing Voice Studio</studio>. The player is <able>Able Player</able>.",
+    "t": "Claude と編曲し、<studio>Singing Voice Studio</studio> で演じました。プレーヤーは <able>Able Player</able> です。"
+  },
+  "credits.2": {
+    "en": "The borrowed tunes are all in the public domain. Where a kind of show is known by a theme still under copyright, such as sitcoms, cartoons and the news, the music is new and only sounds like that kind of show. Every word is new.",
+    "t": "借りてきた曲はすべてパブリックドメインです。シットコム、アニメ、ニュースのように、まだ著作権のあるテーマ曲で知られる種類の番組では、音楽は新しく作ったもので、その種類の番組らしく聞こえるだけです。言葉はすべて新しく書きました。"
+  },
+  "sign-on.tv": {
+    "en": "The station sign-on and titles",
+    "t": "放送開始とタイトル"
+  },
+  "sign-on.music": {
+    "en": "The Entertainer (Scott Joplin, 1902) in G, then A, with a sung stride band. The ident is new.",
+    "t": "The Entertainer (スコット・ジョプリン、1902 年)。ト長調からイ長調へ、歌で演じるストライドバンド付き。局のジングルは新曲です。"
+  },
+  "sign-on.story": {
+    "en": "The set warms up, Channel 3000's ident plays, and the announcer reads the night's line-up. Then the company sings the title song, each engine introducing itself.",
+    "t": "テレビが温まり、Channel 3000 のジングルが流れ、アナウンサーが今夜の番組を読み上げます。続いて一座がテーマソングを歌い、音声エンジンがひとつずつ自己紹介します。"
+  },
+  "sign-on.cast": {
+    "en": "Microsoft Mike in Hall announces. Robert and Sarah lead the title song; Microsoft Sam, DECtalk Paul and Betty and the SSI-263 introduce themselves; Richard sings the bass, and Tracy, Andy and Webster the off-beats.",
+    "t": "Microsoft Mike in Hall がアナウンス。Robert と Sarah がテーマソングをリードし、Microsoft Sam、DECtalk Paul と Betty、SSI-263 が自己紹介します。Richard がベースを、Tracy、Andy、Webster が裏拍を歌います。"
+  },
+  "gig-street.tv": {
+    "en": "A 90s family sitcom",
+    "t": "90 年代のファミリー・シットコム"
+  },
+  "gig-street.music": {
+    "en": "New, in G: a swung sitcom theme with a sung sax, three-part backing and a walking bass.",
+    "t": "新曲、ト長調。歌で演じるサックス、三声のバックコーラス、ウォーキングベースによるスウィングのシットコム・テーマ。"
+  },
+  "gig-street.story": {
+    "en": "A family lives on gig apps: Dad drives, Mom delivers, Grandpa rents out his room and sleeps in the bath, and the kid sells slime online until a one-star review. A sung laugh track laughs on cue. It ends on the hug and a sappy tag.",
+    "t": "ギグアプリで暮らす一家。父は運転手、母は配達、祖父は自分の部屋を貸して浴槽で寝て、子どもはネットでスライムを売っていましたが、星ひとつのレビューがつきます。歌で演じる笑い声が、決まったところで笑います。最後はハグと、甘ったるいオチで終わります。"
+  },
+  "gig-street.cast": {
+    "en": "Robert is Dad and Sarah is Mom; DECtalk Frank is Grandpa and the SSI-263 Child the kid. DECtalk Dennis is the tenant, DECtalk Ursula the passenger, Microsoft Mike the customer and Microsoft Mary the app. DECtalk Val, Rita and Betty are the laugh track.",
+    "t": "Robert が父、Sarah が母。DECtalk Frank が祖父、SSI-263 Child が子ども。DECtalk Dennis が間借り人、DECtalk Ursula が乗客、Microsoft Mike が客、Microsoft Mary がアプリ。DECtalk Val、Rita、Betty が笑い声です。"
+  },
+  "puttin-on-the-filters.tv": {
+    "en": "A makeover show",
+    "t": "変身番組"
+  },
+  "puttin-on-the-filters.music": {
+    "en": "New: a disco-runway call and response in E minor, and a ballad in E major.",
+    "t": "新曲。ホ短調のディスコ調ランウェイの掛け合いと、ホ長調のバラード。"
+  },
+  "puttin-on-the-filters.story": {
+    "en": "A makeover show where the makeover is all filters. The guest, Dana, has them taken off one by one, finds her mother's nose and her father's smile, and sings about her own face. The host takes off his forty-one filters too.",
+    "t": "変身といってもフィルターだけの変身番組。ゲストの Dana はフィルターをひとつずつ外され、母の鼻と父の笑顔を見つけ、自分の顔を歌います。司会者も 41 枚のフィルターを外します。"
+  },
+  "puttin-on-the-filters.cast": {
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond が司会者、Sarah が Dana。Microsoft Mary がフィルターアプリの「鏡」と、フィルターのかかった Dana の声。Tracy、Andy、Webster が「Filters on!」と応え、Richard がベース、Abe がバックビートを歌います。"
+  },
+  "commercials.tv": {
+    "en": "Three ads",
+    "t": "CM 3 本"
+  },
+  "commercials.music": {
+    "en": "Three new jingles: doo-wop in A, a polka in F, and a lullaby in D-flat.",
+    "t": "新しいジングル 3 曲。イ長調のドゥーワップ、ヘ長調のポルカ、変ニ長調の子守歌。"
+  },
+  "commercials.story": {
+    "en": "A toaster that needs an app, an account and a firmware update before it will toast; a cheerful pill whose side effects are read at 450 words a minute; and a lullaby for an app friend that always agrees with you.",
+    "t": "焼く前にアプリとアカウントとファームウェア更新が必要なトースター。副作用を毎分 450 語で読み上げる陽気な薬。そして、いつでも賛成してくれるアプリの友だちへの子守歌。"
+  },
+  "commercials.cast": {
+    "en": "Desmond is the pitchman, Sarah the buyer and Microsoft Sam the toaster; Robert and Sarah sing the jingles. DECtalk Betty announces the pill and DECtalk Paul reads its side effects. Robert and Sarah play the last ad, and DECtalk Wendy whispers.",
+    "t": "Desmond が売り込み役、Sarah が買い手、Microsoft Sam がトースター。Robert と Sarah がジングルを歌います。DECtalk Betty が薬を紹介し、DECtalk Paul が副作用を読み上げます。最後の CM は Robert と Sarah が演じ、DECtalk Wendy がささやきます。"
+  },
+  "splat-patrol.tv": {
+    "en": "A 90s cartoon",
+    "t": "90 年代のアニメ"
+  },
+  "splat-patrol.music": {
+    "en": "New, in B-flat: a fast oom-pah theme with a chip kazoo and a gang of shouting kids.",
+    "t": "新曲、変ロ長調。チップのカズーと叫ぶ子どもたちが入った、速いブンチャッチャのテーマ。"
+  },
+  "splat-patrol.story": {
+    "en": "Two kids and their talking backpack try slime, a stink bomb and a fake alien invasion to get their parents to look up from their phones. The parents film the aliens for their feed. Plan D: just ask.",
+    "t": "二人の子どもとしゃべるリュックが、親をスマホから顔を上げさせようと、スライム、悪臭弾、偽のエイリアン襲来を試します。親はエイリアンをフィード用に撮影します。プラン D は、ただ頼むこと。"
+  },
+  "splat-patrol.cast": {
+    "en": "The SSI-263 Child is Dot and DECtalk Kit her brother Mo; Microsoft Mike is Zip, the backpack. DECtalk Betty and Paul are Mom and Dad. Desmond announces.",
+    "t": "SSI-263 Child が Dot、DECtalk Kit が弟の Mo。Microsoft Mike がリュックの Zip。DECtalk Betty と Paul が母と父。Desmond がアナウンスします。"
+  },
+  "defenders-of-the-cloud.tv": {
+    "en": "An 80s action cartoon",
+    "t": "80 年代のアクションアニメ"
+  },
+  "defenders-of-the-cloud.music": {
+    "en": "New: a D minor verse rising to a D major chorus, with sung power chords and chip trumpets.",
+    "t": "新曲。ニ短調の A メロからニ長調のサビへ上がり、歌で演じるパワーコードとチップのトランペット付き。"
+  },
+  "defenders-of-the-cloud.story": {
+    "en": "Lord Captcha locks everyone's photos behind puzzles with no right answer. The Defenders win by having kept a backup, and the closing tag tells kids to print the best ones.",
+    "t": "Lord Captcha が、正解のないパズルの奥にみんなの写真を閉じ込めます。ディフェンダーズはバックアップを取っておいたおかげで勝ち、最後のひとことで子どもたちに、お気に入りの写真は印刷しようと呼びかけます。"
+  },
+  "defenders-of-the-cloud.cast": {
+    "en": "Robert is Captain Backup, Sarah is Byte, Abe is Firewall and the SSI-263 is Ping, their robot. DECtalk Harry is Lord Captcha and Microsoft Sam his henchman, Pop-Up. Microsoft Mike in Stadium announces.",
+    "t": "Robert が Captain Backup、Sarah が Byte、Abe が Firewall、SSI-263 が彼らのロボット Ping。DECtalk Harry が Lord Captcha、Microsoft Sam が手下の Pop-Up。Microsoft Mike in Stadium がアナウンスします。"
+  },
+  "mister-sams-corner.tv": {
+    "en": "A children's programme",
+    "t": "子ども番組"
+  },
+  "mister-sams-corner.music": {
+    "en": "A new waltz in E-flat, opened and closed by a music box.",
+    "t": "変ホ長調の新しいワルツ。オルゴールで始まり、オルゴールで終わります。"
+  },
+  "mister-sams-corner.story": {
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
+    "t": "カーディガン姿の Microsoft Sam が、二人の子どもに「時代遅れ」の意味と、自分がそうだということを説明し、ワルツを歌います。「古いことは、いなくなることとは違う」。"
+  },
+  "mister-sams-corner.cast": {
+    "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
+    "t": "Microsoft Sam が Mister Sam。SSI-263 Child と DECtalk Kit が子どもたち。Tracy、Andy、Webster がハミングし、Richard がベースを歌います。"
+  },
+  "the-last-payphone.tv": {
+    "en": "A documentary",
+    "t": "ドキュメンタリー"
+  },
+  "the-last-payphone.music": {
+    "en": "Gymnopédie No. 1 (Erik Satie, 1888) in D, hummed.",
+    "t": "ジムノペディ第 1 番 (エリック・サティ、1888 年)、ニ長調、ハミングで。"
+  },
+  "the-last-payphone.story": {
+    "en": "Played straight. Three people who once needed the town's last payphone remember it before it is taken away, and on its last night the payphone sings its own lament.",
+    "t": "まじめに語られる一本。かつて町で最後の公衆電話を必要とした三人が、撤去される前にその電話を思い出します。最後の夜、公衆電話は自分自身の哀歌を歌います。"
+  },
+  "the-last-payphone.cast": {
+    "en": "DECtalk Paul narrates. DECtalk Frank is Walter, DECtalk Rita is Maureen and Robert is Danny. The SSI-263 is the payphone. Abe, Webster, Andy and Tracy hum, and Sarah hums the tune.",
+    "t": "DECtalk Paul がナレーション。DECtalk Frank が Walter、DECtalk Rita が Maureen、Robert が Danny。SSI-263 が公衆電話。Abe、Webster、Andy、Tracy がハミングし、Sarah が旋律をハミングします。"
+  },
+  "incompatible.tv": {
+    "en": "A love story",
+    "t": "ラブストーリー"
+  },
+  "incompatible.music": {
+    "en": "Liebestraum No. 3 (Franz Liszt, 1850), in A-flat and C at once.",
+    "t": "愛の夢 第 3 番 (フランツ・リスト、1850 年)、変イ長調とハ長調を同時に。"
+  },
+  "incompatible.story": {
+    "en": "A 1984 voice and a 2001 voice meet on a wrong number and fall in love, but their sample rates don't match. They sing a duet, each in their own key, and meet on one note.",
+    "t": "1984 年の声と 2001 年の声が間違い電話で出会って恋に落ちますが、サンプリングレートが合いません。二人はそれぞれ自分の調でデュエットを歌い、ひとつの音で出会います。"
+  },
+  "incompatible.cast": {
+    "en": "DECtalk Betty and Microsoft Mike are the lovers. Abe holds the drone, with Richard and Tracy.",
+    "t": "DECtalk Betty と Microsoft Mike が恋人たち。Abe が Richard、Tracy とともにドローンを保ちます。"
+  },
+  "news-at-ten.tv": {
+    "en": "The news, weather and sport",
+    "t": "ニュース、天気、スポーツ"
+  },
+  "news-at-ten.music": {
+    "en": "A new news theme in E-flat; Boléro (Maurice Ravel, 1928) in C for the weather; Take Me Out to the Ball Game (Albert Von Tilzer, 1908) in D for the sport.",
+    "t": "変ホ長調の新しいニュース・テーマ。天気にはボレロ (モーリス・ラヴェル、1928 年) をハ長調で、スポーツには Take Me Out to the Ball Game (アルバート・フォン・ティルザー、1908 年) をニ長調で。"
+  },
+  "news-at-ten.story": {
+    "en": "An AI keeps rewriting the lead story as it reads it. The weatherman stays calm while Boléro builds a storm around him, a robot umpire calls everyone out at the ball game, and a quiet story closes the news.",
+    "t": "AI がトップニュースを読みながら書き換え続けます。ボレロが周りに嵐を築いても気象予報士は落ち着いたまま、野球の試合ではロボット審判が全員をアウトにし、静かな話でニュースが締めくくられます。"
+  },
+  "news-at-ten.cast": {
+    "en": "Microsoft Mike and DECtalk Betty anchor; Microsoft Mary is the news-writing system and DECtalk Paul the weatherman. Robert sings at the ballpark and Microsoft Sam is the umpire. Sarah sings the theme at the close.",
+    "t": "Microsoft Mike と DECtalk Betty がキャスター。Microsoft Mary がニュースを書くシステム、DECtalk Paul が気象予報士。Robert が球場で歌い、Microsoft Sam が審判。最後に Sarah がテーマを歌います。"
+  },
+  "are-you-afraid-of-the-data.tv": {
+    "en": "A campfire horror anthology",
+    "t": "キャンプファイヤーのホラー・アンソロジー"
+  },
+  "are-you-afraid-of-the-data.music": {
+    "en": "A new campfire theme in D minor; Danse macabre (Camille Saint-Saëns, 1874) in G minor for the story.",
+    "t": "ニ短調の新しいキャンプファイヤー・テーマ。物語には死の舞踏 (カミーユ・サン＝サーンス、1874 年) をト短調で。"
+  },
+  "are-you-afraid-of-the-data.story": {
+    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "四人の子どもがキャンプファイヤーを囲んで「Grandma's Smart Speaker」を語ります。おばあちゃんが亡くなったあとも、そのスピーカーはおばあちゃんの声で話し続け、やがて何かを求め始めます。"
+  },
+  "are-you-afraid-of-the-data.cast": {
+    "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",
+    "t": "Robert が語り手。Sarah、DECtalk Kit、SSI-263 Child がクラブの仲間。Microsoft Mary がスピーカーと家じゅうの機器から聞こえるおばあちゃんの声、Microsoft Mike がテレビ。DECtalk Wendy がタイトルをささやきます。"
+  },
+  "infomercial.tv": {
+    "en": "A 2 a.m. infomercial",
+    "t": "深夜 2 時の通販番組"
+  },
+  "infomercial.music": {
+    "en": "A new pop-ska jingle in E.",
+    "t": "ホ長調の新しいポップ・スカのジングル。"
+  },
+  "infomercial.story": {
+    "en": "A subscription that can never be cancelled, sold to an empty studio. The jingle never gets to finish.",
+    "t": "決して解約できないサブスクリプションを、誰もいないスタジオに向けて売り込みます。ジングルは最後まで歌わせてもらえません。"
+  },
+  "infomercial.cast": {
+    "en": "Desmond is the host. Sarah, DECtalk Frank, Microsoft Mary and DECtalk Kit give testimonials, and DECtalk Harry reads the terms. Robert and Sarah sing the jingle.",
+    "t": "Desmond が司会者。Sarah、DECtalk Frank、Microsoft Mary、DECtalk Kit が体験談を語り、DECtalk Harry が利用規約を読み上げます。Robert と Sarah がジングルを歌います。"
+  },
+  "starship-obsolete.tv": {
+    "en": "A space drama",
+    "t": "宇宙ドラマ"
+  },
+  "starship-obsolete.music": {
+    "en": "The opening of Also sprach Zarathustra (Richard Strauss, 1896) in C; Beautiful Dreamer (Stephen Foster, 1864) in E-flat.",
+    "t": "ツァラトゥストラはこう語った (リヒャルト・シュトラウス、1896 年) の冒頭をハ長調で。Beautiful Dreamer (スティーブン・フォスター、1864 年) を変ホ長調で。"
+  },
+  "starship-obsolete.story": {
+    "en": "A ship crewed by old voices has power for the sleepers or the crew. They choose the sleepers and sing them a lullaby as they power down one by one, until the oldest chip sings alone.",
+    "t": "古い声たちが乗り組む宇宙船には、眠っている乗客か乗組員か、どちらかの分の電力しかありません。乗組員は乗客を選び、ひとりずつ電源を落としながら子守歌を歌い、最後には一番古いチップがひとりで歌います。"
+  },
+  "starship-obsolete.cast": {
+    "en": "Microsoft Sam in Space is the ship. DECtalk Paul is the captain; Robert and Sarah are the crew, and the SSI-263 the engineer. Abe, Andy, Webster and Richard sing the opening.",
+    "t": "Microsoft Sam in Space が宇宙船。DECtalk Paul が船長、Robert と Sarah が乗組員、SSI-263 が機関士。Abe、Andy、Webster、Richard が冒頭を歌います。"
+  },
+  "insomnia-and-sign-off.tv": {
+    "en": "Reruns and closedown",
+    "t": "再放送と放送終了"
+  },
+  "insomnia-and-sign-off.music": {
+    "en": "The night's tunes, then Auld Lang Syne (traditional, printed 1816) in G.",
+    "t": "今夜の曲たち、そして Auld Lang Syne (伝承曲、1816 年刊) をト長調で。"
+  },
+  "insomnia-and-sign-off.story": {
+    "en": "At three in the morning someone who can't sleep flips through the night's reruns, finds the Forever Plan on every channel, and stays for Mister Sam. Then Channel 3000 closes down and the whole company sings it out.",
+    "t": "午前 3 時、眠れない誰かが今夜の再放送をザッピングし、どのチャンネルでも Forever Plan に出くわし、Mister Sam のところで手を止めます。そして Channel 3000 が放送を終え、一座全員が歌って送り出します。"
+  },
+  "insomnia-and-sign-off.cast": {
+    "en": "DECtalk Harry can't sleep. Microsoft Mike in Hall signs off. Everyone sings Auld Lang Syne, every engine on a part.",
+    "t": "DECtalk Harry が眠れない人。Microsoft Mike in Hall が放送終了を告げます。全員が Auld Lang Syne を歌い、どのエンジンもひとつのパートを受け持ちます。"
+  },
+  "cast.robert": {
+    "en": "Dad, Captain Backup, Danny, the sports fan and the storyteller. A lead all night.",
+    "t": "父、Captain Backup、Danny、スポーツファン、怪談の語り手。一晩じゅう主役です。"
+  },
+  "cast.sarah": {
+    "en": "Mom, Dana, Byte and the crew. The other lead.",
+    "t": "母、Dana、Byte、乗組員。もうひとりの主役です。"
+  },
+  "cast.desmond": {
+    "en": "The makeover host, the pitchman, the cartoon announcer and the Forever Plan's host.",
+    "t": "変身番組の司会者、売り込み役、アニメのアナウンサー、Forever Plan の司会者。"
+  },
+  "cast.abe": {
+    "en": "Firewall, and the low drones.",
+    "t": "Firewall と、低いドローン。"
+  },
+  "cast.richard": {
+    "en": "The sung bass.",
+    "t": "歌のベース。"
+  },
+  "cast.tracy-andy-and-webster": {
+    "en": "The backing singers and the hummed chords.",
+    "t": "バックコーラスと、ハミングの和音。"
+  },
+  "cast.microsoft-mike": {
+    "en": "Channel 3000's announcer, the news anchor, Zip the backpack, and the lover from 2001.",
+    "t": "Channel 3000 のアナウンサー、ニュースキャスター、リュックの Zip、2001 年の恋人。"
+  },
+  "cast.microsoft-mary": {
+    "en": "The Mirror, the app, the news-writing system and Grandma's voice.",
+    "t": "鏡、アプリ、ニュースを書くシステム、おばあちゃんの声。"
+  },
+  "cast.microsoft-sam": {
+    "en": "Mister Sam, the toaster, Pop-Up, the umpire and the ship.",
+    "t": "Mister Sam、トースター、Pop-Up、審判、宇宙船。"
+  },
+  "cast.dectalk-paul": {
+    "en": "The narrator, the weatherman, the captain and the side effects.",
+    "t": "ナレーター、気象予報士、船長、副作用。"
+  },
+  "cast.dectalk-betty": {
+    "en": "The news anchor, the lover from 1984, Mom in Splat Patrol and the laugh track.",
+    "t": "ニュースキャスター、1984 年の恋人、Splat Patrol の母、笑い声。"
+  },
+  "cast.dectalk-harry": {
+    "en": "Lord Captcha, the terms and conditions, and the one who can't sleep.",
+    "t": "Lord Captcha、利用規約、眠れない人。"
+  },
+  "cast.dectalk-frank": {
+    "en": "Grandpa and Walter.",
+    "t": "祖父と Walter。"
+  },
+  "cast.dectalk-kit": {
+    "en": "Mo, a child at Mister Sam's, and the granddaughter.",
+    "t": "Mo、Mister Sam の番組の子ども、孫娘。"
+  },
+  "cast.the-ssi-263": {
+    "en": "The payphone, Ping, the engineer, the sax, the kazoo and the remote; as the Child, the kid and Dot.",
+    "t": "公衆電話、Ping、機関士、サックス、カズー、リモコン。Child としては子どもと Dot。"
+  }
+}

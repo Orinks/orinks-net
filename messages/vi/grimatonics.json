@@ -1,0 +1,558 @@
+{
+  "meta.description": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on Channel 3000.",
+    "t": "Những bài đồng dao u tối, hát a cappella bằng giọng máy tính trên Channel 3000."
+  },
+  "intro": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on <hub>Channel 3000</hub>. Each song starts in the rhyme’s own time and walks it into ours. They run from the lightest to the darkest.",
+    "t": "Những bài đồng dao u tối, hát a cappella bằng giọng máy tính trên <hub>Channel 3000</hub>. Mỗi bài bắt đầu ở thời của bài đồng dao và dẫn nó đến thời của chúng ta. Các bài được xếp từ nhẹ nhàng nhất đến u tối nhất."
+  },
+  "autoLabel": {
+    "en": "Play the next song automatically when one ends",
+    "t": "Tự động phát bài tiếp theo khi một bài kết thúc"
+  },
+  "songs": {
+    "en": "Songs",
+    "t": "Bài hát"
+  },
+  "songs.intro": {
+    "en": "Many famous “dark origins” were made up long after the rhymes. Each song’s notes keep what is on record apart from what is only folklore.",
+    "t": "Nhiều \"nguồn gốc đen tối\" nổi tiếng được bịa ra rất lâu sau khi có bài đồng dao. Ghi chú của từng bài tách những gì có ghi chép khỏi những gì chỉ là truyền thuyết."
+  },
+  "line": {
+    "en": "{tagline} From {origin}, {duration}.",
+    "t": "{tagline} Xuất xứ: {origin}, {duration}."
+  },
+  "note.tune": {
+    "en": "Tune and key",
+    "t": "Giai điệu và giọng"
+  },
+  "note.onRecord": {
+    "en": "On record",
+    "t": "Có ghi chép"
+  },
+  "note.folklore": {
+    "en": "Folklore",
+    "t": "Truyền thuyết"
+  },
+  "note.modern": {
+    "en": "Today",
+    "t": "Ngày nay"
+  },
+  "note.trivia": {
+    "en": "Trivia",
+    "t": "Chuyện bên lề"
+  },
+  "note.singers": {
+    "en": "Who sings",
+    "t": "Ai hát"
+  },
+  "note.lyrics": {
+    "en": "Lyrics",
+    "t": "Lời bài hát"
+  },
+  "showLyrics": {
+    "en": "Show the words to <title>{title}</title>",
+    "t": "Hiện lời bài <title>{title}</title>"
+  },
+  "cast.intro": {
+    "en": "Every part is a singer. Instruments only open and close a few songs.",
+    "t": "Mỗi vai là một ca sĩ. Nhạc cụ chỉ mở đầu và kết thúc vài bài."
+  },
+  "credits.1": {
+    "en": "Grimatonics borrows its idea, and the way this page works, from <robatonics>Robatonics at L-Works</robatonics>, a group of robot singers who bring you songbook standards. Go and listen to them.",
+    "t": "Grimatonics mượn ý tưởng, và cách trang này hoạt động, từ <robatonics>Robatonics ở L-Works</robatonics>, một nhóm ca sĩ robot hát các ca khúc kinh điển. Hãy ghé nghe họ."
+  },
+  "credits.2": {
+    "en": "Arranged with Claude and sung by <vw>VocalWriter Studio</vw>. The player is <able>Able Player</able>.",
+    "t": "Phối khí cùng Claude và do <vw>VocalWriter Studio</vw> hát. Trình phát là <able>Able Player</able>."
+  },
+  "credits.3": {
+    "en": "The traditional tunes are in the public domain. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> and <r>Who Killed Cock Robin</r> are set to new tunes.",
+    "t": "Các giai điệu truyền thống thuộc phạm vi công cộng. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> và <r>Who Killed Cock Robin</r> được phổ giai điệu mới."
+  },
+  "baa-baa-black-sheep.tagline": {
+    "en": "The platform takes its cut.",
+    "t": "Nền tảng lấy phần của nó."
+  },
+  "baa-baa-black-sheep.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "baa-baa-black-sheep.tune": {
+    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
+    "t": "Giai điệu Twinkle Twinkle, \"Ah! vous dirai-je, maman\" (1761), ở Đô thứ, với nhạc quảng cáo của ứng dụng ở giọng trưởng."
+  },
+  "baa-baa-black-sheep.onRecord": {
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
+    "t": "In lần đầu ở London năm 1744, khi cả ba túi đều được cho đi. Khoảng năm 1765 xuất hiện một kết thúc mới: \"Nhưng chẳng túi nào cho cậu bé khóc trong ngõ\", in phía trên một lời răn: \"Thói xấu dễ thắng hôm nay hơn ngày mai.\""
+  },
+  "baa-baa-black-sheep.folklore": {
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
+    "t": "Chuyện ba túi len là thuế len thời trung cổ, mỗi phần ba cho vua và nhà thờ, có từ năm 1930 và không có bằng chứng. Một loại thuế xuất khẩu len thật sự bắt đầu năm 1275, nhưng đó là phí cố định cho mỗi bao. \"Lệnh cấm\" bài đồng dao vào thập niên 1980 phần lớn là do báo lá cải bịa ra."
+  },
+  "baa-baa-black-sheep.modern": {
+    "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
+    "t": "Con cừu là người lao động tự do: một túi cho ứng dụng, một túi cho thuật toán, năm sao, và mỗi năm người xén lông lại được ít hơn."
+  },
+  "baa-baa-black-sheep.singers": {
+    "en": "Robert leads; Sarah is the driver, Abe the master and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert hát chính; Sarah là tài xế, Abe là ông chủ, Desmond là ứng dụng; Richard hát bè trầm; Tracy, Andy và Webster ngân nga."
+  },
+  "baa-baa-black-sheep.trivia.1": {
+    "en": "The oldest known recording of computer music is a Ferranti Mark 1 in Manchester playing this tune, recorded by the BBC in 1951.",
+    "t": "Bản ghi âm nhạc máy tính cổ nhất được biết đến là cảnh một chiếc Ferranti Mark 1 ở Manchester chơi giai điệu này, do BBC thu năm 1951."
+  },
+  "baa-baa-black-sheep.trivia.2": {
+    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
+    "t": "\"Yes sir, yes sir, three bags full, sir\" đã mang nghĩa một kẻ dưới quyền khúm núm ít nhất từ năm 1910."
+  },
+  "pop-goes-the-weasel.tagline": {
+    "en": "Pawn it on Monday, buy it back on payday.",
+    "t": "Cầm đồ thứ Hai, chuộc lại ngày lĩnh lương."
+  },
+  "pop-goes-the-weasel.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "pop-goes-the-weasel.tune": {
+    "en": "The 1850s dance tune, in C minor, 6/8.",
+    "t": "Giai điệu khiêu vũ thập niên 1850, ở Đô thứ, nhịp 6/8."
+  },
+  "pop-goes-the-weasel.onRecord": {
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
+    "t": "Một cơn sốt giai điệu khiêu vũ ở London thập niên 1850; đoạn về City Road đã được in vào năm 1856. The Eagle là một quán rượu có thật trên City Road, được xây lại thành nhà hát ca vũ năm 1825, còn \"pop\" là tiếng lóng chỉ việc đem đồ đi cầm."
+  },
+  "pop-goes-the-weasel.folklore": {
+    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
+    "t": "Không ai biết \"con chồn\" là gì. Những phỏng đoán thường gặp là bàn là của thợ may và tiếng lóng vần điệu chỉ chiếc áo khoác (\"weasel and stoat\")."
+  },
+  "pop-goes-the-weasel.modern": {
+    "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
+    "t": "Vòng cầm đồ rồi chuộc lại hằng tuần chưa bao giờ biến mất: nay nó là khoản vay chờ lương và ứng dụng mua trước trả sau."
+  },
+  "pop-goes-the-weasel.singers": {
+    "en": "Robert and Sarah lead, Abe is the pawnbroker and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert và Sarah hát chính, Abe là chủ tiệm cầm đồ, Desmond là ứng dụng; Richard hát bè trầm; Tracy, Andy và Webster ngân nga."
+  },
+  "pop-goes-the-weasel.trivia.1": {
+    "en": "It is the tune most jack-in-the-box toys play before the lid pops open.",
+    "t": "Đây là giai điệu mà hầu hết hộp hình nhân bật lò xo chơi trước khi nắp bật mở."
+  },
+  "london-bridge.tagline": {
+    "en": "Who will pay when the concrete cracks?",
+    "t": "Ai sẽ trả khi bê tông nứt?"
+  },
+  "london-bridge.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "london-bridge.tune": {
+    "en": "The traditional tune, in E minor, as a slow dance in 3/4.",
+    "t": "Giai điệu truyền thống, ở Mi thứ, như một điệu nhảy chậm nhịp 3/4."
+  },
+  "london-bridge.onRecord": {
+    "en": "The stone bridge stood from 1209 on 19 arches, with houses on it. In 1269 Henry III gave its income to Queen Eleanor; in the winter of 1281 ice took out five arches, and in 1282 the City set up a trust so the tolls paid for repairs. Traitors' heads were boiled, tarred and set over its gate from 1305 to 1661.",
+    "t": "Cây cầu đá đứng từ năm 1209 trên 19 nhịp vòm, có nhà cửa trên cầu. Năm 1269 vua Henry III giao nguồn thu của cầu cho hoàng hậu Eleanor; mùa đông năm 1281 băng cuốn mất năm nhịp, và năm 1282 City lập một quỹ để tiền phí qua cầu chi trả việc sửa chữa. Từ năm 1305 đến năm 1661, đầu những kẻ phản bội bị luộc, quét hắc ín và cắm trên cổng cầu."
+  },
+  "london-bridge.folklore": {
+    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "Không có gì ủng hộ các chuyện kể rằng \"quý bà xinh đẹp\" là hoàng hậu Eleanor (văn bản cổ nhất, năm 1744, ghi \"Dance over my Lady Lee\"), rằng một đứa trẻ bị chôn vào móng cầu (chưa từng tìm thấy hài cốt), hay rằng bài đồng dao nhắc đến một cuộc tấn công của người Viking năm 1014 (một dịch giả đã mượn câu đồng dao năm 1844)."
+  },
+  "london-bridge.modern": {
+    "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
+    "t": "Cổ đông thu phí qua cầu, cổ tức cứ tăng mãi, và chẳng ai trả tiền khi bê tông nứt."
+  },
+  "london-bridge.singers": {
+    "en": "Robert leads; Andy calls each line, and Desmond, Abe and Webster shout it back; Sarah is the lady; Abe and Richard sing the heads on the gate; Richard sings the falling bass.",
+    "t": "Robert hát chính; Andy xướng từng câu, Desmond, Abe và Webster hô đáp lại; Sarah là quý bà; Abe và Richard hát những chiếc đầu trên cổng; Richard hát bè trầm đi xuống."
+  },
+  "london-bridge.trivia.1": {
+    "en": "In 1968 the 1831 bridge was sold to Robert McCulloch and rebuilt at Lake Havasu City, Arizona. The story that he thought he was buying Tower Bridge is false.",
+    "t": "Năm 1968, cây cầu xây năm 1831 được bán cho Robert McCulloch và dựng lại ở Lake Havasu City, Arizona. Chuyện ông tưởng mình mua cầu Tower Bridge là sai."
+  },
+  "london-bridge.trivia.2": {
+    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "\"London Bridge is down\" là mật hiệu báo tin nữ hoàng Elizabeth II qua đời."
+  },
+  "wee-willie-winkie.tagline": {
+    "en": "Always at the window.",
+    "t": "Lúc nào cũng ở bên cửa sổ."
+  },
+  "wee-willie-winkie.origin": {
+    "en": "Scotland",
+    "t": "Scotland"
+  },
+  "wee-willie-winkie.tune": {
+    "en": "A new tune in A Dorian, with Scottish short-long rhythms over a sung bagpipe drone.",
+    "t": "Một giai điệu mới ở La Dorian, với nhịp ngắn-dài kiểu Scotland trên nền âm kèn túi được hát."
+  },
+  "wee-willie-winkie.onRecord": {
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
+    "t": "William Miller, một thợ tiện gỗ ở Glasgow, đã xuất bản bài này bằng tiếng Scots năm 1841: Willie chạy khắp thị trấn trong bộ đồ ngủ, \"gõ vào cửa sổ, gọi ở ổ khóa\". Đoạn đầu cổ hơn, khoảng năm 1820. Miller chết nghèo năm 1872, trong một ngôi mộ không tên; một tượng đài dựng sau này gọi ông là \"Thi sĩ của phòng trẻ\"."
+  },
+  "wee-willie-winkie.folklore": {
+    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "\"Willie Winkie\" từng là biệt danh của vua William III, nhưng không có gì nối bài đồng dao với ông."
+  },
+  "wee-willie-winkie.modern": {
+    "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
+    "t": "Kẻ canh ở cửa sổ giờ là camera chuông cửa hay con mắt kính trong chiếc đèn ngủ, và giọng một người lạ vang ra từ loa."
+  },
+  "wee-willie-winkie.singers": {
+    "en": "Robert leads; Sarah and Webster add harmony, then Andy; Richard and Abe hold the drone; Desmond knocks.",
+    "t": "Robert hát chính; Sarah và Webster thêm bè, rồi đến Andy; Richard và Abe giữ âm nền; Desmond gõ cửa."
+  },
+  "wee-willie-winkie.trivia.1": {
+    "en": "Rudyard Kipling used the name for a story in 1888, and Shirley Temple starred in the 1937 film.",
+    "t": "Rudyard Kipling dùng cái tên này cho một truyện ngắn năm 1888, và Shirley Temple đóng vai chính trong bộ phim năm 1937."
+  },
+  "sing-a-song-of-sixpence.tagline": {
+    "en": "The king counts; the maid bleeds.",
+    "t": "Nhà vua đếm tiền; cô hầu chảy máu."
+  },
+  "sing-a-song-of-sixpence.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "sing-a-song-of-sixpence.tune": {
+    "en": "The traditional British tune, sung as a barbershop quartet in F.",
+    "t": "Giai điệu truyền thống của Anh, hát theo lối tứ ca barbershop ở Fa."
+  },
+  "sing-a-song-of-sixpence.onRecord": {
+    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "Bản in đầu tiên, năm 1744, nướng \"hai mươi bốn cậu bé hư\" trong chiếc bánh; khoảng năm 1780 chúng được thay bằng chim sáo đen. Trong văn bản đầy đủ cổ nhất, cô hầu bị một con chim ác là mổ đứt mũi. Bánh nướng chim sống là có thật: một cuốn sách nấu ăn in bằng tiếng Anh năm 1598 hướng dẫn làm loại bánh mà khi cắt ra, chim sẽ bay ra."
+  },
+  "sing-a-song-of-sixpence.folklore": {
+    "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
+    "t": "Không có bằng chứng nào nối bài này với vua Henry VIII và các bà vợ, với 24 giờ trong ngày hay với mật mã in Kinh Thánh. Chuyện Râu Đen dùng bài đồng dao để tuyển hải tặc là một trò lừa do Snopes cài vào năm 1999."
+  },
+  "sing-a-song-of-sixpence.modern": {
+    "en": "Fortunes are counted in billions while warehouses fill with machines. A worker's injury is filed as the cost of doing business.",
+    "t": "Của cải được đếm bằng hàng tỷ trong khi nhà kho chật kín máy móc. Chấn thương của một công nhân được ghi sổ như chi phí kinh doanh."
+  },
+  "sing-a-song-of-sixpence.singers": {
+    "en": "Robert sings the tune, Andy the tenor, Webster the baritone and Richard the bass; Sarah sings the 1744 ending alone.",
+    "t": "Robert hát giai điệu, Andy bè tenor, Webster bè baritone, Richard bè trầm; Sarah hát một mình đoạn kết năm 1744."
+  },
+  "sing-a-song-of-sixpence.trivia.1": {
+    "en": "Sixpence coins were minted from 1551 to 1980.",
+    "t": "Đồng sáu xu được đúc từ năm 1551 đến năm 1980."
+  },
+  "sing-a-song-of-sixpence.trivia.2": {
+    "en": "A gentler verse, added in the 1800s, sends little Jenny Wren to put the maid's nose back on.",
+    "t": "Một đoạn hiền hơn, thêm vào thế kỷ 19, sai cô bé Jenny Wren đến gắn lại mũi cho cô hầu."
+  },
+  "the-old-woman-who-lived-in-a-shoe.tagline": {
+    "en": "One cramped room.",
+    "t": "Một căn phòng chật chội."
+  },
+  "the-old-woman-who-lived-in-a-shoe.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tune": {
+    "en": "A new tune in D minor, sung in mono: every voice in the middle, in one room.",
+    "t": "Một giai điệu mới ở Rê thứ, hát mono: mọi giọng đều ở giữa, trong một căn phòng."
+  },
+  "the-old-woman-who-lived-in-a-shoe.onRecord": {
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
+    "t": "In lần đầu khoảng năm 1784. Một bản năm 1797 kể bà gõ vào đầu bọn trẻ bằng chiếc vồ mượn được và đặt mua quan tài; một bản Scotland in năm 1843 thấy bọn trẻ \"đều nằm chết\", rồi \"đều nằm cười\"."
+  },
+  "the-old-woman-who-lived-in-a-shoe.folklore": {
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
+    "t": "Chưa ai chứng minh được bà là hoàng hậu Caroline hay vua George II, hay chiếc giày là bùa cầu con. Chuyện \"Mother Goose\" là một người phụ nữ có thật ở Boston là một câu chuyện năm 1864."
+  },
+  "the-old-woman-who-lived-in-a-shoe.modern": {
+    "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
+    "t": "Nhiều gia đình sống trong một phòng duy nhất và chờ những chiếc nôi không bao giờ đến, sáu tuần thành một năm."
+  },
+  "the-old-woman-who-lived-in-a-shoe.singers": {
+    "en": "Sarah is the mother; Tracy, Andy, Desmond and Webster are the children.",
+    "t": "Sarah là người mẹ; Tracy, Andy, Desmond và Webster là bọn trẻ."
+  },
+  "the-old-woman-who-lived-in-a-shoe.trivia.1": {
+    "en": "Old shoes, many of them children's, have been found hidden in the walls and chimneys of old houses; one museum's index lists about 2,000.",
+    "t": "Người ta đã tìm thấy những chiếc giày cũ, nhiều chiếc là giày trẻ em, giấu trong tường và ống khói của những ngôi nhà cổ; danh mục của một bảo tàng liệt kê khoảng 2.000 chiếc."
+  },
+  "ring-a-ring-o-roses.tagline": {
+    "en": "We all fall down, and we forget.",
+    "t": "Tất cả chúng ta ngã xuống, rồi quên."
+  },
+  "ring-a-ring-o-roses.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "ring-a-ring-o-roses.tune": {
+    "en": "The familiar playground chant, in D.",
+    "t": "Bài đồng dao sân chơi quen thuộc, ở Rê."
+  },
+  "ring-a-ring-o-roses.onRecord": {
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
+    "t": "Họ hàng cổ nhất của nó là một bài Đức năm 1796: ba đứa trẻ ngồi dưới bụi cây cơm cháy và cùng kêu \"husch\". Đến năm 1883, tiếng hắt hơi đã là tiếng động trong trò chơi, còn \"ngã xuống\" là cúi chào."
+  },
+  "ring-a-ring-o-roses.folklore": {
+    "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
+    "t": "Cách giải thích về dịch hạch là truyền thuyết về truyền thuyết: mãi đến sau Thế chiến thứ hai mới có người viết rằng bài đồng dao liên quan đến dịch hạch, và các triệu chứng cũng không khớp."
+  },
+  "ring-a-ring-o-roses.modern": {
+    "en": "A pandemic brings masks and lockdowns, then is quickly forgotten while the next outbreaks gather.",
+    "t": "Một đại dịch mang đến khẩu trang và phong tỏa, rồi nhanh chóng bị quên trong khi những đợt bùng phát tiếp theo đang hình thành."
+  },
+  "ring-a-ring-o-roses.singers": {
+    "en": "Everyone sings in unison; two voices leave after each verse until Robert is alone.",
+    "t": "Mọi người hát đồng thanh; sau mỗi đoạn có hai giọng rời đi, cho đến khi chỉ còn Robert."
+  },
+  "ring-a-ring-o-roses.trivia.1": {
+    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
+    "t": "Một bản nhại năm 1949 hát: \"A pocket full of uranium, Hiro, shima, all fall down!\""
+  },
+  "ring-a-ring-o-roses.trivia.2": {
+    "en": "In 2020 it was suggested as a hand-washing song.",
+    "t": "Năm 2020, nó được đề xuất làm bài hát rửa tay."
+  },
+  "ladybird-ladybird.tagline": {
+    "en": "Your house is on fire.",
+    "t": "Nhà bạn đang cháy."
+  },
+  "ladybird-ladybird.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "ladybird-ladybird.tune": {
+    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "Hát theo giai điệu \"Schlaf, Kindlein, schlaf\", bài ru của Đức (1781); mỗi đoạn giọng lại lên nửa cung."
+  },
+  "ladybird-ladybird.onRecord": {
+    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
+    "t": "Bản in đầu tiên, năm 1744, kết thúc bằng \"Con của ngươi sẽ bị thiêu\"; khoảng năm 1780 một thợ in làm dịu thành \"đã đi rồi\". Một bản dài hơn, khoảng năm 1840, cứu cô bé Ann trốn dưới chiếc lồng ấp giường. \"Lady\" là Đức Mẹ, Đức Trinh Nữ Maria."
+  },
+  "ladybird-ladybird.folklore": {
+    "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
+    "t": "Không có bằng chứng sớm nào về việc nông dân đốt ruộng hoa bia cùng lũ bọ rùa, hay về người Công giáo bị truy đuổi ở nước Anh theo đạo Tin Lành."
+  },
+  "ladybird-ladybird.modern": {
+    "en": "Wildfire takes the house, and the insurer is gone before the smoke. The children breathe it.",
+    "t": "Cháy rừng lấy đi ngôi nhà, và hãng bảo hiểm biến mất trước cả làn khói. Bọn trẻ hít thở làn khói ấy."
+  },
+  "ladybird-ladybird.singers": {
+    "en": "Robert and Sarah, alone.",
+    "t": "Chỉ Robert và Sarah."
+  },
+  "ladybird-ladybird.trivia.1": {
+    "en": "Iona and Peter Opie began their lifetime's work on nursery rhymes after one of them said this rhyme to a ladybird.",
+    "t": "Iona và Peter Opie bắt đầu công trình cả đời về đồng dao sau khi một trong hai người đọc bài này cho một con bọ rùa."
+  },
+  "ladybird-ladybird.trivia.2": {
+    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
+    "t": "Người anh em song sinh ở Đức, \"Maikäfer, flieg!\", được hát theo cùng bài ru: \"Cha đang ra trận, Pomerania đã cháy rụi.\""
+  },
+  "malbrough.tagline": {
+    "en": "He'll never come back.",
+    "t": "Chàng sẽ không bao giờ trở về."
+  },
+  "malbrough.origin": {
+    "en": "France and Spain",
+    "t": "Pháp và Tây Ban Nha"
+  },
+  "malbrough.tune": {
+    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
+    "t": "Giai điệu \"For He's a Jolly Good Fellow\", ở Fa, như một hành khúc."
+  },
+  "malbrough.onRecord": {
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "Malbrough là công tước Marlborough. Bài hát xuất hiện vào thập niên 1760: chàng ra trận, phu nhân trèo lên tháp, một tiểu đồng áo đen mang tin chàng đã được chôn cất, và mọi người đi ngủ, \"kẻ với vợ mình, người thì một mình\". Bài hát thành cơn sốt sau khi Marie Antoinette nghe nó năm 1781."
+  },
+  "malbrough.folklore": {
+    "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
+    "t": "Hai chuyện về nguồn gốc của nó không có cơ sở: rằng một người lính sáng tác năm 1709 khi Marlborough bị báo tử nhầm, và rằng giai điệu có từ thời Thập tự chinh."
+  },
+  "malbrough.modern": {
+    "en": "Soldiers still go to war and families still wait. Some of the dead come home without a name.",
+    "t": "Lính vẫn ra trận và gia đình vẫn chờ đợi. Một số người chết trở về nhà không có tên."
+  },
+  "malbrough.singers": {
+    "en": "Robert tells it, Abe is the page and Sarah the lady; Webster, Desmond, Andy, Abe and Richard roar the refrain; Desmond plays the drum.",
+    "t": "Robert kể chuyện, Abe là tiểu đồng, Sarah là phu nhân; Webster, Desmond, Andy, Abe và Richard gầm vang điệp khúc; Desmond đánh trống."
+  },
+  "malbrough.trivia.1": {
+    "en": "Beethoven used the tune for the French army in Wellington's Victory (1813).",
+    "t": "Beethoven dùng giai điệu này cho quân Pháp trong Chiến thắng của Wellington (1813)."
+  },
+  "malbrough.trivia.2": {
+    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
+    "t": "Ở Mỹ, cùng giai điệu đó trở thành \"The Bear Went Over the Mountain\"."
+  },
+  "brahms-lullaby.tagline": {
+    "en": "If God wills, you'll wake again.",
+    "t": "Nếu Chúa muốn, con sẽ lại thức dậy."
+  },
+  "brahms-lullaby.origin": {
+    "en": "Germany",
+    "t": "Đức"
+  },
+  "brahms-lullaby.tune": {
+    "en": "Brahms's own tune (1868), in E-flat.",
+    "t": "Giai điệu của chính Brahms (1868), ở Mi giáng."
+  },
+  "brahms-lullaby.onRecord": {
+    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
+    "t": "Lời là một bài vè dân gian in năm 1808: \"sáng mai, nếu Chúa muốn, con sẽ lại được đánh thức.\" Brahms phổ nhạc cho một người bạn, Bertha Faber, khi con trai thứ hai của bà ra đời, và giấu trong phần piano một bài hát bà từng hát cho ông nghe. Lời tiếng Anh mà phần lớn mọi người hát, in vào khoảng năm 1886, bỏ đi câu \"nếu Chúa muốn\"."
+  },
+  "brahms-lullaby.folklore": {
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
+    "t": "Ý cho rằng câu hát nói về những em bé chết trong đêm là cách hiểu hiện đại. Trong tiếng Đức đó chỉ là một câu \"nếu Chúa cho phép\" bình thường."
+  },
+  "brahms-lullaby.modern": {
+    "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
+    "t": "Trẻ em được cho ngủ ở hành lang và phòng tắm trong tiếng còi báo động, dưới bầu trời nơi máy móc chọn mục tiêu."
+  },
+  "brahms-lullaby.singers": {
+    "en": "Sarah sings it, with Robert; Webster and Tracy hum; Andy and Desmond are the siren.",
+    "t": "Sarah hát, cùng Robert; Webster và Tracy ngân nga; Andy và Desmond là tiếng còi báo động."
+  },
+  "brahms-lullaby.trivia.1": {
+    "en": "It was first performed in Vienna in 1869, with Clara Schumann at the piano.",
+    "t": "Bài được trình diễn lần đầu ở Vienna năm 1869, với Clara Schumann đệm piano."
+  },
+  "row-row-row-your-boat.tagline": {
+    "en": "Gently down the stream.",
+    "t": "Nhẹ nhàng xuôi dòng."
+  },
+  "row-row-row-your-boat.origin": {
+    "en": "USA",
+    "t": "Mỹ"
+  },
+  "row-row-row-your-boat.tune": {
+    "en": "The 1881 tune, in D, ending as a round.",
+    "t": "Giai điệu năm 1881, ở Rê, kết thúc bằng hát luân phiên."
+  },
+  "row-row-row-your-boat.onRecord": {
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
+    "t": "Lời xuất hiện lần đầu năm 1852, trong một bài hát của sân khấu minstrel tô mặt đen, với một giai điệu khác; điệp khúc của nó là \"Những gì đã qua là đã mất, bạn biết đấy, tương lai chỉ là giấc mơ\". Giai điệu và câu \"Đời chỉ là giấc mơ\" xuất hiện lần đầu năm 1881, dưới dạng hát luân phiên."
+  },
+  "row-row-row-your-boat.folklore": {
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
+    "t": "Cho rằng con thuyền là chuyến đò của người chết, hay bài hát là một lời dạy của nhà Phật, là cách hiểu hiện đại. Những đoạn về \"dòng sông lạnh giá\" trên mạng thuộc về một bài khác, \"Michael, Row the Boat Ashore\"."
+  },
+  "row-row-row-your-boat.modern": {
+    "en": "Small boats set out with too many aboard, and some never reach the shore.",
+    "t": "Những chiếc thuyền nhỏ ra khơi với quá nhiều người, và có chiếc không bao giờ cập bờ."
+  },
+  "row-row-row-your-boat.singers": {
+    "en": "Robert and Sarah sing the verses; Andy and Webster join the round; Richard rows.",
+    "t": "Robert và Sarah hát các đoạn; Andy và Webster vào phần hát luân phiên; Richard chèo thuyền."
+  },
+  "row-row-row-your-boat.trivia.1": {
+    "en": "The 1881 tune is credited to E. O. Lyte, who was ten years old in 1852.",
+    "t": "Giai điệu năm 1881 được ghi cho E. O. Lyte, người mới mười tuổi vào năm 1852."
+  },
+  "row-row-row-your-boat.trivia.2": {
+    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
+    "t": "Bài thơ năm 1871 của Lewis Carroll trôi \"xuôi dòng\" và hỏi: \"Đời, là gì nếu không phải giấc mơ?\""
+  },
+  "oranges-and-lemons.tagline": {
+    "en": "The bells call in the debts.",
+    "t": "Chuông đòi nợ."
+  },
+  "oranges-and-lemons.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "oranges-and-lemons.tune": {
+    "en": "The traditional tune and bass line (Walter Crane, 1877), in A.",
+    "t": "Giai điệu và bè trầm truyền thống (Walter Crane, 1877), ở La."
+  },
+  "oranges-and-lemons.onRecord": {
+    "en": "The first printing, around 1744, is a list of London bells and their sayings, with no candle and no chopper; those lines appear about a hundred years later. In 1605 Robert Dowe paid for a bellman at St Sepulchre's, opposite Newgate prison, to ring a handbell outside the condemned cell at midnight and recite a verse. The handbell is still in the church.",
+    "t": "Bản in đầu tiên, khoảng năm 1744, là danh sách các chuông ở London và câu nói của chúng, không có nến cũng không có dao chặt; những câu đó xuất hiện khoảng một trăm năm sau. Năm 1605, Robert Dowe trả tiền cho một người rung chuông ở St Sepulchre's, đối diện nhà tù Newgate, để nửa đêm rung chuông tay trước xà lim tử tù và đọc một đoạn thơ. Chiếc chuông tay vẫn còn trong nhà thờ."
+  },
+  "oranges-and-lemons.folklore": {
+    "en": "The churches don't mark the road to the gallows (they're in the wrong direction), and nothing ties it to Henry VIII's wives. Debtors were jailed, not hanged.",
+    "t": "Các nhà thờ không đánh dấu con đường đến giá treo cổ (chúng nằm sai hướng), và không có gì nối bài này với các bà vợ của vua Henry VIII. Con nợ bị bỏ tù, chứ không bị treo cổ."
+  },
+  "oranges-and-lemons.modern": {
+    "en": "The bells ring for bailiffs, letters and arrears, then for long days in jail and the midnights the state still keeps.",
+    "t": "Chuông ngân cho nhân viên thi hành án, thư đòi nợ và khoản nợ quá hạn, rồi cho những ngày dài trong tù và những nửa đêm mà nhà nước vẫn giữ."
+  },
+  "oranges-and-lemons.singers": {
+    "en": "Robert leads, with Sarah and Webster at the end; five singers ring the bells; Richard sings the bass bell and Abe tolls; a whisper reads the bellman's verse; Tracy and Andy chant.",
+    "t": "Robert hát chính, cùng Sarah và Webster ở đoạn cuối; năm ca sĩ rung chuông; Richard hát chuông trầm, Abe gõ chuông tang; một tiếng thì thầm đọc đoạn thơ của người rung chuông; Tracy và Andy đọc đồng thanh."
+  },
+  "oranges-and-lemons.trivia.1": {
+    "en": "George Orwell wove this rhyme through Nineteen Eighty-Four.",
+    "t": "George Orwell đã đan bài đồng dao này xuyên suốt cuốn Một chín tám tư."
+  },
+  "oranges-and-lemons.trivia.2": {
+    "en": "Children at St Clement Danes are still given an orange and a lemon at an annual service.",
+    "t": "Ở St Clement Danes, trẻ em vẫn được tặng một quả cam và một quả chanh trong một buổi lễ hằng năm."
+  },
+  "who-killed-cock-robin.tagline": {
+    "en": "The rest got away.",
+    "t": "Những kẻ còn lại thoát cả."
+  },
+  "who-killed-cock-robin.origin": {
+    "en": "England",
+    "t": "Anh"
+  },
+  "who-killed-cock-robin.tune": {
+    "en": "A new tune in B minor.",
+    "t": "Một giai điệu mới ở Si thứ."
+  },
+  "who-killed-cock-robin.onRecord": {
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
+    "t": "Bốn đoạn đầu được in năm 1744, và toàn bộ đám tang vào khoảng năm 1770. Một mảnh, \"Tôi thấy một con sẻ bắn một mũi tên\", còn sót lại từ thế kỷ 15. Một cuốn sách nhỏ đầu thế kỷ 19 đưa Chim Sẻ ra tòa và kết thúc: \"Những kẻ còn lại thoát cả.\""
+  },
+  "who-killed-cock-robin.folklore": {
+    "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",
+    "t": "Những cách đọc về sự sụp đổ của Robert Walpole năm 1742, về thần Baldr của Bắc Âu hay về Robin Hood đều không có bằng chứng, và bài đồng dao còn cổ hơn Walpole nhiều thế kỷ."
+  },
+  "who-killed-cock-robin.modern": {
+    "en": "Many hands are in one death: the maker, the checker, the council, the software, the drone. No one is charged.",
+    "t": "Một cái chết có nhiều bàn tay: nhà sản xuất, người kiểm tra, hội đồng thành phố, phần mềm, máy bay không người lái. Không ai bị buộc tội."
+  },
+  "who-killed-cock-robin.singers": {
+    "en": "Everyone asks; Andy, Sarah, Abe, Webster, Desmond, Robert and Richard answer; Robert, Andy, Webster and Richard sing the funeral chorale; Sarah ends it.",
+    "t": "Mọi người cùng hỏi; Andy, Sarah, Abe, Webster, Desmond, Robert và Richard trả lời; Robert, Andy, Webster và Richard hát bài thánh ca tang lễ; Sarah khép lại."
+  },
+  "who-killed-cock-robin.trivia.1": {
+    "en": "Walter Potter's 1861 taxidermy tableau of the funeral used 98 species of British birds.",
+    "t": "Cảnh tang lễ bằng chim nhồi của Walter Potter năm 1861 dùng 98 loài chim nước Anh."
+  },
+  "who-killed-cock-robin.trivia.2": {
+    "en": "In Disney's 1935 cartoon the judge sentences all three suspects to hang because he can't tell which one did it.",
+    "t": "Trong phim hoạt hình năm 1935 của Disney, quan tòa kết án treo cổ cả ba nghi phạm vì không phân biệt được ai là thủ phạm."
+  },
+  "cast.robert": {
+    "en": "The lead and the narrator.",
+    "t": "Giọng chính và người dẫn chuyện."
+  },
+  "cast.sarah": {
+    "en": "The mother, the lady and the driver.",
+    "t": "Người mẹ, quý bà và tài xế."
+  },
+  "cast.webster": {
+    "en": "Harmony and baritone.",
+    "t": "Bè hòa âm và baritone."
+  },
+  "cast.andy": {
+    "en": "The tenor, and the builder who calls each line.",
+    "t": "Bè tenor, và người thợ xây xướng từng câu."
+  },
+  "cast.abe": {
+    "en": "The master, the page, the tolling bell and the low drones.",
+    "t": "Ông chủ, tiểu đồng, chuông tang và các âm nền trầm."
+  },
+  "cast.desmond": {
+    "en": "The app and the software; knocks and drums.",
+    "t": "Ứng dụng và phần mềm; tiếng gõ và tiếng trống."
+  },
+  "cast.richard": {
+    "en": "The bass, the bells and the oars.",
+    "t": "Bè trầm, chuông và mái chèo."
+  },
+  "cast.tracy": {
+    "en": "The children, a bell and the high hums.",
+    "t": "Bọn trẻ, một chiếc chuông và những tiếng ngân cao."
+  }
+}

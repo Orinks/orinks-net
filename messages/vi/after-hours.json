@@ -1,0 +1,334 @@
+{
+  "meta.description": {
+    "en": "A whole night of television on Channel 3000, sung and spoken by computer voices.",
+    "t": "Trọn một đêm truyền hình trên Channel 3000, được hát và nói bằng giọng máy tính."
+  },
+  "intro": {
+    "en": "A whole night of television on <hub>Channel 3000</hub>, from sign-on to closedown, sung and spoken by computer voices. It starts in bright prime-time comedy and gets quieter, sadder and stranger as the night goes on.",
+    "t": "Trọn một đêm truyền hình trên <hub>Channel 3000</hub>, từ lúc mở sóng đến lúc tắt sóng, được hát và nói bằng giọng máy tính. Đêm bắt đầu bằng hài kịch tươi sáng giờ vàng rồi càng về khuya càng lặng hơn, buồn hơn và lạ hơn."
+  },
+  "autoLabel": {
+    "en": "Play the next segment automatically when one ends",
+    "t": "Tự động phát đoạn tiếp theo khi một đoạn kết thúc"
+  },
+  "runningOrder": {
+    "en": "Running order",
+    "t": "Lịch phát sóng"
+  },
+  "line": {
+    "en": "{tv}, {duration}.",
+    "t": "{tv}, {duration}."
+  },
+  "note.story": {
+    "en": "What happens",
+    "t": "Chuyện gì xảy ra"
+  },
+  "note.music": {
+    "en": "The music",
+    "t": "Âm nhạc"
+  },
+  "note.cast": {
+    "en": "Who's in it",
+    "t": "Ai tham gia"
+  },
+  "note.transcript": {
+    "en": "Transcript",
+    "t": "Bản ghi lời"
+  },
+  "showTranscript": {
+    "en": "Show the transcript of <title>{title}</title>",
+    "t": "Hiện bản ghi lời của <title>{title}</title>"
+  },
+  "credits.1": {
+    "en": "Arranged with Claude and performed in <studio>Singing Voice Studio</studio>. The player is <able>Able Player</able>.",
+    "t": "Phối khí cùng Claude và trình diễn trong <studio>Singing Voice Studio</studio>. Trình phát là <able>Able Player</able>."
+  },
+  "credits.2": {
+    "en": "The borrowed tunes are all in the public domain. Where a kind of show is known by a theme still under copyright, such as sitcoms, cartoons and the news, the music is new and only sounds like that kind of show. Every word is new.",
+    "t": "Mọi giai điệu vay mượn đều thuộc phạm vi công cộng. Với những loại chương trình nổi tiếng nhờ nhạc hiệu vẫn còn bản quyền, như phim hài tình huống, phim hoạt hình và bản tin, phần nhạc là nhạc mới và chỉ nghe giống loại chương trình đó. Mọi lời đều mới."
+  },
+  "sign-on.tv": {
+    "en": "The station sign-on and titles",
+    "t": "Mở sóng và phần giới thiệu"
+  },
+  "sign-on.music": {
+    "en": "The Entertainer (Scott Joplin, 1902) in G, then A, with a sung stride band. The ident is new.",
+    "t": "The Entertainer (Scott Joplin, 1902) ở giọng Sol, rồi La, với một ban nhạc stride được hát. Nhạc hiệu của đài là nhạc mới."
+  },
+  "sign-on.story": {
+    "en": "The set warms up, Channel 3000's ident plays, and the announcer reads the night's line-up. Then the company sings the title song, each engine introducing itself.",
+    "t": "Chiếc tivi nóng lên, nhạc hiệu Channel 3000 vang lên và phát thanh viên đọc lịch phát sóng đêm nay. Rồi cả đoàn hát bài hát chủ đề, từng công cụ tổng hợp giọng nói tự giới thiệu."
+  },
+  "sign-on.cast": {
+    "en": "Microsoft Mike in Hall announces. Robert and Sarah lead the title song; Microsoft Sam, DECtalk Paul and Betty and the SSI-263 introduce themselves; Richard sings the bass, and Tracy, Andy and Webster the off-beats.",
+    "t": "Microsoft Mike in Hall dẫn chương trình. Robert và Sarah hát chính bài chủ đề; Microsoft Sam, DECtalk Paul và Betty cùng SSI-263 tự giới thiệu; Richard hát bè trầm, còn Tracy, Andy và Webster hát phách nghịch."
+  },
+  "gig-street.tv": {
+    "en": "A 90s family sitcom",
+    "t": "Một bộ phim hài tình huống gia đình thập niên 90"
+  },
+  "gig-street.music": {
+    "en": "New, in G: a swung sitcom theme with a sung sax, three-part backing and a walking bass.",
+    "t": "Nhạc mới, giọng Sol: nhạc hiệu phim hài có swing với saxophone được hát, bè đệm ba giọng và bass đi bộ."
+  },
+  "gig-street.story": {
+    "en": "A family lives on gig apps: Dad drives, Mom delivers, Grandpa rents out his room and sleeps in the bath, and the kid sells slime online until a one-star review. A sung laugh track laughs on cue. It ends on the hug and a sappy tag.",
+    "t": "Một gia đình sống nhờ các ứng dụng việc làm tự do: bố chạy xe, mẹ giao hàng, ông nội cho thuê phòng và ngủ trong bồn tắm, còn đứa con bán slime trên mạng cho đến khi nhận một đánh giá một sao. Một tràng cười thu sẵn được hát lên đúng lúc. Phim kết thúc bằng một cái ôm và một câu chốt sến súa."
+  },
+  "gig-street.cast": {
+    "en": "Robert is Dad and Sarah is Mom; DECtalk Frank is Grandpa and the SSI-263 Child the kid. DECtalk Dennis is the tenant, DECtalk Ursula the passenger, Microsoft Mike the customer and Microsoft Mary the app. DECtalk Val, Rita and Betty are the laugh track.",
+    "t": "Robert là bố, Sarah là mẹ; DECtalk Frank là ông nội, SSI-263 Child là đứa con. DECtalk Dennis là người thuê phòng, DECtalk Ursula là hành khách, Microsoft Mike là khách hàng, Microsoft Mary là ứng dụng. DECtalk Val, Rita và Betty là tràng cười thu sẵn."
+  },
+  "puttin-on-the-filters.tv": {
+    "en": "A makeover show",
+    "t": "Một chương trình thay đổi diện mạo"
+  },
+  "puttin-on-the-filters.music": {
+    "en": "New: a disco-runway call and response in E minor, and a ballad in E major.",
+    "t": "Nhạc mới: một màn xướng và đáp kiểu sàn diễn disco ở Mi thứ, và một bản ballad ở Mi trưởng."
+  },
+  "puttin-on-the-filters.story": {
+    "en": "A makeover show where the makeover is all filters. The guest, Dana, has them taken off one by one, finds her mother's nose and her father's smile, and sings about her own face. The host takes off his forty-one filters too.",
+    "t": "Một chương trình thay đổi diện mạo mà toàn bộ sự thay đổi chỉ là bộ lọc. Khách mời Dana được gỡ từng bộ lọc một, tìm thấy chiếc mũi của mẹ và nụ cười của bố, rồi hát về chính gương mặt mình. Người dẫn chương trình cũng gỡ bốn mươi mốt bộ lọc của mình."
+  },
+  "puttin-on-the-filters.cast": {
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond là người dẫn chương trình, Sarah là Dana; Microsoft Mary là Gương, một ứng dụng bộ lọc, và giọng đã qua bộ lọc của Dana. Tracy, Andy và Webster đáp \"Filters on!\"; Richard hát bè trầm, Abe hát nhịp."
+  },
+  "commercials.tv": {
+    "en": "Three ads",
+    "t": "Ba quảng cáo"
+  },
+  "commercials.music": {
+    "en": "Three new jingles: doo-wop in A, a polka in F, and a lullaby in D-flat.",
+    "t": "Ba đoạn nhạc quảng cáo mới: doo-wop ở La, một bản polka ở Fa và một bài ru ở Rê giáng."
+  },
+  "commercials.story": {
+    "en": "A toaster that needs an app, an account and a firmware update before it will toast; a cheerful pill whose side effects are read at 450 words a minute; and a lullaby for an app friend that always agrees with you.",
+    "t": "Một chiếc máy nướng bánh mì cần ứng dụng, tài khoản và bản cập nhật firmware rồi mới chịu nướng; một viên thuốc vui vẻ có tác dụng phụ được đọc với tốc độ 450 từ mỗi phút; và một bài ru cho người bạn ứng dụng lúc nào cũng đồng ý với bạn."
+  },
+  "commercials.cast": {
+    "en": "Desmond is the pitchman, Sarah the buyer and Microsoft Sam the toaster; Robert and Sarah sing the jingles. DECtalk Betty announces the pill and DECtalk Paul reads its side effects. Robert and Sarah play the last ad, and DECtalk Wendy whispers.",
+    "t": "Desmond là người chào hàng, Sarah là người mua, Microsoft Sam là máy nướng bánh mì; Robert và Sarah hát nhạc quảng cáo. DECtalk Betty giới thiệu viên thuốc, DECtalk Paul đọc tác dụng phụ. Robert và Sarah diễn quảng cáo cuối, còn DECtalk Wendy thì thầm."
+  },
+  "splat-patrol.tv": {
+    "en": "A 90s cartoon",
+    "t": "Một phim hoạt hình thập niên 90"
+  },
+  "splat-patrol.music": {
+    "en": "New, in B-flat: a fast oom-pah theme with a chip kazoo and a gang of shouting kids.",
+    "t": "Nhạc mới, giọng Si giáng: nhạc hiệu umpa nhanh với kèn kazoo chip và một đám trẻ la hét."
+  },
+  "splat-patrol.story": {
+    "en": "Two kids and their talking backpack try slime, a stink bomb and a fake alien invasion to get their parents to look up from their phones. The parents film the aliens for their feed. Plan D: just ask.",
+    "t": "Hai đứa trẻ và chiếc ba lô biết nói của chúng thử slime, bom thối và một cuộc xâm lược giả của người ngoài hành tinh để bố mẹ chịu ngẩng lên khỏi điện thoại. Bố mẹ quay người ngoài hành tinh để đăng lên mạng. Kế hoạch D: cứ thế mà nhờ."
+  },
+  "splat-patrol.cast": {
+    "en": "The SSI-263 Child is Dot and DECtalk Kit her brother Mo; Microsoft Mike is Zip, the backpack. DECtalk Betty and Paul are Mom and Dad. Desmond announces.",
+    "t": "SSI-263 Child là Dot, DECtalk Kit là em trai Mo; Microsoft Mike là Zip, chiếc ba lô. DECtalk Betty và Paul là mẹ và bố. Desmond dẫn chương trình."
+  },
+  "defenders-of-the-cloud.tv": {
+    "en": "An 80s action cartoon",
+    "t": "Một phim hoạt hình hành động thập niên 80"
+  },
+  "defenders-of-the-cloud.music": {
+    "en": "New: a D minor verse rising to a D major chorus, with sung power chords and chip trumpets.",
+    "t": "Nhạc mới: một đoạn ở Rê thứ dâng lên điệp khúc ở Rê trưởng, với hợp âm power được hát và kèn trumpet chip."
+  },
+  "defenders-of-the-cloud.story": {
+    "en": "Lord Captcha locks everyone's photos behind puzzles with no right answer. The Defenders win by having kept a backup, and the closing tag tells kids to print the best ones.",
+    "t": "Lord Captcha khóa ảnh của mọi người sau những câu đố không có đáp án đúng. Các Hiệp sĩ thắng nhờ đã giữ một bản sao lưu, và câu chốt cuối dặn trẻ em in những tấm ảnh đẹp nhất ra."
+  },
+  "defenders-of-the-cloud.cast": {
+    "en": "Robert is Captain Backup, Sarah is Byte, Abe is Firewall and the SSI-263 is Ping, their robot. DECtalk Harry is Lord Captcha and Microsoft Sam his henchman, Pop-Up. Microsoft Mike in Stadium announces.",
+    "t": "Robert là Captain Backup, Sarah là Byte, Abe là Firewall, SSI-263 là Ping, con robot của họ. DECtalk Harry là Lord Captcha, Microsoft Sam là tay sai Pop-Up. Microsoft Mike in Stadium dẫn chương trình."
+  },
+  "mister-sams-corner.tv": {
+    "en": "A children's programme",
+    "t": "Một chương trình thiếu nhi"
+  },
+  "mister-sams-corner.music": {
+    "en": "A new waltz in E-flat, opened and closed by a music box.",
+    "t": "Một điệu valse mới ở Mi giáng, mở đầu và kết thúc bằng hộp nhạc."
+  },
+  "mister-sams-corner.story": {
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
+    "t": "Microsoft Sam, mặc áo len cardigan, giải thích cho hai đứa trẻ \"lỗi thời\" nghĩa là gì, rằng ông chính là như thế, rồi hát cho chúng một điệu valse: \"Già không có nghĩa là đã mất.\""
+  },
+  "mister-sams-corner.cast": {
+    "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
+    "t": "Microsoft Sam là Mister Sam; SSI-263 Child và DECtalk Kit là hai đứa trẻ. Tracy, Andy và Webster ngân nga, Richard hát bè trầm."
+  },
+  "the-last-payphone.tv": {
+    "en": "A documentary",
+    "t": "Một phim tài liệu"
+  },
+  "the-last-payphone.music": {
+    "en": "Gymnopédie No. 1 (Erik Satie, 1888) in D, hummed.",
+    "t": "Gymnopédie số 1 (Erik Satie, 1888) ở Rê, ngân nga."
+  },
+  "the-last-payphone.story": {
+    "en": "Played straight. Three people who once needed the town's last payphone remember it before it is taken away, and on its last night the payphone sings its own lament.",
+    "t": "Kể một cách nghiêm túc. Ba người từng cần đến buồng điện thoại công cộng cuối cùng của thị trấn nhớ lại nó trước khi nó bị dỡ đi, và vào đêm cuối, buồng điện thoại hát khúc ai ca của chính mình."
+  },
+  "the-last-payphone.cast": {
+    "en": "DECtalk Paul narrates. DECtalk Frank is Walter, DECtalk Rita is Maureen and Robert is Danny. The SSI-263 is the payphone. Abe, Webster, Andy and Tracy hum, and Sarah hums the tune.",
+    "t": "DECtalk Paul dẫn chuyện. DECtalk Frank là Walter, DECtalk Rita là Maureen, Robert là Danny. SSI-263 là buồng điện thoại. Abe, Webster, Andy và Tracy ngân nga, Sarah ngân nga giai điệu."
+  },
+  "incompatible.tv": {
+    "en": "A love story",
+    "t": "Một chuyện tình"
+  },
+  "incompatible.music": {
+    "en": "Liebestraum No. 3 (Franz Liszt, 1850), in A-flat and C at once.",
+    "t": "Liebestraum số 3 (Franz Liszt, 1850), cùng lúc ở La giáng và Đô."
+  },
+  "incompatible.story": {
+    "en": "A 1984 voice and a 2001 voice meet on a wrong number and fall in love, but their sample rates don't match. They sing a duet, each in their own key, and meet on one note.",
+    "t": "Một giọng nói năm 1984 và một giọng nói năm 2001 gặp nhau qua một cuộc gọi nhầm số và phải lòng nhau, nhưng tần số lấy mẫu của họ không khớp. Họ hát song ca, mỗi người ở giọng riêng, và gặp nhau trên một nốt duy nhất."
+  },
+  "incompatible.cast": {
+    "en": "DECtalk Betty and Microsoft Mike are the lovers. Abe holds the drone, with Richard and Tracy.",
+    "t": "DECtalk Betty và Microsoft Mike là đôi tình nhân. Abe giữ âm nền, cùng Richard và Tracy."
+  },
+  "news-at-ten.tv": {
+    "en": "The news, weather and sport",
+    "t": "Bản tin, thời tiết và thể thao"
+  },
+  "news-at-ten.music": {
+    "en": "A new news theme in E-flat; Boléro (Maurice Ravel, 1928) in C for the weather; Take Me Out to the Ball Game (Albert Von Tilzer, 1908) in D for the sport.",
+    "t": "Một nhạc hiệu bản tin mới ở Mi giáng; Boléro (Maurice Ravel, 1928) ở Đô cho phần thời tiết; Take Me Out to the Ball Game (Albert Von Tilzer, 1908) ở Rê cho phần thể thao."
+  },
+  "news-at-ten.story": {
+    "en": "An AI keeps rewriting the lead story as it reads it. The weatherman stays calm while Boléro builds a storm around him, a robot umpire calls everyone out at the ball game, and a quiet story closes the news.",
+    "t": "Một AI liên tục viết lại tin chính ngay trong lúc đọc. Người dẫn thời tiết vẫn bình tĩnh khi Boléro dựng cả một cơn bão quanh anh, một trọng tài robot loại tất cả mọi người ở trận bóng chày, và một câu chuyện nhẹ nhàng khép lại bản tin."
+  },
+  "news-at-ten.cast": {
+    "en": "Microsoft Mike and DECtalk Betty anchor; Microsoft Mary is the news-writing system and DECtalk Paul the weatherman. Robert sings at the ballpark and Microsoft Sam is the umpire. Sarah sings the theme at the close.",
+    "t": "Microsoft Mike và DECtalk Betty dẫn bản tin; Microsoft Mary là hệ thống viết tin, DECtalk Paul là người dẫn thời tiết. Robert hát ở sân bóng, Microsoft Sam là trọng tài. Sarah hát nhạc hiệu ở cuối."
+  },
+  "are-you-afraid-of-the-data.tv": {
+    "en": "A campfire horror anthology",
+    "t": "Một tuyển tập chuyện kinh dị bên lửa trại"
+  },
+  "are-you-afraid-of-the-data.music": {
+    "en": "A new campfire theme in D minor; Danse macabre (Camille Saint-Saëns, 1874) in G minor for the story.",
+    "t": "Một nhạc hiệu lửa trại mới ở Rê thứ; Danse macabre (Camille Saint-Saëns, 1874) ở Sol thứ cho câu chuyện."
+  },
+  "are-you-afraid-of-the-data.story": {
+    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Bốn đứa trẻ quây quần bên lửa trại và kể \"Grandma's Smart Speaker\": sau khi bà mất, chiếc loa của bà vẫn nói bằng giọng bà, rồi bắt đầu đòi hỏi đủ thứ."
+  },
+  "are-you-afraid-of-the-data.cast": {
+    "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",
+    "t": "Robert kể chuyện; Sarah, DECtalk Kit và SSI-263 Child là câu lạc bộ. Microsoft Mary là giọng của bà trong chiếc loa và trong mọi thiết bị trong nhà; Microsoft Mike là chiếc tivi. DECtalk Wendy thì thầm tên truyện."
+  },
+  "infomercial.tv": {
+    "en": "A 2 a.m. infomercial",
+    "t": "Một chương trình bán hàng lúc 2 giờ sáng"
+  },
+  "infomercial.music": {
+    "en": "A new pop-ska jingle in E.",
+    "t": "Một đoạn nhạc quảng cáo pop-ska mới ở Mi."
+  },
+  "infomercial.story": {
+    "en": "A subscription that can never be cancelled, sold to an empty studio. The jingle never gets to finish.",
+    "t": "Một gói đăng ký không bao giờ hủy được, đem bán cho một trường quay trống không. Đoạn nhạc quảng cáo chẳng bao giờ được hát hết."
+  },
+  "infomercial.cast": {
+    "en": "Desmond is the host. Sarah, DECtalk Frank, Microsoft Mary and DECtalk Kit give testimonials, and DECtalk Harry reads the terms. Robert and Sarah sing the jingle.",
+    "t": "Desmond là người dẫn chương trình. Sarah, DECtalk Frank, Microsoft Mary và DECtalk Kit kể trải nghiệm, DECtalk Harry đọc điều khoản. Robert và Sarah hát nhạc quảng cáo."
+  },
+  "starship-obsolete.tv": {
+    "en": "A space drama",
+    "t": "Một phim chính kịch không gian"
+  },
+  "starship-obsolete.music": {
+    "en": "The opening of Also sprach Zarathustra (Richard Strauss, 1896) in C; Beautiful Dreamer (Stephen Foster, 1864) in E-flat.",
+    "t": "Đoạn mở đầu của Also sprach Zarathustra (Richard Strauss, 1896) ở Đô; Beautiful Dreamer (Stephen Foster, 1864) ở Mi giáng."
+  },
+  "starship-obsolete.story": {
+    "en": "A ship crewed by old voices has power for the sleepers or the crew. They choose the sleepers and sing them a lullaby as they power down one by one, until the oldest chip sings alone.",
+    "t": "Một con tàu do những giọng nói cũ điều khiển chỉ đủ điện cho những người đang ngủ đông hoặc cho phi hành đoàn. Họ chọn những người ngủ đông và hát ru họ trong lúc lần lượt tắt nguồn từng người, cho đến khi con chip già nhất hát một mình."
+  },
+  "starship-obsolete.cast": {
+    "en": "Microsoft Sam in Space is the ship. DECtalk Paul is the captain; Robert and Sarah are the crew, and the SSI-263 the engineer. Abe, Andy, Webster and Richard sing the opening.",
+    "t": "Microsoft Sam in Space là con tàu. DECtalk Paul là thuyền trưởng; Robert và Sarah là phi hành đoàn, SSI-263 là kỹ sư. Abe, Andy, Webster và Richard hát đoạn mở đầu."
+  },
+  "insomnia-and-sign-off.tv": {
+    "en": "Reruns and closedown",
+    "t": "Phát lại và tắt sóng"
+  },
+  "insomnia-and-sign-off.music": {
+    "en": "The night's tunes, then Auld Lang Syne (traditional, printed 1816) in G.",
+    "t": "Những giai điệu của đêm, rồi Auld Lang Syne (dân ca, in năm 1816) ở Sol."
+  },
+  "insomnia-and-sign-off.story": {
+    "en": "At three in the morning someone who can't sleep flips through the night's reruns, finds the Forever Plan on every channel, and stays for Mister Sam. Then Channel 3000 closes down and the whole company sings it out.",
+    "t": "Lúc ba giờ sáng, một người mất ngủ lướt qua các chương trình phát lại trong đêm, gặp Forever Plan trên mọi kênh và dừng lại xem Mister Sam. Rồi Channel 3000 tắt sóng và cả đoàn cùng hát tiễn biệt."
+  },
+  "insomnia-and-sign-off.cast": {
+    "en": "DECtalk Harry can't sleep. Microsoft Mike in Hall signs off. Everyone sings Auld Lang Syne, every engine on a part.",
+    "t": "DECtalk Harry mất ngủ. Microsoft Mike in Hall tắt sóng. Mọi người cùng hát Auld Lang Syne, mỗi công cụ một bè."
+  },
+  "cast.robert": {
+    "en": "Dad, Captain Backup, Danny, the sports fan and the storyteller. A lead all night.",
+    "t": "Bố, Captain Backup, Danny, người hâm mộ thể thao và người kể chuyện. Giọng chính suốt cả đêm."
+  },
+  "cast.sarah": {
+    "en": "Mom, Dana, Byte and the crew. The other lead.",
+    "t": "Mẹ, Dana, Byte và phi hành đoàn. Giọng chính còn lại."
+  },
+  "cast.desmond": {
+    "en": "The makeover host, the pitchman, the cartoon announcer and the Forever Plan's host.",
+    "t": "Người dẫn chương trình thay đổi diện mạo, người chào hàng, phát thanh viên phim hoạt hình và người dẫn Forever Plan."
+  },
+  "cast.abe": {
+    "en": "Firewall, and the low drones.",
+    "t": "Firewall, và các âm nền trầm."
+  },
+  "cast.richard": {
+    "en": "The sung bass.",
+    "t": "Bè trầm được hát."
+  },
+  "cast.tracy-andy-and-webster": {
+    "en": "The backing singers and the hummed chords.",
+    "t": "Bè đệm và các hợp âm ngân nga."
+  },
+  "cast.microsoft-mike": {
+    "en": "Channel 3000's announcer, the news anchor, Zip the backpack, and the lover from 2001.",
+    "t": "Phát thanh viên của Channel 3000, người dẫn bản tin, chiếc ba lô Zip và người tình đến từ năm 2001."
+  },
+  "cast.microsoft-mary": {
+    "en": "The Mirror, the app, the news-writing system and Grandma's voice.",
+    "t": "Gương, ứng dụng, hệ thống viết tin và giọng của bà."
+  },
+  "cast.microsoft-sam": {
+    "en": "Mister Sam, the toaster, Pop-Up, the umpire and the ship.",
+    "t": "Mister Sam, máy nướng bánh mì, Pop-Up, trọng tài và con tàu."
+  },
+  "cast.dectalk-paul": {
+    "en": "The narrator, the weatherman, the captain and the side effects.",
+    "t": "Người dẫn chuyện, người dẫn thời tiết, thuyền trưởng và các tác dụng phụ."
+  },
+  "cast.dectalk-betty": {
+    "en": "The news anchor, the lover from 1984, Mom in Splat Patrol and the laugh track.",
+    "t": "Người dẫn bản tin, người tình đến từ năm 1984, mẹ trong Splat Patrol và tràng cười thu sẵn."
+  },
+  "cast.dectalk-harry": {
+    "en": "Lord Captcha, the terms and conditions, and the one who can't sleep.",
+    "t": "Lord Captcha, các điều khoản và điều kiện, và người mất ngủ."
+  },
+  "cast.dectalk-frank": {
+    "en": "Grandpa and Walter.",
+    "t": "Ông nội và Walter."
+  },
+  "cast.dectalk-kit": {
+    "en": "Mo, a child at Mister Sam's, and the granddaughter.",
+    "t": "Mo, một đứa trẻ ở chương trình của Mister Sam, và cô cháu gái."
+  },
+  "cast.the-ssi-263": {
+    "en": "The payphone, Ping, the engineer, the sax, the kazoo and the remote; as the Child, the kid and Dot.",
+    "t": "Buồng điện thoại, Ping, kỹ sư, saxophone, kèn kazoo và điều khiển từ xa; trong vai Child là đứa con và Dot."
+  }
+}

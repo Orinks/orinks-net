@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 type SectionProps = {
-  title?: string;
+  title?: ReactNode;
   children: ReactNode;
 };
 

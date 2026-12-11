@@ -1,0 +1,82 @@
+{
+  "meta.description": {
+    "en": "A television station where every voice is a computer's.",
+    "t": "Una cadena de televisión en la que todas las voces son de ordenador."
+  },
+  "intro": {
+    "en": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+    "t": "Una cadena de televisión en la que todas las voces son de ordenador: los cantantes de VocalWriter, DECtalk, el chip SSI-263 y Microsoft Sam, Mike y Mary."
+  },
+  "afterHours.body": {
+    "en": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+    "t": "Una noche entera de televisión, de la apertura al cierre de emisión: una comedia de situación, dibujos animados, un documental, una historia de amor, las noticias, una historia de fantasmas y un drama espacial."
+  },
+  "afterHours.length#many": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} segmentos, {minutes} minutos."
+  },
+  "afterHours.length#one": {
+    "en": "{count} segment, {minutes} minutes.",
+    "t": "{count} segmento, {minutes} minutos."
+  },
+  "afterHours.length#other": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} segmentos, {minutes} minutos."
+  },
+  "afterHours.listen": {
+    "en": "Listen to <name>After Hours</name>",
+    "t": "Escucha <name>After Hours</name>"
+  },
+  "grimatonics.body": {
+    "en": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+    "t": "Canciones infantiles oscuras, cantadas a capela, cada una llevada desde su propia época hasta la nuestra."
+  },
+  "grimatonics.length#many": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} canciones, {minutes} minutos."
+  },
+  "grimatonics.length#one": {
+    "en": "{count} song, {minutes} minutes.",
+    "t": "{count} canción, {minutes} minutos."
+  },
+  "grimatonics.length#other": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} canciones, {minutes} minutos."
+  },
+  "grimatonics.listen": {
+    "en": "Listen to <name>Grimatonics</name>",
+    "t": "Escucha <name>Grimatonics</name>"
+  },
+  "player": {
+    "en": "Player",
+    "t": "Reproductor"
+  },
+  "player.help": {
+    "en": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+    "t": "Pulsa Tab hasta la línea de tiempo, el primer control del reproductor. Allí tu lector de pantalla pasa al modo foco y las teclas funcionan solas: Left y Right retroceden y avanzan 10 segundos, Page Up y Page Down 30 segundos, Home y End van al principio y al final, y Space reproduce o pausa. Si llegas leyendo, activa tú el modo foco (NVDA+Space)."
+  },
+  "player.notes": {
+    "en": "Notes for <title>{title}</title>",
+    "t": "Notas de <title>{title}</title>"
+  },
+  "cast": {
+    "en": "Cast",
+    "t": "Reparto"
+  },
+  "credits": {
+    "en": "Credits",
+    "t": "Créditos"
+  },
+  "sources": {
+    "en": "Sources",
+    "t": "Fuentes"
+  },
+  "download": {
+    "en": "Download <title>{title}</title> (MP3, {size} MB)",
+    "t": "Descargar <title>{title}</title> (MP3, {size} MB)"
+  },
+  "castLine": {
+    "en": "<voice>{name}:</voice> {roles}",
+    "t": "<voice>{name}:</voice> {roles}"
+  }
+}

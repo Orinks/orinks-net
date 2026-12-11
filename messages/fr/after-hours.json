@@ -1,0 +1,334 @@
+{
+  "meta.description": {
+    "en": "A whole night of television on Channel 3000, sung and spoken by computer voices.",
+    "t": "Une nuit entière de télévision sur Channel 3000, chantée et parlée par des voix d'ordinateur."
+  },
+  "intro": {
+    "en": "A whole night of television on <hub>Channel 3000</hub>, from sign-on to closedown, sung and spoken by computer voices. It starts in bright prime-time comedy and gets quieter, sadder and stranger as the night goes on.",
+    "t": "Une nuit entière de télévision sur <hub>Channel 3000</hub>, de l'ouverture à la fin des programmes, chantée et parlée par des voix d'ordinateur. Elle commence par une comédie lumineuse de première partie de soirée et devient plus calme, plus triste et plus étrange à mesure que la nuit avance."
+  },
+  "autoLabel": {
+    "en": "Play the next segment automatically when one ends",
+    "t": "Lire automatiquement la séquence suivante à la fin de chacune"
+  },
+  "runningOrder": {
+    "en": "Running order",
+    "t": "Programme"
+  },
+  "line": {
+    "en": "{tv}, {duration}.",
+    "t": "{tv}, {duration}."
+  },
+  "note.story": {
+    "en": "What happens",
+    "t": "Ce qui se passe"
+  },
+  "note.music": {
+    "en": "The music",
+    "t": "La musique"
+  },
+  "note.cast": {
+    "en": "Who's in it",
+    "t": "Qui joue"
+  },
+  "note.transcript": {
+    "en": "Transcript",
+    "t": "Transcription"
+  },
+  "showTranscript": {
+    "en": "Show the transcript of <title>{title}</title>",
+    "t": "Afficher la transcription de <title>{title}</title>"
+  },
+  "credits.1": {
+    "en": "Arranged with Claude and performed in <studio>Singing Voice Studio</studio>. The player is <able>Able Player</able>.",
+    "t": "Arrangé avec Claude et interprété dans <studio>Singing Voice Studio</studio>. Le lecteur est <able>Able Player</able>."
+  },
+  "credits.2": {
+    "en": "The borrowed tunes are all in the public domain. Where a kind of show is known by a theme still under copyright, such as sitcoms, cartoons and the news, the music is new and only sounds like that kind of show. Every word is new.",
+    "t": "Les airs empruntés sont tous dans le domaine public. Quand un genre d'émission est connu par un générique encore protégé, comme les sitcoms, les dessins animés et le journal, la musique est nouvelle et ne fait que rappeler ce genre d'émission. Chaque mot est nouveau."
+  },
+  "sign-on.tv": {
+    "en": "The station sign-on and titles",
+    "t": "L'ouverture de l'antenne et le générique"
+  },
+  "sign-on.music": {
+    "en": "The Entertainer (Scott Joplin, 1902) in G, then A, with a sung stride band. The ident is new.",
+    "t": "The Entertainer (Scott Joplin, 1902) en sol, puis en la, avec un orchestre de stride chanté. Le jingle de la chaîne est nouveau."
+  },
+  "sign-on.story": {
+    "en": "The set warms up, Channel 3000's ident plays, and the announcer reads the night's line-up. Then the company sings the title song, each engine introducing itself.",
+    "t": "Le poste chauffe, le jingle de Channel 3000 passe et le speaker lit le programme de la nuit. Puis la troupe chante le générique, et chaque moteur de synthèse se présente."
+  },
+  "sign-on.cast": {
+    "en": "Microsoft Mike in Hall announces. Robert and Sarah lead the title song; Microsoft Sam, DECtalk Paul and Betty and the SSI-263 introduce themselves; Richard sings the bass, and Tracy, Andy and Webster the off-beats.",
+    "t": "Microsoft Mike in Hall est le speaker. Robert et Sarah mènent le générique ; Microsoft Sam, DECtalk Paul et Betty et le SSI-263 se présentent ; Richard chante la basse, et Tracy, Andy et Webster les contretemps."
+  },
+  "gig-street.tv": {
+    "en": "A 90s family sitcom",
+    "t": "Une sitcom familiale des années 90"
+  },
+  "gig-street.music": {
+    "en": "New, in G: a swung sitcom theme with a sung sax, three-part backing and a walking bass.",
+    "t": "Nouvelle, en sol : un générique de sitcom swing avec un saxo chanté, des chœurs à trois voix et une walking bass."
+  },
+  "gig-street.story": {
+    "en": "A family lives on gig apps: Dad drives, Mom delivers, Grandpa rents out his room and sleeps in the bath, and the kid sells slime online until a one-star review. A sung laugh track laughs on cue. It ends on the hug and a sappy tag.",
+    "t": "Une famille vit des applis de petits boulots : papa conduit, maman livre, grand-père loue sa chambre et dort dans la baignoire, et le gamin vend du slime en ligne jusqu'à un avis à une étoile. Des rires enregistrés chantés rient au bon moment. Ça se termine sur le câlin et une chute mièvre."
+  },
+  "gig-street.cast": {
+    "en": "Robert is Dad and Sarah is Mom; DECtalk Frank is Grandpa and the SSI-263 Child the kid. DECtalk Dennis is the tenant, DECtalk Ursula the passenger, Microsoft Mike the customer and Microsoft Mary the app. DECtalk Val, Rita and Betty are the laugh track.",
+    "t": "Robert est papa et Sarah est maman ; DECtalk Frank est grand-père et le SSI-263 Child le gamin. DECtalk Dennis est le locataire, DECtalk Ursula la passagère, Microsoft Mike le client et Microsoft Mary l'appli. DECtalk Val, Rita et Betty sont les rires enregistrés."
+  },
+  "puttin-on-the-filters.tv": {
+    "en": "A makeover show",
+    "t": "Une émission de relooking"
+  },
+  "puttin-on-the-filters.music": {
+    "en": "New: a disco-runway call and response in E minor, and a ballad in E major.",
+    "t": "Nouvelle : un appel-réponse disco de défilé en mi mineur, et une ballade en mi majeur."
+  },
+  "puttin-on-the-filters.story": {
+    "en": "A makeover show where the makeover is all filters. The guest, Dana, has them taken off one by one, finds her mother's nose and her father's smile, and sings about her own face. The host takes off his forty-one filters too.",
+    "t": "Une émission de relooking où le relooking n'est fait que de filtres. On les retire un à un à l'invitée, Dana ; elle retrouve le nez de sa mère et le sourire de son père, et chante son propre visage. L'animateur retire lui aussi ses quarante et un filtres."
+  },
+  "puttin-on-the-filters.cast": {
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond est l'animateur et Sarah est Dana ; Microsoft Mary est le Miroir, une appli de filtres, et la voix filtrée de Dana. Tracy, Andy et Webster répondent « Filters on! » ; Richard chante la basse et Abe le contretemps."
+  },
+  "commercials.tv": {
+    "en": "Three ads",
+    "t": "Trois publicités"
+  },
+  "commercials.music": {
+    "en": "Three new jingles: doo-wop in A, a polka in F, and a lullaby in D-flat.",
+    "t": "Trois nouveaux jingles : du doo-wop en la, une polka en fa et une berceuse en ré bémol."
+  },
+  "commercials.story": {
+    "en": "A toaster that needs an app, an account and a firmware update before it will toast; a cheerful pill whose side effects are read at 450 words a minute; and a lullaby for an app friend that always agrees with you.",
+    "t": "Un grille-pain qui exige une appli, un compte et une mise à jour du micrologiciel avant de griller ; une pilule joyeuse dont les effets secondaires sont lus à 450 mots par minute ; et une berceuse pour un ami d'appli qui vous donne toujours raison."
+  },
+  "commercials.cast": {
+    "en": "Desmond is the pitchman, Sarah the buyer and Microsoft Sam the toaster; Robert and Sarah sing the jingles. DECtalk Betty announces the pill and DECtalk Paul reads its side effects. Robert and Sarah play the last ad, and DECtalk Wendy whispers.",
+    "t": "Desmond est le bonimenteur, Sarah l'acheteuse et Microsoft Sam le grille-pain ; Robert et Sarah chantent les jingles. DECtalk Betty présente la pilule et DECtalk Paul lit ses effets secondaires. Robert et Sarah jouent la dernière pub, et DECtalk Wendy chuchote."
+  },
+  "splat-patrol.tv": {
+    "en": "A 90s cartoon",
+    "t": "Un dessin animé des années 90"
+  },
+  "splat-patrol.music": {
+    "en": "New, in B-flat: a fast oom-pah theme with a chip kazoo and a gang of shouting kids.",
+    "t": "Nouvelle, en si bémol : un générique rapide d'oum-pa-pa avec un kazoo de puce et une bande de gamins qui crient."
+  },
+  "splat-patrol.story": {
+    "en": "Two kids and their talking backpack try slime, a stink bomb and a fake alien invasion to get their parents to look up from their phones. The parents film the aliens for their feed. Plan D: just ask.",
+    "t": "Deux enfants et leur sac à dos qui parle essaient le slime, une boule puante et une fausse invasion extraterrestre pour que leurs parents lèvent les yeux de leur téléphone. Les parents filment les extraterrestres pour leur fil. Plan D : simplement demander."
+  },
+  "splat-patrol.cast": {
+    "en": "The SSI-263 Child is Dot and DECtalk Kit her brother Mo; Microsoft Mike is Zip, the backpack. DECtalk Betty and Paul are Mom and Dad. Desmond announces.",
+    "t": "Le SSI-263 Child est Dot et DECtalk Kit son frère Mo ; Microsoft Mike est Zip, le sac à dos. DECtalk Betty et Paul sont maman et papa. Desmond annonce."
+  },
+  "defenders-of-the-cloud.tv": {
+    "en": "An 80s action cartoon",
+    "t": "Un dessin animé d'action des années 80"
+  },
+  "defenders-of-the-cloud.music": {
+    "en": "New: a D minor verse rising to a D major chorus, with sung power chords and chip trumpets.",
+    "t": "Nouvelle : un couplet en ré mineur qui monte vers un refrain en ré majeur, avec des accords de puissance chantés et des trompettes de puce."
+  },
+  "defenders-of-the-cloud.story": {
+    "en": "Lord Captcha locks everyone's photos behind puzzles with no right answer. The Defenders win by having kept a backup, and the closing tag tells kids to print the best ones.",
+    "t": "Lord Captcha enferme les photos de tout le monde derrière des énigmes sans bonne réponse. Les Défenseurs gagnent parce qu'ils ont gardé une sauvegarde, et la chute finale invite les enfants à imprimer les meilleures."
+  },
+  "defenders-of-the-cloud.cast": {
+    "en": "Robert is Captain Backup, Sarah is Byte, Abe is Firewall and the SSI-263 is Ping, their robot. DECtalk Harry is Lord Captcha and Microsoft Sam his henchman, Pop-Up. Microsoft Mike in Stadium announces.",
+    "t": "Robert est Captain Backup, Sarah est Byte, Abe est Firewall et le SSI-263 est Ping, leur robot. DECtalk Harry est Lord Captcha et Microsoft Sam son homme de main, Pop-Up. Microsoft Mike in Stadium annonce."
+  },
+  "mister-sams-corner.tv": {
+    "en": "A children's programme",
+    "t": "Une émission pour enfants"
+  },
+  "mister-sams-corner.music": {
+    "en": "A new waltz in E-flat, opened and closed by a music box.",
+    "t": "Une nouvelle valse en mi bémol, ouverte et fermée par une boîte à musique."
+  },
+  "mister-sams-corner.story": {
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
+    "t": "Microsoft Sam, en gilet, explique à deux enfants ce que veut dire « obsolète », et qu'il l'est lui-même, puis leur chante une valse : « Vieux, ce n'est pas la même chose que disparu. »"
+  },
+  "mister-sams-corner.cast": {
+    "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
+    "t": "Microsoft Sam est Mister Sam ; le SSI-263 Child et DECtalk Kit sont les enfants. Tracy, Andy et Webster fredonnent, et Richard chante la basse."
+  },
+  "the-last-payphone.tv": {
+    "en": "A documentary",
+    "t": "Un documentaire"
+  },
+  "the-last-payphone.music": {
+    "en": "Gymnopédie No. 1 (Erik Satie, 1888) in D, hummed.",
+    "t": "Gymnopédie n° 1 (Erik Satie, 1888) en ré, fredonnée."
+  },
+  "the-last-payphone.story": {
+    "en": "Played straight. Three people who once needed the town's last payphone remember it before it is taken away, and on its last night the payphone sings its own lament.",
+    "t": "Raconté au premier degré. Trois personnes qui ont un jour eu besoin de la dernière cabine téléphonique de la ville s'en souviennent avant qu'on l'enlève, et lors de sa dernière nuit, la cabine chante sa propre complainte."
+  },
+  "the-last-payphone.cast": {
+    "en": "DECtalk Paul narrates. DECtalk Frank is Walter, DECtalk Rita is Maureen and Robert is Danny. The SSI-263 is the payphone. Abe, Webster, Andy and Tracy hum, and Sarah hums the tune.",
+    "t": "DECtalk Paul est le narrateur. DECtalk Frank est Walter, DECtalk Rita est Maureen et Robert est Danny. Le SSI-263 est la cabine. Abe, Webster, Andy et Tracy fredonnent, et Sarah fredonne l'air."
+  },
+  "incompatible.tv": {
+    "en": "A love story",
+    "t": "Une histoire d'amour"
+  },
+  "incompatible.music": {
+    "en": "Liebestraum No. 3 (Franz Liszt, 1850), in A-flat and C at once.",
+    "t": "Liebestraum n° 3 (Franz Liszt, 1850), en la bémol et en do à la fois."
+  },
+  "incompatible.story": {
+    "en": "A 1984 voice and a 2001 voice meet on a wrong number and fall in love, but their sample rates don't match. They sing a duet, each in their own key, and meet on one note.",
+    "t": "Une voix de 1984 et une voix de 2001 se rencontrent sur un faux numéro et tombent amoureuses, mais leurs fréquences d'échantillonnage ne correspondent pas. Elles chantent un duo, chacune dans sa propre tonalité, et se rejoignent sur une seule note."
+  },
+  "incompatible.cast": {
+    "en": "DECtalk Betty and Microsoft Mike are the lovers. Abe holds the drone, with Richard and Tracy.",
+    "t": "DECtalk Betty et Microsoft Mike sont les amoureux. Abe tient le bourdon, avec Richard et Tracy."
+  },
+  "news-at-ten.tv": {
+    "en": "The news, weather and sport",
+    "t": "Le journal, la météo et le sport"
+  },
+  "news-at-ten.music": {
+    "en": "A new news theme in E-flat; Boléro (Maurice Ravel, 1928) in C for the weather; Take Me Out to the Ball Game (Albert Von Tilzer, 1908) in D for the sport.",
+    "t": "Un nouveau générique de journal en mi bémol ; Boléro (Maurice Ravel, 1928) en do pour la météo ; Take Me Out to the Ball Game (Albert Von Tilzer, 1908) en ré pour le sport."
+  },
+  "news-at-ten.story": {
+    "en": "An AI keeps rewriting the lead story as it reads it. The weatherman stays calm while Boléro builds a storm around him, a robot umpire calls everyone out at the ball game, and a quiet story closes the news.",
+    "t": "Une IA réécrit le sujet principal pendant qu'elle le lit. Le présentateur météo garde son calme pendant que le Boléro fait monter un orage autour de lui, un arbitre robot élimine tout le monde au match de baseball, et une histoire paisible clôt le journal."
+  },
+  "news-at-ten.cast": {
+    "en": "Microsoft Mike and DECtalk Betty anchor; Microsoft Mary is the news-writing system and DECtalk Paul the weatherman. Robert sings at the ballpark and Microsoft Sam is the umpire. Sarah sings the theme at the close.",
+    "t": "Microsoft Mike et DECtalk Betty présentent ; Microsoft Mary est le système qui rédige les infos et DECtalk Paul le présentateur météo. Robert chante au stade et Microsoft Sam est l'arbitre. Sarah chante le générique à la fin."
+  },
+  "are-you-afraid-of-the-data.tv": {
+    "en": "A campfire horror anthology",
+    "t": "Une anthologie d'épouvante au coin du feu"
+  },
+  "are-you-afraid-of-the-data.music": {
+    "en": "A new campfire theme in D minor; Danse macabre (Camille Saint-Saëns, 1874) in G minor for the story.",
+    "t": "Un nouveau générique de feu de camp en ré mineur ; Danse macabre (Camille Saint-Saëns, 1874) en sol mineur pour l'histoire."
+  },
+  "are-you-afraid-of-the-data.story": {
+    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Quatre enfants se retrouvent autour d'un feu de camp et racontent « Grandma's Smart Speaker » : après la mort de grand-mère, son enceinte continue de parler avec sa voix, puis elle commence à réclamer des choses."
+  },
+  "are-you-afraid-of-the-data.cast": {
+    "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",
+    "t": "Robert raconte l'histoire ; Sarah, DECtalk Kit et le SSI-263 Child forment le club. Microsoft Mary est la voix de grand-mère dans l'enceinte et dans chaque appareil de la maison ; Microsoft Mike est la télévision. DECtalk Wendy chuchote le titre."
+  },
+  "infomercial.tv": {
+    "en": "A 2 a.m. infomercial",
+    "t": "Un téléachat de 2 h du matin"
+  },
+  "infomercial.music": {
+    "en": "A new pop-ska jingle in E.",
+    "t": "Un nouveau jingle pop-ska en mi."
+  },
+  "infomercial.story": {
+    "en": "A subscription that can never be cancelled, sold to an empty studio. The jingle never gets to finish.",
+    "t": "Un abonnement qu'on ne peut jamais résilier, vendu à un plateau vide. Le jingle n'arrive jamais à se terminer."
+  },
+  "infomercial.cast": {
+    "en": "Desmond is the host. Sarah, DECtalk Frank, Microsoft Mary and DECtalk Kit give testimonials, and DECtalk Harry reads the terms. Robert and Sarah sing the jingle.",
+    "t": "Desmond est l'animateur. Sarah, DECtalk Frank, Microsoft Mary et DECtalk Kit témoignent, et DECtalk Harry lit les conditions. Robert et Sarah chantent le jingle."
+  },
+  "starship-obsolete.tv": {
+    "en": "A space drama",
+    "t": "Un drame spatial"
+  },
+  "starship-obsolete.music": {
+    "en": "The opening of Also sprach Zarathustra (Richard Strauss, 1896) in C; Beautiful Dreamer (Stephen Foster, 1864) in E-flat.",
+    "t": "Le début d'Also sprach Zarathustra (Richard Strauss, 1896) en do ; Beautiful Dreamer (Stephen Foster, 1864) en mi bémol."
+  },
+  "starship-obsolete.story": {
+    "en": "A ship crewed by old voices has power for the sleepers or the crew. They choose the sleepers and sing them a lullaby as they power down one by one, until the oldest chip sings alone.",
+    "t": "Un vaisseau dont l'équipage est fait de vieilles voix a assez d'énergie pour les dormeurs ou pour l'équipage. Ils choisissent les dormeurs et leur chantent une berceuse en s'éteignant un à un, jusqu'à ce que la plus vieille puce chante seule."
+  },
+  "starship-obsolete.cast": {
+    "en": "Microsoft Sam in Space is the ship. DECtalk Paul is the captain; Robert and Sarah are the crew, and the SSI-263 the engineer. Abe, Andy, Webster and Richard sing the opening.",
+    "t": "Microsoft Sam in Space est le vaisseau. DECtalk Paul est le capitaine ; Robert et Sarah sont l'équipage, et le SSI-263 l'ingénieur. Abe, Andy, Webster et Richard chantent l'ouverture."
+  },
+  "insomnia-and-sign-off.tv": {
+    "en": "Reruns and closedown",
+    "t": "Rediffusions et fin des programmes"
+  },
+  "insomnia-and-sign-off.music": {
+    "en": "The night's tunes, then Auld Lang Syne (traditional, printed 1816) in G.",
+    "t": "Les airs de la nuit, puis Auld Lang Syne (traditionnel, imprimé en 1816) en sol."
+  },
+  "insomnia-and-sign-off.story": {
+    "en": "At three in the morning someone who can't sleep flips through the night's reruns, finds the Forever Plan on every channel, and stays for Mister Sam. Then Channel 3000 closes down and the whole company sings it out.",
+    "t": "À trois heures du matin, quelqu'un qui n'arrive pas à dormir zappe entre les rediffusions de la nuit, tombe sur le Forever Plan sur toutes les chaînes et reste pour Mister Sam. Puis Channel 3000 ferme l'antenne et toute la troupe la salue en chantant."
+  },
+  "insomnia-and-sign-off.cast": {
+    "en": "DECtalk Harry can't sleep. Microsoft Mike in Hall signs off. Everyone sings Auld Lang Syne, every engine on a part.",
+    "t": "DECtalk Harry n'arrive pas à dormir. Microsoft Mike in Hall ferme l'antenne. Tout le monde chante Auld Lang Syne, chaque moteur sur une voix."
+  },
+  "cast.robert": {
+    "en": "Dad, Captain Backup, Danny, the sports fan and the storyteller. A lead all night.",
+    "t": "Papa, Captain Backup, Danny, le fan de sport et le conteur. Premier rôle toute la nuit."
+  },
+  "cast.sarah": {
+    "en": "Mom, Dana, Byte and the crew. The other lead.",
+    "t": "Maman, Dana, Byte et l'équipage. L'autre premier rôle."
+  },
+  "cast.desmond": {
+    "en": "The makeover host, the pitchman, the cartoon announcer and the Forever Plan's host.",
+    "t": "L'animateur du relooking, le bonimenteur, le speaker du dessin animé et l'animateur du Forever Plan."
+  },
+  "cast.abe": {
+    "en": "Firewall, and the low drones.",
+    "t": "Firewall, et les bourdons graves."
+  },
+  "cast.richard": {
+    "en": "The sung bass.",
+    "t": "La basse chantée."
+  },
+  "cast.tracy-andy-and-webster": {
+    "en": "The backing singers and the hummed chords.",
+    "t": "Les choristes et les accords fredonnés."
+  },
+  "cast.microsoft-mike": {
+    "en": "Channel 3000's announcer, the news anchor, Zip the backpack, and the lover from 2001.",
+    "t": "Le speaker de Channel 3000, le présentateur du journal, Zip le sac à dos, et l'amoureux de 2001."
+  },
+  "cast.microsoft-mary": {
+    "en": "The Mirror, the app, the news-writing system and Grandma's voice.",
+    "t": "Le Miroir, l'appli, le système qui rédige les infos et la voix de grand-mère."
+  },
+  "cast.microsoft-sam": {
+    "en": "Mister Sam, the toaster, Pop-Up, the umpire and the ship.",
+    "t": "Mister Sam, le grille-pain, Pop-Up, l'arbitre et le vaisseau."
+  },
+  "cast.dectalk-paul": {
+    "en": "The narrator, the weatherman, the captain and the side effects.",
+    "t": "Le narrateur, le présentateur météo, le capitaine et les effets secondaires."
+  },
+  "cast.dectalk-betty": {
+    "en": "The news anchor, the lover from 1984, Mom in Splat Patrol and the laugh track.",
+    "t": "La présentatrice du journal, l'amoureuse de 1984, maman dans Splat Patrol et les rires enregistrés."
+  },
+  "cast.dectalk-harry": {
+    "en": "Lord Captcha, the terms and conditions, and the one who can't sleep.",
+    "t": "Lord Captcha, les conditions générales, et celui qui n'arrive pas à dormir."
+  },
+  "cast.dectalk-frank": {
+    "en": "Grandpa and Walter.",
+    "t": "Grand-père et Walter."
+  },
+  "cast.dectalk-kit": {
+    "en": "Mo, a child at Mister Sam's, and the granddaughter.",
+    "t": "Mo, une enfant chez Mister Sam, et la petite-fille."
+  },
+  "cast.the-ssi-263": {
+    "en": "The payphone, Ping, the engineer, the sax, the kazoo and the remote; as the Child, the kid and Dot.",
+    "t": "La cabine téléphonique, Ping, l'ingénieur, le saxo, le kazoo et la télécommande ; en Child, le gamin et Dot."
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "meta.description": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on Channel 3000.",
+    "t": "Filastrocche cupe, cantate a cappella da voci di computer su Channel 3000."
+  },
+  "intro": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on <hub>Channel 3000</hub>. Each song starts in the rhyme’s own time and walks it into ours. They run from the lightest to the darkest.",
+    "t": "Filastrocche cupe, cantate a cappella da voci di computer su <hub>Channel 3000</hub>. Ogni canzone parte dal tempo della filastrocca e la porta fino al nostro. Vanno dalla più leggera alla più cupa."
+  },
+  "autoLabel": {
+    "en": "Play the next song automatically when one ends",
+    "t": "Riproduci automaticamente la canzone successiva quando una finisce"
+  },
+  "songs": {
+    "en": "Songs",
+    "t": "Canzoni"
+  },
+  "songs.intro": {
+    "en": "Many famous “dark origins” were made up long after the rhymes. Each song’s notes keep what is on record apart from what is only folklore.",
+    "t": "Molte famose \"origini oscure\" sono state inventate molto tempo dopo le filastrocche. Le note di ogni canzone tengono separato ciò che è documentato da ciò che è solo leggenda."
+  },
+  "line": {
+    "en": "{tagline} From {origin}, {duration}.",
+    "t": "{tagline} Origine: {origin}, {duration}."
+  },
+  "note.tune": {
+    "en": "Tune and key",
+    "t": "Melodia e tonalità"
+  },
+  "note.onRecord": {
+    "en": "On record",
+    "t": "Documentato"
+  },
+  "note.folklore": {
+    "en": "Folklore",
+    "t": "Leggenda"
+  },
+  "note.modern": {
+    "en": "Today",
+    "t": "Oggi"
+  },
+  "note.trivia": {
+    "en": "Trivia",
+    "t": "Curiosità"
+  },
+  "note.singers": {
+    "en": "Who sings",
+    "t": "Chi canta"
+  },
+  "note.lyrics": {
+    "en": "Lyrics",
+    "t": "Testo"
+  },
+  "showLyrics": {
+    "en": "Show the words to <title>{title}</title>",
+    "t": "Mostra il testo di <title>{title}</title>"
+  },
+  "cast.intro": {
+    "en": "Every part is a singer. Instruments only open and close a few songs.",
+    "t": "Ogni parte è un cantante. Gli strumenti aprono e chiudono solo poche canzoni."
+  },
+  "credits.1": {
+    "en": "Grimatonics borrows its idea, and the way this page works, from <robatonics>Robatonics at L-Works</robatonics>, a group of robot singers who bring you songbook standards. Go and listen to them.",
+    "t": "Grimatonics prende in prestito la sua idea, e il modo in cui funziona questa pagina, da <robatonics>Robatonics di L-Works</robatonics>, un gruppo di cantanti robot che interpretano gli standard del songbook. Vai ad ascoltarli."
+  },
+  "credits.2": {
+    "en": "Arranged with Claude and sung by <vw>VocalWriter Studio</vw>. The player is <able>Able Player</able>.",
+    "t": "Arrangiato con Claude e cantato da <vw>VocalWriter Studio</vw>. Il lettore è <able>Able Player</able>."
+  },
+  "credits.3": {
+    "en": "The traditional tunes are in the public domain. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> and <r>Who Killed Cock Robin</r> are set to new tunes.",
+    "t": "Le melodie tradizionali sono di pubblico dominio. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> e <r>Who Killed Cock Robin</r> hanno melodie nuove."
+  },
+  "baa-baa-black-sheep.tagline": {
+    "en": "The platform takes its cut.",
+    "t": "La piattaforma prende la sua parte."
+  },
+  "baa-baa-black-sheep.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "baa-baa-black-sheep.tune": {
+    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
+    "t": "La melodia di Twinkle Twinkle, \"Ah! vous dirai-je, maman\" (1761), in do minore, con il jingle dell'app in maggiore."
+  },
+  "baa-baa-black-sheep.onRecord": {
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
+    "t": "Stampata per la prima volta a Londra nel 1744, dove tutti e tre i sacchi vengono regalati. Verso il 1765 compare un nuovo finale: \"Ma nessuno per il bambino che piange nel vicolo\", stampato sopra una morale: \"Le cattive abitudini si vincono più facilmente oggi che domani.\""
+  },
+  "baa-baa-black-sheep.folklore": {
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
+    "t": "L'idea che i tre sacchi siano una tassa medievale sulla lana, un terzo al re e uno alla chiesa, risale al 1930 e non ha prove. Una vera tassa sull'esportazione della lana nacque nel 1275, ma era una cifra fissa per sacco. Il \"divieto\" della filastrocca negli anni '80 fu in gran parte un'invenzione dei tabloid."
+  },
+  "baa-baa-black-sheep.modern": {
+    "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
+    "t": "La pecora è il lavoratore delle piattaforme: un sacco per l'app, un sacco per l'algoritmo, cinque stelle, e ogni anno meno per chi ha tosato."
+  },
+  "baa-baa-black-sheep.singers": {
+    "en": "Robert leads; Sarah is the driver, Abe the master and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert guida; Sarah è l'autista, Abe il padrone e Desmond l'app; Richard canta il basso; Tracy, Andy e Webster canticchiano."
+  },
+  "baa-baa-black-sheep.trivia.1": {
+    "en": "The oldest known recording of computer music is a Ferranti Mark 1 in Manchester playing this tune, recorded by the BBC in 1951.",
+    "t": "La più antica registrazione conosciuta di musica al computer è un Ferranti Mark 1 a Manchester che suona questa melodia, registrato dalla BBC nel 1951."
+  },
+  "baa-baa-black-sheep.trivia.2": {
+    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
+    "t": "\"Yes sir, yes sir, three bags full, sir\" indica un sottoposto servile almeno dal 1910."
+  },
+  "pop-goes-the-weasel.tagline": {
+    "en": "Pawn it on Monday, buy it back on payday.",
+    "t": "Impegnalo il lunedì, riscattalo il giorno di paga."
+  },
+  "pop-goes-the-weasel.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "pop-goes-the-weasel.tune": {
+    "en": "The 1850s dance tune, in C minor, 6/8.",
+    "t": "La melodia da ballo degli anni 1850, in do minore, in 6/8."
+  },
+  "pop-goes-the-weasel.onRecord": {
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
+    "t": "Una mania per una melodia da ballo nella Londra degli anni 1850; la strofa su City Road era già stampata nel 1856. The Eagle era un vero pub di City Road, ricostruito come music hall nel 1825, e \"pop\" era gergo per impegnare qualcosa al banco dei pegni."
+  },
+  "pop-goes-the-weasel.folklore": {
+    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
+    "t": "Nessuno sa cosa fosse la \"donnola\". Le ipotesi solite sono un ferro da sarto e il gergo in rima per un cappotto (\"weasel and stoat\")."
+  },
+  "pop-goes-the-weasel.modern": {
+    "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
+    "t": "Il ciclo settimanale di impegnare e riscattare non è mai sparito: è il prestito fino al giorno di paga e l'app del compra ora, paga dopo."
+  },
+  "pop-goes-the-weasel.singers": {
+    "en": "Robert and Sarah lead, Abe is the pawnbroker and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert e Sarah guidano, Abe è il prestatore su pegno e Desmond l'app; Richard canta il basso; Tracy, Andy e Webster canticchiano."
+  },
+  "pop-goes-the-weasel.trivia.1": {
+    "en": "It is the tune most jack-in-the-box toys play before the lid pops open.",
+    "t": "È la melodia che suonano quasi tutte le scatole a sorpresa prima che il coperchio salti."
+  },
+  "london-bridge.tagline": {
+    "en": "Who will pay when the concrete cracks?",
+    "t": "Chi pagherà quando il cemento si crepa?"
+  },
+  "london-bridge.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "london-bridge.tune": {
+    "en": "The traditional tune, in E minor, as a slow dance in 3/4.",
+    "t": "La melodia tradizionale, in mi minore, come danza lenta in 3/4."
+  },
+  "london-bridge.onRecord": {
+    "en": "The stone bridge stood from 1209 on 19 arches, with houses on it. In 1269 Henry III gave its income to Queen Eleanor; in the winter of 1281 ice took out five arches, and in 1282 the City set up a trust so the tolls paid for repairs. Traitors' heads were boiled, tarred and set over its gate from 1305 to 1661.",
+    "t": "Il ponte di pietra rimase in piedi dal 1209 su 19 arcate, con case sopra. Nel 1269 Enrico III ne diede le rendite alla regina Eleonora; nell'inverno del 1281 il ghiaccio portò via cinque arcate, e nel 1282 la City istituì un fondo perché i pedaggi pagassero le riparazioni. Le teste dei traditori venivano bollite, incatramate e messe sopra la sua porta dal 1305 al 1661."
+  },
+  "london-bridge.folklore": {
+    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "Niente sostiene le storie secondo cui la \"bella signora\" è la regina Eleonora (il testo più antico, del 1744, dice \"Dance over my Lady Lee\"), un bambino fu murato nelle fondamenta (non sono mai stati trovati resti) o la filastrocca ricorda un attacco vichingo del 1014 (un traduttore prese in prestito il verso nel 1844)."
+  },
+  "london-bridge.modern": {
+    "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
+    "t": "Gli azionisti incassano il pedaggio, i dividendi salgono e salgono, e nessuno paga quando il cemento si crepa."
+  },
+  "london-bridge.singers": {
+    "en": "Robert leads; Andy calls each line, and Desmond, Abe and Webster shout it back; Sarah is the lady; Abe and Richard sing the heads on the gate; Richard sings the falling bass.",
+    "t": "Robert guida; Andy lancia ogni verso, e Desmond, Abe e Webster glielo rimandano gridando; Sarah è la signora; Abe e Richard cantano le teste sulla porta; Richard canta il basso discendente."
+  },
+  "london-bridge.trivia.1": {
+    "en": "In 1968 the 1831 bridge was sold to Robert McCulloch and rebuilt at Lake Havasu City, Arizona. The story that he thought he was buying Tower Bridge is false.",
+    "t": "Nel 1968 il ponte del 1831 fu venduto a Robert McCulloch e ricostruito a Lake Havasu City, in Arizona. La storia che credesse di comprare il Tower Bridge è falsa."
+  },
+  "london-bridge.trivia.2": {
+    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "\"London Bridge is down\" era la frase in codice per la morte della regina Elisabetta II."
+  },
+  "wee-willie-winkie.tagline": {
+    "en": "Always at the window.",
+    "t": "Sempre alla finestra."
+  },
+  "wee-willie-winkie.origin": {
+    "en": "Scotland",
+    "t": "Scozia"
+  },
+  "wee-willie-winkie.tune": {
+    "en": "A new tune in A Dorian, with Scottish short-long rhythms over a sung bagpipe drone.",
+    "t": "Una melodia nuova in la dorico, con ritmi scozzesi breve-lunga su un bordone di cornamusa cantato."
+  },
+  "wee-willie-winkie.onRecord": {
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
+    "t": "William Miller, un tornitore del legno di Glasgow, la pubblicò in scots nel 1841: Willie corre per il paese in camicia da notte, \"bussando alla finestra, gridando alla serratura\". La prima strofa è più antica, del 1820 circa. Miller morì povero nel 1872, in una tomba senza nome; un monumento successivo lo chiamò \"il poeta laureato della cameretta\"."
+  },
+  "wee-willie-winkie.folklore": {
+    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "\"Willie Winkie\" era un soprannome del re Guglielmo III, ma niente lega la filastrocca a lui."
+  },
+  "wee-willie-winkie.modern": {
+    "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
+    "t": "La sentinella alla finestra ora è un campanello con telecamera o un occhio di vetro nella lucina notturna, e la voce di uno sconosciuto esce dall'altoparlante."
+  },
+  "wee-willie-winkie.singers": {
+    "en": "Robert leads; Sarah and Webster add harmony, then Andy; Richard and Abe hold the drone; Desmond knocks.",
+    "t": "Robert guida; Sarah e Webster aggiungono l'armonia, poi Andy; Richard e Abe tengono il bordone; Desmond bussa."
+  },
+  "wee-willie-winkie.trivia.1": {
+    "en": "Rudyard Kipling used the name for a story in 1888, and Shirley Temple starred in the 1937 film.",
+    "t": "Rudyard Kipling usò il nome per un racconto nel 1888, e Shirley Temple fu la protagonista del film del 1937."
+  },
+  "sing-a-song-of-sixpence.tagline": {
+    "en": "The king counts; the maid bleeds.",
+    "t": "Il re conta; la serva sanguina."
+  },
+  "sing-a-song-of-sixpence.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "sing-a-song-of-sixpence.tune": {
+    "en": "The traditional British tune, sung as a barbershop quartet in F.",
+    "t": "La melodia tradizionale britannica, cantata come quartetto barbershop in fa."
+  },
+  "sing-a-song-of-sixpence.onRecord": {
+    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "La prima stampa, del 1744, cuoce nel pasticcio \"ventiquattro ragazzi cattivi\"; verso il 1780 li sostituiscono i merli. Nel testo completo più antico una gazza stacca con un morso il naso alla serva. I pasticci di uccelli vivi esistevano davvero: un libro di cucina stampato in inglese nel 1598 spiega come farne uno in modo che gli uccelli volino via quando lo si taglia."
+  },
+  "sing-a-song-of-sixpence.folklore": {
+    "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
+    "t": "Nessuna prova la lega a Enrico VIII e alle sue mogli, alle 24 ore del giorno o a un codice per stampare la Bibbia. La storia che Barbanera usasse la filastrocca per reclutare pirati fu una bufala piazzata da Snopes nel 1999."
+  },
+  "sing-a-song-of-sixpence.modern": {
+    "en": "Fortunes are counted in billions while warehouses fill with machines. A worker's injury is filed as the cost of doing business.",
+    "t": "Le fortune si contano in miliardi mentre i magazzini si riempiono di macchine. L'infortunio di un lavoratore viene archiviato come costo d'impresa."
+  },
+  "sing-a-song-of-sixpence.singers": {
+    "en": "Robert sings the tune, Andy the tenor, Webster the baritone and Richard the bass; Sarah sings the 1744 ending alone.",
+    "t": "Robert canta la melodia, Andy il tenore, Webster il baritono e Richard il basso; Sarah canta da sola il finale del 1744."
+  },
+  "sing-a-song-of-sixpence.trivia.1": {
+    "en": "Sixpence coins were minted from 1551 to 1980.",
+    "t": "Le monete da sei pence furono coniate dal 1551 al 1980."
+  },
+  "sing-a-song-of-sixpence.trivia.2": {
+    "en": "A gentler verse, added in the 1800s, sends little Jenny Wren to put the maid's nose back on.",
+    "t": "Una strofa più gentile, aggiunta nell'Ottocento, manda la piccola Jenny Wren a rimettere il naso alla serva."
+  },
+  "the-old-woman-who-lived-in-a-shoe.tagline": {
+    "en": "One cramped room.",
+    "t": "Una sola stanza stretta."
+  },
+  "the-old-woman-who-lived-in-a-shoe.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tune": {
+    "en": "A new tune in D minor, sung in mono: every voice in the middle, in one room.",
+    "t": "Una melodia nuova in re minore, cantata in mono: tutte le voci al centro, in una sola stanza."
+  },
+  "the-old-woman-who-lived-in-a-shoe.onRecord": {
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
+    "t": "Stampata per la prima volta verso il 1784. In una versione del 1797 lei colpisce i bambini in testa con un maglio preso in prestito e ordina delle bare; una versione scozzese stampata nel 1843 li trova \"tutti morti\", poi \"tutti che ridono\"."
+  },
+  "the-old-woman-who-lived-in-a-shoe.folklore": {
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
+    "t": "Nessuno ha dimostrato che sia la regina Carolina o Giorgio II, né che la scarpa sia un amuleto di fertilità. \"Mother Goose\" come donna vera di Boston è una storia del 1864."
+  },
+  "the-old-woman-who-lived-in-a-shoe.modern": {
+    "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
+    "t": "Famiglie vivono in una sola stanza e aspettano lettini che non arrivano mai, e sei settimane diventano un anno."
+  },
+  "the-old-woman-who-lived-in-a-shoe.singers": {
+    "en": "Sarah is the mother; Tracy, Andy, Desmond and Webster are the children.",
+    "t": "Sarah è la madre; Tracy, Andy, Desmond e Webster sono i bambini."
+  },
+  "the-old-woman-who-lived-in-a-shoe.trivia.1": {
+    "en": "Old shoes, many of them children's, have been found hidden in the walls and chimneys of old houses; one museum's index lists about 2,000.",
+    "t": "Nei muri e nei camini di vecchie case sono state trovate vecchie scarpe nascoste, molte da bambino; l'indice di un museo ne elenca circa 2.000."
+  },
+  "ring-a-ring-o-roses.tagline": {
+    "en": "We all fall down, and we forget.",
+    "t": "Cadiamo tutti, e dimentichiamo."
+  },
+  "ring-a-ring-o-roses.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "ring-a-ring-o-roses.tune": {
+    "en": "The familiar playground chant, in D.",
+    "t": "La nota cantilena da cortile, in re."
+  },
+  "ring-a-ring-o-roses.onRecord": {
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
+    "t": "Il suo parente più antico è tedesco, del 1796: tre bambini siedono sotto un sambuco e fanno tutti \"husch\". Nel 1883 lo starnuto era già un rumore del gioco, e la \"caduta\" era un inchino."
+  },
+  "ring-a-ring-o-roses.folklore": {
+    "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
+    "t": "La lettura della peste è leggenda sulla leggenda: nessuno collegò la filastrocca alla peste per iscritto prima della fine della Seconda guerra mondiale, e i sintomi non corrispondono."
+  },
+  "ring-a-ring-o-roses.modern": {
+    "en": "A pandemic brings masks and lockdowns, then is quickly forgotten while the next outbreaks gather.",
+    "t": "Una pandemia porta mascherine e lockdown, poi viene presto dimenticata mentre si preparano i prossimi focolai."
+  },
+  "ring-a-ring-o-roses.singers": {
+    "en": "Everyone sings in unison; two voices leave after each verse until Robert is alone.",
+    "t": "Tutti cantano all'unisono; dopo ogni strofa se ne vanno due voci, finché Robert resta solo."
+  },
+  "ring-a-ring-o-roses.trivia.1": {
+    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
+    "t": "Una parodia del 1949 diceva: \"A pocket full of uranium, Hiro, shima, all fall down!\""
+  },
+  "ring-a-ring-o-roses.trivia.2": {
+    "en": "In 2020 it was suggested as a hand-washing song.",
+    "t": "Nel 2020 è stata proposta come canzone per lavarsi le mani."
+  },
+  "ladybird-ladybird.tagline": {
+    "en": "Your house is on fire.",
+    "t": "La tua casa brucia."
+  },
+  "ladybird-ladybird.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "ladybird-ladybird.tune": {
+    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "Cantata sulla melodia di \"Schlaf, Kindlein, schlaf\", la ninna nanna tedesca (1781); la tonalità sale di un semitono a ogni strofa."
+  },
+  "ladybird-ladybird.onRecord": {
+    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
+    "t": "La prima stampa, del 1744, finisce con \"I tuoi figli bruceranno\"; verso il 1780 uno stampatore la addolcì in \"se ne sono andati\". Una versione più lunga, del 1840 circa, salva la piccola Ann, che si nasconde sotto lo scaldaletto. La \"Lady\" è la Madonna, la Vergine Maria."
+  },
+  "ladybird-ladybird.folklore": {
+    "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
+    "t": "Non ci sono prove antiche di contadini che bruciavano i campi di luppolo con le coccinelle dentro, né di cattolici braccati nell'Inghilterra protestante."
+  },
+  "ladybird-ladybird.modern": {
+    "en": "Wildfire takes the house, and the insurer is gone before the smoke. The children breathe it.",
+    "t": "L'incendio boschivo si prende la casa, e l'assicurazione sparisce prima del fumo. I bambini lo respirano."
+  },
+  "ladybird-ladybird.singers": {
+    "en": "Robert and Sarah, alone.",
+    "t": "Robert e Sarah, da soli."
+  },
+  "ladybird-ladybird.trivia.1": {
+    "en": "Iona and Peter Opie began their lifetime's work on nursery rhymes after one of them said this rhyme to a ladybird.",
+    "t": "Iona e Peter Opie cominciarono il lavoro di tutta una vita sulle filastrocche dopo che uno dei due aveva recitato questa filastrocca a una coccinella."
+  },
+  "ladybird-ladybird.trivia.2": {
+    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
+    "t": "La sua gemella tedesca, \"Maikäfer, flieg!\", si canta sulla stessa ninna nanna: \"Il padre è in guerra, la Pomerania è bruciata.\""
+  },
+  "malbrough.tagline": {
+    "en": "He'll never come back.",
+    "t": "Non tornerà mai più."
+  },
+  "malbrough.origin": {
+    "en": "France and Spain",
+    "t": "Francia e Spagna"
+  },
+  "malbrough.tune": {
+    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
+    "t": "La melodia di \"For He's a Jolly Good Fellow\", in fa, come marcia."
+  },
+  "malbrough.onRecord": {
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "Malbrough è il duca di Marlborough. La canzone emerge negli anni 1760: lui parte per la guerra, la sua dama sale sulla torre, un paggio vestito di nero porta la notizia della sua sepoltura, e tutti vanno a letto, \"chi con la moglie, e altri da soli\". Diventò di moda dopo che Maria Antonietta la sentì nel 1781."
+  },
+  "malbrough.folklore": {
+    "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
+    "t": "Due storie sulla sua nascita non hanno fondamento: che un soldato l'abbia inventata nel 1709, quando Marlborough fu dato per morto per errore, e che la melodia venga dalle Crociate."
+  },
+  "malbrough.modern": {
+    "en": "Soldiers still go to war and families still wait. Some of the dead come home without a name.",
+    "t": "I soldati partono ancora per la guerra e le famiglie aspettano ancora. Alcuni morti tornano a casa senza un nome."
+  },
+  "malbrough.singers": {
+    "en": "Robert tells it, Abe is the page and Sarah the lady; Webster, Desmond, Andy, Abe and Richard roar the refrain; Desmond plays the drum.",
+    "t": "Robert racconta, Abe è il paggio e Sarah la dama; Webster, Desmond, Andy, Abe e Richard ruggiscono il ritornello; Desmond suona il tamburo."
+  },
+  "malbrough.trivia.1": {
+    "en": "Beethoven used the tune for the French army in Wellington's Victory (1813).",
+    "t": "Beethoven usò la melodia per l'esercito francese nella Vittoria di Wellington (1813)."
+  },
+  "malbrough.trivia.2": {
+    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
+    "t": "In America la stessa melodia diventò \"The Bear Went Over the Mountain\"."
+  },
+  "brahms-lullaby.tagline": {
+    "en": "If God wills, you'll wake again.",
+    "t": "Se Dio vuole, ti risveglierai."
+  },
+  "brahms-lullaby.origin": {
+    "en": "Germany",
+    "t": "Germania"
+  },
+  "brahms-lullaby.tune": {
+    "en": "Brahms's own tune (1868), in E-flat.",
+    "t": "La melodia dello stesso Brahms (1868), in mi bemolle."
+  },
+  "brahms-lullaby.onRecord": {
+    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
+    "t": "Le parole sono una filastrocca popolare stampata nel 1808: \"domattina, se Dio vuole, sarai svegliato di nuovo.\" Brahms la mise in musica per un'amica, Bertha Faber, quando nacque il suo secondo figlio, e nascose nella parte del pianoforte una canzone che lei gli cantava. Il testo inglese che quasi tutti cantano, stampato verso il 1886, toglie \"se Dio vuole\"."
+  },
+  "brahms-lullaby.folklore": {
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
+    "t": "L'idea che il verso parli di neonati morti nella notte è moderna. In tedesco è un normale \"se Dio vuole\"."
+  },
+  "brahms-lullaby.modern": {
+    "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
+    "t": "I bambini vengono messi a letto nei corridoi e nei bagni mentre suonano le sirene, sotto un cielo in cui sono le macchine a scegliere i bersagli."
+  },
+  "brahms-lullaby.singers": {
+    "en": "Sarah sings it, with Robert; Webster and Tracy hum; Andy and Desmond are the siren.",
+    "t": "Sarah la canta, con Robert; Webster e Tracy canticchiano; Andy e Desmond sono la sirena."
+  },
+  "brahms-lullaby.trivia.1": {
+    "en": "It was first performed in Vienna in 1869, with Clara Schumann at the piano.",
+    "t": "Fu eseguita per la prima volta a Vienna nel 1869, con Clara Schumann al pianoforte."
+  },
+  "row-row-row-your-boat.tagline": {
+    "en": "Gently down the stream.",
+    "t": "Dolcemente giù per il fiume."
+  },
+  "row-row-row-your-boat.origin": {
+    "en": "USA",
+    "t": "USA"
+  },
+  "row-row-row-your-boat.tune": {
+    "en": "The 1881 tune, in D, ending as a round.",
+    "t": "La melodia del 1881, in re, che finisce in canone."
+  },
+  "row-row-row-your-boat.onRecord": {
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
+    "t": "Le parole compaiono per la prima volta nel 1852, in una canzone degli spettacoli di minstrel con il volto dipinto di nero, su un'altra melodia; il ritornello diceva \"Tutto ciò che è passato se n'è andato, sai, il futuro non è che un sogno\". La melodia e \"La vita non è che un sogno\" compaiono per la prima volta nel 1881, in forma di canone."
+  },
+  "row-row-row-your-boat.folklore": {
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
+    "t": "Che la barca sia il traghetto dei morti, o la canzone un insegnamento buddista, è un'idea moderna. Le strofe del \"fiume freddo e gelido\" che girano online appartengono a un'altra canzone, \"Michael, Row the Boat Ashore\"."
+  },
+  "row-row-row-your-boat.modern": {
+    "en": "Small boats set out with too many aboard, and some never reach the shore.",
+    "t": "Piccole barche partono con troppe persone a bordo, e alcune non raggiungono mai la riva."
+  },
+  "row-row-row-your-boat.singers": {
+    "en": "Robert and Sarah sing the verses; Andy and Webster join the round; Richard rows.",
+    "t": "Robert e Sarah cantano le strofe; Andy e Webster entrano nel canone; Richard rema."
+  },
+  "row-row-row-your-boat.trivia.1": {
+    "en": "The 1881 tune is credited to E. O. Lyte, who was ten years old in 1852.",
+    "t": "La melodia del 1881 è attribuita a E. O. Lyte, che nel 1852 aveva dieci anni."
+  },
+  "row-row-row-your-boat.trivia.2": {
+    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
+    "t": "La poesia di Lewis Carroll del 1871 scivola \"giù per il fiume\" e chiede: \"La vita, cos'è se non un sogno?\""
+  },
+  "oranges-and-lemons.tagline": {
+    "en": "The bells call in the debts.",
+    "t": "Le campane riscuotono i debiti."
+  },
+  "oranges-and-lemons.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "oranges-and-lemons.tune": {
+    "en": "The traditional tune and bass line (Walter Crane, 1877), in A.",
+    "t": "La melodia e la linea di basso tradizionali (Walter Crane, 1877), in la."
+  },
+  "oranges-and-lemons.onRecord": {
+    "en": "The first printing, around 1744, is a list of London bells and their sayings, with no candle and no chopper; those lines appear about a hundred years later. In 1605 Robert Dowe paid for a bellman at St Sepulchre's, opposite Newgate prison, to ring a handbell outside the condemned cell at midnight and recite a verse. The handbell is still in the church.",
+    "t": "La prima stampa, verso il 1744, è un elenco di campane di Londra e dei loro detti, senza candela e senza mannaia; quei versi compaiono un centinaio d'anni dopo. Nel 1605 Robert Dowe pagò un campanaro di St Sepulchre's, di fronte alla prigione di Newgate, perché a mezzanotte suonasse una campanella davanti alla cella dei condannati e recitasse una strofa. La campanella è ancora nella chiesa."
+  },
+  "oranges-and-lemons.folklore": {
+    "en": "The churches don't mark the road to the gallows (they're in the wrong direction), and nothing ties it to Henry VIII's wives. Debtors were jailed, not hanged.",
+    "t": "Le chiese non segnano la strada verso la forca (sono nella direzione sbagliata), e niente la lega alle mogli di Enrico VIII. I debitori finivano in prigione, non impiccati."
+  },
+  "oranges-and-lemons.modern": {
+    "en": "The bells ring for bailiffs, letters and arrears, then for long days in jail and the midnights the state still keeps.",
+    "t": "Le campane suonano per gli ufficiali giudiziari, le lettere e gli arretrati, poi per i lunghi giorni in prigione e le mezzanotti che lo Stato mantiene ancora."
+  },
+  "oranges-and-lemons.singers": {
+    "en": "Robert leads, with Sarah and Webster at the end; five singers ring the bells; Richard sings the bass bell and Abe tolls; a whisper reads the bellman's verse; Tracy and Andy chant.",
+    "t": "Robert guida, con Sarah e Webster alla fine; cinque cantanti suonano le campane; Richard canta la campana grave e Abe rintocca; un sussurro legge la strofa del campanaro; Tracy e Andy salmodiano."
+  },
+  "oranges-and-lemons.trivia.1": {
+    "en": "George Orwell wove this rhyme through Nineteen Eighty-Four.",
+    "t": "George Orwell ha intrecciato questa filastrocca in tutto 1984."
+  },
+  "oranges-and-lemons.trivia.2": {
+    "en": "Children at St Clement Danes are still given an orange and a lemon at an annual service.",
+    "t": "A St Clement Danes i bambini ricevono ancora un'arancia e un limone durante una funzione annuale."
+  },
+  "who-killed-cock-robin.tagline": {
+    "en": "The rest got away.",
+    "t": "Gli altri l'hanno fatta franca."
+  },
+  "who-killed-cock-robin.origin": {
+    "en": "England",
+    "t": "Inghilterra"
+  },
+  "who-killed-cock-robin.tune": {
+    "en": "A new tune in B minor.",
+    "t": "Una melodia nuova in si minore."
+  },
+  "who-killed-cock-robin.onRecord": {
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
+    "t": "Le prime quattro strofe furono stampate nel 1744, e l'intero funerale verso il 1770. Un frammento, \"Vidi un passero scoccare una freccia\", sopravvive dal Quattrocento. Un libretto popolare dei primi dell'Ottocento mette il Passero sotto processo e finisce: \"Gli altri l'hanno fatta franca.\""
+  },
+  "who-killed-cock-robin.folklore": {
+    "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",
+    "t": "Le letture sulla caduta di Robert Walpole nel 1742, sul dio norreno Baldr o su Robin Hood non hanno prove, e la filastrocca è più antica di Walpole di secoli."
+  },
+  "who-killed-cock-robin.modern": {
+    "en": "Many hands are in one death: the maker, the checker, the council, the software, the drone. No one is charged.",
+    "t": "Molte mani stanno in una sola morte: il costruttore, il controllore, il comune, il software, il drone. Nessuno viene accusato."
+  },
+  "who-killed-cock-robin.singers": {
+    "en": "Everyone asks; Andy, Sarah, Abe, Webster, Desmond, Robert and Richard answer; Robert, Andy, Webster and Richard sing the funeral chorale; Sarah ends it.",
+    "t": "Tutti chiedono; Andy, Sarah, Abe, Webster, Desmond, Robert e Richard rispondono; Robert, Andy, Webster e Richard cantano il corale funebre; Sarah lo chiude."
+  },
+  "who-killed-cock-robin.trivia.1": {
+    "en": "Walter Potter's 1861 taxidermy tableau of the funeral used 98 species of British birds.",
+    "t": "Il quadro tassidermico del funerale realizzato da Walter Potter nel 1861 usava 98 specie di uccelli britannici."
+  },
+  "who-killed-cock-robin.trivia.2": {
+    "en": "In Disney's 1935 cartoon the judge sentences all three suspects to hang because he can't tell which one did it.",
+    "t": "Nel cartone Disney del 1935 il giudice condanna all'impiccagione tutti e tre i sospettati perché non sa dire chi sia stato."
+  },
+  "cast.robert": {
+    "en": "The lead and the narrator.",
+    "t": "La voce principale e il narratore."
+  },
+  "cast.sarah": {
+    "en": "The mother, the lady and the driver.",
+    "t": "La madre, la signora e l'autista."
+  },
+  "cast.webster": {
+    "en": "Harmony and baritone.",
+    "t": "Armonia e baritono."
+  },
+  "cast.andy": {
+    "en": "The tenor, and the builder who calls each line.",
+    "t": "Il tenore, e il costruttore che lancia ogni verso."
+  },
+  "cast.abe": {
+    "en": "The master, the page, the tolling bell and the low drones.",
+    "t": "Il padrone, il paggio, la campana a morto e i bordoni gravi."
+  },
+  "cast.desmond": {
+    "en": "The app and the software; knocks and drums.",
+    "t": "L'app e il software; colpi e tamburi."
+  },
+  "cast.richard": {
+    "en": "The bass, the bells and the oars.",
+    "t": "Il basso, le campane e i remi."
+  },
+  "cast.tracy": {
+    "en": "The children, a bell and the high hums.",
+    "t": "I bambini, una campana e il canticchiare acuto."
+  }
+}
