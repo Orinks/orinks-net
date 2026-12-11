@@ -14,6 +14,13 @@ vi.mock("@/lib/convex", async () => {
   };
 });
 
+// No test reaches Workers AI: the binding is a fake when a test sets one.
+let fakeAi: { run: (model: string, inputs: Record<string, unknown>) => Promise<unknown> } | null = null;
+vi.mock("@/lib/message-translate", async () => {
+  const actual = await vi.importActual<typeof import("@/lib/message-translate")>("@/lib/message-translate");
+  return { ...actual, workersAiBinding: async () => fakeAi };
+});
+
 const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 const RESEND_SEND_URL = "https://api.resend.com/emails";
 
@@ -58,6 +65,7 @@ function mockFetch(options: {
 
 beforeEach(() => {
   convexReachable = true;
+  fakeAi = null;
   vi.stubEnv("TURNSTILE_SECRET_KEY", "secret");
   vi.stubEnv("RESEND_API_KEY", "re_test");
   vi.stubEnv("CONTACT_FROM_EMAIL", "orinks.net <contact@orinks.net>");
@@ -205,5 +213,82 @@ describe("POST /api/contact", () => {
     );
 
     expect(response.status).toBe(400);
+  });
+
+  it("mails a Spanish message with the English first and the original below", async () => {
+    const fetchMock = mockFetch({});
+    vi.stubGlobal("fetch", fetchMock);
+    fakeAi = {
+      run: async () => ({
+        choices: [
+          {
+            message: {
+              content: JSON.stringify({
+                language: "Spanish",
+                subject: "Question about Freight Fate",
+                message: "Does the game work on Linux?",
+              }),
+            },
+          },
+        ],
+      }),
+    };
+
+    const response = await POST(
+      post({ ...valid, subject: "Pregunta sobre Freight Fate", message: "¿El juego funciona en Linux?" }),
+    );
+
+    expect(response.status).toBe(200);
+    await expect(response.json()).resolves.toEqual({ ok: true });
+    const sendCall = fetchMock.mock.calls.find(([url]) => url === RESEND_SEND_URL);
+    const sent = JSON.parse(sendCall![1]!.body as string);
+    expect(sent.subject).toBe("[orinks.net] Question about Freight Fate");
+    expect(sent.reply_to).toBe("Ada Lovelace <ada@example.com>");
+    expect(sent.text).toMatch(/^Translated from Spanish by AI\./);
+    expect(sent.text.indexOf("Does the game work on Linux?")).toBeLessThan(sent.text.indexOf("¿El juego funciona en Linux?"));
+    expect(sent.text).toContain("Subject: Pregunta sobre Freight Fate");
+  });
+
+  it("sends the message as written when the model fails", async () => {
+    const fetchMock = mockFetch({});
+    vi.stubGlobal("fetch", fetchMock);
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    fakeAi = { run: async () => { throw new Error("daily allocation used"); } };
+
+    const response = await POST(post(valid));
+
+    expect(response.status).toBe(200);
+    const sendCall = fetchMock.mock.calls.find(([url]) => url === RESEND_SEND_URL);
+    const sent = JSON.parse(sendCall![1]!.body as string);
+    expect(sent.subject).toBe("[orinks.net] About AccessiWeather");
+    expect(sent.text).toContain("The AI translation was not available");
+    expect(sent.text).toContain(valid.message);
+  });
+
+  it("sends an English message exactly as before", async () => {
+    const plain = mockFetch({});
+    vi.stubGlobal("fetch", plain);
+    await POST(post(valid));
+    const before = JSON.parse(plain.mock.calls.find(([url]) => url === RESEND_SEND_URL)![1]!.body as string);
+
+    const withModel = mockFetch({});
+    vi.stubGlobal("fetch", withModel);
+    fakeAi = { run: async () => ({ response: '{"language": "English", "subject": "", "message": ""}' }) };
+    await POST(post(valid));
+    const after = JSON.parse(withModel.mock.calls.find(([url]) => url === RESEND_SEND_URL)![1]!.body as string);
+
+    expect(after).toEqual(before);
+  });
+
+  it("never asks the model before the human check passes", async () => {
+    const fetchMock = mockFetch({ turnstile: { ok: false, codes: ["invalid-input-response"] } });
+    vi.stubGlobal("fetch", fetchMock);
+    const run = vi.fn();
+    fakeAi = { run };
+
+    const response = await POST(post(valid));
+
+    expect(response.status).toBe(400);
+    expect(run).not.toHaveBeenCalled();
   });
 });

@@ -3,7 +3,8 @@ import { clientIp } from "@/lib/client-ip";
 import { anyApi } from "convex/server";
 import type { HumanCheck } from "@/convex/turnstile";
 import { getConvexClient } from "@/lib/convex";
-import { formatContactEmail, validateContactSubmission } from "@/lib/contact";
+import { formatContactEmail, validateContactSubmission, type ContactTranslation } from "@/lib/contact";
+import { translateMessage, workersAiBinding } from "@/lib/message-translate";
 
 export const runtime = "nodejs";
 
@@ -91,7 +92,14 @@ export async function POST(request: Request) {
     );
   }
 
-  const mail = formatContactEmail(values);
+  // A message in another language gets English above it. Off Workers there
+  // is no model, and the mail goes out as it always has.
+  const ai = await workersAiBinding();
+  const translation: ContactTranslation | undefined = ai
+    ? await translateMessage(ai, { subject: values.subject, message: values.message })
+    : undefined;
+
+  const mail = formatContactEmail(values, translation);
 
   let response: Response;
 

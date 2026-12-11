@@ -103,19 +103,47 @@ function escapeHtml(value: string): string {
     .replaceAll("'", "&#39;");
 }
 
+/** What the translator found, as the mail needs it (lib/message-translate.ts). */
+export type ContactTranslation =
+  | { kind: "english" }
+  | { kind: "translated"; language: string; subject: string; message: string }
+  | { kind: "unavailable" };
+
+/** The line above a translated message. */
+export function translatedNotice(language: string): string {
+  return `Translated from ${language} by AI. The original follows the translation.`;
+}
+
+/** The line above a message whose translation did not come back. */
+export const TRANSLATION_UNAVAILABLE_NOTICE =
+  "The AI translation was not available, so this is the message as it was sent.";
+
+const SUBJECT_LIMIT = 200;
+
 /**
  * Builds the mail that lands in the inbox. The sender's own address goes on
  * Reply-To (never on From, which must stay on the verified sending domain or
  * the mail is spoofing and gets filtered), so replying works normally.
+ *
+ * With no translation, or an English message, the mail is exactly what it
+ * was before translation existed. A translated message puts the English
+ * first and the original, unchanged, below it.
  */
-export function formatContactEmail(values: ContactValues): {
+export function formatContactEmail(
+  values: ContactValues,
+  translation?: ContactTranslation,
+): {
   subject: string;
   text: string;
   html: string;
 } {
+  if (translation?.kind === "translated") return formatTranslatedEmail(values, translation);
+
   const subject = `[orinks.net] ${values.subject}`;
+  const unavailable = translation?.kind === "unavailable";
 
   const text = [
+    ...(unavailable ? [TRANSLATION_UNAVAILABLE_NOTICE, ""] : []),
     `From: ${values.name} <${values.email}>`,
     `Subject: ${values.subject}`,
     "",
@@ -126,7 +154,50 @@ export function formatContactEmail(values: ContactValues): {
   ].join("\n");
 
   const html = [
+    ...(unavailable ? [`<p><em>${escapeHtml(TRANSLATION_UNAVAILABLE_NOTICE)}</em></p>`] : []),
     `<p><strong>From:</strong> ${escapeHtml(values.name)} &lt;${escapeHtml(values.email)}&gt;</p>`,
+    `<p><strong>Subject:</strong> ${escapeHtml(values.subject)}</p>`,
+    `<p>${escapeHtml(values.message).replaceAll("\n", "<br />")}</p>`,
+    "<hr />",
+    '<p>Sent from the contact form at <a href="https://orinks.net/contact">orinks.net/contact</a></p>',
+  ].join("\n");
+
+  return { subject, text, html };
+}
+
+function formatTranslatedEmail(
+  values: ContactValues,
+  translation: { language: string; subject: string; message: string },
+): { subject: string; text: string; html: string } {
+  const englishSubject = [...translation.subject.replace(/[\r\n]+/g, " ")].slice(0, SUBJECT_LIMIT).join("");
+  const subject = `[orinks.net] ${englishSubject}`;
+  const notice = translatedNotice(translation.language);
+  const originalHeading = `Original, in ${translation.language}:`;
+
+  const text = [
+    notice,
+    "",
+    `From: ${values.name} <${values.email}>`,
+    `Subject: ${englishSubject}`,
+    "",
+    translation.message,
+    "",
+    originalHeading,
+    `Subject: ${values.subject}`,
+    "",
+    values.message,
+    "",
+    "--",
+    "Sent from the contact form at https://orinks.net/contact",
+  ].join("\n");
+
+  const html = [
+    `<p><em>${escapeHtml(notice)}</em></p>`,
+    `<p><strong>From:</strong> ${escapeHtml(values.name)} &lt;${escapeHtml(values.email)}&gt;</p>`,
+    `<p><strong>Subject:</strong> ${escapeHtml(englishSubject)}</p>`,
+    `<p>${escapeHtml(translation.message).replaceAll("\n", "<br />")}</p>`,
+    "<hr />",
+    `<p><strong>${escapeHtml(originalHeading)}</strong></p>`,
     `<p><strong>Subject:</strong> ${escapeHtml(values.subject)}</p>`,
     `<p>${escapeHtml(values.message).replaceAll("\n", "<br />")}</p>`,
     "<hr />",
