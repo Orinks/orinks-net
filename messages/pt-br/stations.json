@@ -280,7 +280,7 @@
     "t": "Escolha até {limit} de {count} estações"
   },
   "picker.heading#one": {
-    "en": "Choose up to {limit} of {count} stations",
+    "en": "Choose up to {limit} of {count} station",
     "t": "Escolha até {limit} de {count} estações"
   },
   "picker.heading#other": {

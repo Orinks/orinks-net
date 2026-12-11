@@ -32,7 +32,7 @@ describe("connecting a game", () => {
     render(<ConnectClient claim={claim} initialCode="" />);
     fireEvent.change(screen.getByLabelText("Code"), { target: { value: "AAAA-AAAA" } });
     submit();
-    await waitFor(() => expect(screen.getByRole("alert")).toHaveTextContent("not recognised"));
+    await waitFor(() => expect(screen.getByRole("alert")).toHaveTextContent("not recognized"));
     const field = screen.getByLabelText("Code");
     expect(field).toHaveAttribute("aria-invalid", "true");
     await waitFor(() => expect(field).toHaveFocus());

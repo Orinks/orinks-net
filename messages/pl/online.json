@@ -64,7 +64,7 @@
     "t": "Skonfiguruj ten komputer z orinks.net"
   },
   "activate.error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
     "t": "Nie rozpoznaliśmy tego kodu albo już wygasł. Kod jest ważny dziesięć minut. Zacznij konfigurację w Freight Fate od nowa, żeby dostać nowy."
   },
   "activate.error.notSignedIn": {

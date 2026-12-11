@@ -65,7 +65,7 @@
   "outcome.stream_station_list": "another list of stations",
   "outcome.stream_address_blocked": "can't be checked",
   "outcome.rate_limited": "try again in a moment",
-  "picker.heading#one": "Choose up to {limit} of {count} stations",
+  "picker.heading#one": "Choose up to {limit} of {count} station",
   "picker.heading#other": "Choose up to {limit} of {count} stations",
   "picker.noneLeft": "None left",
   "picker.left#one": "{count} left",

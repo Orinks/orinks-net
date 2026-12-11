@@ -20,7 +20,7 @@
     "t": "请稍后再试。"
   },
   "error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "无法识别这个代码，或者它已经过期。代码的有效期是十分钟。请在游戏里重新开始连接，听取新的代码。"
   },
   "error.notSignedIn": {

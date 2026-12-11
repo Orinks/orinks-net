@@ -264,7 +264,7 @@
     "t": "birazdan yeniden deneyin"
   },
   "picker.heading#one": {
-    "en": "Choose up to {limit} of {count} stations",
+    "en": "Choose up to {limit} of {count} station",
     "t": "{count} istasyondan en fazla {limit} tanesini seçin"
   },
   "picker.heading#other": {

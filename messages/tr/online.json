@@ -64,7 +64,7 @@
     "t": "Bu bilgisayarı orinks.net ile kur"
   },
   "activate.error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
     "t": "Bu kod tanınmadı veya süresi doldu. Kodlar on dakika geçerlidir. Yeni bir kod almak için Freight Fate'te kurulumu yeniden başlatın."
   },
   "activate.error.notSignedIn": {

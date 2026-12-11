@@ -97,7 +97,7 @@
   },
   "captcha.label": {
     "en": "Human check",
-    "t": "Проверка на человека"
+    "t": "Проверка, что вы человек"
   },
   "captcha.required": {
     "en": "Confirm you are human using the checkbox below, then send again.",
@@ -105,11 +105,11 @@
   },
   "captcha.brokenCannotSend": {
     "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
-    "t": "Проверка на человека не загрузилась, поэтому форма не может отправить сообщение. Напишите на {email}."
+    "t": "Проверка не загрузилась, поэтому форма не может отправить сообщение. Напишите на {email}."
   },
   "captcha.broken": {
     "en": "The human check could not load. Please email {email} instead.",
-    "t": "Проверка на человека не загрузилась. Напишите на {email}."
+    "t": "Проверка не загрузилась. Напишите на {email}."
   },
   "captcha.errorCode": {
     "en": "(Cloudflare error {code}.)",
@@ -133,11 +133,11 @@
   },
   "server.captchaExpired": {
     "en": "That human check expired. Confirm you are human again, then send.",
-    "t": "Проверка на человека устарела. Подтвердите ещё раз, что вы человек, и отправьте."
+    "t": "Проверка устарела. Подтвердите ещё раз, что вы человек, и отправьте."
   },
   "server.captchaFailed": {
     "en": "That human check could not be confirmed. Please try again.",
-    "t": "Не удалось подтвердить проверку на человека. Попробуйте ещё раз."
+    "t": "Не удалось пройти проверку. Попробуйте ещё раз."
   },
   "server.sendFailed": {
     "en": "Your message could not be sent just now. Please try again in a moment.",

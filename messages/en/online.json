@@ -15,7 +15,7 @@
   "name.blocked": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
   "name.taken": "That driver name is already taken. Choose a different name.",
   "menuItem": "Set up this computer with orinks.net",
-  "activate.error.unknownCode": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+  "activate.error.unknownCode": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
   "activate.error.notSignedIn": "Sign in first, then enter your code again.",
   "activate.error.noDriver": "Set up your driver first, then come back here.",
   "activate.error.noDriverLink": "Open the Freight Fate setup page",

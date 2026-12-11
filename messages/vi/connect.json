@@ -20,7 +20,7 @@
     "t": "Hãy thử lại sau."
   },
   "error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Mã này không được nhận ra hoặc đã hết hạn. Mã có hiệu lực trong mười phút. Hãy bắt đầu liên kết lại trong trò chơi để nghe mã mới."
   },
   "error.notSignedIn": {

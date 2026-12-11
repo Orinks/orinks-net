@@ -64,7 +64,7 @@
     "t": "用orinks.net设置这台电脑"
   },
   "activate.error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
     "t": "无法识别这个激活码，或者它已经过期。激活码的有效期是十分钟。请在 Freight Fate 里重新开始设置，获取新的激活码。"
   },
   "activate.error.notSignedIn": {

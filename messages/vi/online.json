@@ -64,7 +64,7 @@
     "t": "Thiết lập máy tính này với orinks.net"
   },
   "activate.error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
     "t": "Mã này không được nhận ra hoặc đã hết hạn. Mã có hiệu lực trong mười phút. Hãy bắt đầu thiết lập lại trong Freight Fate để nhận mã mới."
   },
   "activate.error.notSignedIn": {

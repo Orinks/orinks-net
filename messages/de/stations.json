@@ -264,7 +264,7 @@
     "t": "gleich noch einmal versuchen"
   },
   "picker.heading#one": {
-    "en": "Choose up to {limit} of {count} stations",
+    "en": "Choose up to {limit} of {count} station",
     "t": "Wähl bis zu {limit} von {count} Sendern"
   },
   "picker.heading#other": {

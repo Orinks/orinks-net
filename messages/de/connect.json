@@ -20,7 +20,7 @@
     "t": "Versuch es später noch einmal."
   },
   "error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Dieser Code wurde nicht erkannt oder ist abgelaufen. Codes gelten zehn Minuten. Starte das Verbinden im Spiel neu, um einen neuen Code zu hören."
   },
   "error.notSignedIn": {

@@ -4,7 +4,7 @@
   "intro": "Enter the code your game is speaking to connect it to your orinks.net account.",
   "unavailable.title": "Connecting games is unavailable",
   "unavailable.body": "Try again later.",
-  "error.unknownCode": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+  "error.unknownCode": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
   "error.notSignedIn": "Sign in first, then enter your code again.",
   "error.noPlayer": "Choose a player name, then enter your code again.",
   "error.rateLimited": "Too many attempts. Wait a minute, then try again.",

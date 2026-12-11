@@ -133,15 +133,15 @@
   },
   "humanCheck.label": {
     "en": "Human check",
-    "t": "Проверка на человека"
+    "t": "Проверка, что вы человек"
   },
   "humanCheck.broken": {
     "en": "The human check could not load.",
-    "t": "Проверка на человека не загрузилась."
+    "t": "Проверка не загрузилась."
   },
   "problem.humanCheckBroken": {
     "en": "The human check could not load, so this can't be sent without signing in.",
-    "t": "Проверка на человека не загрузилась, поэтому без входа отправить нельзя."
+    "t": "Проверка не загрузилась, поэтому без входа отправить нельзя."
   },
   "problem.humanCheck": {
     "en": "Confirm you are human using the checkbox, then send again.",
@@ -296,7 +296,7 @@
     "t": "Выберите до {limit} из {count} станций"
   },
   "picker.heading#one": {
-    "en": "Choose up to {limit} of {count} stations",
+    "en": "Choose up to {limit} of {count} station",
     "t": "Выберите до {limit} из {count} станции"
   },
   "picker.heading#other": {

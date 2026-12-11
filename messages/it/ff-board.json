@@ -153,7 +153,7 @@
   },
   "presence.serviceArea": {
     "en": "In the {city} service area.",
-    "t": "Nell’area di servizio di {city}."
+    "t": "Nella zona di {city}."
   },
   "presence.radio": {
     "en": "Listening to {station}.",

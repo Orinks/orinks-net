@@ -64,7 +64,7 @@
     "t": "このコンピューターをorinks.netで設定"
   },
   "activate.error.unknownCode": {
-    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
     "t": "そのコードは認識できないか、期限が切れています。コードの有効期限は 10 分です。Freight Fate で設定をやり直して、新しいコードを受け取ってください。"
   },
   "activate.error.notSignedIn": {
