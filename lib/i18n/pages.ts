@@ -5,6 +5,9 @@ import { LOCALES, isTranslatedLocale, type Locale } from "@/lib/i18n/locales";
  * list, the `hreflang` alternates and `localeHref` all read this list, so a
  * page joins the translated site by adding its `app/[lang]/` route, its
  * message files, and its address here.
+ *
+ * A segment in brackets, such as `[driverId]`, stands for any one segment,
+ * so one entry covers every driver's profile.
  */
 export const TRANSLATED_PAGES = [
   "/",
@@ -30,10 +33,22 @@ export const TRANSLATED_PAGES = [
   "/spectra/downloads",
 ] as const;
 
-export type TranslatedPage = (typeof TRANSLATED_PAGES)[number];
+/** An English address that exists in every language. */
+export type TranslatedPage = string & { readonly translatedPage: unique symbol };
+
+/** Whether `path` is the address `pattern` names; `[x]` matches one segment. */
+export function matchesPagePattern(pattern: string, path: string) {
+  if (!pattern.includes("[")) return pattern === path;
+  const want = pattern.split("/");
+  const have = path.split("/");
+  return want.length === have.length
+    && want.every((segment, index) => (segment.startsWith("[") && segment.endsWith("]")
+      ? have[index].length > 0
+      : segment === have[index]));
+}
 
 export function isTranslatedPage(path: string): path is TranslatedPage {
-  return (TRANSLATED_PAGES as readonly string[]).includes(path);
+  return TRANSLATED_PAGES.some((pattern) => matchesPagePattern(pattern, path));
 }
 
 function prefixed(locale: Locale, path: string) {
@@ -84,7 +99,7 @@ export function stripLocale(pathname: string): { locale: Locale; path: string } 
  * `alternates` for a translated page's metadata, the same for every language
  * of it: all twelve versions, with English as the default.
  */
-export function languageAlternates(path: TranslatedPage) {
+export function languageAlternates(path: (typeof TRANSLATED_PAGES)[number] | TranslatedPage) {
   const languages: Record<string, string> = {};
   for (const locale of LOCALES) {
     languages[locale.lang] = prefixed(locale.id, path);

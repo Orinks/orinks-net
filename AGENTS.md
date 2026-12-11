@@ -93,7 +93,12 @@ addresses have no prefix and do not change.
 - A plural takes one key per form (`key#one`, `key#other`, and `#few` or
   `#many` where a language needs them). `t.plural()` picks the form.
 - Pages use `getTranslator(locale, namespace)` from `lib/i18n/messages.ts`.
-  Client components use `useClientT()` and the `client` namespace only.
+  The shell's client components (header, footer) use `useClientT()` and the
+  `client` namespace. A page's own client components (its forms) use
+  `usePageT(namespace, english)` from `components/i18n/PageMessages.tsx`:
+  the page's server component wraps them in `PageMessagesProvider` with
+  `getMessages(locale, namespace)`, so the browser gets only that page's
+  text in one language. With no provider the text is English.
 - Links go through `linkTo()` in `lib/i18n/links.ts`. A link to a page that
   is not translated yet goes to the English page and says so.
 - A page joins the translated site with its route under `app/[lang]/`, its
