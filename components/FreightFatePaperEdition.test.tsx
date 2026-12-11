@@ -60,13 +60,14 @@ const order = (html: string, ...parts: string[]) => {
 describe("the edition with writers' pieces", () => {
   test("the byline is a paragraph right after the section's heading, with no period", () => {
     const html = renderToStaticMarkup(<FreightFatePaperEdition title="The Mile Marker, issue 3" view={view()} />);
-    expect(html).toMatch(/Road report<\/h2><div[^>]*><p>By Ruth Calloway<\/p><p>Heavy rain met 9 loads\.<\/p>/);
+    expect(html).toMatch(/Road report<\/h2><div[^>]*><p[^>]*>By Ruth Calloway<\/p><p>Heavy rain met 9 loads\.<\/p>/);
   });
 
   test("the disclosure is one paragraph after the last section, before what follows the edition", () => {
     const html = renderToStaticMarkup(
       <FreightFatePaperEdition title="t" view={view()}><nav>Earlier issues</nav></FreightFatePaperEdition>,
     );
+    expect(html).toContain(`<hr class="border-line"/><p class="py-8 text-lg">${DISCLOSURE.replace("'", "&#x27;")}</p>`);
     order(html, "Back page: fiction", `${DISCLOSURE.replace("'", "&#x27;")}</p>`, "<nav>Earlier issues</nav>");
   });
 
@@ -84,6 +85,15 @@ describe("the edition with writers' pieces", () => {
     order(html, "<th", "<h3>Why Mickey Duval&#x27;s piece did not print</h3><p>The issue&#x27;s facts changed after it was written.</p>");
     // From the Porch keeps its own heading, before the back page.
     order(html, "From the Porch</h2>", "<h3>Why Wendell Akers&#x27;s piece did not print</h3><p>It was pulled.</p>", "Back page: fiction");
+  });
+
+  test("a failure with no reasons, or a printed piece with no plain paragraphs, draws no note", () => {
+    const empty = view();
+    empty.sections[0].article!.trial = { writer: "Ruth Calloway", state: "printed", plain: [] };
+    empty.sections[1].article!.trial = { writer: "Gus Bracken", state: "failed", reasons: [] };
+    const html = renderToStaticMarkup(<FreightFatePaperEdition title="t" trialWords={WORDS} view={empty} />);
+    expect(html).not.toContain("Plain version");
+    expect(html).not.toContain("Gus Bracken");
   });
 
   test("an edition with no bylines or disclosure draws as before", () => {

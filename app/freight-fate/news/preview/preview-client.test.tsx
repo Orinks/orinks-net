@@ -89,6 +89,16 @@ describe("the owner's preview", () => {
     expect(convex.write).toHaveBeenCalledTimes(1);
   });
 
+  test("a press the backend refuses leaves the button as it was", async () => {
+    convex.edition = edition({ writerMode: "preview" });
+    convex.write = vi.fn(async () => ({ ok: false }));
+    render(<PaperPreviewClient chrome={PAPER_CHROME} siteName="Orinks" />);
+    const button = screen.getByRole("button", { name: "Write this issue's pieces" });
+    await act(async () => { fireEvent.click(button); });
+    expect(button.getAttribute("aria-disabled")).toBeNull();
+    expect(screen.getByRole("status").textContent).toBe("");
+  });
+
   test("a press that fails leaves the button as it was", async () => {
     convex.edition = edition({ writerMode: "on" });
     convex.write = vi.fn(async () => { throw new Error("offline"); });

@@ -12,9 +12,10 @@ import {
 
 // Nothing is said until the sign-in check and the read have both finished,
 // so the owner never hears "No edition to preview" before the edition
-// arrives. The edition then replaces the heading in one render; there is no
-// live region (accessibility review, 2026-11-22). Writers' pieces arrive the
-// same way, through the live query, with no announcement of their own.
+// arrives. The edition then replaces the heading in one render, with no live
+// region for that swap (accessibility review, 2026-11-22). Writers' pieces
+// arrive the same way, through the live query, with no announcement of their
+// own. The writers' button has its own status line.
 
 const TRIAL_WORDS: PaperTrialWords = {
   plainHeading: "Plain version",
@@ -46,17 +47,20 @@ function WritePiecesButton({ issue }: { issue: number }) {
     }
   };
   return (
-    <div className="py-8">
-      <button
-        aria-disabled={started || busy ? "true" : undefined}
-        className="rounded-md bg-action px-4 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
-        onClick={() => void press()}
-        type="button"
-      >
-        Write this issue&apos;s pieces
-      </button>
-      <p className="mt-4" role="status">{started ? "Writing started." : ""}</p>
-    </div>
+    <>
+      <hr className="border-line" />
+      <div className="py-8">
+        <button
+          aria-disabled={started || busy ? "true" : undefined}
+          className="rounded-md bg-action px-4 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
+          onClick={() => void press()}
+          type="button"
+        >
+          Write this issue&apos;s pieces
+        </button>
+        <p className="mt-4" role="status">{started ? "Writing started." : ""}</p>
+      </div>
+    </>
   );
 }
 

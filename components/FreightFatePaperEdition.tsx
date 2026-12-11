@@ -77,7 +77,7 @@ function PaperTable({ table }: { table: PaperViewTable }) {
  */
 function PaperTrialNote({ trial, words }: { trial: NonNullable<PaperViewArticle["trial"]>; words: PaperTrialWords }) {
   if (trial.state === "printed") {
-    if (!trial.plain) return null;
+    if (!trial.plain || trial.plain.length === 0) return null;
     return (
       <>
         <h3>{words.plainHeading}</h3>
@@ -85,6 +85,8 @@ function PaperTrialNote({ trial, words }: { trial: NonNullable<PaperViewArticle[
       </>
     );
   }
+  // A failure with no reasons has nothing to say under its heading.
+  if (trial.state === "failed" && (!trial.reasons || trial.reasons.length === 0)) return null;
   return (
     <>
       <h3>{words.whyHeading(trial.writer)}</h3>
@@ -105,7 +107,7 @@ function PaperSection({ section, trialWords }: { section: PaperViewSection; tria
         {section.headingDay ? <>, <time dateTime={section.headingDay.iso}>{section.headingDay.label}</time></> : null}
       </h2>
       <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold">
-        {section.article?.byline ? <p>By {section.article.byline}</p> : null}
+        {section.article?.byline ? <p className="text-base font-semibold text-slate-700">By {section.article.byline}</p> : null}
         {section.article?.paragraphs.map((paragraph, index) => (
           <p key={`article-${index}`}><PaperSegments segments={paragraph} /></p>
         ))}
@@ -183,7 +185,12 @@ export function FreightFatePaperEdition({ view, title, children, trialWords }: {
           </div>
         </section>
       ) : null}
-      {view.disclosure ? <p className="border-t border-line py-8 text-lg">{view.disclosure}</p> : null}
+      {view.disclosure ? (
+        <>
+          <hr className="border-line" />
+          <p className="py-8 text-lg">{view.disclosure}</p>
+        </>
+      ) : null}
       {children}
     </>
   );
