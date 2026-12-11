@@ -1,0 +1,194 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "Conductores en servicio"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": ": "
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Ahora no podemos mostrar quién está en servicio. Esto no afecta a tu partida ni a tu perfil de conductor. Vuelve a mirar en unos minutos."
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "Directorio de conductores"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "Ahora no hay conductores en servicio."
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "Esta lista se consultó a las {time}, hora del Este. Recarga la página para volver a consultarla."
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "Actualizado ahora mismo."
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "Actualizado {ago}."
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "Terminó el servicio."
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "Conductores en servicio"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} está en servicio."
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name} terminó el servicio."
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "Un conductor"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}, perfil de conductor"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}, perfil de conductor {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "Conduciendo de {origin} a {destination}."
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "Conduciendo hacia {destination}."
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "Conduciendo una ruta."
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "Detenido en el camino de {origin} a {destination}."
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "Detenido en el camino hacia {destination}."
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "Detenido en una ruta."
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "Conduciendo vacío hacia una recogida."
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "Conduciendo vacío hacia una recogida en {place}."
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "En pausa."
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "En la terminal."
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "Descansando en una parada."
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "Parado por la policía."
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "Cargado y listo para salir."
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "Cargando en el muelle."
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "En una instalación de recogida."
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "Entregando."
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "En el menú principal."
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "Lleva {cargo}."
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "Va a recoger {cargo}."
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "Ha recorrido el {percent} del trayecto."
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "Tractor: {truck}."
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "Carga: {cargo}, con destino a {destination}."
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "Entregando {cargo} en {destination}."
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "En la zona de servicio de {city}."
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "Escuchando {station}."
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "Escuchando {station}: {song}."
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "En servicio."
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "Aún no ha estado en servicio."
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "Estuvo en servicio hace menos de una hora."
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "Estuvo en servicio por última vez {ago}."
+  },
+  "board.count#one": {
+    "en": "{count} driver is on duty.",
+    "t": "{count} conductor está en servicio."
+  },
+  "board.count#many": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} conductores están en servicio."
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} conductores están en servicio."
+  }
+}

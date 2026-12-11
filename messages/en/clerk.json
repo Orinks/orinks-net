@@ -1,0 +1,7 @@
+{
+  "signUp.continue.title": "Choose a username",
+  "signUp.continue.subtitle": "Pick any username you like. It doesn't have to match your Google or Apple name.",
+  "errors.passwordPwned": "This password has shown up in a data leak on another site, so it can't be used here. Choose one you haven't used anywhere else.",
+  "errors.passwordPwnedSignIn": "This password has shown up in a data leak on another site. Reset your password to keep your account safe.",
+  "errors.usernameExists": "Someone already has that username. Try another one."
+}

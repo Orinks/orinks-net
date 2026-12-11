@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "ゲームを接続"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "ゲームを接続"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "ゲームが読み上げるコードを入力して、ゲームを orinks.net アカウントにつなぎます。"
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "ゲームを接続できません"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "しばらくしてから、もう一度試してください。"
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "そのコードは認識できないか、期限が切れています。コードの有効期限は 10 分です。ゲームで接続をやり直して、新しいコードを聞いてください。"
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "先にログインしてから、もう一度コードを入力してください。"
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "プレイヤー名を選んでから、もう一度コードを入力してください。"
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "試行回数が多すぎます。1 分待ってから、もう一度試してください。"
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "問題が発生しました。少し待ってから、もう一度試してください。"
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "3〜48 文字のプレイヤー名を入力してください。"
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "プレイヤー名には文字を 3 つ以上含めてください。"
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "その名前は使えません。別の名前を選んでください。"
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "そのプレイヤー名はすでに使われています。別の名前を選んでください。"
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "接続しています…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "プレイヤーを作成して接続"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "接続"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "{game} を接続しました"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "ゲームを接続しました"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "{game} に戻ってかまいません。"
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "ゲームに戻ってかまいません。"
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "プレイヤー名を選ぶ"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "コードを確認"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "コードを入力"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "ゲームから {code} が送られてきました。"
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "コード"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "英字と数字の 8 文字です。例：WKQR-3468。ハイフンはなくてもよく、大文字でも小文字でもかまいません。"
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "プレイヤー名"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "3〜48 文字で、文字を 3 つ以上含めてください。ゲームによっては、ほかのプレイヤーに表示されます。"
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "アカウントを読み込んでいます…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "ログインが必要です。"
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "アカウントを確認しています…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "続けるにはログインしてください"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "ゲームの接続"
+  }
+}

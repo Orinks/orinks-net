@@ -1,0 +1,438 @@
+{
+  "directory.metaTitle": {
+    "en": "Freight Fate Driver Directory",
+    "t": "Danh bạ tài xế Freight Fate"
+  },
+  "directory.title": {
+    "en": "Driver directory",
+    "t": "Danh bạ tài xế"
+  },
+  "directory.intro": {
+    "en": "Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty.",
+    "t": "Mọi tài xế Freight Fate có hồ sơ công khai, dù lúc này có đang chạy hay không, kèm thời điểm mỗi người chạy lần gần nhất."
+  },
+  "directory.unreachable": {
+    "en": "We can't show the driver directory right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Hiện chưa thể hiển thị danh bạ tài xế. Việc này không ảnh hưởng đến trò chơi hay hồ sơ tài xế của bạn. Hãy quay lại sau vài phút."
+  },
+  "directory.notAvailable": {
+    "en": "The driver directory is not available on this site.",
+    "t": "Trang này không có danh bạ tài xế."
+  },
+  "directory.empty": {
+    "en": "No drivers have a public profile yet.",
+    "t": "Chưa có tài xế nào có hồ sơ công khai."
+  },
+  "directory.noneOnDuty": {
+    "en": "None are on duty right now.",
+    "t": "Lúc này không ai đang chạy."
+  },
+  "directory.listLabel": {
+    "en": "Driver directory",
+    "t": "Danh bạ tài xế"
+  },
+  "updates.metaTitle": {
+    "en": "Freight Fate Updates",
+    "t": "Tin mới về Freight Fate"
+  },
+  "updates.title": {
+    "en": "Freight Fate Updates",
+    "t": "Tin mới về Freight Fate"
+  },
+  "updates.heading": {
+    "en": "Freight Fate updates",
+    "t": "Tin mới về Freight Fate"
+  },
+  "updates.compactHeading": {
+    "en": "Driver updates",
+    "t": "Tin mới từ tài xế"
+  },
+  "updates.show": {
+    "en": "Show recent updates",
+    "t": "Hiện tin mới gần đây"
+  },
+  "updates.unavailable": {
+    "en": "Freight Fate updates are temporarily unavailable.",
+    "t": "Tạm thời chưa xem được tin mới về Freight Fate."
+  },
+  "updates.none": {
+    "en": "No Freight Fate updates yet.",
+    "t": "Chưa có tin mới về Freight Fate."
+  },
+  "updates.paginationLabel": {
+    "en": "Updates pagination",
+    "t": "Các trang tin mới"
+  },
+  "updates.backNewest": {
+    "en": "Back to newest updates",
+    "t": "Quay lại tin mới nhất"
+  },
+  "updates.older": {
+    "en": "Older updates",
+    "t": "Tin cũ hơn"
+  },
+  "updates.viewAll": {
+    "en": "View all Freight Fate updates",
+    "t": "Xem mọi tin mới về Freight Fate"
+  },
+  "updates.itemHeading": {
+    "en": "<driver>{name}</driver>: {event}",
+    "t": "<driver>{name}</driver>: {event}"
+  },
+  "event.delivery_completed": {
+    "en": "Delivery completed",
+    "t": "Đã giao hàng"
+  },
+  "event.achievement_earned": {
+    "en": "Achievement earned",
+    "t": "Đạt thành tích"
+  },
+  "event.career_milestone": {
+    "en": "Career milestone",
+    "t": "Cột mốc sự nghiệp"
+  },
+  "profile.metaTitle": {
+    "en": "{name} - Freight Fate Driver",
+    "t": "{name} - Tài xế Freight Fate"
+  },
+  "profile.metaAchievements": {
+    "en": "Achievements for {name}",
+    "t": "Thành tích của {name}"
+  },
+  "profile.metaPlaces": {
+    "en": "Places visited by {name}",
+    "t": "Những nơi {name} đã đến"
+  },
+  "profile.metaJournal": {
+    "en": "Road Journal for {name}",
+    "t": "Nhật ký hành trình của {name}"
+  },
+  "profile.unavailable": {
+    "en": "Freight Fate Profile Unavailable",
+    "t": "Không xem được hồ sơ Freight Fate"
+  },
+  "profile.navLabel": {
+    "en": "Freight Fate profile sections",
+    "t": "Các phần của hồ sơ Freight Fate"
+  },
+  "profile.nav.overview": {
+    "en": "Profile overview",
+    "t": "Tổng quan hồ sơ"
+  },
+  "profile.nav.roadJournal": {
+    "en": "Road journal",
+    "t": "Nhật ký hành trình"
+  },
+  "profile.nav.achievements": {
+    "en": "Achievements",
+    "t": "Thành tích"
+  },
+  "profile.nav.places": {
+    "en": "Places visited",
+    "t": "Những nơi đã đến"
+  },
+  "profile.sharingOn": {
+    "en": "Profile sharing is on.",
+    "t": "Đã bật chia sẻ hồ sơ."
+  },
+  "profile.careerHeading": {
+    "en": "Current career",
+    "t": "Sự nghiệp hiện tại"
+  },
+  "profile.careerName": {
+    "en": "Career name",
+    "t": "Tên sự nghiệp"
+  },
+  "profile.careerStatus": {
+    "en": "Career status",
+    "t": "Tình trạng sự nghiệp"
+  },
+  "profile.careerEnded": {
+    "en": "Ended. The CDL is disqualified for life; this is the last career on record.",
+    "t": "Đã kết thúc. Bằng CDL bị tước vĩnh viễn; đây là sự nghiệp cuối cùng được ghi lại."
+  },
+  "profile.employment": {
+    "en": "Employment",
+    "t": "Hình thức làm việc"
+  },
+  "profile.employment.company_driver": {
+    "en": "Company driver",
+    "t": "Tài xế hãng"
+  },
+  "profile.employment.leased_owner_operator": {
+    "en": "Leased-on owner-operator",
+    "t": "Chủ xe hợp đồng cho hãng"
+  },
+  "profile.employment.independent_authority": {
+    "en": "Own authority",
+    "t": "Giấy phép vận tải riêng"
+  },
+  "profile.employment.owner_operator": {
+    "en": "Owner-operator",
+    "t": "Tài xế chủ xe"
+  },
+  "profile.employment.companyFor": {
+    "en": "Company driver for {carrier}",
+    "t": "Tài xế hãng của {carrier}"
+  },
+  "profile.employment.leasedWith": {
+    "en": "Leased-on owner-operator with {carrier}",
+    "t": "Chủ xe hợp đồng với {carrier}"
+  },
+  "profile.carrier": {
+    "en": "Carrier",
+    "t": "Hãng vận tải"
+  },
+  "profile.driverLevel": {
+    "en": "Driver level",
+    "t": "Cấp tài xế"
+  },
+  "profile.careerTitle": {
+    "en": "Career title",
+    "t": "Danh hiệu sự nghiệp"
+  },
+  "profile.levelDriver": {
+    "en": "Level {level} driver",
+    "t": "Tài xế cấp {level}"
+  },
+  "profile.tractor": {
+    "en": "Tractor",
+    "t": "Xe đầu kéo"
+  },
+  "profile.tractorAssigned": {
+    "en": "{truck} (carrier-assigned)",
+    "t": "{truck} (hãng cấp)"
+  },
+  "profile.tractorOwned": {
+    "en": "{truck} (owned)",
+    "t": "{truck} (xe riêng)"
+  },
+  "profile.fleetTier": {
+    "en": "Carrier fleet tier",
+    "t": "Hạng đội xe của hãng"
+  },
+  "profile.noCareer": {
+    "en": "No current career has been shared yet.",
+    "t": "Chưa chia sẻ sự nghiệp hiện tại nào."
+  },
+  "profile.statusOnDuty": {
+    "en": "<label>Status:</label> On duty. <line>{presence}</line> Updated <time>{when}</time>.",
+    "t": "<label>Tình trạng:</label> Đang chạy. <line>{presence}</line> Cập nhật lúc <time>{when}</time>."
+  },
+  "profile.statusOffDuty": {
+    "en": "<label>Status:</label> Off duty.",
+    "t": "<label>Tình trạng:</label> Đang nghỉ ca."
+  },
+  "profile.resumeHeading": {
+    "en": "Current career resume",
+    "t": "Lý lịch sự nghiệp hiện tại"
+  },
+  "profile.noResume": {
+    "en": "No current career resume has been shared yet.",
+    "t": "Chưa chia sẻ lý lịch sự nghiệp hiện tại nào."
+  },
+  "profile.deliveries": {
+    "en": "Lifetime deliveries",
+    "t": "Tổng số chuyến giao"
+  },
+  "profile.miles": {
+    "en": "Lifetime miles",
+    "t": "Tổng số dặm"
+  },
+  "profile.onTime": {
+    "en": "On-time percentage",
+    "t": "Tỉ lệ giao đúng giờ"
+  },
+  "profile.damageFree": {
+    "en": "Damage-free percentage",
+    "t": "Tỉ lệ giao không hư hỏng"
+  },
+  "profile.safetyRecord": {
+    "en": "Safety record",
+    "t": "Hồ sơ an toàn"
+  },
+  "profile.statesVisited": {
+    "en": "States visited",
+    "t": "Số bang đã đến"
+  },
+  "profile.citiesVisited": {
+    "en": "Cities visited",
+    "t": "Số thành phố đã đến"
+  },
+  "profile.longestHaul": {
+    "en": "Longest haul",
+    "t": "Chuyến dài nhất"
+  },
+  "profile.earnings": {
+    "en": "Lifetime career earnings",
+    "t": "Thu nhập cả sự nghiệp"
+  },
+  "profile.netWorth": {
+    "en": "Net worth",
+    "t": "Tài sản ròng"
+  },
+  "profile.reputation": {
+    "en": "Reputation",
+    "t": "Uy tín"
+  },
+  "profile.reputationValue": {
+    "en": "{value} out of 100",
+    "t": "{value} trên 100"
+  },
+  "profile.endorsements": {
+    "en": "Endorsements",
+    "t": "Hạng bổ sung CDL"
+  },
+  "profile.noneYet": {
+    "en": "None yet",
+    "t": "Chưa có"
+  },
+  "profile.listSeparator": {
+    "en": ", ",
+    "t": ", "
+  },
+  "profile.achievementsHeading": {
+    "en": "Achievements",
+    "t": "Thành tích"
+  },
+  "profile.category": {
+    "en": "<label>Category:</label> <value>{category}</value>",
+    "t": "<label>Nhóm:</label> <value>{category}</value>"
+  },
+  "profile.earned": {
+    "en": "Earned <time>{when}</time>.",
+    "t": "Đạt được lúc <time>{when}</time>."
+  },
+  "profile.unlocked": {
+    "en": "Unlocked.",
+    "t": "Đã mở khóa."
+  },
+  "profile.unlockedEarned": {
+    "en": "Unlocked. Earned <time>{when}</time>.",
+    "t": "Đã mở khóa. Đạt được lúc <time>{when}</time>."
+  },
+  "profile.viewAllAchievements": {
+    "en": "<link>View all achievements</link>.",
+    "t": "<link>Xem mọi thành tích</link>."
+  },
+  "profile.noAchievements": {
+    "en": "No achievements yet.",
+    "t": "Chưa có thành tích nào."
+  },
+  "profile.achievementsPagination": {
+    "en": "Achievements pagination",
+    "t": "Các trang thành tích"
+  },
+  "profile.achievementsBack": {
+    "en": "Back to newest achievements",
+    "t": "Quay lại thành tích mới nhất"
+  },
+  "profile.achievementsOlder": {
+    "en": "Older achievements",
+    "t": "Thành tích cũ hơn"
+  },
+  "profile.journalHeading": {
+    "en": "Road journal",
+    "t": "Nhật ký hành trình"
+  },
+  "profile.viewJournal": {
+    "en": "<link>View the full road journal</link>.",
+    "t": "<link>Xem toàn bộ nhật ký hành trình</link>."
+  },
+  "profile.noJournal": {
+    "en": "No road-journal entries yet.",
+    "t": "Nhật ký hành trình chưa có mục nào."
+  },
+  "profile.newestFirst": {
+    "en": "Newest entries first.",
+    "t": "Mục mới nhất ở trên cùng."
+  },
+  "profile.journalPagination": {
+    "en": "Road journal pagination",
+    "t": "Các trang nhật ký hành trình"
+  },
+  "profile.journalBack": {
+    "en": "Back to newest road-journal entries",
+    "t": "Quay lại các mục nhật ký mới nhất"
+  },
+  "profile.journalOlder": {
+    "en": "Older road-journal entries",
+    "t": "Các mục nhật ký cũ hơn"
+  },
+  "profile.placesHeading": {
+    "en": "Places visited",
+    "t": "Những nơi đã đến"
+  },
+  "profile.placesLater": {
+    "en": "The list appears the next time this career is backed up.",
+    "t": "Danh sách sẽ hiện vào lần sao lưu tới của sự nghiệp này."
+  },
+  "profile.noDeliveries": {
+    "en": "No deliveries yet.",
+    "t": "Chưa có chuyến giao nào."
+  },
+  "profile.viewAllUpdates": {
+    "en": "<link>View all Freight Fate updates</link>.",
+    "t": "<link>Xem mọi tin mới về Freight Fate</link>."
+  },
+  "directory.profiles#other": {
+    "en": "{count} drivers have a public profile.",
+    "t": "{count} tài xế có hồ sơ công khai."
+  },
+  "directory.profilesMore#other": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Hơn {count} tài xế có hồ sơ công khai. Đây là {count} người chạy gần đây nhất."
+  },
+  "directory.onDuty#other": {
+    "en": "{count} are on duty right now.",
+    "t": "Lúc này có {count} người đang chạy."
+  },
+  "profile.longestHaulMiles#other": {
+    "en": "{count} miles",
+    "t": "{count} dặm"
+  },
+  "profile.dollars#other": {
+    "en": "{count} dollars",
+    "t": "{count} đô la"
+  },
+  "safety.citations#other": {
+    "en": "{count} citations",
+    "t": "{count} biên bản phạt"
+  },
+  "safety.serious#other": {
+    "en": "{count} serious violations",
+    "t": "{count} vi phạm nghiêm trọng"
+  },
+  "safety.major#other": {
+    "en": "{count} major offenses",
+    "t": "{count} vi phạm đặc biệt nghiêm trọng"
+  },
+  "safety.outOfService#other": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} lệnh đình chỉ lưu hành"
+  },
+  "safety.crashes#other": {
+    "en": "{count} crashes",
+    "t": "{count} tai nạn"
+  },
+  "safety.cargoClaims#other": {
+    "en": "{count} cargo claims",
+    "t": "{count} khiếu nại về hàng"
+  },
+  "safety.equipmentDamage#other": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} lần hư hỏng thiết bị lẽ ra tránh được"
+  },
+  "safety.terminations#other": {
+    "en": "{count} carrier terminations",
+    "t": "{count} lần bị hãng chấm dứt hợp đồng"
+  },
+  "safety.repossessions#other": {
+    "en": "{count} repossessions",
+    "t": "{count} lần bị thu hồi tài sản"
+  },
+  "profile.achievementCount#other": {
+    "en": "{count} achievements.",
+    "t": "{count} thành tích."
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Transporteurs de Freight Fate"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Les transporteurs pour lesquels un chauffeur salarié peut travailler dans Freight Fate : grilles de salaire, dispatch, équipement et formation."
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier} : transporteur de Freight Fate"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Transporteurs de Freight Fate"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "Dans Freight Fate, chaque chauffeur salarié travaille pour l'un de ces transporteurs, choisi au début de la carrière. Tous fournissent le camion et paient ses frais d'exploitation. Ils diffèrent par la façon dont la grille de salaire est pondérée et par ce que le dispatch vous envoie."
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "Comparer les transporteurs"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "Grille de salaire et dispatch de chaque transporteur"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "Transporteur"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "Part de paie"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "Plancher par mile"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "Prime d'arrêt"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "Prime de ponctualité"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "Dispatch"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "Chaque chargement paie le plus élevé des deux montants entre le salaire plancher et la part de paie. <pay>Comment la paie fonctionne chez un transporteur</pay>."
+  },
+  "value.percent#many": {
+    "en": "{count} percent",
+    "t": "{count} pour cent"
+  },
+  "value.percent#one": {
+    "en": "{count} percent",
+    "t": "{count} pour cent"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "{count} pour cent"
+  },
+  "value.centsPerMile#many": {
+    "en": "{count} cents a mile",
+    "t": "{count} cents par mile"
+  },
+  "value.centsPerMile#one": {
+    "en": "{count} cent a mile",
+    "t": "{count} cent par mile"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "{count} cents par mile"
+  },
+  "value.dollarsPerMile#many": {
+    "en": "{count} dollars a mile",
+    "t": "{count} dollars par mile"
+  },
+  "value.dollarsPerMile#one": {
+    "en": "{count} dollar a mile",
+    "t": "{count} dollar par mile"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "{count} dollars par mile"
+  },
+  "value.stopPay#many": {
+    "en": "{count} dollars a load",
+    "t": "{count} dollars par chargement"
+  },
+  "value.stopPay#one": {
+    "en": "{count} dollar a load",
+    "t": "{count} dollar par chargement"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "{count} dollars par chargement"
+  },
+  "value.shareOfEachLoad#many": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} pour cent de ce que paie chaque chargement"
+  },
+  "value.shareOfEachLoad#one": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} pour cent de ce que paie chaque chargement"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} pour cent de ce que paie chaque chargement"
+  },
+  "value.shareOfTheLoad#many": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} pour cent de ce que paie le chargement"
+  },
+  "value.shareOfTheLoad#one": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} pour cent de ce que paie le chargement"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} pour cent de ce que paie le chargement"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "Comparer tous les transporteurs de Freight Fate"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "Grille de salaire"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}."
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "Le tableau des missions privilégie ces marchandises : {freight}."
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "Avec ce transporteur, le menu du dépôt d'attache commence sur {city}, et vous pouvez choisir n'importe quelle ville."
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "Comment la paie fonctionne chez un transporteur"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "Chaque chargement paie le plus élevé de deux montants : le salaire plancher, c'est-à-dire la prime d'arrêt plus le plancher par mile pour chaque mile parcouru, ou la part de paie, un pourcentage de ce que paie le chargement lui-même. Livrer à l'heure ajoute la prime de ponctualité en plus."
+  },
+  "pay.reputation#many": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confiance du dispatch paie aussi. Une réputation au-dessus de votre point de départ rapporte jusqu'à {count} pour cent de plus sur la paie du chargement, et le montant complet à une réputation de 100."
+  },
+  "pay.reputation#one": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confiance du dispatch paie aussi. Une réputation au-dessus de votre point de départ rapporte jusqu'à {count} pour cent de plus sur la paie du chargement, et le montant complet à une réputation de 100."
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "La confiance du dispatch paie aussi. Une réputation au-dessus de votre point de départ rapporte jusqu'à {count} pour cent de plus sur la paie du chargement, et le montant complet à une réputation de 100."
+  },
+  "pay.reposition#many": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Quand le dispatch vous envoie à vide vers une autre ville, ce repositionnement paie {count} pour cent de votre plancher par mile. Rouler sans remorque vers une ville voisine de votre propre initiative ne paie rien."
+  },
+  "pay.reposition#one": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Quand le dispatch vous envoie à vide vers une autre ville, ce repositionnement paie {count} pour cent de votre plancher par mile. Rouler sans remorque vers une ville voisine de votre propre initiative ne paie rien."
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Quand le dispatch vous envoie à vide vers une autre ville, ce repositionnement paie {count} pour cent de votre plancher par mile. Rouler sans remorque vers une ville voisine de votre propre initiative ne paie rien."
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "Ce que le transporteur prend en charge"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "Le transporteur fournit le tracteur, le carburant, les réparations, la remorque, la licence de transport et l'assurance. Vos règlements sont votre salaire et vos primes."
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "L'équipement selon votre niveau"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "Vous ne choisissez pas votre tracteur. Le transporteur vous en attribue un dans la catégorie de flotte que votre niveau vous a value :"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "À partir du niveau {level} : {tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "Un mauvais dossier de conduite, un problème de permis ou une dette peuvent maintenir votre équipement sous la catégorie de votre niveau jusqu'à ce que tout soit réglé."
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "Formations payées par le transporteur"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "Votre transporteur paie ces formations quand vous atteignez le niveau :"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "Niveau {level} : {credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "Vous pouvez payer vous-même l'une de ces formations pour l'obtenir plus tôt."
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "Celles-ci ne viennent jamais avec le niveau, seulement avec leur propre formation : {credentials}."
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "Devenir chauffeur propriétaire"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "À partir du niveau {level}, vous pouvez acheter votre camion et devenir chauffeur propriétaire, sous contrat avec votre transporteur, ou rester chauffeur salarié si vous préférez. Un chauffeur propriétaire possède le camion et paie ses frais d'exploitation."
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "Une carrière peut aussi commencer comme chauffeur propriétaire dès le premier jour, sous contrat avec {carriers}."
+  }
+}

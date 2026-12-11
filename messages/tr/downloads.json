@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate indirmeleri"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate indirmeleri"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Freight Fate için kararlı sürümler ve önizleme sürümleri."
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate; Windows’ta, Apple Silicon’lı Mac’lerde ve x64 ya da ARM64 Linux’ta çalışır. Linux için bir arşiv ya da AppImage var. Önizleme sürümü, varsa, bazı pürüzler içerebilir; denemeden önce kariyerlerinizi yedekleyin."
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "Freight Fate oyuncu kılavuzunu okuyun"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "Oyun müzikleri"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Freight Fate’in müzikleri: Orinks ve Dodecahedron’dan 250 parça, yaklaşık on buçuk saat; Channel 3000’in şarkıları da dahil. Çoğu, yapay zekâ müzik araçları Suno ve Eleven Music ile bestelendi."
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "Freight Fate müziklerini indirin, MP3, 1,4 GB"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "JAWS ile oynamak"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "JAWS normalde ok tuşlarını kendi okuma komutları için kullanır, bu yüzden sürmeye çalıştığınızda tır tepki vermez. Küçük bir tuş eşleme dosyası bunu çözer: oyun penceresi odaktayken JAWS’a sürüş tuşlarını (oklar, sayısal tuş takımındaki artı ve eksi, Backspace) doğrudan oyuna iletmesini söyler. NVDA ve Ekran Okuyucusu’nun bu dosyaya ihtiyacı yoktur."
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "JAWS tuş eşleme dosyasını indirin, FreightFate.jkm"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "Kurmak için:"
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "FreightFate.jkm dosyasını yukarıdaki bağlantıdan indirin."
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "JAWS penceresini Insert artı J ile açın; dizüstü klavye düzeninde CapsLock artı J."
+  },
+  "jaws.step3": {
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "<name>Utilities</name> menüsünü açın, <name>Explore Utilities Folder</name>’ı, ardından <name>Explore My Settings</name>’i seçin. Dosya Gezgini’nde bir klasör açılır."
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "FreightFate.jkm dosyasını İndirilenler klasörünüzden bu ayarlar klasörüne kopyalayın."
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "Freight Fate’i başlatın. Sürüş tuşları artık oyuna ulaşıyor."
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "{product} indir"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "En son kararlı sürümü doğrudan indirin ya da en yeni düzeltmeler ve özellikler için gecelik sürümü seçin."
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "En son kararlı sürümü doğrudan indirin ya da en yeni düzeltmeler ve özellikler için beta sürümünü seçin."
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "En son kararlı sürümü doğrudan indirin ya da en yeni düzeltmeler ve özellikler için önizleme sürümünü seçin."
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "Kararlı sürüm"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "Yayımlanma: {date}"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "tarih bilinmiyor"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "Sürümün tamamını görün"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "GitHub’da kararlı sürüm bulunamadı."
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "En son gecelik sürüm"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "En son beta sürümü"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "En son önizleme sürümü"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "Gecelik sürümün tamamı: {title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "Beta sürümünün tamamı: {title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "Önizleme sürümünün tamamı: {title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "Sürüm notları"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "Sürüm notları (İngilizce)"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "Bu sürüm notları şu an gösterilemiyor."
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "GitHub’da {title} sürüm notları"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "Sürüm dosyalarını GitHub’da görün"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "Toplam indirme: {count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "İndirmeler şu an kullanılamıyor"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "Birkaç dakika sonra yeniden deneyin. {product} sürümlerini GitHub’dan da indirebilirsiniz."
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "GitHub sürümlerini açın"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "macOS disk görüntüsü{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "macOS kurulum paketi{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "macOS ZIP arşivi{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "Linux AppImage{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "Linux DEB paketi{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "Linux RPM paketi{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "macOS tar.gz arşivi{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Linux tar.gz arşivi{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "tar.gz arşivi{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Windows taşınabilir sürüm{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Windows kurulum programı{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Windows çalıştırılabilir dosya{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "Linux ZIP arşivi{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "Windows ZIP arşivi{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "ZIP arşivi{arch}"
+  }
+}

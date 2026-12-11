@@ -1,0 +1,278 @@
+{
+  "page.title": {
+    "en": "Projects",
+    "t": "项目"
+  },
+  "page.intro": {
+    "en": "Desktop apps for weather, file transfers, internet radio, clocks, and API documentation.",
+    "t": "桌面应用：天气、文件传输、网络电台、时钟和 API 文档。"
+  },
+  "page.downloads": {
+    "en": "Downloads and releases",
+    "t": "下载和版本"
+  },
+  "landing.downloads": {
+    "en": "Downloads",
+    "t": "下载"
+  },
+  "landing.manual": {
+    "en": "User manual",
+    "t": "用户手册"
+  },
+  "landing.highlights": {
+    "en": "Highlights",
+    "t": "主要功能"
+  },
+  "landing.status": {
+    "en": "Status",
+    "t": "状态"
+  },
+  "landing.links": {
+    "en": "Links",
+    "t": "链接"
+  },
+  "landing.englishOnly": {
+    "en": "{project} is available in English only.",
+    "t": "{project} 只有英文版。"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub 仓库"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "报告问题"
+  },
+  "links.orinksGithub": {
+    "en": "Orinks on GitHub",
+    "t": "Orinks 的 GitHub"
+  },
+  "downloadsPage.title": {
+    "en": "{project} Downloads",
+    "t": "{project} 下载"
+  },
+  "downloadsPage.back": {
+    "en": "Back to {project}",
+    "t": "返回 {project}"
+  },
+  "downloadsPage.unavailable": {
+    "en": "Public downloads are not available for {project} yet. The project page will link current builds here when there is a release ready to share.",
+    "t": "{project} 还没有公开下载。等有了可以发布的版本，项目页面会在这里给出当前版本的链接。"
+  },
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "免费的桌面天气应用。随手看一眼，或者深入了解都可以。"
+  },
+  "accessiweather.summary": {
+    "en": "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
+    "t": "AccessiWeather 把天气预报、预警和详细的气象数据集中到一个开源桌面应用里，支持 Windows、macOS 和 Linux。所有内容都分在界限清楚的版块里，你可以直接跳到需要的地方。"
+  },
+  "accessiweather.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "提供稳定版和每日构建版。"
+  },
+  "accessiweather.feature.1": {
+    "en": "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
+    "t": "当前天气、逐日和逐小时预报以及恶劣天气预警，分别放在各自的版块里，互不干扰。"
+  },
+  "accessiweather.feature.2": {
+    "en": "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
+    "t": "覆盖美国和世界其他地区，数据来自 National Weather Service、Open-Meteo 和 Pirate Weather；“自动”模式会为你所在的地区组合最好的数据源。"
+  },
+  "accessiweather.feature.3": {
+    "en": "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
+    "t": "给天气爱好者：空气质量、紫外线指数、航空天气、历史天气、海洋预报、NOAA Weather Radio，以及收录 NWS 完整文字产品的 Forecaster Notes。"
+  },
+  "accessiweather.feature.4": {
+    "en": "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
+    "t": "可选的 AI 解读，以及通过 OpenRouter 与 Weather Assistant 对话，需要用大白话说明预报时可以用。"
+  },
+  "accessiweather.feature.5": {
+    "en": "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+    "t": "桌面通知，可选声音包，还有逐分钟的降水时间线和会自动调整的降雨提醒。"
+  },
+  "accessiweather.downloads.intro": {
+    "en": "Stable releases and nightly builds for AccessiWeather.",
+    "t": "AccessiWeather 的稳定版和每日构建版。"
+  },
+  "accessiweather.downloads.choose": {
+    "en": "Use the stable release for the most dependable build, or choose a nightly when you want the newest fixes and are comfortable with development snapshots.",
+    "t": "想要最可靠的版本就用稳定版；想要最新的修复、也不介意用开发中的版本，就选每日构建版。"
+  },
+  "accessiweather.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. AccessiWeather updates itself in place from inside the AppImage. It downloads the new version, verifies it, and restarts on its own.",
+    "t": "在 Linux 上，请选择 <strong>Linux AppImage</strong> 下载。它可以在任何较新的发行版上运行，包括 Fedora、Ubuntu、Arch 和 openSUSE。给文件加上可执行权限，然后运行。AccessiWeather 会在 AppImage 内部自行更新：下载新版本、校验，然后自动重启。"
+  },
+  "accessiweather.downloads.tarball": {
+    "en": "The Linux tarball remains available for Ubuntu and Debian systems. Tarball updates download and verify themselves, then tell you where the file was saved so you can install it.",
+    "t": "Linux tar.gz 压缩包仍然提供给 Ubuntu 和 Debian 系统。用压缩包时，更新会自行下载和校验，然后告诉你文件保存在哪里，方便你安装。"
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "桌面文件传输客户端，支持 SFTP、FTP、FTPS 和 WebDAV。"
+  },
+  "portkeydrop.summary": {
+    "en": "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
+    "t": "PortkeyDrop 是一个支持 SFTP、FTP、FTPS 和 WebDAV 的桌面客户端。连接你的服务器，移动文件，跟踪每一次传输。"
+  },
+  "portkeydrop.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "提供稳定版和每日构建版。"
+  },
+  "portkeydrop.maintainerNote": {
+    "en": "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.",
+    "t": "PortkeyDrop 由 Orinks 创建，现在由 Nick6489 维护，他在 GitHub 上主持开发。"
+  },
+  "portkeydrop.feature.1": {
+    "en": "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
+    "t": "一个客户端搞定 SFTP、FTP、FTPS 和 WebDAV，不用在几个应用之间来回切换。"
+  },
+  "portkeydrop.feature.2": {
+    "en": "Dual-pane layout for local and remote files.",
+    "t": "双窗格布局，分别显示本地文件和远程文件。"
+  },
+  "portkeydrop.feature.3": {
+    "en": "Quick Connect and Site Manager keep your saved servers a keystroke away.",
+    "t": "有了 Quick Connect 和 Site Manager，保存过的服务器按一个键就能连上。"
+  },
+  "portkeydrop.feature.4": {
+    "en": "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
+    "t": "连接密码保存在系统的安全密钥环里，从不以明文写入磁盘。"
+  },
+  "portkeydrop.feature.5": {
+    "en": "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+    "t": "传输进度、队列和错误都以简单易读的状态文字显示，让你随时知道进展。"
+  },
+  "portkeydrop.downloads.intro": {
+    "en": "Stable releases and nightly builds for PortkeyDrop.",
+    "t": "PortkeyDrop 的稳定版和每日构建版。"
+  },
+  "portkeydrop.downloads.choose": {
+    "en": "Use the stable release for regular file transfers, or choose a nightly build when you want the newest transfer and accessibility fixes.",
+    "t": "日常传输文件用稳定版；想要最新的传输和无障碍修复，就选每日构建版。"
+  },
+  "portkeydrop.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The Linux tarball remains available for Ubuntu and Debian systems.",
+    "t": "在 Linux 上，请选择 <strong>Linux AppImage</strong> 下载。它可以在任何较新的发行版上运行，包括 Fedora、Ubuntu、Arch 和 openSUSE。给文件加上可执行权限，然后运行。Linux tar.gz 压缩包仍然提供给 Ubuntu 和 Debian 系统。"
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "网络电台播放器，只要你愿意，它就会记住你听过的歌。"
+  },
+  "station-scout.summary": {
+    "en": "Ever caught a song on an internet radio station and thought \"what was that?\" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.",
+    "t": "有没有在网络电台上听到一首歌，心想“这是什么歌？”等你打开 Shazam，歌已经放完了。Station Scout 是一个网络电台播放器，会替你记下每一首歌。你可以通过 Radio Browser 找电台，粘贴一个直链 URL，或者收听常听的电台。"
+  },
+  "station-scout.status": {
+    "en": "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 支持 Windows、macOS 和 Linux。"
+  },
+  "station-scout.audience": {
+    "en": "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    "t": "想记录一段收听时，打开追踪。收听结束后，你可以选择保存在本地，或者生成一个 Spotify 歌单。对于一定要听的节目，可以按电台或按节目设置定时器。追踪会自动开始和停止，这样你不用盯着时钟，也能录下喜欢的网络 DJ 的整场演出。"
+  },
+  "station-scout.feature.1": {
+    "en": "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
+    "t": "通过 Radio Browser 浏览成千上万个电台，或者粘贴直链流地址，想听什么都行。"
+  },
+  "station-scout.feature.2": {
+    "en": "Tracking is off by default, turn it on whenever you want a listening session logged.",
+    "t": "追踪默认关闭。想记录一段收听时再打开。"
+  },
+  "station-scout.feature.3": {
+    "en": "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
+    "t": "追踪的收听结束后，选择保存在本地，或者生成一个 Spotify 歌单。"
+  },
+  "station-scout.feature.4": {
+    "en": "Scrobbles to Last.fm in real time when you want it to.",
+    "t": "需要时可以实时向 Last.fm 提交收听记录（scrobble）。"
+  },
+  "station-scout.feature.5": {
+    "en": "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+    "t": "按电台和按节目设置的定时器会自动开始和停止追踪，方便录下某位 DJ 的整场演出。"
+  },
+  "station-scout.downloads.intro": {
+    "en": "Station Scout v1.0.0 builds for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0，支持 Windows、macOS 和 Linux。"
+  },
+  "station-scout.downloads.choose": {
+    "en": "Download the Windows installer for the simplest setup, use the portable ZIP when you want a folder-based Windows build, or choose the macOS and Linux archives for those platforms.",
+    "t": "想要最简单的安装就下载 Windows 安装程序；想要放在文件夹里的 Windows 版本就用便携 ZIP；macOS 和 Linux 请选择对应的压缩包。"
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "计划中的 Windows 桌面时钟。"
+  },
+  "accessiclock.summary": {
+    "en": "AccessiClock is a planned Windows desktop clock that is in development.",
+    "t": "AccessiClock 是一个正在开发中的 Windows 桌面时钟。"
+  },
+  "accessiclock.status": {
+    "en": "In development.",
+    "t": "开发中。"
+  },
+  "accessiclock.audience": {
+    "en": "Planned for Windows desktop users.",
+    "t": "计划面向 Windows 桌面用户。"
+  },
+  "accessiclock.feature.1": {
+    "en": "Downloads will be added after the first public build is ready.",
+    "t": "第一个公开版本准备好后，会在这里提供下载。"
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "OpenAPI 文档浏览器和 REST 客户端，用来打开规范文件并发送请求。"
+  },
+  "spectra.summary": {
+    "en": "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
+    "t": "从文件或 URL 打开 OpenAPI 3 或 Swagger 2 规范，按标签浏览接口，并用键盘发送请求。"
+  },
+  "spectra.status": {
+    "en": "Available for Windows as a portable ZIP.",
+    "t": "提供 Windows 便携 ZIP。"
+  },
+  "spectra.audience": {
+    "en": "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    "t": "面向需要查看 OpenAPI 描述、接口和请求细节的开发者，不用再和只能靠眼睛看的文档界面较劲。"
+  },
+  "spectra.feature.1": {
+    "en": "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
+    "t": "围绕标题、列表和可预期的键盘移动来浏览 OpenAPI。"
+  },
+  "spectra.feature.2": {
+    "en": "REST request workflows that keep response details readable.",
+    "t": "REST 请求流程，响应内容清晰易读。"
+  },
+  "spectra.feature.3": {
+    "en": "A base URL filled in from the spec's servers, so each request only needs its path.",
+    "t": "基础 URL 从规范里的服务器自动填入，每个请求只需要写路径。"
+  },
+  "spectra.downloads.body": {
+    "en": "Extract the ZIP and run Spectra.exe from the extracted folder. Nothing is installed.",
+    "t": "解压 ZIP，然后从解压出的文件夹运行 Spectra.exe。不需要安装。"
+  },
+  "accessisky.intro": {
+    "en": "AccessiSky is no longer being actively maintained.",
+    "t": "AccessiSky 已不再积极维护。"
+  },
+  "accessisky.archived": {
+    "en": "AccessiSky remains available as an archived project, but it is no longer a current Orinks project and should not be treated as maintained software.",
+    "t": "AccessiSky 仍以归档项目的形式保留，但它已不是 Orinks 目前的项目，不应被当作仍在维护的软件。"
+  },
+  "accessisky.oldDownloads": {
+    "en": "Existing downloads and release notes remain on GitHub for people who still need the old v0.2.0 pre-release.",
+    "t": "下载文件和更新说明仍保留在 GitHub 上，供还需要旧的 v0.2.0 预发布版的人使用。"
+  },
+  "accessisky.repo": {
+    "en": "Archived GitHub repository",
+    "t": "已归档的 GitHub 仓库"
+  },
+  "accessisky.release": {
+    "en": "AccessiSky v0.2.0 release",
+    "t": "AccessiSky v0.2.0 版本"
+  },
+  "accessisky.downloads.body": {
+    "en": "AccessiSky downloads are kept as archival links only. The project is no longer a current Orinks project and is not being actively maintained.",
+    "t": "AccessiSky 的下载只作为归档链接保留。这个项目已不是 Orinks 目前的项目，也不再积极维护。"
+  }
+}

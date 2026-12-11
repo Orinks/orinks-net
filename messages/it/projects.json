@@ -1,0 +1,278 @@
+{
+  "page.title": {
+    "en": "Projects",
+    "t": "Progetti"
+  },
+  "page.intro": {
+    "en": "Desktop apps for weather, file transfers, internet radio, clocks, and API documentation.",
+    "t": "App desktop per il meteo, il trasferimento di file, la radio via internet, gli orologi e la documentazione delle API."
+  },
+  "page.downloads": {
+    "en": "Downloads and releases",
+    "t": "Download e versioni"
+  },
+  "landing.downloads": {
+    "en": "Downloads",
+    "t": "Download"
+  },
+  "landing.manual": {
+    "en": "User manual",
+    "t": "Manuale utente"
+  },
+  "landing.highlights": {
+    "en": "Highlights",
+    "t": "In evidenza"
+  },
+  "landing.status": {
+    "en": "Status",
+    "t": "Stato"
+  },
+  "landing.links": {
+    "en": "Links",
+    "t": "Link"
+  },
+  "landing.englishOnly": {
+    "en": "{project} is available in English only.",
+    "t": "{project} è disponibile solo in inglese."
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Repository su GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Segnala un problema"
+  },
+  "links.orinksGithub": {
+    "en": "Orinks on GitHub",
+    "t": "Orinks su GitHub"
+  },
+  "downloadsPage.title": {
+    "en": "{project} Downloads",
+    "t": "Download di {project}"
+  },
+  "downloadsPage.back": {
+    "en": "Back to {project}",
+    "t": "Torna a {project}"
+  },
+  "downloadsPage.unavailable": {
+    "en": "Public downloads are not available for {project} yet. The project page will link current builds here when there is a release ready to share.",
+    "t": "Per {project} non ci sono ancora download pubblici. Quando ci sarà una versione pronta da condividere, la pagina del progetto metterà qui i link alle build attuali."
+  },
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "Un’app meteo gratuita per il computer. Per un’occhiata veloce o per tutti i dettagli."
+  },
+  "accessiweather.summary": {
+    "en": "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
+    "t": "AccessiWeather riunisce previsioni, allerte e dati meteo dettagliati in un’unica app desktop open source per Windows, macOS e Linux. Tutto sta in sezioni ben separate, così vai dritto a quello che ti serve."
+  },
+  "accessiweather.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Sono disponibili versioni stabili e build notturne."
+  },
+  "accessiweather.feature.1": {
+    "en": "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
+    "t": "Condizioni attuali, previsioni giornaliere e orarie e allerte per maltempo, organizzate in sezioni mirate che non ti intralciano."
+  },
+  "accessiweather.feature.2": {
+    "en": "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
+    "t": "Copertura degli Stati Uniti e del resto del mondo con il National Weather Service, Open-Meteo e Pirate Weather, e una modalità Automatica che combina le fonti migliori per la tua zona."
+  },
+  "accessiweather.feature.3": {
+    "en": "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
+    "t": "Per gli appassionati di meteo: qualità dell’aria, indice UV, meteo aeronautico, storico del tempo, previsioni marine, NOAA Weather Radio e Forecaster Notes con i bollettini testuali completi del NWS."
+  },
+  "accessiweather.feature.4": {
+    "en": "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
+    "t": "Spiegazioni facoltative con l’IA e una chat con il Weather Assistant tramite OpenRouter, per quando una previsione va detta in parole semplici."
+  },
+  "accessiweather.feature.5": {
+    "en": "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+    "t": "Notifiche sul desktop con pacchetti di suoni facoltativi, più l’andamento delle precipitazioni minuto per minuto e allerte pioggia che si adattano."
+  },
+  "accessiweather.downloads.intro": {
+    "en": "Stable releases and nightly builds for AccessiWeather.",
+    "t": "Versioni stabili e build notturne di AccessiWeather."
+  },
+  "accessiweather.downloads.choose": {
+    "en": "Use the stable release for the most dependable build, or choose a nightly when you want the newest fixes and are comfortable with development snapshots.",
+    "t": "Usa la versione stabile se vuoi la più affidabile, oppure scegli una build notturna se vuoi le correzioni più recenti e non ti spaventano le versioni in sviluppo."
+  },
+  "accessiweather.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. AccessiWeather updates itself in place from inside the AppImage. It downloads the new version, verifies it, and restarts on its own.",
+    "t": "Su Linux, scegli il download <strong>AppImage per Linux</strong>. Funziona su qualsiasi distribuzione recente, come Fedora, Ubuntu, Arch e openSUSE. Rendi eseguibile il file e avvialo. AccessiWeather si aggiorna da solo dall’interno dell’AppImage: scarica la nuova versione, la verifica e si riavvia."
+  },
+  "accessiweather.downloads.tarball": {
+    "en": "The Linux tarball remains available for Ubuntu and Debian systems. Tarball updates download and verify themselves, then tell you where the file was saved so you can install it.",
+    "t": "L’archivio tar.gz per Linux resta disponibile per Ubuntu e Debian. Con questo, gli aggiornamenti si scaricano e si verificano da soli, poi ti dicono dove è stato salvato il file perché tu possa installarlo."
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "Un programma per il computer per trasferire file via SFTP, FTP, FTPS e WebDAV."
+  },
+  "portkeydrop.summary": {
+    "en": "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
+    "t": "PortkeyDrop è un client desktop per SFTP, FTP, FTPS e WebDAV. Collegati ai tuoi server, sposta file e segui ogni trasferimento."
+  },
+  "portkeydrop.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Sono disponibili versioni stabili e build notturne."
+  },
+  "portkeydrop.maintainerNote": {
+    "en": "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.",
+    "t": "PortkeyDrop è nato da Orinks e ora è mantenuto da Nick6489, che ne guida lo sviluppo su GitHub."
+  },
+  "portkeydrop.feature.1": {
+    "en": "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
+    "t": "Un solo client per SFTP, FTP, FTPS e WebDAV, senza dover passare da un’app all’altra."
+  },
+  "portkeydrop.feature.2": {
+    "en": "Dual-pane layout for local and remote files.",
+    "t": "Due riquadri, per i file locali e per quelli remoti."
+  },
+  "portkeydrop.feature.3": {
+    "en": "Quick Connect and Site Manager keep your saved servers a keystroke away.",
+    "t": "Con Quick Connect e Site Manager i tuoi server salvati sono a portata di tasto."
+  },
+  "portkeydrop.feature.4": {
+    "en": "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
+    "t": "Le password di connessione stanno nel portachiavi sicuro del sistema, mai scritte in chiaro sul disco."
+  },
+  "portkeydrop.feature.5": {
+    "en": "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+    "t": "Avanzamento, coda ed errori dei trasferimenti compaiono come testo di stato semplice e leggibile, così sai sempre a che punto sei."
+  },
+  "portkeydrop.downloads.intro": {
+    "en": "Stable releases and nightly builds for PortkeyDrop.",
+    "t": "Versioni stabili e build notturne di PortkeyDrop."
+  },
+  "portkeydrop.downloads.choose": {
+    "en": "Use the stable release for regular file transfers, or choose a nightly build when you want the newest transfer and accessibility fixes.",
+    "t": "Usa la versione stabile per i trasferimenti di tutti i giorni, oppure scegli una build notturna se vuoi le correzioni più recenti su trasferimenti e accessibilità."
+  },
+  "portkeydrop.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The Linux tarball remains available for Ubuntu and Debian systems.",
+    "t": "Su Linux, scegli il download <strong>AppImage per Linux</strong>. Funziona su qualsiasi distribuzione recente, come Fedora, Ubuntu, Arch e openSUSE. Rendi eseguibile il file e avvialo. L’archivio tar.gz per Linux resta disponibile per Ubuntu e Debian."
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "Una radio via internet che si ricorda cosa hai ascoltato, quando lo vuoi tu."
+  },
+  "station-scout.summary": {
+    "en": "Ever caught a song on an internet radio station and thought \"what was that?\" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.",
+    "t": "Ti è mai capitato di sentire una canzone su una radio via internet e chiederti «ma cos’era?» Quando apri Shazam, la canzone è già finita. Station Scout è un lettore di radio via internet che si segna ogni canzone al posto tuo. Trova stazioni con Radio Browser, incolla un URL diretto o ascolta le tue solite."
+  },
+  "station-scout.status": {
+    "en": "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 è disponibile per Windows, macOS e Linux."
+  },
+  "station-scout.audience": {
+    "en": "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    "t": "Quando vuoi tenere traccia di una sessione d’ascolto, attiva il tracciamento. A fine sessione scegli se salvarla in locale o trasformarla in una playlist di Spotify. Per i programmi che non vuoi perdere, imposta timer per stazione o per programma. Il tracciamento parte e si ferma da solo, così catturi il set del tuo DJ preferito senza guardare l’orologio."
+  },
+  "station-scout.feature.1": {
+    "en": "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
+    "t": "Sfoglia migliaia di stazioni con Radio Browser, oppure incolla l’URL diretto di uno stream e ascolta quello che vuoi."
+  },
+  "station-scout.feature.2": {
+    "en": "Tracking is off by default, turn it on whenever you want a listening session logged.",
+    "t": "Il tracciamento è spento all’inizio. Accendilo quando vuoi tenere traccia di una sessione d’ascolto."
+  },
+  "station-scout.feature.3": {
+    "en": "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
+    "t": "A fine sessione tracciata, scegli se salvarla in locale o trasformarla in una playlist di Spotify."
+  },
+  "station-scout.feature.4": {
+    "en": "Scrobbles to Last.fm in real time when you want it to.",
+    "t": "Fa lo scrobbling su Last.fm in tempo reale, se lo vuoi."
+  },
+  "station-scout.feature.5": {
+    "en": "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+    "t": "Timer per stazione e per programma che avviano e fermano il tracciamento da soli, per catturare il set di un DJ preciso."
+  },
+  "station-scout.downloads.intro": {
+    "en": "Station Scout v1.0.0 builds for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 per Windows, macOS e Linux."
+  },
+  "station-scout.downloads.choose": {
+    "en": "Download the Windows installer for the simplest setup, use the portable ZIP when you want a folder-based Windows build, or choose the macOS and Linux archives for those platforms.",
+    "t": "Scarica il programma di installazione per Windows per la configurazione più semplice, usa lo ZIP portatile se preferisci una versione Windows in una cartella, oppure scegli gli archivi per macOS e Linux."
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "Un orologio da scrivania per Windows, in progetto."
+  },
+  "accessiclock.summary": {
+    "en": "AccessiClock is a planned Windows desktop clock that is in development.",
+    "t": "AccessiClock è un orologio desktop per Windows in fase di sviluppo."
+  },
+  "accessiclock.status": {
+    "en": "In development.",
+    "t": "In sviluppo."
+  },
+  "accessiclock.audience": {
+    "en": "Planned for Windows desktop users.",
+    "t": "Pensato per chi usa Windows sul desktop."
+  },
+  "accessiclock.feature.1": {
+    "en": "Downloads will be added after the first public build is ready.",
+    "t": "I download arriveranno quando la prima versione pubblica sarà pronta."
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "Un browser di documentazione OpenAPI e un client REST per aprire specifiche e inviare richieste."
+  },
+  "spectra.summary": {
+    "en": "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
+    "t": "Apri una specifica OpenAPI 3 o Swagger 2 da un file o da un URL, scorri gli endpoint per tag e invia richieste dalla tastiera."
+  },
+  "spectra.status": {
+    "en": "Available for Windows as a portable ZIP.",
+    "t": "Disponibile per Windows come ZIP portatile."
+  },
+  "spectra.audience": {
+    "en": "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    "t": "Per sviluppatori che devono esaminare descrizioni OpenAPI, endpoint e dettagli delle richieste senza combattere con una documentazione solo visiva."
+  },
+  "spectra.feature.1": {
+    "en": "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
+    "t": "Navigazione in OpenAPI basata su titoli ed elenchi, con spostamenti da tastiera prevedibili."
+  },
+  "spectra.feature.2": {
+    "en": "REST request workflows that keep response details readable.",
+    "t": "Richieste REST con risposte che restano leggibili."
+  },
+  "spectra.feature.3": {
+    "en": "A base URL filled in from the spec's servers, so each request only needs its path.",
+    "t": "L’URL di base viene dai server della specifica, quindi ogni richiesta ha bisogno solo del suo percorso."
+  },
+  "spectra.downloads.body": {
+    "en": "Extract the ZIP and run Spectra.exe from the extracted folder. Nothing is installed.",
+    "t": "Estrai lo ZIP e avvia Spectra.exe dalla cartella estratta. Non viene installato nulla."
+  },
+  "accessisky.intro": {
+    "en": "AccessiSky is no longer being actively maintained.",
+    "t": "AccessiSky non è più mantenuto attivamente."
+  },
+  "accessisky.archived": {
+    "en": "AccessiSky remains available as an archived project, but it is no longer a current Orinks project and should not be treated as maintained software.",
+    "t": "AccessiSky resta disponibile come progetto archiviato, ma non è più un progetto attuale di Orinks e non va considerato un software mantenuto."
+  },
+  "accessisky.oldDownloads": {
+    "en": "Existing downloads and release notes remain on GitHub for people who still need the old v0.2.0 pre-release.",
+    "t": "I download e le note di versione restano su GitHub per chi ha ancora bisogno della vecchia versione preliminare v0.2.0."
+  },
+  "accessisky.repo": {
+    "en": "Archived GitHub repository",
+    "t": "Repository archiviato su GitHub"
+  },
+  "accessisky.release": {
+    "en": "AccessiSky v0.2.0 release",
+    "t": "Versione v0.2.0 di AccessiSky"
+  },
+  "accessisky.downloads.body": {
+    "en": "AccessiSky downloads are kept as archival links only. The project is no longer a current Orinks project and is not being actively maintained.",
+    "t": "I download di AccessiSky restano solo come link d’archivio. Il progetto non è più un progetto attuale di Orinks e non è mantenuto attivamente."
+  }
+}

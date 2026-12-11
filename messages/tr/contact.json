@@ -1,0 +1,190 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "İletişim"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "İletişim"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "İletişim formu henüz açık değil. Bu arada <mail>{email}</mail> adresine e-posta gönderebilirsiniz."
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "Adınız"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "Yanıtta size nasıl hitap edilsin?"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "E-posta adresiniz"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Yalnızca size yanıt vermek için kullanılır."
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "Konu"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "Mesajın ne hakkında olduğunu birkaç kelimeyle yazın."
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "Mesaj"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "En fazla {limit} karakter."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Zorunlu."
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "Hata:"
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "Adınızı yazın."
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "Adınız çok uzun. En fazla {limit} karakter kullanın."
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "Adınızda satır sonu olamaz."
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Yanıtın size ulaşması için e-posta adresinizi yazın."
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "Bu e-posta adresi çok uzun. En fazla {limit} karakter kullanın."
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "Tam bir e-posta adresi yazın, örneğin ad@example.com."
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "Bir konu yazın."
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "Konu çok uzun. En fazla {limit} karakter kullanın."
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "Konuda satır sonu olamaz."
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "Mesajınızı yazın."
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "Mesajınız çok uzun. En fazla {limit} karakter kullanın."
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "İnsan doğrulaması"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "Aşağıdaki onay kutusuyla insan olduğunuzu doğrulayın, sonra yeniden gönderin."
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "İnsan doğrulaması yüklenemedi, bu yüzden form gönderilemiyor. Bunun yerine {email} adresine e-posta gönderin."
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "İnsan doğrulaması yüklenemedi. Bunun yerine {email} adresine e-posta gönderin."
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "(Cloudflare hatası {code}.)"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "Bu istek okunamadı."
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "Göndermeden önce bazı bilgilerin düzeltilmesi gerekiyor."
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "İnsan olduğunuzu doğrulayın, sonra yeniden gönderin."
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "İletişim formu henüz ayarlanmadı. Bunun yerine {email} adresine e-posta gönderin."
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "İnsan doğrulamasının süresi doldu. İnsan olduğunuzu yeniden doğrulayın, sonra gönderin."
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "İnsan doğrulaması onaylanamadı. Yeniden deneyin."
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "Mesajınız şu anda gönderilemedi. Biraz sonra yeniden deneyin."
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "Mesajınız gönderilemedi. Yeniden deneyin."
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Mesajınız gönderilemedi. Bu genellikle bağlantının koptuğu anlamına gelir. Yeniden deneyin."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this form",
+    "t": "Bu formda {count} sorun var"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "Bu formda {count} sorun var"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "Bu mesaj gönderilemedi"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "Mesajı gönder"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "Gönderiliyor..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "Mesajınız gönderiliyor."
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "Mesajınız gönderildi"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "Yazdığınız için teşekkürler. Yanıt, verdiğiniz adrese gelecek."
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "Başka bir mesaj gönder"
+  }
+}

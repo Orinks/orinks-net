@@ -1,0 +1,446 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "为 Freight Fate 推荐电台"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "推荐电台"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "把电台发给 Freight Fate 团队审核。"
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "正在加载你的账户…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "已经有司机了？先<setup>在在线设置页面连接它</setup>。"
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "已经有司机了？先用它的账户登录。"
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "登录后推荐电台"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "用你的司机登录时用的账户。"
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "先设置你的司机"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>在在线设置页面创建你的司机</setup>，然后回到这里。"
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "这条推荐没有发出"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "错误："
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "（选填）"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "它怎么播出？"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "AM 或 FM，同时也在网上"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "仅限网络"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "电台名称"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "流地址"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "呼号"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "州或省"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "城市"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "频率"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "节目类型"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "还有什么需要我们知道的"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "音频流的直接链接，通常以 .mp3、.aac、.pls 或 .m3u 结尾。电台的网页不行。"
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "例如 WXYZ 或 KABC-FM。"
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "例如 101.5 或 1090。"
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "例如经典乡村或新闻谈话。"
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "最多 280 个字符。"
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "查找电台的流地址"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "选择州或省"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "美国"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "加拿大"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "真人验证"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "真人验证没能加载。"
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "真人验证没能加载，所以不登录就无法发送。"
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "勾选复选框确认你是真人，然后再发送一次。"
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "至少选择一个电台。"
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "推荐没能发出，通常是连接断了。请再试一次。"
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "发送推荐"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "发送电台"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "发送 {count} 个电台"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "正在检查流地址..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "正在检查流地址。"
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "推荐已发送"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "再推荐一个电台"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "没有发出任何电台"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "已发送 {count} 个电台"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "已发送 {sent} 个电台，共 {count} 个"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}：{outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "已发送"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "未发送"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "游戏里已经有了"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "已经有人推荐过"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "已经被拒绝过"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "已达每日上限"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "已达每日上限"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "找不到电台名称"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "是网页，不是音频流"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "不是电台能播放的音频"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "又是一个电台列表"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "无法检查"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "稍后再试"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "从 {count} 个电台中最多选 {limit} 个"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "已经没有名额了"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "还剩 {count} 个"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "全选"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "试听"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "停止"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} 没能播放。"
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} 没能播放：{why}。"
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "没有收到任何声音"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "这个浏览器播放不了这种音频流"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "部分音频流没能加载"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "部分音频流没能加载（错误 {code}）"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "浏览器无法解码"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "电台服务器返回了错误 {code}"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "电台服务器没有响应"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "无法读取电台的播放列表"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "电台服务器发来的是 {type}，不是音频"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "电台服务器发来的不是音频"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "请选择电台是在 AM 或 FM 播出，还是只在网上播放。"
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "请填写电台名称。"
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "电台名称最多 60 个字符。"
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "节目类型最多 40 个字符。"
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "城市最多 60 个字符。"
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "备注最多 280 个字符。"
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "流地址应该以 http 或 https 开头。"
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "AM 或 FM 电台需要填写呼号，例如 WXYZ 或 KABC-FM。"
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "频率应该是 AM 或 FM 刻度上的数字，例如 101.5 或 1090。"
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "AM 或 FM 电台需要填写它播出所在的州或省。"
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "这个流地址无法从这里检查。"
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "这个音频流没有响应。请检查地址后再试。"
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "这个地址是网页，不是音频流。请找电台的音频流直接链接。"
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "这个地址有响应，但不是电台能播放的音频。"
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "这个地址是多个电台的列表。请用每个电台自己的流地址分别推荐。"
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "这个播放列表今天发不出去，你的 5 次推荐已经用完。明天再试。"
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "这个播放列表今天发不出去，访客的推荐名额已经用完。用司机登录后，你有自己的 5 次。"
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "找不到电台名称。"
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "游戏里已经有这个电台了。"
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "这个电台已经有人推荐过了。"
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "这个电台已经有人推荐过，并且被拒绝了。"
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "今天的推荐已经用完了。明天再试。"
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "今天不登录的推荐已经用完了。请登录，或者明天再试。"
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "勾选复选框确认你是真人，然后再发送一次。"
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "请稍等，然后再试一次。"
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "你的司机没有在这台电脑上登录。"
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "你的司机没有在这台电脑上登录。"
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "现在无法推荐电台。"
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "谢谢。音频流检查通过，你的推荐正在等待审核。"
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "谢谢。我们从这里连不上这个音频流，审核时会手动检查。"
+  }
+}

@@ -4,6 +4,11 @@ import Link from "next/link";
 import { ConvexProvider, ConvexReactClient, useQuery } from "convex/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api } from "@/convex/_generated/api";
+import { usePageT, type PageTranslator } from "@/components/i18n/PageMessages";
+import { pluralKey } from "@/lib/i18n/format";
+import { localeHref } from "@/lib/i18n/pages";
+import { sentenceJoiner, translatePresence, type PresenceWords } from "@/lib/freight-fate-presence-text";
+import englishBoard from "@/messages/en/ff-board.json";
 import {
   normalizeFreightFateDisplayName,
   stillOnDuty,
@@ -11,7 +16,29 @@ import {
   type FreightFatePresenceDriver,
 } from "@/lib/freight-fate-presence";
 
-const relativeTime = new Intl.RelativeTimeFormat("en-US", { numeric: "auto" });
+/** The board's words: the `ff-board` lines in the page's language (from the
+ * page's PageText), and on a translated page the game's cargo and tractor
+ * names, so the game's status lines can be said in that language. The
+ * English page has no `words` and shows the game's lines as sent. */
+type BoardText = {
+  t: PageTranslator<keyof typeof englishBoard & string>;
+  words?: PresenceWords;
+};
+type BoardKey = keyof typeof englishBoard & string;
+
+function say(text: BoardText, key: BoardKey, values?: Record<string, string | number>) {
+  return text.t(key, values);
+}
+
+/** All the `ff-board` lines, for rebuilding a status line. */
+function boardLines(text: BoardText): Record<string, string> {
+  return Object.fromEntries(Object.keys(englishBoard).map((key) => [key, text.t(key as BoardKey)]));
+}
+
+/** Intl's language for this page: English keeps the US forms it always had. */
+function intlLang(text: BoardText) {
+  return text.t.locale === "en" ? "en-US" : text.t.lang;
+}
 
 /** How often the rendered list re-checks its own clock.
  *
@@ -32,27 +59,31 @@ const CLOCK_TICK_MS = 60_000;
  */
 const NOTICE_THROTTLE_MS = 10_000;
 
-function countPhrase(count: number) {
+function countPhrase(text: BoardText, count: number) {
   if (count === 0) {
-    return "No drivers are on duty right now.";
+    return say(text, "board.none");
   }
 
-  return `${count} ${count === 1 ? "driver is" : "drivers are"} on duty.`;
+  // English has only #one and #other; another language may have more forms,
+  // which the page's text carries under keys English does not have.
+  const key = pluralKey("board.count", count, text.t.lang) as BoardKey;
+  const line = text.t(key, { count });
+  return line === key ? say(text, "board.count#other", { count }) : line;
 }
 
 /** Said only where the list really is a still frame: before the browser has
  * taken over, and for anyone without JavaScript. A reader has no page-load
  * cue either way, so this has to say which one they have. */
-function checkedPhrase(asOf: number) {
-  const stamp = new Intl.DateTimeFormat("en-US", {
+function checkedPhrase(text: BoardText, asOf: number) {
+  const stamp = new Intl.DateTimeFormat(intlLang(text), {
     timeStyle: "short",
     timeZone: "America/New_York",
   }).format(new Date(asOf));
 
-  return `This list was checked at ${stamp} Eastern. Refresh the page to check again.`;
+  return say(text, "board.checked", { time: stamp });
 }
 
-function updatedPhrase(changedAt: number, asOf: number) {
+function updatedPhrase(text: BoardText, changedAt: number, asOf: number) {
   const ageMinutes = Math.round((asOf - changedAt) / 60_000);
 
   // Intl.RelativeTimeFormat throws on anything not finite, and this list is
@@ -64,10 +95,11 @@ function updatedPhrase(changedAt: number, asOf: number) {
   }
 
   if (ageMinutes < 1) {
-    return "Updated just now.";
+    return say(text, "board.updatedJustNow");
   }
 
-  return `Updated ${relativeTime.format(-ageMinutes, "minute")}.`;
+  const ago = new Intl.RelativeTimeFormat(intlLang(text), { numeric: "auto" }).format(-ageMinutes, "minute");
+  return say(text, "board.updated", { ago });
 }
 
 function sentence(text: string) {
@@ -130,14 +162,46 @@ function spokenTwice(rows: Row[]) {
   return seen;
 }
 
+/** What a row says after the name. On a translated page the game's line is
+ * rebuilt in the page's language; a line it cannot rebuild stays as sent,
+ * marked English, and only the "updated" sentence after it is translated. */
+function rowLine(text: BoardText, driver: FreightFatePresenceDriver, goneOffDuty: boolean, asOf: number) {
+  const activity = driver.activity.trim();
+  const detail = driver.detail.trim();
+  const english = [
+    sentence(activity),
+    comparableSentence(detail) === comparableSentence(activity) ? "" : sentence(detail),
+  ].filter(Boolean).join(" ");
+  const when = goneOffDuty ? say(text, "board.wentOffDuty") : updatedPhrase(text, driver.changedAt, asOf);
+
+  if (!text.words) {
+    return `: ${[english, when].filter(Boolean).join(" ")}`;
+  }
+  const join = sentenceJoiner(text.t.lang);
+  const after = say(text, "board.afterName");
+  const translated = translatePresence(activity, detail, boardLines(text), text.words, text.t.lang);
+  if (translated !== null) {
+    return `${after}${[translated, when].filter(Boolean).join(join)}`;
+  }
+  return (
+    <>
+      {after}
+      <span lang="en">{english}</span>
+      {when ? `${join}${when}` : null}
+    </>
+  );
+}
+
 function DriverRows({
   rows,
   asOf,
   onFocusRow,
+  text,
 }: {
   rows: Row[];
   asOf: number;
   onFocusRow?: (driverId: string | null) => void;
+  text: BoardText;
 }) {
   const shared = spokenTwice(rows);
 
@@ -145,7 +209,7 @@ function DriverRows({
     <ul
       // Entering by list navigation, a hundred bare rows announce as "list,
       // 100 items" and nothing else.
-      aria-label="Drivers on duty"
+      aria-label={say(text, "board.listLabel")}
       onFocus={(event) => {
         const id = (event.target as HTMLElement).dataset?.driverId;
         if (id) {
@@ -155,15 +219,7 @@ function DriverRows({
       onBlur={() => onFocusRow?.(null)}
     >
       {rows.map(({ driver, goneOffDuty }) => {
-        const activity = driver.activity.trim();
-        const detail = driver.detail.trim();
-        const line = [
-          sentence(activity),
-          comparableSentence(detail) === comparableSentence(activity) ? "" : sentence(detail),
-          goneOffDuty ? "Went off duty." : updatedPhrase(driver.changedAt, asOf),
-        ]
-          .filter(Boolean)
-          .join(" ");
+        const line = rowLine(text, driver, goneOffDuty, asOf);
 
         return (
           // Keyed by driver so React keeps a focused row's element alive when
@@ -174,7 +230,7 @@ function DriverRows({
               driver.displayName
             ) : (
             <Link
-              href={`/freight-fate/drivers/${driver.driverId}`}
+              href={localeHref(text.t.locale, `/freight-fate/drivers/${driver.driverId}`).href}
               data-driver-id={driver.driverId}
               // Heard out of context in a list of links, a bare display name
               // gives no clue that it leads anywhere. The visible text stays a
@@ -184,14 +240,14 @@ function DriverRows({
               // worse than none.
               aria-label={
                 (shared.get(driver.displayName.toLocaleLowerCase("en-US")) ?? 0) > 1
-                  ? `${driver.displayName}, driver profile ${driver.driverId.slice(-4)}`
-                  : `${driver.displayName}, driver profile`
+                  ? say(text, "board.profileLabelWithId", { name: driver.displayName, id: driver.driverId.slice(-4) })
+                  : say(text, "board.profileLabel", { name: driver.displayName })
               }
             >
               {driver.displayName}
             </Link>
             )}
-            {`: ${line}`}
+            {line}
           </li>
         );
       })}
@@ -201,14 +257,14 @@ function DriverRows({
 
 /** The still-frame list: what the server sent, and what anyone without
  * JavaScript keeps. */
-function SnapshotBoard({ board }: { board: FreightFatePresenceBoard }) {
+function SnapshotBoard({ board, text }: { board: FreightFatePresenceBoard; text: BoardText }) {
   const rows = byName(board.drivers).map((driver) => ({ driver, goneOffDuty: false }));
 
   return (
     <>
-      <p>{countPhrase(rows.length)}</p>
-      <p>{checkedPhrase(board.asOf)}</p>
-      <DriverRows rows={rows} asOf={board.asOf} />
+      <p>{countPhrase(text, rows.length)}</p>
+      <p>{checkedPhrase(text, board.asOf)}</p>
+      <DriverRows rows={rows} asOf={board.asOf} text={text} />
     </>
   );
 }
@@ -233,7 +289,7 @@ function useAnnouncer() {
   return { message, announce };
 }
 
-function LiveBoard({ initial }: { initial: FreightFatePresenceBoard }) {
+function LiveBoard({ initial, text }: { initial: FreightFatePresenceBoard; text: BoardText }) {
   const live = useQuery(api.freightFate.getLivePresenceBoard, {});
   const { message, announce } = useAnnouncer();
 
@@ -303,17 +359,17 @@ function LiveBoard({ initial }: { initial: FreightFatePresenceBoard }) {
     }
     lastSpokeAt.current = Date.now();
 
-    const nameOf = (id: string) => lastKnown.current.get(id)?.displayName ?? "A driver";
+    const nameOf = (id: string) => lastKnown.current.get(id)?.displayName ?? say(text, "board.someDriver");
     const changed = arrived.length + departed.length;
     announce(
       changed <= 2
         ? [
-            ...arrived.map((id) => `${nameOf(id)} is on duty.`),
-            ...departed.map((id) => `${nameOf(id)} went off duty.`),
-          ].join(" ")
-        : countPhrase(onDutyCount.current),
+            ...arrived.map((id) => say(text, "board.arrived", { name: nameOf(id) })),
+            ...departed.map((id) => say(text, "board.departed", { name: nameOf(id) })),
+          ].join(sentenceJoiner(text.t.lang))
+        : countPhrase(text, onDutyCount.current),
     );
-  }, [announce]);
+  }, [announce, text]);
 
   useEffect(() => {
     onDutyCount.current = onDuty.length;
@@ -410,18 +466,19 @@ function LiveBoard({ initial }: { initial: FreightFatePresenceBoard }) {
       {/* Counted from who is actually on duty, never from the rendered rows:
           a row held open under someone's focus is a courtesy to that reader,
           not a driver. */}
-      <p>{countPhrase(onDuty.length)}</p>
+      <p>{countPhrase(text, onDuty.length)}</p>
       {/* Live, the list says nothing about itself: the status region above,
           announcing arrivals and departures, is the proof it is live; this
           count paragraph needs no live-region role (owner, 2026-09-21: no text that
           describes what the page already does). Only the still frame needs
           a line, because there the reader has to act to see anything newer. */}
-      {connected ? null : <p>{checkedPhrase(initial.asOf)}</p>}
+      {connected ? null : <p>{checkedPhrase(text, initial.asOf)}</p>}
 
       <DriverRows
         rows={rows}
         asOf={connected ? now : initial.asOf}
         onFocusRow={setFocusedDriverId}
+        text={text}
       />
     </>
   );
@@ -438,21 +495,26 @@ function LiveBoard({ initial }: { initial: FreightFatePresenceBoard }) {
  */
 export function FreightFateDriversBoardLive({
   initial,
+  words,
 }: {
   initial: FreightFatePresenceBoard;
+  /** The game's cargo and tractor names in the page's language; absent on the English page. */
+  words?: PresenceWords;
 }) {
+  const t = usePageT("ff-board", englishBoard);
+  const text = useMemo(() => ({ t, ...(words ? { words } : {}) }), [t, words]);
   const [client] = useState(() => {
     const url = process.env.NEXT_PUBLIC_CONVEX_URL;
     return url ? new ConvexReactClient(url) : null;
   });
 
   if (!client) {
-    return <SnapshotBoard board={initial} />;
+    return <SnapshotBoard board={initial} text={text} />;
   }
 
   return (
     <ConvexProvider client={client}>
-      <LiveBoard initial={initial} />
+      <LiveBoard initial={initial} text={text} />
     </ConvexProvider>
   );
 }

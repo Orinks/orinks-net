@@ -1,0 +1,74 @@
+{
+  "meta.description": {
+    "en": "A television station where every voice is a computer's.",
+    "t": "Her sesin bir bilgisayara ait olduğu bir televizyon kanalı."
+  },
+  "intro": {
+    "en": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+    "t": "Her sesin bir bilgisayara ait olduğu bir televizyon kanalı: VocalWriter'ın şarkıcıları, DECtalk, SSI-263 yongası ve Microsoft Sam, Mike ve Mary."
+  },
+  "afterHours.body": {
+    "en": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+    "t": "Yayın açılışından kapanışına kadar bütün bir televizyon gecesi: bir durum komedisi, çizgi filmler, bir belgesel, bir aşk hikâyesi, haberler, bir hayalet hikâyesi ve bir uzay draması."
+  },
+  "afterHours.length#one": {
+    "en": "{count} segment, {minutes} minutes.",
+    "t": "{count} bölüm, {minutes} dakika."
+  },
+  "afterHours.length#other": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} bölüm, {minutes} dakika."
+  },
+  "afterHours.listen": {
+    "en": "Listen to <name>After Hours</name>",
+    "t": "Dinleyin: <name>After Hours</name>"
+  },
+  "grimatonics.body": {
+    "en": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+    "t": "Karanlık çocuk tekerlemeleri, a cappella söyleniyor; her biri kendi zamanından bizimkine taşınıyor."
+  },
+  "grimatonics.length#one": {
+    "en": "{count} song, {minutes} minutes.",
+    "t": "{count} şarkı, {minutes} dakika."
+  },
+  "grimatonics.length#other": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} şarkı, {minutes} dakika."
+  },
+  "grimatonics.listen": {
+    "en": "Listen to <name>Grimatonics</name>",
+    "t": "Dinleyin: <name>Grimatonics</name>"
+  },
+  "player": {
+    "en": "Player",
+    "t": "Oynatıcı"
+  },
+  "player.help": {
+    "en": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+    "t": "Tab ile oynatıcının ilk denetimi olan zaman çizelgesine gelin. Ekran okuyucunuz orada odak kipine geçer ve sade tuşlar çalışır: Left ve Right 10 saniye geri ve ileri gider, Page Up ve Page Down 30 saniye, Home ve End başa ve sona gider, Space de oynatır ya da duraklatır. Oraya okuyarak gelirseniz odak kipini kendiniz açın (NVDA+Space)."
+  },
+  "player.notes": {
+    "en": "Notes for <title>{title}</title>",
+    "t": "Notlar: <title>{title}</title>"
+  },
+  "cast": {
+    "en": "Cast",
+    "t": "Oyuncular"
+  },
+  "credits": {
+    "en": "Credits",
+    "t": "Emeği geçenler"
+  },
+  "sources": {
+    "en": "Sources",
+    "t": "Kaynaklar"
+  },
+  "download": {
+    "en": "Download <title>{title}</title> (MP3, {size} MB)",
+    "t": "İndir: <title>{title}</title> (MP3, {size} MB)"
+  },
+  "castLine": {
+    "en": "<voice>{name}:</voice> {roles}",
+    "t": "<voice>{name}:</voice> {roles}"
+  }
+}

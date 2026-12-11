@@ -1,0 +1,410 @@
+{
+  "meta.activateTitle": {
+    "en": "Activate Freight Fate",
+    "t": "Freight Fate のアクティベーション"
+  },
+  "meta.setupTitle": {
+    "en": "Freight Fate Online Setup",
+    "t": "Freight Fate オンライン設定"
+  },
+  "activate.intro": {
+    "en": "Confirm the activation code Freight Fate is showing to connect this computer to your orinks.net account.",
+    "t": "Freight Fate に表示されているアクティベーションコードを確認して、このコンピューターを orinks.net アカウントにつなぎます。"
+  },
+  "setup.intro": {
+    "en": "Sign in with your orinks.net account to create a Freight Fate driver and get a posting token for the game.",
+    "t": "orinks.net アカウントでログインすると、Freight Fate のドライバーを作成し、ゲームから投稿するためのトークンを受け取れます。"
+  },
+  "unavailable.title": {
+    "en": "Online setup unavailable",
+    "t": "オンライン設定は利用できません"
+  },
+  "unavailable.body": {
+    "en": "Freight Fate online setup is unavailable here.",
+    "t": "ここでは Freight Fate のオンライン設定を利用できません。"
+  },
+  "account.loading": {
+    "en": "Loading your account…",
+    "t": "アカウントを読み込んでいます…"
+  },
+  "account.signInRequired": {
+    "en": "Sign in required.",
+    "t": "ログインが必要です。"
+  },
+  "account.signInTitle": {
+    "en": "Sign in to continue",
+    "t": "続けるにはログインしてください"
+  },
+  "name.label": {
+    "en": "Driver name",
+    "t": "ドライバー名"
+  },
+  "name.hint": {
+    "en": "3 to 48 characters, including at least three letters. Names must follow the <rules>driver naming rules</rules>. Your driver name is public while Profile sharing is on.",
+    "t": "3〜48 文字で、文字を 3 つ以上含めてください。名前は<rules>ドライバー名のルール</rules>に従う必要があります。プロフィールの共有がオンの間、ドライバー名は公開されます。"
+  },
+  "name.length": {
+    "en": "Enter a driver name of 3 to 48 characters.",
+    "t": "3〜48 文字のドライバー名を入力してください。"
+  },
+  "name.letters": {
+    "en": "Driver names must include at least three letters. Choose a different name.",
+    "t": "ドライバー名には文字を 3 つ以上含めてください。別の名前を選んでください。"
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
+    "t": "その名前は使えません。別の名前を選ぶか、ドライバー名のルールを確認してください。"
+  },
+  "name.taken": {
+    "en": "That driver name is already taken. Choose a different name.",
+    "t": "そのドライバー名はすでに使われています。別の名前を選んでください。"
+  },
+  "menuItem": {
+    "en": "Set up this computer with orinks.net",
+    "t": "このコンピューターをorinks.netで設定"
+  },
+  "activate.error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "t": "そのコードは認識できないか、期限が切れています。コードの有効期限は 10 分です。Freight Fate で設定をやり直して、新しいコードを受け取ってください。"
+  },
+  "activate.error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "先にログインしてから、もう一度コードを入力してください。"
+  },
+  "activate.error.noDriver": {
+    "en": "Set up your driver first, then come back here.",
+    "t": "先にドライバーを設定してから、ここに戻ってきてください。"
+  },
+  "activate.error.noDriverLink": {
+    "en": "Open the Freight Fate setup page",
+    "t": "Freight Fate の設定ページを開く"
+  },
+  "activate.error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
+    "t": "つなげられるコンピューターの数が上限に達しています。同じコンピューターを設定し直しても枠を 1 つ使うので、もう遊ばないコンピューターからログアウトしてから、もう一度コードを入力してください。"
+  },
+  "activate.error.tooManyComputersLink": {
+    "en": "Your computers on the Freight Fate setup page",
+    "t": "Freight Fate 設定ページのコンピューター一覧"
+  },
+  "activate.error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "試行回数が多すぎます。1 分待ってから、もう一度試してください。"
+  },
+  "activate.error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "問題が発生しました。少し待ってから、もう一度試してください。"
+  },
+  "activate.busyCreate": {
+    "en": "Setting up and connecting…",
+    "t": "ドライバーを作成して接続しています…"
+  },
+  "activate.busy": {
+    "en": "Connecting…",
+    "t": "接続しています…"
+  },
+  "activate.submitCreate": {
+    "en": "Create driver and connect this computer",
+    "t": "ドライバーを作成してこのコンピューターを接続"
+  },
+  "activate.submit": {
+    "en": "Connect this computer",
+    "t": "このコンピューターを接続"
+  },
+  "activate.doneTitle": {
+    "en": "Computer connected",
+    "t": "コンピューターを接続しました"
+  },
+  "activate.doneBody": {
+    "en": "You can return to Freight Fate.",
+    "t": "Freight Fate に戻ってかまいません。"
+  },
+  "activate.formTitleCreate": {
+    "en": "Create your driver and activate Freight Fate",
+    "t": "ドライバーを作成して Freight Fate をアクティベート"
+  },
+  "activate.formTitle": {
+    "en": "Connect this computer",
+    "t": "このコンピューターを接続"
+  },
+  "activate.noDriverYet": {
+    "en": "This orinks.net account does not have a Freight Fate driver yet, so this page will also create one.",
+    "t": "この orinks.net アカウントにはまだ Freight Fate のドライバーがないので、このページでドライバーも作成します。"
+  },
+  "activate.enterCode": {
+    "en": "Enter the activation code Freight Fate is showing on this computer.",
+    "t": "Freight Fate がこのコンピューターに表示しているアクティベーションコードを入力してください。"
+  },
+  "activate.receivedCode": {
+    "en": "We received a code from Freight Fate: {code}. Check it matches the one the game is showing.",
+    "t": "Freight Fate からコードを受け取りました：{code}。ゲームに表示されているコードと同じか確認してください。"
+  },
+  "activate.codeLabel": {
+    "en": "Activation code",
+    "t": "アクティベーションコード"
+  },
+  "activate.codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does not matter whether you use upper or lower case.",
+    "t": "英字と数字の 8 文字です。例：WKQR-3468。ハイフンはなくてもよく、大文字でも小文字でもかまいません。"
+  },
+  "activate.computerLabel": {
+    "en": "Name this computer",
+    "t": "このコンピューターの名前"
+  },
+  "activate.computerHint": {
+    "en": "Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it blank for “{defaultName}”.",
+    "t": "自分用で、コンピューターを見分けるための名前です。例：デスクトップ、ノート PC。空欄にすると「{defaultName}」になります。"
+  },
+  "activate.defaultComputer": {
+    "en": "My computer",
+    "t": "マイコンピューター"
+  },
+  "activate.checkingDriver": {
+    "en": "Checking your driver…",
+    "t": "ドライバーを確認しています…"
+  },
+  "activate.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — then enter the activation code Freight Fate is showing on this computer.",
+    "t": "Freight Fate のドライバーは orinks.net アカウントにひもづいています。ログインするかアカウントを作成してから、Freight Fate がこのコンピューターに表示しているアクティベーションコードを入力してください。"
+  },
+  "activate.regionLabel": {
+    "en": "Freight Fate activation",
+    "t": "Freight Fate のアクティベーション"
+  },
+  "setup.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to set up your driver identity, then connect Freight Fate to it from the game.",
+    "t": "Freight Fate のドライバーは orinks.net アカウントにひもづいています。ログインするかアカウントを作成してドライバーを設定し、そのあとゲームから Freight Fate を接続してください。"
+  },
+  "setup.regionLabel": {
+    "en": "Freight Fate driver setup",
+    "t": "Freight Fate のドライバー設定"
+  },
+  "setup.yourDriver": {
+    "en": "Your driver",
+    "t": "ドライバー"
+  },
+  "setup.setUpDriver": {
+    "en": "Set up your driver",
+    "t": "ドライバーを設定"
+  },
+  "setup.loadingDriver": {
+    "en": "Loading your driver…",
+    "t": "ドライバーを読み込んでいます…"
+  },
+  "setup.signOutCanceled": {
+    "en": "Sign out of {computer} canceled.",
+    "t": "{computer} のログアウトを取り消しました。"
+  },
+  "setup.driverReady": {
+    "en": "Driver settings ready.",
+    "t": "ドライバーの設定を読み込みました。"
+  },
+  "setup.saving": {
+    "en": "Saving changes.",
+    "t": "変更を保存しています。"
+  },
+  "setup.settingUp": {
+    "en": "Setting up your driver.",
+    "t": "ドライバーを設定しています。"
+  },
+  "setup.createdSharingOn": {
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "ドライバーの準備ができました。プロフィールの共有はオンです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+  },
+  "setup.createdSharingOff": {
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "ドライバーの準備ができました。プロフィールの共有はオフです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+  },
+  "setup.savedSharingOn": {
+    "en": "Changes saved. Profile sharing is on.",
+    "t": "変更を保存しました。プロフィールの共有はオンです。"
+  },
+  "setup.savedSharingOff": {
+    "en": "Changes saved. Profile sharing is off.",
+    "t": "変更を保存しました。プロフィールの共有はオフです。"
+  },
+  "setup.saveFailed": {
+    "en": "Save failed. Your changes were not applied. Please try again.",
+    "t": "保存できませんでした。変更は反映されていません。もう一度試してください。"
+  },
+  "setup.everyComputer": {
+    "en": "every computer",
+    "t": "すべてのコンピューター"
+  },
+  "setup.confirmRotateAll": {
+    "en": "Press again to confirm signing out every computer.",
+    "t": "もう一度押すと、すべてのコンピューターからログアウトします。"
+  },
+  "setup.rotatingAll": {
+    "en": "Signing out all computers.",
+    "t": "すべてのコンピューターからログアウトしています。"
+  },
+  "setup.rotatedAll": {
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "完了しました。すべてのコンピューターからログアウトしました。それぞれもう一度アクティベートが必要です。Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+  },
+  "setup.rotateAllFailed": {
+    "en": "Signing out all computers failed. Nothing changed. Please try again.",
+    "t": "すべてのコンピューターからのログアウトに失敗しました。何も変わっていません。もう一度試してください。"
+  },
+  "setup.originalToken": {
+    "en": "the original token",
+    "t": "最初のトークン"
+  },
+  "setup.confirmSignOut": {
+    "en": "Press again to confirm signing out {computer}.",
+    "t": "もう一度押すと、{computer} からログアウトします。"
+  },
+  "setup.stillSigningOut": {
+    "en": "Still signing out another computer. Try again in a moment.",
+    "t": "別のコンピューターをログアウト中です。少し待ってから、もう一度試してください。"
+  },
+  "setup.legacySignedOut": {
+    "en": "Original token signed out. Any computer still using it will need a new token.",
+    "t": "最初のトークンをログアウトしました。まだこのトークンを使っているコンピューターには、新しいトークンが必要です。"
+  },
+  "setup.computerSignedOut": {
+    "en": "{computer} signed out. That computer will need a new token to post again.",
+    "t": "{computer} をログアウトしました。このコンピューターから再び投稿するには、新しいトークンが必要です。"
+  },
+  "setup.signOutFailed": {
+    "en": "Signing out {computer} failed. Nothing changed. Please try again.",
+    "t": "{computer} のログアウトに失敗しました。何も変わっていません。もう一度試してください。"
+  },
+  "setup.legacyLabel": {
+    "en": "Original token (from before this computer list)",
+    "t": "最初のトークン（このコンピューター一覧ができる前のもの）"
+  },
+  "setup.computersTitle": {
+    "en": "Your computers",
+    "t": "コンピューター"
+  },
+  "setup.computersIntro": {
+    "en": "Each computer you play on gets its own token. Connecting a new one never signs out the others, so your desktop keeps working when you set up a laptop.",
+    "t": "遊ぶコンピューターごとに専用のトークンが発行されます。新しいコンピューターを接続しても、ほかのコンピューターがログアウトされることはないので、ノート PC を設定してもデスクトップはそのまま使えます。"
+  },
+  "setup.loadingComputers": {
+    "en": "Loading your computers…",
+    "t": "コンピューターを読み込んでいます…"
+  },
+  "setup.noComputers": {
+    "en": "No computers are connected yet.",
+    "t": "まだ接続されたコンピューターはありません。"
+  },
+  "setup.added": {
+    "en": "Added {date}.",
+    "t": "{date} に追加。"
+  },
+  "setup.legacyNote": {
+    "en": "Still works anywhere it was pasted; sign it out once every computer has its own token.",
+    "t": "貼り付けた場所ではまだ使えます。すべてのコンピューターに専用のトークンができたら、ログアウトしてください。"
+  },
+  "setup.lastPlayed": {
+    "en": "Last played {date}.",
+    "t": "最後のプレイ：{date}。"
+  },
+  "setup.notUsed": {
+    "en": "Not used yet.",
+    "t": "まだ使われていません。"
+  },
+  "setup.signingOutLabel": {
+    "en": "Signing out {computer}",
+    "t": "{computer} をログアウト中"
+  },
+  "setup.confirmSignOutLabel": {
+    "en": "Confirm sign out of {computer}",
+    "t": "{computer} のログアウトを確定"
+  },
+  "setup.signOutLabel": {
+    "en": "Sign out {computer}",
+    "t": "{computer} をログアウト"
+  },
+  "setup.signingOut": {
+    "en": "Signing out…",
+    "t": "ログアウト中…"
+  },
+  "setup.confirmSignOutButton": {
+    "en": "Confirm sign out",
+    "t": "ログアウトを確定"
+  },
+  "setup.signOutButton": {
+    "en": "Sign out",
+    "t": "ログアウト"
+  },
+  "setup.addComputer": {
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "コンピューターを追加するには、Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+  },
+  "setup.rotateHelp": {
+    "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
+    "t": "トークンが漏れたかもしれないときは、すべてまとめてログアウトしてください。どのコンピューターからも投稿できなくなり、このコンピューターも含めて、それぞれもう一度アクティベートが必要になります。"
+  },
+  "setup.rotateConfirmButton": {
+    "en": "Confirm: sign out all computers",
+    "t": "確定：すべてのコンピューターからログアウト"
+  },
+  "setup.rotateButton": {
+    "en": "Sign out all computers",
+    "t": "すべてのコンピューターからログアウト"
+  },
+  "setup.renameNotice": {
+    "en": "A moderator reset your driver name because it broke the driver naming rules. Choose a new name below and save your changes.",
+    "t": "ドライバー名のルールに違反していたため、モデレーターがドライバー名をリセットしました。下で新しい名前を選んで、変更を保存してください。"
+  },
+  "setup.editIntro": {
+    "en": "Update your driver name or profile sharing. Tokens for each of your computers are managed below.",
+    "t": "ドライバー名やプロフィールの共有を変更できます。コンピューターごとのトークンは下で管理します。"
+  },
+  "setup.createIntro": {
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "ドライバーを作成してください。そのあと Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+  },
+  "setup.required": {
+    "en": "Fields marked with * are required.",
+    "t": "* の付いた項目は必須です。"
+  },
+  "setup.sharingLegend": {
+    "en": "Profile sharing",
+    "t": "プロフィールの共有"
+  },
+  "setup.sharingLabel": {
+    "en": "Profile sharing",
+    "t": "プロフィールの共有"
+  },
+  "setup.sharingHelp": {
+    "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
+    "t": "ドライバープロフィール、勤務状況、道の日誌の投稿、実績を orinks.net に表示します。キャリアの統計は、受け付けられたクラウドバックアップから作られます。オフにすると、これらは公開ページから消えます。"
+  },
+  "setup.sharingDetailsLink": {
+    "en": "Profile sharing and Cloud Backup details",
+    "t": "プロフィールの共有とクラウドバックアップの詳細"
+  },
+  "setup.savingButton": {
+    "en": "Saving…",
+    "t": "保存しています…"
+  },
+  "setup.settingUpButton": {
+    "en": "Setting up…",
+    "t": "設定しています…"
+  },
+  "setup.saveButton": {
+    "en": "Save changes",
+    "t": "変更を保存"
+  },
+  "setup.setUpButton": {
+    "en": "Set up driver",
+    "t": "ドライバーを設定"
+  },
+  "setup.sharingOff": {
+    "en": "Profile sharing is off.",
+    "t": "プロフィールの共有はオフです。"
+  },
+  "setup.viewUnlisted": {
+    "en": "View your shared-by-link driver profile",
+    "t": "リンクで共有しているドライバープロフィールを見る"
+  },
+  "setup.viewPublic": {
+    "en": "View your public driver profile",
+    "t": "公開ドライバープロフィールを見る"
+  }
+}

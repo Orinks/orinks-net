@@ -2,6 +2,17 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-11-site-in-eleven-more-languages",
+      "date": "2026-12-11",
+      "project": "Site",
+      "title": "orinks.net in eleven more languages",
+      "body": [
+        "Most of this site can now be read in Spanish, French, German, Brazilian Portuguese, Italian, Russian, Polish, Simplified Chinese, Japanese, Turkish and Vietnamese, the same eleven languages as Freight Fate. That covers the home page, each game and app page with its downloads, Freight Fate's driver profiles, carriers and online setup, the Wicket's leaderboards, the contact form and problem reports. The Language list near the top of a page switches between them. English addresses have not changed.",
+        "An AI model translated the pages. Each translated page has a link for reporting a translation error. The manuals and The Mile Marker are still in English, and so are The Midnight Signal's pages, release notes and What's New entries. A link that leads to an English page says so.",
+        "The contact form and problem reports take messages in any language."
+      ]
+    },
+    {
       "id": "2026-12-11-mile-marker-writers",
       "date": "2026-12-11",
       "project": "Site",

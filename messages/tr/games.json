@@ -1,0 +1,58 @@
+{
+  "meta.title": {
+    "en": "Games",
+    "t": "Oyunlar"
+  },
+  "title": {
+    "en": "Games",
+    "t": "Oyunlar"
+  },
+  "intro": {
+    "en": "Games in the browser and on the desktop for blind and visually impaired players.",
+    "t": "Görme engelli ve az gören oyuncular için tarayıcıda ve masaüstünde oynanan oyunlar."
+  },
+  "card.play": {
+    "en": "Play now: {game}",
+    "t": "Hemen oyna: {game}"
+  },
+  "card.preview": {
+    "en": "Play preview: {game}",
+    "t": "Ön sürümü oyna: {game}"
+  },
+  "card.downloads": {
+    "en": "Downloads: {game}",
+    "t": "İndirmeler: {game}"
+  },
+  "card.details": {
+    "en": "View {game} details",
+    "t": "{game} ayrıntıları"
+  },
+  "card.link": {
+    "en": "{game}: {link}",
+    "t": "{game}: {link}"
+  },
+  "card.inEnglish": {
+    "en": "The game is in English.",
+    "t": "Oyun İngilizcedir."
+  },
+  "midnightSignal.summary": {
+    "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    "t": "Görme engelli ve az gören oyuncular için sesli bir müzik bilgi yarışması roguelite oyunu; 99. kanalın ötesinde bir yerden yayın yapıyor. Turları atlatın, ana kasetleri geri alın ve sinyali sıcak tutun. Doğrudan tarayıcıda oynanır."
+  },
+  "spaceColony.summary": {
+    "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    "t": "Space Invaders tarzı oyunları kaynak yönetimi oyunlarıyla harmanlayan sesli bir oyun."
+  },
+  "spaceColony.links.prototype": {
+    "en": "Syngen prototype source",
+    "t": "Syngen prototipinin kaynak kodu"
+  },
+  "spaceColony.links.original": {
+    "en": "Original project",
+    "t": "Özgün proje"
+  },
+  "spaceColony.links.syngen": {
+    "en": "Syngen on GitHub",
+    "t": "GitHub’da Syngen"
+  }
+}

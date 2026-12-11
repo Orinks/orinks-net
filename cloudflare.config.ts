@@ -70,9 +70,11 @@ export default defineConfig(({ mode }) => {
           exportName: "GameRooms",
         }),
 
-        // Workers AI, for the paper's writers. Only the signed endpoint
-        // app/api/freight-fate/news/write calls it. No `dev.remote`: a local
-        // run has no model, so it can never spend the account's allowance.
+        // Workers AI. Two users: the paper's writers, through the signed
+        // endpoint app/api/freight-fate/news/write, and the translation of
+        // contact form mail and problem reports (lib/message-translate.ts).
+        // No `dev.remote`: a local run has no model, so it can never spend
+        // the account's allowance.
         AI: bindings.ai(),
 
         // Plain, non-secret runtime values.

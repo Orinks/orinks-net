@@ -1,0 +1,70 @@
+{
+  "tagline": {
+    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
+    "t": "Trò chơi mô phỏng lái xe tải bằng âm thanh dành cho người chơi mù và khiếm thị, trên hơn 600 thành phố của Mỹ."
+  },
+  "summary": {
+    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
+    "t": "Freight Fate là trò chơi mô phỏng lái xe tải bằng âm thanh dành cho người chơi mù và khiếm thị, trên hơn 600 thành phố của Mỹ. Lái xe trên xa lộ và đường phố thật, nhận lô hàng đầu tiên và xây dựng sự nghiệp tài xế xe tải."
+  },
+  "downloads": {
+    "en": "Downloads",
+    "t": "Tải về"
+  },
+  "manual": {
+    "en": "Player manual",
+    "t": "Hướng dẫn người chơi"
+  },
+  "platforms": {
+    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
+    "t": "Miễn phí cho Windows, máy Mac dùng chip Apple và Linux trên x64 hoặc ARM64."
+  },
+  "driving.title": {
+    "en": "Driving and freight",
+    "t": "Lái xe và chở hàng"
+  },
+  "driving.body": {
+    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
+    "t": "Lái xe số sàn mười cấp có côn hoặc xe số tự động, dùng phanh động cơ khi xuống dốc và chở hàng trên làn đường, đường dẫn và phố thật giữa hơn 600 thành phố. Nhận hàng ở cảng, ga hàng đường sắt, trang trại và nhà máy. Giới hạn tốc độ theo luật của từng bang, và trên đường có bản tin của Cơ quan Khí tượng Quốc gia cùng thông tin công trình đường bộ của các bang."
+  },
+  "driving.assists": {
+    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
+    "t": "GPS báo trước khúc cua, độ dốc và giới hạn tốc độ thấp hơn phía trước. Hỗ trợ lái xe có thể giữ bạn trong làn, ôm cua, ra lối thoát và dừng ở bến bốc dỡ, và bạn chỉnh được từng hỗ trợ."
+  },
+  "career.title": {
+    "en": "Career and radio",
+    "t": "Sự nghiệp và radio"
+  },
+  "career.body": {
+    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
+    "t": "Bắt đầu với xe của hãng hoặc làm tài xế chủ xe, mở khóa các hạng bổ sung CDL để chở thêm loại hàng, lên kế hoạch theo giờ lái quy định, và lo việc kiểm tra, hồ sơ hãng vận tải và bảo hiểm."
+  },
+  "career.radio": {
+    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
+    "t": "Hàng nghìn đài radio thật vào vùng phủ sóng rồi nhỏ dần khi bạn đi qua. Trò chơi còn có các đài riêng với bài hát gốc, và bạn có thể bật danh sách phát của mình hoặc nhạc do trò chơi sáng tác trong lúc bạn lái."
+  },
+  "community.title": {
+    "en": "Community and source",
+    "t": "Cộng đồng và mã nguồn"
+  },
+  "links.carriers": {
+    "en": "Freight Fate carriers",
+    "t": "Các hãng vận tải trong Freight Fate"
+  },
+  "links.suggestStation": {
+    "en": "Suggest a radio station",
+    "t": "Đề xuất một đài radio"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Kho mã trên GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Báo lỗi"
+  },
+  "links.paper": {
+    "en": "{paper}, the weekly driver newspaper",
+    "t": "{paper}, tờ báo hằng tuần của các tài xế"
+  }
+}

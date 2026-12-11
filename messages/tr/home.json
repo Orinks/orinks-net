@@ -1,0 +1,106 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "Ana sayfa"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "YouTuber, Twitch yayıncısı, uçuş simülasyonu meraklısı ve erişilebilirlik savunucusu Joshua Tubbs’ın sitesine hoş geldiniz."
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs bir <youtube>YouTuber</youtube> ve <twitch>Twitch yayıncısı</twitch>; arada bir de <stories>hikâye yazar</stories>."
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "Sosyal medya bağlantıları <about>Hakkımda sayfasında</about>. Burada toplanan projelere ve oyunlara da göz atabilirsiniz."
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "Projelere göz at"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "Oyunlara göz at"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "Öne çıkan projeler"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "Son etkinlikler"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "Öne çıkan projelerin herkese açık etkinlikleri, son dinlenen müzikler ve Mastodon gönderileri."
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "Kod"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "Müzik"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "Sosyal medya"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "Kod etkinlikleri şu an gösterilemiyor."
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "Spotify çalma listesi etkinlikleri şu an gösterilemiyor."
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "Müzik etkinlikleri şu an gösterilemiyor."
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "Müzik etkinliklerinin burada görünmesi için Last.fm bilgileri gerekiyor."
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "Mastodon gönderileri şu an gösterilemiyor."
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "Sürüm"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "Commit"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "Parça"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "Çalma listesine eklendi"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "Gönderi"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "Dinlenme: {date}"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "Eklenme: {date}"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "Paylaşım: {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "{project} sayfası"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "Bir oyun bağla"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "Bir oyun bağla"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "Oyunu orinks.net hesabınıza bağlamak için oyununuzun söylediği kodu girin."
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "Oyun bağlama kullanılamıyor"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "Daha sonra yeniden deneyin."
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "Bu kod tanınmadı veya süresi doldu. Kodlar on dakika geçerlidir. Yeni bir kod duymak için oyunda bağlanmayı yeniden başlatın."
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Önce giriş yapın, sonra kodunuzu yeniden girin."
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "Bir oyuncu adı seçin, sonra kodunuzu yeniden girin."
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Çok fazla deneme yapıldı. Bir dakika bekleyip yeniden deneyin."
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Bir sorun oluştu. Biraz sonra yeniden deneyin."
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "3 ile 48 karakter arasında bir oyuncu adı girin."
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "Oyuncu adında en az üç harf olmalıdır."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "Bu ada izin verilmiyor. Başka bir ad seçin."
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "Bu oyuncu adı zaten alınmış. Başka bir ad seçin."
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "Bağlanıyor…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "Oyuncu oluştur ve bağla"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "Bağla"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "{game} bağlandı"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "Oyun bağlandı"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "{game} oyununa dönebilirsiniz."
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "Oyuna dönebilirsiniz."
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "Bir oyuncu adı seçin"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "Kodunuzu kontrol edin"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "Kodunuzu girin"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "Oyununuz {code} kodunu gönderdi."
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "Kod"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "Sekiz harf ve rakam, örneğin WKQR-3468. Tire isteğe bağlıdır, büyük veya küçük harf fark etmez."
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "Oyuncu adı"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "En az üçü harf olmak üzere 3 ile 48 karakter. Oyunlar bunu diğer oyunculara gösterebilir."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Hesabınız yükleniyor…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "Giriş yapmanız gerekiyor."
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "Hesabınız kontrol ediliyor…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Devam etmek için giriş yapın"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "Oyun bağlantısı"
+  }
+}

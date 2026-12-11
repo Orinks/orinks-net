@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate のダウンロード"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate のダウンロード"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Freight Fate の安定版とプレビュー版です。"
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate は Windows、Apple シリコン搭載の Mac、x64 または ARM64 の Linux で動きます。Linux 版はアーカイブか AppImage です。プレビュー版がある場合、粗い部分が残っていることがあるので、試す前にキャリアのバックアップを取ってください。"
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "Freight Fate のプレイヤーマニュアルを読む"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "サウンドトラック"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Freight Fate のサウンドトラック：250 曲、約 10 時間半。Orinks と Dodecahedron による作品で、Channel 3000 の曲も入っています。大半は AI 音楽ツールの Suno と Eleven Music で作曲しました。"
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "Freight Fate のサウンドトラックをダウンロード（MP3、1.4 GB）"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "JAWS で遊ぶ"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "JAWS はふだん矢印キーを自分の読み上げコマンドに使うため、運転しようとしてもトラックが反応しません。小さなキーマップファイルでこれを解決できます。ゲームのウィンドウにフォーカスがある間、運転用のキー（矢印キー、テンキーのプラスとマイナス、Backspace）をそのままゲームに渡すよう JAWS に指示します。NVDA とナレーターにはこのファイルは必要ありません。"
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "JAWS 用キーマップファイル FreightFate.jkm をダウンロード"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "インストール方法："
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "上のリンクから FreightFate.jkm をダウンロードします。"
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "Insert と J を押して JAWS のウィンドウを開きます。ラップトップ配列では CapsLock と J です。"
+  },
+  "jaws.step3": {
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "<name>Utilities</name> メニューを開き、<name>Explore Utilities Folder</name>、続いて <name>Explore My Settings</name> を選びます。エクスプローラーでフォルダーが開きます。"
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "FreightFate.jkm を「ダウンロード」フォルダーからその設定フォルダーにコピーします。"
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "Freight Fate を起動します。これで運転用のキーがゲームに届きます。"
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "{product} をダウンロード"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "最新の安定版をそのままダウンロードするか、最新の修正や機能を試せるナイトリービルドを選んでください。"
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "最新の安定版をそのままダウンロードするか、最新の修正や機能を試せるベータ版を選んでください。"
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "最新の安定版をそのままダウンロードするか、最新の修正や機能を試せるプレビュー版を選んでください。"
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "安定版"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "{date} 公開"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "日付不明"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "リリースの詳細を見る"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "GitHub に安定版が見つかりませんでした。"
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "最新のナイトリービルド"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "最新のベータ版"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "最新のプレビュー版"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "ナイトリービルドの詳細：{title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "ベータ版の詳細：{title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "プレビュー版の詳細：{title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "リリースノート"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "リリースノート（英語）"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "このリリースノートは今は表示できません。"
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "GitHub の {title} リリースノート"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "GitHub でリリースのファイルを見る"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "合計ダウンロード数：{count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "現在ダウンロードできません"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "数分後にもう一度お試しください。GitHub のリリースページから {product} をダウンロードすることもできます。"
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "GitHub のリリースページを開く"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "macOS ディスクイメージ{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "macOS インストーラーパッケージ{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "macOS ZIP アーカイブ{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "Linux AppImage{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "Linux DEB パッケージ{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "Linux RPM パッケージ{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "macOS tar.gz アーカイブ{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Linux tar.gz アーカイブ{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "tar.gz アーカイブ{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Windows ポータブル版{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Windows インストーラー{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Windows 実行ファイル{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "Linux ZIP アーカイブ{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "Windows ZIP アーカイブ{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "ZIP アーカイブ{arch}"
+  }
+}

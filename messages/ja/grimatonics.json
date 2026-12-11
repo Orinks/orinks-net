@@ -1,0 +1,558 @@
+{
+  "meta.description": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on Channel 3000.",
+    "t": "暗いわらべうたを、Channel 3000 のコンピューターの声がアカペラで歌います。"
+  },
+  "intro": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on <hub>Channel 3000</hub>. Each song starts in the rhyme’s own time and walks it into ours. They run from the lightest to the darkest.",
+    "t": "暗いわらべうたを、<hub>Channel 3000</hub> のコンピューターの声がアカペラで歌います。どの曲も、その歌が生まれた時代から始まり、現代へと歩いてきます。明るい曲から暗い曲の順に並んでいます。"
+  },
+  "autoLabel": {
+    "en": "Play the next song automatically when one ends",
+    "t": "1 曲が終わったら次の曲を自動で再生する"
+  },
+  "songs": {
+    "en": "Songs",
+    "t": "曲"
+  },
+  "songs.intro": {
+    "en": "Many famous “dark origins” were made up long after the rhymes. Each song’s notes keep what is on record apart from what is only folklore.",
+    "t": "有名な「暗い由来」の多くは、歌ができてずっと後に作られたものです。各曲の解説では、記録に残っていることと、言い伝えにすぎないことを分けています。"
+  },
+  "line": {
+    "en": "{tagline} From {origin}, {duration}.",
+    "t": "{tagline} {origin}、{duration}。"
+  },
+  "note.tune": {
+    "en": "Tune and key",
+    "t": "旋律と調"
+  },
+  "note.onRecord": {
+    "en": "On record",
+    "t": "記録に残っていること"
+  },
+  "note.folklore": {
+    "en": "Folklore",
+    "t": "言い伝え"
+  },
+  "note.modern": {
+    "en": "Today",
+    "t": "現代では"
+  },
+  "note.trivia": {
+    "en": "Trivia",
+    "t": "豆知識"
+  },
+  "note.singers": {
+    "en": "Who sings",
+    "t": "歌い手"
+  },
+  "note.lyrics": {
+    "en": "Lyrics",
+    "t": "歌詞"
+  },
+  "showLyrics": {
+    "en": "Show the words to <title>{title}</title>",
+    "t": "<title>{title}</title> の歌詞を表示"
+  },
+  "cast.intro": {
+    "en": "Every part is a singer. Instruments only open and close a few songs.",
+    "t": "どの役も歌い手です。楽器は、いくつかの曲の始まりと終わりにしか出てきません。"
+  },
+  "credits.1": {
+    "en": "Grimatonics borrows its idea, and the way this page works, from <robatonics>Robatonics at L-Works</robatonics>, a group of robot singers who bring you songbook standards. Go and listen to them.",
+    "t": "Grimatonics のアイデアとこのページのしくみは、<robatonics>L-Works の Robatonics</robatonics> から借りました。スタンダード曲を歌うロボット歌手たちのグループです。ぜひ聴いてみてください。"
+  },
+  "credits.2": {
+    "en": "Arranged with Claude and sung by <vw>VocalWriter Studio</vw>. The player is <able>Able Player</able>.",
+    "t": "Claude と編曲し、<vw>VocalWriter Studio</vw> で歌いました。プレーヤーは <able>Able Player</able> です。"
+  },
+  "credits.3": {
+    "en": "The traditional tunes are in the public domain. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> and <r>Who Killed Cock Robin</r> are set to new tunes.",
+    "t": "伝承曲はパブリックドメインです。<r>Wee Willie Winkie</r>、<r>The Old Woman Who Lived in a Shoe</r>、<r>Who Killed Cock Robin</r> には新しい旋律をつけました。"
+  },
+  "baa-baa-black-sheep.tagline": {
+    "en": "The platform takes its cut.",
+    "t": "プラットフォームが取り分を取る。"
+  },
+  "baa-baa-black-sheep.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "baa-baa-black-sheep.tune": {
+    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
+    "t": "きらきら星の旋律「Ah! vous dirai-je, maman」(1761 年) をハ短調で。アプリのジングルは長調です。"
+  },
+  "baa-baa-black-sheep.onRecord": {
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
+    "t": "1744 年にロンドンで初めて印刷され、そこでは三袋とも人に与えられます。1765 年ごろに新しい結末が現れます。「でも路地で泣く男の子にはひとつもない」。その上には教訓が印刷されています。「悪い習慣は、明日より今日のほうがたやすく克服できる」。"
+  },
+  "baa-baa-black-sheep.folklore": {
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
+    "t": "三つの袋は中世の羊毛税で、王と教会にそれぞれ三分の一ずつという説は 1930 年に生まれたもので、証拠はありません。本物の羊毛輸出税は 1275 年に始まりましたが、一袋ごとの定額でした。1980 年代のこの歌の「禁止」は、大部分がタブロイド紙の作り話です。"
+  },
+  "baa-baa-black-sheep.modern": {
+    "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
+    "t": "羊はギグワーカーです。一袋はアプリに、一袋はアルゴリズムに、星は五つ。毛を刈った本人の取り分は毎年減っていきます。"
+  },
+  "baa-baa-black-sheep.singers": {
+    "en": "Robert leads; Sarah is the driver, Abe the master and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert がリード。Sarah がドライバー、Abe が主人、Desmond がアプリ。Richard がベースを歌い、Tracy、Andy、Webster がハミングします。"
+  },
+  "baa-baa-black-sheep.trivia.1": {
+    "en": "The oldest known recording of computer music is a Ferranti Mark 1 in Manchester playing this tune, recorded by the BBC in 1951.",
+    "t": "知られている最古のコンピューター音楽の録音は、マンチェスターの Ferranti Mark 1 がこの旋律を演奏したもので、1951 年に BBC が録音しました。"
+  },
+  "baa-baa-black-sheep.trivia.2": {
+    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
+    "t": "「Yes sir, yes sir, three bags full, sir」は、遅くとも 1910 年から、へつらう下っ端を指す言い回しです。"
+  },
+  "pop-goes-the-weasel.tagline": {
+    "en": "Pawn it on Monday, buy it back on payday.",
+    "t": "月曜に質に入れ、給料日に買い戻す。"
+  },
+  "pop-goes-the-weasel.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "pop-goes-the-weasel.tune": {
+    "en": "The 1850s dance tune, in C minor, 6/8.",
+    "t": "1850 年代のダンス曲、ハ短調、8 分の 6 拍子。"
+  },
+  "pop-goes-the-weasel.onRecord": {
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
+    "t": "1850 年代のロンドンで流行したダンス曲です。City Road の節は 1856 年には印刷されていました。The Eagle は City Road に実在したパブで、1825 年にミュージックホールとして建て直されました。「pop」は物を質に入れるという意味のスラングでした。"
+  },
+  "pop-goes-the-weasel.folklore": {
+    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
+    "t": "「イタチ」が何だったのかは誰にもわかりません。よくある推測は、仕立て屋のアイロンと、コートを指す押韻スラング (「weasel and stoat」) です。"
+  },
+  "pop-goes-the-weasel.modern": {
+    "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
+    "t": "毎週質に入れては請け出す暮らしは、なくなっていません。今は給料日ローンと「今買って後払い」のアプリです。"
+  },
+  "pop-goes-the-weasel.singers": {
+    "en": "Robert and Sarah lead, Abe is the pawnbroker and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert と Sarah がリード。Abe が質屋、Desmond がアプリ。Richard がベースを歌い、Tracy、Andy、Webster がハミングします。"
+  },
+  "pop-goes-the-weasel.trivia.1": {
+    "en": "It is the tune most jack-in-the-box toys play before the lid pops open.",
+    "t": "びっくり箱の多くが、ふたが飛び出す前に鳴らすのがこの旋律です。"
+  },
+  "london-bridge.tagline": {
+    "en": "Who will pay when the concrete cracks?",
+    "t": "コンクリートにひびが入ったら、誰が払う？"
+  },
+  "london-bridge.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "london-bridge.tune": {
+    "en": "The traditional tune, in E minor, as a slow dance in 3/4.",
+    "t": "伝承の旋律、ホ短調、4 分の 3 拍子のゆっくりした舞曲として。"
+  },
+  "london-bridge.onRecord": {
+    "en": "The stone bridge stood from 1209 on 19 arches, with houses on it. In 1269 Henry III gave its income to Queen Eleanor; in the winter of 1281 ice took out five arches, and in 1282 the City set up a trust so the tolls paid for repairs. Traitors' heads were boiled, tarred and set over its gate from 1305 to 1661.",
+    "t": "石の橋は 1209 年から 19 のアーチの上に建ち、上には家が並んでいました。1269 年にヘンリー 3 世はその収入をエレノア王妃に与えました。1281 年の冬には氷が五つのアーチを流し去り、1282 年にシティは通行料で修理代を払う信託を設けました。1305 年から 1661 年まで、反逆者の首は煮られ、タールを塗られ、橋の門の上にさらされました。"
+  },
+  "london-bridge.folklore": {
+    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "「美しい貴婦人」はエレノア王妃だという話 (最古の 1744 年の歌詞は「Dance over my Lady Lee」)、子どもが土台に塗り込められたという話 (遺骨は一度も見つかっていません)、1014 年のヴァイキングの攻撃を歌ったものだという話 (1844 年に翻訳者がわらべうたの一行を借用したもの) を裏づけるものは何もありません。"
+  },
+  "london-bridge.modern": {
+    "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
+    "t": "株主が通行料を取り、配当は上がり続け、コンクリートにひびが入っても誰も払いません。"
+  },
+  "london-bridge.singers": {
+    "en": "Robert leads; Andy calls each line, and Desmond, Abe and Webster shout it back; Sarah is the lady; Abe and Richard sing the heads on the gate; Richard sings the falling bass.",
+    "t": "Robert がリード。Andy が一行ずつ音頭を取り、Desmond、Abe、Webster が叫び返します。Sarah が貴婦人。Abe と Richard が門の上の首を歌い、Richard が下がっていくベースを歌います。"
+  },
+  "london-bridge.trivia.1": {
+    "en": "In 1968 the 1831 bridge was sold to Robert McCulloch and rebuilt at Lake Havasu City, Arizona. The story that he thought he was buying Tower Bridge is false.",
+    "t": "1968 年、1831 年に架けられた橋はロバート・マカロックに売却され、アリゾナ州レイクハバスシティに再建されました。彼がタワーブリッジを買ったつもりだったという話は事実ではありません。"
+  },
+  "london-bridge.trivia.2": {
+    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "「London Bridge is down」は、エリザベス 2 世の死去を伝える暗号でした。"
+  },
+  "wee-willie-winkie.tagline": {
+    "en": "Always at the window.",
+    "t": "いつも窓辺に。"
+  },
+  "wee-willie-winkie.origin": {
+    "en": "Scotland",
+    "t": "スコットランド"
+  },
+  "wee-willie-winkie.tune": {
+    "en": "A new tune in A Dorian, with Scottish short-long rhythms over a sung bagpipe drone.",
+    "t": "イ・ドリアンの新しい旋律。歌で演じるバグパイプのドローンの上に、スコットランド風の短長のリズム。"
+  },
+  "wee-willie-winkie.onRecord": {
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
+    "t": "グラスゴーの木工ろくろ職人ウィリアム・ミラーが、1841 年にスコットランド語で発表しました。ウィリーは寝間着姿で町を駆け回り、「窓をたたき、錠前で叫ぶ」。最初の節はもっと古く、1820 年ごろのものです。ミラーは 1872 年に貧しいまま亡くなり、名前のない墓に葬られました。のちの記念碑は彼を「子ども部屋の桂冠詩人」と呼びました。"
+  },
+  "wee-willie-winkie.folklore": {
+    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "「Willie Winkie」はウィリアム 3 世のあだ名でしたが、この歌を彼と結びつけるものはありません。"
+  },
+  "wee-willie-winkie.modern": {
+    "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
+    "t": "窓辺の見張りは、今ではドアホンのカメラや常夜灯のガラスの目になり、スピーカーから知らない人の声が聞こえてきます。"
+  },
+  "wee-willie-winkie.singers": {
+    "en": "Robert leads; Sarah and Webster add harmony, then Andy; Richard and Abe hold the drone; Desmond knocks.",
+    "t": "Robert がリード。Sarah と Webster がハーモニーを加え、続いて Andy。Richard と Abe がドローンを保ち、Desmond がノックします。"
+  },
+  "wee-willie-winkie.trivia.1": {
+    "en": "Rudyard Kipling used the name for a story in 1888, and Shirley Temple starred in the 1937 film.",
+    "t": "ラドヤード・キップリングは 1888 年にこの名前を短編に使い、シャーリー・テンプルが 1937 年の映画で主演しました。"
+  },
+  "sing-a-song-of-sixpence.tagline": {
+    "en": "The king counts; the maid bleeds.",
+    "t": "王は数え、メイドは血を流す。"
+  },
+  "sing-a-song-of-sixpence.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "sing-a-song-of-sixpence.tune": {
+    "en": "The traditional British tune, sung as a barbershop quartet in F.",
+    "t": "イギリスの伝承の旋律を、ヘ長調のバーバーショップ・カルテットで。"
+  },
+  "sing-a-song-of-sixpence.onRecord": {
+    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "1744 年の初版では、パイに焼き込まれるのは「24 人のいたずらっ子」です。1780 年ごろにクロウタドリに替わります。最古の完全な歌詞では、メイドの鼻はカササギに食いちぎられます。生きた鳥のパイは実在しました。1598 年に英語で印刷された料理書に、切ると鳥が飛び出すパイの作り方が載っています。"
+  },
+  "sing-a-song-of-sixpence.folklore": {
+    "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
+    "t": "ヘンリー 8 世とその妻たち、一日の 24 時間、聖書を印刷するための暗号などとの結びつきには、どれも証拠がありません。黒ひげがこの歌で海賊を集めたという話は、1999 年に Snopes が仕込んだでっち上げでした。"
+  },
+  "sing-a-song-of-sixpence.modern": {
+    "en": "Fortunes are counted in billions while warehouses fill with machines. A worker's injury is filed as the cost of doing business.",
+    "t": "倉庫が機械で埋まっていくあいだに、富は何十億と数えられます。労働者のけがは、必要経費として処理されます。"
+  },
+  "sing-a-song-of-sixpence.singers": {
+    "en": "Robert sings the tune, Andy the tenor, Webster the baritone and Richard the bass; Sarah sings the 1744 ending alone.",
+    "t": "Robert が旋律、Andy がテノール、Webster がバリトン、Richard がベース。Sarah がひとりで 1744 年の結末を歌います。"
+  },
+  "sing-a-song-of-sixpence.trivia.1": {
+    "en": "Sixpence coins were minted from 1551 to 1980.",
+    "t": "6 ペンス硬貨は 1551 年から 1980 年まで鋳造されました。"
+  },
+  "sing-a-song-of-sixpence.trivia.2": {
+    "en": "A gentler verse, added in the 1800s, sends little Jenny Wren to put the maid's nose back on.",
+    "t": "1800 年代に加えられたやさしい節では、小さな Jenny Wren がメイドの鼻をつけ直しに来ます。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tagline": {
+    "en": "One cramped room.",
+    "t": "狭い部屋がひとつ。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tune": {
+    "en": "A new tune in D minor, sung in mono: every voice in the middle, in one room.",
+    "t": "ニ短調の新しい旋律を、モノラルで。すべての声が真ん中に、ひとつの部屋にいます。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.onRecord": {
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
+    "t": "1784 年ごろに初めて印刷されました。1797 年の版では、彼女は借りた木槌で子どもたちの頭をたたき、棺を注文します。1843 年に印刷されたスコットランド版では、子どもたちは「みんな死んで横たわって」いて、それから「みんな笑って横たわって」います。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.folklore": {
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
+    "t": "彼女がキャロライン王妃やジョージ 2 世だとか、靴が子宝のお守りだとかいう説は、誰も証明していません。「マザー・グース」がボストンに実在した女性だという話は 1864 年のものです。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.modern": {
+    "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
+    "t": "家族はひと部屋で暮らし、いつまでも届かないベビーベッドを待ちます。6 週間が 1 年になります。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.singers": {
+    "en": "Sarah is the mother; Tracy, Andy, Desmond and Webster are the children.",
+    "t": "Sarah が母親。Tracy、Andy、Desmond、Webster が子どもたちです。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.trivia.1": {
+    "en": "Old shoes, many of them children's, have been found hidden in the walls and chimneys of old houses; one museum's index lists about 2,000.",
+    "t": "古い家の壁や煙突から、隠された古い靴が見つかっています。その多くは子どもの靴で、ある博物館の索引には約 2,000 件が載っています。"
+  },
+  "ring-a-ring-o-roses.tagline": {
+    "en": "We all fall down, and we forget.",
+    "t": "みんな倒れて、そして忘れる。"
+  },
+  "ring-a-ring-o-roses.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "ring-a-ring-o-roses.tune": {
+    "en": "The familiar playground chant, in D.",
+    "t": "おなじみの遊び場の歌、ニ長調。"
+  },
+  "ring-a-ring-o-roses.onRecord": {
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
+    "t": "いちばん古い親戚はドイツの 1796 年の歌です。三人の子どもがニワトコの茂みの下に座り、みんなで「husch」と言います。1883 年にはもう、くしゃみは遊びの効果音で、「倒れる」はお辞儀でした。"
+  },
+  "ring-a-ring-o-roses.folklore": {
+    "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
+    "t": "ペスト説は、言い伝えについての言い伝えです。第二次世界大戦が終わるまで、この歌をペストと結びつけて書いた人はおらず、症状も一致しません。"
+  },
+  "ring-a-ring-o-roses.modern": {
+    "en": "A pandemic brings masks and lockdowns, then is quickly forgotten while the next outbreaks gather.",
+    "t": "パンデミックはマスクとロックダウンをもたらし、次の流行が集まりつつあるうちに、すぐに忘れられます。"
+  },
+  "ring-a-ring-o-roses.singers": {
+    "en": "Everyone sings in unison; two voices leave after each verse until Robert is alone.",
+    "t": "全員がユニゾンで歌います。節が終わるごとに二人ずつ抜け、最後は Robert ひとりになります。"
+  },
+  "ring-a-ring-o-roses.trivia.1": {
+    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
+    "t": "1949 年の替え歌は「A pocket full of uranium, Hiro, shima, all fall down!」でした。"
+  },
+  "ring-a-ring-o-roses.trivia.2": {
+    "en": "In 2020 it was suggested as a hand-washing song.",
+    "t": "2020 年には、手洗いの歌として勧められました。"
+  },
+  "ladybird-ladybird.tagline": {
+    "en": "Your house is on fire.",
+    "t": "あなたの家が燃えている。"
+  },
+  "ladybird-ladybird.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "ladybird-ladybird.tune": {
+    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "ドイツの子守歌「Schlaf, Kindlein, schlaf」(1781 年) の旋律で。節ごとに半音ずつ調が上がります。"
+  },
+  "ladybird-ladybird.onRecord": {
+    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
+    "t": "1744 年の初版は「おまえの子どもたちは焼け死ぬ」で終わります。1780 年ごろ、ある印刷業者がこれを「いなくなった」と和らげました。1840 年ごろの長い版では、あんかの下に隠れた小さなアンが助かります。「Lady」は聖母、つまり聖母マリアのことです。"
+  },
+  "ladybird-ladybird.folklore": {
+    "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
+    "t": "農民がテントウムシごとホップ畑を焼いたことや、プロテスタントのイングランドでカトリック教徒が追われたことを示す初期の証拠はありません。"
+  },
+  "ladybird-ladybird.modern": {
+    "en": "Wildfire takes the house, and the insurer is gone before the smoke. The children breathe it.",
+    "t": "山火事が家を奪い、煙より先に保険会社がいなくなります。子どもたちはその煙を吸います。"
+  },
+  "ladybird-ladybird.singers": {
+    "en": "Robert and Sarah, alone.",
+    "t": "Robert と Sarah の二人だけで。"
+  },
+  "ladybird-ladybird.trivia.1": {
+    "en": "Iona and Peter Opie began their lifetime's work on nursery rhymes after one of them said this rhyme to a ladybird.",
+    "t": "アイオナとピーター・オーピーは、どちらかがテントウムシにこの歌を唱えたのをきっかけに、わらべうたの研究という生涯の仕事を始めました。"
+  },
+  "ladybird-ladybird.trivia.2": {
+    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
+    "t": "ドイツの双子の歌「Maikäfer, flieg!」は同じ子守歌の旋律で歌われます。「父さんは戦争に、ポンメルンは焼け落ちた」。"
+  },
+  "malbrough.tagline": {
+    "en": "He'll never come back.",
+    "t": "彼はもう帰らない。"
+  },
+  "malbrough.origin": {
+    "en": "France and Spain",
+    "t": "フランスとスペイン"
+  },
+  "malbrough.tune": {
+    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
+    "t": "「For He's a Jolly Good Fellow」の旋律を、ヘ長調の行進曲として。"
+  },
+  "malbrough.onRecord": {
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "マルブルーはマールバラ公のことです。この歌は 1760 年代に現れます。彼は戦争に行き、奥方は塔に上り、黒い服の小姓が埋葬の知らせを持ってきて、みんな寝床に入ります。「妻と寝る者もいれば、ひとりで寝る者もいる」。1781 年にマリー・アントワネットが耳にしてから大流行しました。"
+  },
+  "malbrough.folklore": {
+    "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
+    "t": "1709 年にマールバラ公が死んだと誤って伝えられたとき兵士が作ったという説と、旋律が十字軍から伝わったという説は、どちらも裏づけがありません。"
+  },
+  "malbrough.modern": {
+    "en": "Soldiers still go to war and families still wait. Some of the dead come home without a name.",
+    "t": "兵士は今も戦争に行き、家族は今も待っています。名前のないまま帰ってくる死者もいます。"
+  },
+  "malbrough.singers": {
+    "en": "Robert tells it, Abe is the page and Sarah the lady; Webster, Desmond, Andy, Abe and Richard roar the refrain; Desmond plays the drum.",
+    "t": "Robert が語り、Abe が小姓、Sarah が奥方。Webster、Desmond、Andy、Abe、Richard がリフレインをとどろかせ、Desmond が太鼓を打ちます。"
+  },
+  "malbrough.trivia.1": {
+    "en": "Beethoven used the tune for the French army in Wellington's Victory (1813).",
+    "t": "ベートーヴェンは「ウェリントンの勝利」(1813 年) で、この旋律をフランス軍に使いました。"
+  },
+  "malbrough.trivia.2": {
+    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
+    "t": "アメリカでは、同じ旋律が「The Bear Went Over the Mountain」になりました。"
+  },
+  "brahms-lullaby.tagline": {
+    "en": "If God wills, you'll wake again.",
+    "t": "神の御心なら、また目覚める。"
+  },
+  "brahms-lullaby.origin": {
+    "en": "Germany",
+    "t": "ドイツ"
+  },
+  "brahms-lullaby.tune": {
+    "en": "Brahms's own tune (1868), in E-flat.",
+    "t": "ブラームス自身の旋律 (1868 年)、変ホ長調。"
+  },
+  "brahms-lullaby.onRecord": {
+    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
+    "t": "歌詞は 1808 年に印刷された民謡です。「あしたの朝、神の御心なら、またおまえは起こされる」。ブラームスは友人のベルタ・ファーバーに次男が生まれたときにこれに曲をつけ、ピアノのパートに、彼女がかつて彼に歌ってくれた歌を隠しました。多くの人が歌う英語の歌詞は 1886 年までに印刷されたもので、「神の御心なら」を省いています。"
+  },
+  "brahms-lullaby.folklore": {
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
+    "t": "この一行が夜のうちに亡くなった赤ん坊についてのものだという考えは、現代のものです。ドイツ語ではごく普通の「神のおぼしめしがあれば」です。"
+  },
+  "brahms-lullaby.modern": {
+    "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
+    "t": "サイレンが鳴るなか、子どもたちは廊下や浴室で寝かしつけられます。空では機械が標的を選んでいます。"
+  },
+  "brahms-lullaby.singers": {
+    "en": "Sarah sings it, with Robert; Webster and Tracy hum; Andy and Desmond are the siren.",
+    "t": "Sarah が Robert とともに歌います。Webster と Tracy がハミングし、Andy と Desmond がサイレンです。"
+  },
+  "brahms-lullaby.trivia.1": {
+    "en": "It was first performed in Vienna in 1869, with Clara Schumann at the piano.",
+    "t": "1869 年にウィーンで、クララ・シューマンのピアノで初演されました。"
+  },
+  "row-row-row-your-boat.tagline": {
+    "en": "Gently down the stream.",
+    "t": "そっと流れを下って。"
+  },
+  "row-row-row-your-boat.origin": {
+    "en": "USA",
+    "t": "アメリカ"
+  },
+  "row-row-row-your-boat.tune": {
+    "en": "The 1881 tune, in D, ending as a round.",
+    "t": "1881 年の旋律、ニ長調、最後は輪唱に。"
+  },
+  "row-row-row-your-boat.onRecord": {
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
+    "t": "歌詞が最初に現れるのは 1852 年、顔を黒く塗ったミンストレル・ショーの舞台の歌で、旋律は別のものでした。そのコーラスは「過ぎたことはみな去った、未来は夢にすぎない」。今の旋律と「人生は夢にすぎない」は、1881 年に輪唱として初めて現れます。"
+  },
+  "row-row-row-your-boat.folklore": {
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
+    "t": "舟は死者の渡し舟だ、あるいは仏教の教えだという解釈は現代のものです。ネットで見かける「冷たく凍える川」の節は、別の歌「Michael, Row the Boat Ashore」のものです。"
+  },
+  "row-row-row-your-boat.modern": {
+    "en": "Small boats set out with too many aboard, and some never reach the shore.",
+    "t": "人を乗せすぎた小舟が漕ぎ出し、岸にたどり着けない舟もあります。"
+  },
+  "row-row-row-your-boat.singers": {
+    "en": "Robert and Sarah sing the verses; Andy and Webster join the round; Richard rows.",
+    "t": "Robert と Sarah が節を歌い、Andy と Webster が輪唱に加わり、Richard が漕ぎます。"
+  },
+  "row-row-row-your-boat.trivia.1": {
+    "en": "The 1881 tune is credited to E. O. Lyte, who was ten years old in 1852.",
+    "t": "1881 年の旋律は E・O・ライトの作とされていますが、彼は 1852 年には 10 歳でした。"
+  },
+  "row-row-row-your-boat.trivia.2": {
+    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
+    "t": "ルイス・キャロルの 1871 年の詩は「流れを下って」漂い、「人生とは、夢でなければ何だろう」と問いかけます。"
+  },
+  "oranges-and-lemons.tagline": {
+    "en": "The bells call in the debts.",
+    "t": "鐘が借金を取り立てる。"
+  },
+  "oranges-and-lemons.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "oranges-and-lemons.tune": {
+    "en": "The traditional tune and bass line (Walter Crane, 1877), in A.",
+    "t": "伝承の旋律とベースライン (ウォルター・クレイン、1877 年)、イ長調。"
+  },
+  "oranges-and-lemons.onRecord": {
+    "en": "The first printing, around 1744, is a list of London bells and their sayings, with no candle and no chopper; those lines appear about a hundred years later. In 1605 Robert Dowe paid for a bellman at St Sepulchre's, opposite Newgate prison, to ring a handbell outside the condemned cell at midnight and recite a verse. The handbell is still in the church.",
+    "t": "1744 年ごろの初版は、ロンドンの鐘とその決まり文句を並べたもので、ろうそくも首切り包丁も出てきません。その行が現れるのは約 100 年後です。1605 年、ロバート・ダウは、ニューゲート監獄の向かいにある St Sepulchre's の鐘つきに金を払い、真夜中に死刑囚の独房の前で手鈴を鳴らして詩を唱えさせました。その手鈴は今も教会にあります。"
+  },
+  "oranges-and-lemons.folklore": {
+    "en": "The churches don't mark the road to the gallows (they're in the wrong direction), and nothing ties it to Henry VIII's wives. Debtors were jailed, not hanged.",
+    "t": "教会は絞首台への道筋を示してはいません (方角が違います)。ヘンリー 8 世の妻たちと結びつけるものもありません。債務者は投獄されたのであって、絞首刑にはなりませんでした。"
+  },
+  "oranges-and-lemons.modern": {
+    "en": "The bells ring for bailiffs, letters and arrears, then for long days in jail and the midnights the state still keeps.",
+    "t": "鐘は執行官と督促状と滞納のために鳴り、それから長い獄中の日々と、国がいまだに守り続ける真夜中のために鳴ります。"
+  },
+  "oranges-and-lemons.singers": {
+    "en": "Robert leads, with Sarah and Webster at the end; five singers ring the bells; Richard sings the bass bell and Abe tolls; a whisper reads the bellman's verse; Tracy and Andy chant.",
+    "t": "Robert がリードし、最後に Sarah と Webster が加わります。五人の歌い手が鐘を鳴らし、Richard が低い鐘を歌い、Abe が弔鐘をつきます。ささやき声が鐘つきの詩を読み、Tracy と Andy が唱えます。"
+  },
+  "oranges-and-lemons.trivia.1": {
+    "en": "George Orwell wove this rhyme through Nineteen Eighty-Four.",
+    "t": "ジョージ・オーウェルは『一九八四年』全体にこの歌を織り込みました。"
+  },
+  "oranges-and-lemons.trivia.2": {
+    "en": "Children at St Clement Danes are still given an orange and a lemon at an annual service.",
+    "t": "St Clement Danes では、今も毎年の礼拝で子どもたちにオレンジとレモンが配られます。"
+  },
+  "who-killed-cock-robin.tagline": {
+    "en": "The rest got away.",
+    "t": "ほかの者は逃げおおせた。"
+  },
+  "who-killed-cock-robin.origin": {
+    "en": "England",
+    "t": "イングランド"
+  },
+  "who-killed-cock-robin.tune": {
+    "en": "A new tune in B minor.",
+    "t": "ロ短調の新しい旋律。"
+  },
+  "who-killed-cock-robin.onRecord": {
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
+    "t": "最初の四節は 1744 年に、葬儀の全体は 1770 年ごろに印刷されました。「スズメが矢を射るのを見た」という断片は 1400 年代から残っています。1800 年代初めの小冊子はスズメを裁判にかけ、こう結びます。「ほかの者は逃げおおせた」。"
+  },
+  "who-killed-cock-robin.folklore": {
+    "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",
+    "t": "1742 年のロバート・ウォルポールの失脚、北欧の神バルドル、ロビン・フッドについての歌だという解釈には証拠がなく、この歌はウォルポールより何世紀も古いものです。"
+  },
+  "who-killed-cock-robin.modern": {
+    "en": "Many hands are in one death: the maker, the checker, the council, the software, the drone. No one is charged.",
+    "t": "ひとつの死に多くの手が関わっています。製造者、検査担当、議会、ソフトウェア、ドローン。誰も起訴されません。"
+  },
+  "who-killed-cock-robin.singers": {
+    "en": "Everyone asks; Andy, Sarah, Abe, Webster, Desmond, Robert and Richard answer; Robert, Andy, Webster and Richard sing the funeral chorale; Sarah ends it.",
+    "t": "全員が問いかけ、Andy、Sarah、Abe、Webster、Desmond、Robert、Richard が答えます。Robert、Andy、Webster、Richard が葬送のコラールを歌い、Sarah が締めくくります。"
+  },
+  "who-killed-cock-robin.trivia.1": {
+    "en": "Walter Potter's 1861 taxidermy tableau of the funeral used 98 species of British birds.",
+    "t": "ウォルター・ポッターが 1861 年に作った葬儀の剥製ジオラマには、98 種のイギリスの鳥が使われています。"
+  },
+  "who-killed-cock-robin.trivia.2": {
+    "en": "In Disney's 1935 cartoon the judge sentences all three suspects to hang because he can't tell which one did it.",
+    "t": "1935 年のディズニーのアニメでは、裁判官は誰がやったのか見分けられず、容疑者三人全員に絞首刑を言い渡します。"
+  },
+  "cast.robert": {
+    "en": "The lead and the narrator.",
+    "t": "リードとナレーター。"
+  },
+  "cast.sarah": {
+    "en": "The mother, the lady and the driver.",
+    "t": "母親、貴婦人、ドライバー。"
+  },
+  "cast.webster": {
+    "en": "Harmony and baritone.",
+    "t": "ハーモニーとバリトン。"
+  },
+  "cast.andy": {
+    "en": "The tenor, and the builder who calls each line.",
+    "t": "テノールと、一行ずつ音頭を取る大工。"
+  },
+  "cast.abe": {
+    "en": "The master, the page, the tolling bell and the low drones.",
+    "t": "主人、小姓、弔鐘、低いドローン。"
+  },
+  "cast.desmond": {
+    "en": "The app and the software; knocks and drums.",
+    "t": "アプリとソフトウェア。ノックと太鼓。"
+  },
+  "cast.richard": {
+    "en": "The bass, the bells and the oars.",
+    "t": "ベース、鐘、オール。"
+  },
+  "cast.tracy": {
+    "en": "The children, a bell and the high hums.",
+    "t": "子どもたち、鐘、高いハミング。"
+  }
+}

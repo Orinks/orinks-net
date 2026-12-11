@@ -1,0 +1,558 @@
+{
+  "meta.description": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on Channel 3000.",
+    "t": "黑暗的童谣，由 Channel 3000 的电脑声音无伴奏演唱。"
+  },
+  "intro": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on <hub>Channel 3000</hub>. Each song starts in the rhyme’s own time and walks it into ours. They run from the lightest to the darkest.",
+    "t": "黑暗的童谣，由 <hub>Channel 3000</hub> 的电脑声音无伴奏演唱。每首歌都从童谣自己的年代开始，一路走到我们的年代。曲目从最轻松排到最黑暗。"
+  },
+  "autoLabel": {
+    "en": "Play the next song automatically when one ends",
+    "t": "一首结束后自动播放下一首"
+  },
+  "songs": {
+    "en": "Songs",
+    "t": "歌曲"
+  },
+  "songs.intro": {
+    "en": "Many famous “dark origins” were made up long after the rhymes. Each song’s notes keep what is on record apart from what is only folklore.",
+    "t": "许多有名的“黑暗起源”，都是在童谣出现很久以后才编出来的。每首歌的介绍都把有据可查的内容和只是传说的内容分开。"
+  },
+  "line": {
+    "en": "{tagline} From {origin}, {duration}.",
+    "t": "{tagline}来自{origin}，{duration}。"
+  },
+  "note.tune": {
+    "en": "Tune and key",
+    "t": "曲调和调性"
+  },
+  "note.onRecord": {
+    "en": "On record",
+    "t": "有据可查"
+  },
+  "note.folklore": {
+    "en": "Folklore",
+    "t": "传说"
+  },
+  "note.modern": {
+    "en": "Today",
+    "t": "今天"
+  },
+  "note.trivia": {
+    "en": "Trivia",
+    "t": "趣闻"
+  },
+  "note.singers": {
+    "en": "Who sings",
+    "t": "演唱"
+  },
+  "note.lyrics": {
+    "en": "Lyrics",
+    "t": "歌词"
+  },
+  "showLyrics": {
+    "en": "Show the words to <title>{title}</title>",
+    "t": "显示 <title>{title}</title> 的歌词"
+  },
+  "cast.intro": {
+    "en": "Every part is a singer. Instruments only open and close a few songs.",
+    "t": "每个角色都是歌手。乐器只出现在少数几首歌的开头和结尾。"
+  },
+  "credits.1": {
+    "en": "Grimatonics borrows its idea, and the way this page works, from <robatonics>Robatonics at L-Works</robatonics>, a group of robot singers who bring you songbook standards. Go and listen to them.",
+    "t": "Grimatonics 的点子和这个页面的做法，都借自 <robatonics>L-Works 的 Robatonics</robatonics>，那是一群演唱经典老歌的机器人歌手。去听听他们吧。"
+  },
+  "credits.2": {
+    "en": "Arranged with Claude and sung by <vw>VocalWriter Studio</vw>. The player is <able>Able Player</able>.",
+    "t": "与 Claude 一起编曲，由 <vw>VocalWriter Studio</vw> 演唱。播放器是 <able>Able Player</able>。"
+  },
+  "credits.3": {
+    "en": "The traditional tunes are in the public domain. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> and <r>Who Killed Cock Robin</r> are set to new tunes.",
+    "t": "传统曲调属于公有领域。<r>Wee Willie Winkie</r>、<r>The Old Woman Who Lived in a Shoe</r> 和 <r>Who Killed Cock Robin</r> 配上了新曲调。"
+  },
+  "baa-baa-black-sheep.tagline": {
+    "en": "The platform takes its cut.",
+    "t": "平台要抽成。"
+  },
+  "baa-baa-black-sheep.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "baa-baa-black-sheep.tune": {
+    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
+    "t": "《小星星》的曲调“Ah! vous dirai-je, maman”（1761），c 小调，应用的广告歌用大调。"
+  },
+  "baa-baa-black-sheep.onRecord": {
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
+    "t": "1744 年首次在伦敦印行，那时三袋羊毛都送了人。约 1765 年出现了新的结尾：“可在小巷里哭泣的小男孩一袋也没有”，上面印着一句教训：“坏习惯今天比明天更容易克服。”"
+  },
+  "baa-baa-black-sheep.folklore": {
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
+    "t": "三袋羊毛是中世纪羊毛税、国王和教会各拿三分之一的说法，始于 1930 年，没有证据。真正的羊毛出口税始于 1275 年，但那是按袋收取的固定费用。1980 年代这首童谣被“禁”，基本上是小报编造的。"
+  },
+  "baa-baa-black-sheep.modern": {
+    "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
+    "t": "这只羊就是零工劳动者：一袋给应用，一袋给算法，五星好评，而剪羊毛的人每年拿到的越来越少。"
+  },
+  "baa-baa-black-sheep.singers": {
+    "en": "Robert leads; Sarah is the driver, Abe the master and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert 领唱；Sarah 演司机，Abe 演主人，Desmond 演应用；Richard 唱低音；Tracy、Andy 和 Webster 哼唱。"
+  },
+  "baa-baa-black-sheep.trivia.1": {
+    "en": "The oldest known recording of computer music is a Ferranti Mark 1 in Manchester playing this tune, recorded by the BBC in 1951.",
+    "t": "已知最早的电脑音乐录音，是曼彻斯特的 Ferranti Mark 1 演奏这首曲调，由 BBC 在 1951 年录下。"
+  },
+  "baa-baa-black-sheep.trivia.2": {
+    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
+    "t": "至少从 1910 年起，“Yes sir, yes sir, three bags full, sir”就用来形容卑躬屈膝的下属。"
+  },
+  "pop-goes-the-weasel.tagline": {
+    "en": "Pawn it on Monday, buy it back on payday.",
+    "t": "周一去当铺，发薪日赎回来。"
+  },
+  "pop-goes-the-weasel.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "pop-goes-the-weasel.tune": {
+    "en": "The 1850s dance tune, in C minor, 6/8.",
+    "t": "1850 年代的舞曲，c 小调，6/8 拍。"
+  },
+  "pop-goes-the-weasel.onRecord": {
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
+    "t": "1850 年代伦敦流行一时的舞曲；关于 City Road 的那段歌词在 1856 年已经印行。The Eagle 是 City Road 上一家真实的酒馆，1825 年改建成音乐厅，而“pop”是俚语，意思是把东西拿去当掉。"
+  },
+  "pop-goes-the-weasel.folklore": {
+    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
+    "t": "没人知道“黄鼠狼”是什么。常见的猜测是裁缝的熨斗，以及指外套的押韵俚语（“weasel and stoat”）。"
+  },
+  "pop-goes-the-weasel.modern": {
+    "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
+    "t": "每周当了又赎的循环从未消失：它就是发薪日贷款和“先买后付”应用。"
+  },
+  "pop-goes-the-weasel.singers": {
+    "en": "Robert and Sarah lead, Abe is the pawnbroker and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert 和 Sarah 领唱，Abe 演当铺老板，Desmond 演应用；Richard 唱低音；Tracy、Andy 和 Webster 哼唱。"
+  },
+  "pop-goes-the-weasel.trivia.1": {
+    "en": "It is the tune most jack-in-the-box toys play before the lid pops open.",
+    "t": "大多数玩偶盒在盖子弹开之前放的就是这首曲调。"
+  },
+  "london-bridge.tagline": {
+    "en": "Who will pay when the concrete cracks?",
+    "t": "混凝土裂开时，谁来买单？"
+  },
+  "london-bridge.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "london-bridge.tune": {
+    "en": "The traditional tune, in E minor, as a slow dance in 3/4.",
+    "t": "传统曲调，e 小调，改成 3/4 拍的慢舞。"
+  },
+  "london-bridge.onRecord": {
+    "en": "The stone bridge stood from 1209 on 19 arches, with houses on it. In 1269 Henry III gave its income to Queen Eleanor; in the winter of 1281 ice took out five arches, and in 1282 the City set up a trust so the tolls paid for repairs. Traitors' heads were boiled, tarred and set over its gate from 1305 to 1661.",
+    "t": "这座石桥自 1209 年起立在 19 个拱上，桥上建有房屋。1269 年，亨利三世把桥的收入给了埃莉诺王后；1281 年冬，冰冲走了五个拱，1282 年伦敦城设立信托，用过桥费支付修缮。从 1305 年到 1661 年，叛徒的头颅被煮过、涂上焦油，插在桥门上方。"
+  },
+  "london-bridge.folklore": {
+    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "“美丽的夫人”是埃莉诺王后（最早的 1744 年歌词是“Dance over my Lady Lee”）、有孩子被砌进地基（从未发现遗骸）、童谣记述了 1014 年的维京人袭击（是 1844 年一位译者借用了这句童谣），这些说法都没有依据。"
+  },
+  "london-bridge.modern": {
+    "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
+    "t": "股东收走过桥费，分红一涨再涨，混凝土裂开时却没人买单。"
+  },
+  "london-bridge.singers": {
+    "en": "Robert leads; Andy calls each line, and Desmond, Abe and Webster shout it back; Sarah is the lady; Abe and Richard sing the heads on the gate; Richard sings the falling bass.",
+    "t": "Robert 领唱；Andy 每句起头，Desmond、Abe 和 Webster 喊着回应；Sarah 演夫人；Abe 和 Richard 唱门上的头颅；Richard 唱下行的低音。"
+  },
+  "london-bridge.trivia.1": {
+    "en": "In 1968 the 1831 bridge was sold to Robert McCulloch and rebuilt at Lake Havasu City, Arizona. The story that he thought he was buying Tower Bridge is false.",
+    "t": "1968 年，1831 年建成的那座桥卖给了罗伯特·麦卡洛克，在亚利桑那州的哈瓦苏湖城重建。说他以为自己买的是塔桥，那是假的。"
+  },
+  "london-bridge.trivia.2": {
+    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "“London Bridge is down”是伊丽莎白二世去世的暗语。"
+  },
+  "wee-willie-winkie.tagline": {
+    "en": "Always at the window.",
+    "t": "总在窗边。"
+  },
+  "wee-willie-winkie.origin": {
+    "en": "Scotland",
+    "t": "苏格兰"
+  },
+  "wee-willie-winkie.tune": {
+    "en": "A new tune in A Dorian, with Scottish short-long rhythms over a sung bagpipe drone.",
+    "t": "A 多利亚调式的新曲调，在人声演唱的风笛持续音上，配苏格兰式的短长节奏。"
+  },
+  "wee-willie-winkie.onRecord": {
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
+    "t": "格拉斯哥的木工车匠威廉·米勒在 1841 年用苏格兰语发表了它：威利穿着睡衣跑遍全镇，“敲着窗户，在锁眼前喊”。第一段更早，约 1820 年。米勒 1872 年在贫困中去世，葬在无名墓里；后来的一座纪念碑称他为“育儿室的桂冠诗人”。"
+  },
+  "wee-willie-winkie.folklore": {
+    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "“Willie Winkie”曾是国王威廉三世的绰号，但没有任何东西把这首童谣和他联系起来。"
+  },
+  "wee-willie-winkie.modern": {
+    "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
+    "t": "窗边的守望者如今成了门铃摄像头，或是小夜灯里的玻璃眼睛，陌生人的声音从扬声器里传出来。"
+  },
+  "wee-willie-winkie.singers": {
+    "en": "Robert leads; Sarah and Webster add harmony, then Andy; Richard and Abe hold the drone; Desmond knocks.",
+    "t": "Robert 领唱；Sarah 和 Webster 加入和声，然后是 Andy；Richard 和 Abe 持续低音；Desmond 敲门。"
+  },
+  "wee-willie-winkie.trivia.1": {
+    "en": "Rudyard Kipling used the name for a story in 1888, and Shirley Temple starred in the 1937 film.",
+    "t": "拉迪亚德·吉卜林在 1888 年用这个名字写了一篇小说，秀兰·邓波儿主演了 1937 年的电影。"
+  },
+  "sing-a-song-of-sixpence.tagline": {
+    "en": "The king counts; the maid bleeds.",
+    "t": "国王数钱，女仆流血。"
+  },
+  "sing-a-song-of-sixpence.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "sing-a-song-of-sixpence.tune": {
+    "en": "The traditional British tune, sung as a barbershop quartet in F.",
+    "t": "传统的英国曲调，以 F 调理发店四重唱演唱。"
+  },
+  "sing-a-song-of-sixpence.onRecord": {
+    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "1744 年的首个印本把“二十四个淘气男孩”烤进了馅饼；约 1780 年换成了黑鸟。在最早的完整歌词里，女仆的鼻子被一只喜鹊啄掉了。活鸟馅饼确有其事：1598 年用英文印行的一本食谱，讲了怎样做一个切开时鸟会飞出来的馅饼。"
+  },
+  "sing-a-song-of-sixpence.folklore": {
+    "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
+    "t": "没有证据把它和亨利八世及其妻子、一天的 24 小时或印刷《圣经》的暗号联系起来。说黑胡子用这首童谣招募海盗，是 Snopes 在 1999 年埋下的恶作剧。"
+  },
+  "sing-a-song-of-sixpence.modern": {
+    "en": "Fortunes are counted in billions while warehouses fill with machines. A worker's injury is filed as the cost of doing business.",
+    "t": "财富以十亿计算，而仓库里堆满了机器。工人受伤，被记作经营成本。"
+  },
+  "sing-a-song-of-sixpence.singers": {
+    "en": "Robert sings the tune, Andy the tenor, Webster the baritone and Richard the bass; Sarah sings the 1744 ending alone.",
+    "t": "Robert 唱旋律，Andy 唱男高音，Webster 唱男中音，Richard 唱低音；Sarah 独唱 1744 年的结尾。"
+  },
+  "sing-a-song-of-sixpence.trivia.1": {
+    "en": "Sixpence coins were minted from 1551 to 1980.",
+    "t": "六便士硬币从 1551 年铸造到 1980 年。"
+  },
+  "sing-a-song-of-sixpence.trivia.2": {
+    "en": "A gentler verse, added in the 1800s, sends little Jenny Wren to put the maid's nose back on.",
+    "t": "1800 年代加上的一段较温和的歌词，派小 Jenny Wren 去把女仆的鼻子装回去。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tagline": {
+    "en": "One cramped room.",
+    "t": "一间狭小的屋子。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tune": {
+    "en": "A new tune in D minor, sung in mono: every voice in the middle, in one room.",
+    "t": "d 小调的新曲调，用单声道演唱：所有声音都在中间，挤在一间屋里。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.onRecord": {
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
+    "t": "约 1784 年首次印行。1797 年的一个版本里，她用借来的木槌敲孩子们的头，还订了棺材；1843 年印行的苏格兰版本里，孩子们“全都死了躺着”，接着又“全都笑着躺着”。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.folklore": {
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
+    "t": "没人证明过她是卡罗琳王后或乔治二世，也没人证明鞋子是求子的护身符。说“鹅妈妈”是波士顿一位真实的女人，是 1864 年的故事。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.modern": {
+    "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
+    "t": "一家人挤在一个房间里，等着迟迟不来的婴儿床，六个星期变成了一年。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.singers": {
+    "en": "Sarah is the mother; Tracy, Andy, Desmond and Webster are the children.",
+    "t": "Sarah 演母亲；Tracy、Andy、Desmond 和 Webster 演孩子们。"
+  },
+  "the-old-woman-who-lived-in-a-shoe.trivia.1": {
+    "en": "Old shoes, many of them children's, have been found hidden in the walls and chimneys of old houses; one museum's index lists about 2,000.",
+    "t": "人们在老房子的墙壁和烟囱里发现过藏起来的旧鞋，其中许多是童鞋；一家博物馆的索引列出了约 2,000 例。"
+  },
+  "ring-a-ring-o-roses.tagline": {
+    "en": "We all fall down, and we forget.",
+    "t": "我们都倒下，然后忘记。"
+  },
+  "ring-a-ring-o-roses.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "ring-a-ring-o-roses.tune": {
+    "en": "The familiar playground chant, in D.",
+    "t": "熟悉的游戏场童谣，D 调。"
+  },
+  "ring-a-ring-o-roses.onRecord": {
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
+    "t": "它最古老的亲戚是德国的，来自 1796 年：三个孩子坐在接骨木丛下，一起喊“husch”。到 1883 年，打喷嚏已经是游戏里的声音，而“倒下”是行屈膝礼。"
+  },
+  "ring-a-ring-o-roses.folklore": {
+    "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
+    "t": "瘟疫说是关于传说的传说：直到第二次世界大战之后，才有人在出版物里把这首童谣和瘟疫联系起来，而且症状也对不上。"
+  },
+  "ring-a-ring-o-roses.modern": {
+    "en": "A pandemic brings masks and lockdowns, then is quickly forgotten while the next outbreaks gather.",
+    "t": "一场大流行带来了口罩和封控，随后很快被遗忘，而下一轮疫情正在聚集。"
+  },
+  "ring-a-ring-o-roses.singers": {
+    "en": "Everyone sings in unison; two voices leave after each verse until Robert is alone.",
+    "t": "大家齐唱；每唱完一段就走掉两个声音，直到只剩 Robert 一个。"
+  },
+  "ring-a-ring-o-roses.trivia.1": {
+    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
+    "t": "1949 年的一首仿作唱道：“A pocket full of uranium, Hiro, shima, all fall down!”"
+  },
+  "ring-a-ring-o-roses.trivia.2": {
+    "en": "In 2020 it was suggested as a hand-washing song.",
+    "t": "2020 年，有人建议把它当作洗手歌。"
+  },
+  "ladybird-ladybird.tagline": {
+    "en": "Your house is on fire.",
+    "t": "你的家着火了。"
+  },
+  "ladybird-ladybird.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "ladybird-ladybird.tune": {
+    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "用德国摇篮曲“Schlaf, Kindlein, schlaf”（1781）的曲调演唱；每唱一段，调就升高半音。"
+  },
+  "ladybird-ladybird.onRecord": {
+    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
+    "t": "1744 年的首个印本以“你的孩子们会被烧死”结尾；约 1780 年，一位印刷商把它改温和了，变成“已经走了”。约 1840 年一个较长的版本救下了小安妮，她躲在暖床炉下面。“Lady”指的是圣母，即圣母玛利亚。"
+  },
+  "ladybird-ladybird.folklore": {
+    "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
+    "t": "没有早期证据表明农民会连同瓢虫一起烧掉啤酒花田，也没有证据表明它和新教英格兰追捕天主教徒有关。"
+  },
+  "ladybird-ladybird.modern": {
+    "en": "Wildfire takes the house, and the insurer is gone before the smoke. The children breathe it.",
+    "t": "山火吞没了房子，保险公司比烟跑得还快。孩子们吸进了那些烟。"
+  },
+  "ladybird-ladybird.singers": {
+    "en": "Robert and Sarah, alone.",
+    "t": "只有 Robert 和 Sarah。"
+  },
+  "ladybird-ladybird.trivia.1": {
+    "en": "Iona and Peter Opie began their lifetime's work on nursery rhymes after one of them said this rhyme to a ladybird.",
+    "t": "艾欧娜·奥佩和彼得·奥佩夫妇中有一人对着一只瓢虫念了这首童谣，之后他们开始了毕生的童谣研究。"
+  },
+  "ladybird-ladybird.trivia.2": {
+    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
+    "t": "它的德国孪生兄弟“Maikäfer, flieg!”用同一首摇篮曲演唱：“爸爸在打仗，波美拉尼亚烧光了。”"
+  },
+  "malbrough.tagline": {
+    "en": "He'll never come back.",
+    "t": "他再也不会回来。"
+  },
+  "malbrough.origin": {
+    "en": "France and Spain",
+    "t": "法国和西班牙"
+  },
+  "malbrough.tune": {
+    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
+    "t": "“For He's a Jolly Good Fellow”的曲调，F 调，作为进行曲。"
+  },
+  "malbrough.onRecord": {
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "马尔布鲁就是马尔伯勒公爵。这首歌出现在 1760 年代：他上了战场，他的夫人登上塔楼，一个身穿黑衣的侍童带来他下葬的消息，然后大家都去睡觉，“有的和妻子一起，有的独自一人”。1781 年玛丽·安托瓦内特听到后，它风靡一时。"
+  },
+  "malbrough.folklore": {
+    "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
+    "t": "关于它来历的两种说法都没有依据：一说是 1709 年马尔伯勒被误传死讯时一个士兵编的，一说是曲调来自十字军东征。"
+  },
+  "malbrough.modern": {
+    "en": "Soldiers still go to war and families still wait. Some of the dead come home without a name.",
+    "t": "士兵仍在奔赴战场，家人仍在等待。有些死者回家时没有名字。"
+  },
+  "malbrough.singers": {
+    "en": "Robert tells it, Abe is the page and Sarah the lady; Webster, Desmond, Andy, Abe and Richard roar the refrain; Desmond plays the drum.",
+    "t": "Robert 讲述，Abe 演侍童，Sarah 演夫人；Webster、Desmond、Andy、Abe 和 Richard 吼唱副歌；Desmond 打鼓。"
+  },
+  "malbrough.trivia.1": {
+    "en": "Beethoven used the tune for the French army in Wellington's Victory (1813).",
+    "t": "贝多芬在《威灵顿的胜利》（1813）中用这首曲调代表法国军队。"
+  },
+  "malbrough.trivia.2": {
+    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
+    "t": "在美国，同一首曲调变成了“The Bear Went Over the Mountain”。"
+  },
+  "brahms-lullaby.tagline": {
+    "en": "If God wills, you'll wake again.",
+    "t": "如果上帝愿意，你会再次醒来。"
+  },
+  "brahms-lullaby.origin": {
+    "en": "Germany",
+    "t": "德国"
+  },
+  "brahms-lullaby.tune": {
+    "en": "Brahms's own tune (1868), in E-flat.",
+    "t": "勃拉姆斯本人的曲调（1868），降 E 调。"
+  },
+  "brahms-lullaby.onRecord": {
+    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
+    "t": "歌词是 1808 年印行的一首民谣：“明天早上，如果上帝愿意，你会被再次唤醒。”勃拉姆斯在朋友贝尔塔·法伯的第二个儿子出生时为它谱曲，并在钢琴声部里藏进了一首她过去常唱给他听的歌。大多数人唱的英文歌词在 1886 年前印行，删掉了“如果上帝愿意”。"
+  },
+  "brahms-lullaby.folklore": {
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
+    "t": "认为这句歌词说的是夜里夭折的婴儿，是现代的说法。在德语里，这只是一句普通的“若蒙上帝允许”。"
+  },
+  "brahms-lullaby.modern": {
+    "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
+    "t": "警报响起时，孩子们被安顿在走廊和浴室里睡觉，头顶的天空中，由机器挑选目标。"
+  },
+  "brahms-lullaby.singers": {
+    "en": "Sarah sings it, with Robert; Webster and Tracy hum; Andy and Desmond are the siren.",
+    "t": "Sarah 和 Robert 一起演唱；Webster 和 Tracy 哼唱；Andy 和 Desmond 扮演警报。"
+  },
+  "brahms-lullaby.trivia.1": {
+    "en": "It was first performed in Vienna in 1869, with Clara Schumann at the piano.",
+    "t": "它于 1869 年在维也纳首演，由克拉拉·舒曼弹钢琴。"
+  },
+  "row-row-row-your-boat.tagline": {
+    "en": "Gently down the stream.",
+    "t": "轻轻顺流而下。"
+  },
+  "row-row-row-your-boat.origin": {
+    "en": "USA",
+    "t": "美国"
+  },
+  "row-row-row-your-boat.tune": {
+    "en": "The 1881 tune, in D, ending as a round.",
+    "t": "1881 年的曲调，D 调，以轮唱结束。"
+  },
+  "row-row-row-your-boat.onRecord": {
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
+    "t": "歌词最早出现在 1852 年，是黑脸滑稽剧舞台上的一首歌，配的是另一个曲调；它的副歌唱道：“过去的都已过去，你知道，未来不过是一场梦。”现在的曲调和“人生不过是一场梦”最早出现在 1881 年，写成了轮唱。"
+  },
+  "row-row-row-your-boat.folklore": {
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
+    "t": "说小船是亡者的渡船，或这首歌是佛教教诲，都是现代的说法。网上流传的“寒冷冰凉的河”那几段，属于另一首歌“Michael, Row the Boat Ashore”。"
+  },
+  "row-row-row-your-boat.modern": {
+    "en": "Small boats set out with too many aboard, and some never reach the shore.",
+    "t": "小船载着太多的人出发，有些再也没能靠岸。"
+  },
+  "row-row-row-your-boat.singers": {
+    "en": "Robert and Sarah sing the verses; Andy and Webster join the round; Richard rows.",
+    "t": "Robert 和 Sarah 唱主歌；Andy 和 Webster 加入轮唱；Richard 划桨。"
+  },
+  "row-row-row-your-boat.trivia.1": {
+    "en": "The 1881 tune is credited to E. O. Lyte, who was ten years old in 1852.",
+    "t": "1881 年的曲调署名 E. O. 莱特，而他在 1852 年只有十岁。"
+  },
+  "row-row-row-your-boat.trivia.2": {
+    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
+    "t": "路易斯·卡罗尔 1871 年的诗“顺流而下”漂荡，并问道：“人生，不是一场梦又是什么？”"
+  },
+  "oranges-and-lemons.tagline": {
+    "en": "The bells call in the debts.",
+    "t": "钟声催讨债务。"
+  },
+  "oranges-and-lemons.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "oranges-and-lemons.tune": {
+    "en": "The traditional tune and bass line (Walter Crane, 1877), in A.",
+    "t": "传统的曲调和低音线（沃尔特·克兰，1877），A 调。"
+  },
+  "oranges-and-lemons.onRecord": {
+    "en": "The first printing, around 1744, is a list of London bells and their sayings, with no candle and no chopper; those lines appear about a hundred years later. In 1605 Robert Dowe paid for a bellman at St Sepulchre's, opposite Newgate prison, to ring a handbell outside the condemned cell at midnight and recite a verse. The handbell is still in the church.",
+    "t": "约 1744 年的首个印本，是一份伦敦各处钟声和它们说的话的清单，没有蜡烛，也没有斩刀；这些句子大约一百年后才出现。1605 年，罗伯特·道出钱请纽盖特监狱对面 St Sepulchre's 的一位敲钟人，在午夜到死囚牢房外摇手铃、念一段诗。那只手铃至今还在教堂里。"
+  },
+  "oranges-and-lemons.folklore": {
+    "en": "The churches don't mark the road to the gallows (they're in the wrong direction), and nothing ties it to Henry VIII's wives. Debtors were jailed, not hanged.",
+    "t": "这些教堂并没有标出通往绞刑架的路（方向不对），也没有任何东西把它和亨利八世的妻子们联系起来。欠债的人是被关进监狱，而不是被绞死。"
+  },
+  "oranges-and-lemons.modern": {
+    "en": "The bells ring for bailiffs, letters and arrears, then for long days in jail and the midnights the state still keeps.",
+    "t": "钟声为法警、催款信和欠款而响，然后为狱中的漫长日子、为国家至今仍保留的那些午夜而响。"
+  },
+  "oranges-and-lemons.singers": {
+    "en": "Robert leads, with Sarah and Webster at the end; five singers ring the bells; Richard sings the bass bell and Abe tolls; a whisper reads the bellman's verse; Tracy and Andy chant.",
+    "t": "Robert 领唱，结尾 Sarah 和 Webster 加入；五位歌手敲钟；Richard 唱低音钟，Abe 敲丧钟；一个耳语声念敲钟人的诗；Tracy 和 Andy 吟诵。"
+  },
+  "oranges-and-lemons.trivia.1": {
+    "en": "George Orwell wove this rhyme through Nineteen Eighty-Four.",
+    "t": "乔治·奥威尔把这首童谣贯穿在《一九八四》全书中。"
+  },
+  "oranges-and-lemons.trivia.2": {
+    "en": "Children at St Clement Danes are still given an orange and a lemon at an annual service.",
+    "t": "在 St Clement Danes，孩子们至今仍会在一年一度的礼拜上得到一个橙子和一个柠檬。"
+  },
+  "who-killed-cock-robin.tagline": {
+    "en": "The rest got away.",
+    "t": "其余的都逃脱了。"
+  },
+  "who-killed-cock-robin.origin": {
+    "en": "England",
+    "t": "英格兰"
+  },
+  "who-killed-cock-robin.tune": {
+    "en": "A new tune in B minor.",
+    "t": "b 小调的新曲调。"
+  },
+  "who-killed-cock-robin.onRecord": {
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
+    "t": "前四段在 1744 年印行，整个葬礼约在 1770 年印行。一个片段“我看见一只麻雀射出一支箭”从 15 世纪流传下来。19 世纪初的一本小册子让麻雀受审，结尾是：“其余的都逃脱了。”"
+  },
+  "who-killed-cock-robin.folklore": {
+    "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",
+    "t": "说它影射 1742 年罗伯特·沃波尔下台、北欧神话中的巴德尔或罗宾汉，都没有证据，而且这首童谣比沃波尔早了几个世纪。"
+  },
+  "who-killed-cock-robin.modern": {
+    "en": "Many hands are in one death: the maker, the checker, the council, the software, the drone. No one is charged.",
+    "t": "一次死亡里有许多双手：制造商、检查员、市政府、软件、无人机。没有人被起诉。"
+  },
+  "who-killed-cock-robin.singers": {
+    "en": "Everyone asks; Andy, Sarah, Abe, Webster, Desmond, Robert and Richard answer; Robert, Andy, Webster and Richard sing the funeral chorale; Sarah ends it.",
+    "t": "大家一起发问；Andy、Sarah、Abe、Webster、Desmond、Robert 和 Richard 回答；Robert、Andy、Webster 和 Richard 唱葬礼圣咏；Sarah 收尾。"
+  },
+  "who-killed-cock-robin.trivia.1": {
+    "en": "Walter Potter's 1861 taxidermy tableau of the funeral used 98 species of British birds.",
+    "t": "沃尔特·波特 1861 年制作的葬礼标本场景，用了 98 种英国鸟类。"
+  },
+  "who-killed-cock-robin.trivia.2": {
+    "en": "In Disney's 1935 cartoon the judge sentences all three suspects to hang because he can't tell which one did it.",
+    "t": "在迪士尼 1935 年的动画片里，法官分不清是谁干的，就判三个嫌疑人全部绞刑。"
+  },
+  "cast.robert": {
+    "en": "The lead and the narrator.",
+    "t": "主唱和旁白。"
+  },
+  "cast.sarah": {
+    "en": "The mother, the lady and the driver.",
+    "t": "母亲、夫人和司机。"
+  },
+  "cast.webster": {
+    "en": "Harmony and baritone.",
+    "t": "和声与男中音。"
+  },
+  "cast.andy": {
+    "en": "The tenor, and the builder who calls each line.",
+    "t": "男高音，以及每句起头的建桥人。"
+  },
+  "cast.abe": {
+    "en": "The master, the page, the tolling bell and the low drones.",
+    "t": "主人、侍童、丧钟和低沉的持续音。"
+  },
+  "cast.desmond": {
+    "en": "The app and the software; knocks and drums.",
+    "t": "应用和软件；敲击和鼓声。"
+  },
+  "cast.richard": {
+    "en": "The bass, the bells and the oars.",
+    "t": "低音、钟声和船桨。"
+  },
+  "cast.tracy": {
+    "en": "The children, a bell and the high hums.",
+    "t": "孩子们、一口钟和高音哼唱。"
+  }
+}

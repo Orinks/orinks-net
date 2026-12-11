@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "Подключение игры"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "Подключение игры"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "Введите код, который произносит игра, чтобы подключить её к вашему аккаунту orinks.net."
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "Подключение игр недоступно"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "Попробуйте позже."
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "Этот код не распознан или уже истёк. Код действует десять минут. Начните подключение в игре заново, чтобы услышать новый код."
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Сначала войдите, затем введите код ещё раз."
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "Выберите имя игрока, затем введите код ещё раз."
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Слишком много попыток. Подождите минуту и попробуйте снова."
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Что-то пошло не так. Попробуйте ещё раз чуть позже."
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "Введите имя игрока длиной от 3 до 48 символов."
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "В имени игрока должно быть не меньше трёх букв."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "Это имя не разрешено. Выберите другое."
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "Это имя игрока уже занято. Выберите другое."
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "Подключаем…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "Создать игрока и подключить"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "Подключить"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "{game}: подключено"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "Игра подключена"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "Можно возвращаться в {game}."
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "Можно возвращаться в игру."
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "Выберите имя игрока"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "Проверьте код"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "Введите код"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "Ваша игра прислала код {code}."
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "Код"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "Восемь букв и цифр, например WKQR-3468. Дефис можно не ставить, регистр букв не важен."
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "Имя игрока"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "От 3 до 48 символов, из них не меньше трёх букв. Игры могут показывать его другим игрокам."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Загружаем ваш аккаунт…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "Нужно войти."
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "Проверяем ваш аккаунт…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Войдите, чтобы продолжить"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "Подключение игры"
+  }
+}

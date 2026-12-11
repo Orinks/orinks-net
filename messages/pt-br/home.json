@@ -1,0 +1,106 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "Início"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Boas-vindas ao site de Joshua Tubbs: youtuber, streamer na Twitch, fã de simulação de voo e defensor da acessibilidade."
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs é <youtube>youtuber</youtube> e <twitch>streamer na Twitch</twitch>, e de vez em quando também <stories>escreve umas histórias</stories>."
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "Na <about>página Sobre</about> você encontra as redes sociais dele. Você também pode ver os projetos e jogos reunidos aqui."
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "Ver os projetos"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "Ver os jogos"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "Projetos em destaque"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "Atividade recente"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "Atividade pública dos projetos em destaque, músicas ouvidas recentemente e publicações no Mastodon."
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "Código"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "Música"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "Redes sociais"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "A atividade do código está indisponível no momento."
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "A atividade das playlists do Spotify está indisponível no momento."
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "A atividade de música está indisponível no momento."
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "A atividade de música precisa das credenciais do Last.fm para aparecer aqui."
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "As publicações do Mastodon estão indisponíveis no momento."
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "Versão"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "Commit"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "Faixa"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "Adicionada a uma playlist"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "Publicação"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "Ouvida em {date}"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "Adicionada em {date}"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "Publicada em {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "Página do {project}"
+  }
+}

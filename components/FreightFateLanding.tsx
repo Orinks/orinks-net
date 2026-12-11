@@ -1,10 +1,15 @@
 import { ButtonLink } from "@/components/ButtonLink";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
+import { PAPER_NAME } from "@/lib/freight-fate-paper-page";
+import { linkTo } from "@/lib/i18n/links";
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator } from "@/lib/i18n/messages";
 import type { ProjectPage } from "@/lib/site";
 
 type FreightFateLandingProps = {
   project: ProjectPage;
+  locale?: Locale;
 };
 
 type FreightFatePitchProps = FreightFateLandingProps & {
@@ -18,45 +23,59 @@ type FreightFatePitchProps = FreightFateLandingProps & {
  * page, and the features in FreightFatePitch come after them, so a returning
  * player reaches the downloads and the road without reading the pitch again.
  */
-export function FreightFateIntro({ project }: FreightFateLandingProps) {
+export function FreightFateIntro({ project, locale = "en" }: FreightFateLandingProps) {
+  const t = getTranslator(locale, "freight-fate");
+  const downloads = linkTo(locale, "/freight-fate/downloads", t("downloads"));
+  const manual = linkTo(locale, "/freight-fate/user-manual", t("manual"));
   return (
     <>
-      <PageHeader title={project.title} intro={project.summary} showSiteName={false} />
+      <PageHeader title={project.title} intro={t("summary")} showSiteName={false} />
       <div className="flex flex-wrap gap-3 pt-8">
-        <ButtonLink href="/freight-fate/downloads">Downloads</ButtonLink>
-        <ButtonLink href="/freight-fate/user-manual" variant="secondary">
-          Player manual
+        <ButtonLink href={downloads.href}>{downloads.label}</ButtonLink>
+        <ButtonLink href={manual.href} variant="secondary">
+          {manual.label}
         </ButtonLink>
       </div>
       <Section>
-        <p>Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.</p>
+        <p>{t("platforms")}</p>
       </Section>
     </>
   );
 }
 
+/**
+ * Where a translated page has the live drivers board and updates list on the
+ * English page: links to the English drivers list and updates page, until
+ * those are translated.
+ */
 /** The features, then the community and source links to close the page. */
-export function FreightFatePitch({ project, paperLink }: FreightFatePitchProps) {
+export function FreightFatePitch({ project, paperLink, locale = "en" }: FreightFatePitchProps) {
+  const t = getTranslator(locale, "freight-fate");
+  const paper = paperLink ? linkTo(locale, paperLink.href, t("links.paper", { paper: PAPER_NAME })) : null;
   return (
     <>
-      <Section title="Driving and freight">
-        <p>Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.</p>
-        <p>The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.</p>
+      <Section title={t("driving.title")}>
+        <p>{t("driving.body")}</p>
+        <p>{t("driving.assists")}</p>
       </Section>
 
-      <Section title="Career and radio">
-        <p>Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.</p>
-        <p>Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.</p>
+      <Section title={t("career.title")}>
+        <p>{t("career.body")}</p>
+        <p>{t("career.radio")}</p>
       </Section>
 
-      <Section title="Community and source">
+      <Section title={t("community.title")}>
         <ul>
-          {paperLink ? <li><a href={paperLink.href}>{paperLink.label}</a></li> : null}
-          {project.links.map((link) => (
-            <li key={link.href}>
-              <a href={link.href}>{link.label}</a>
-            </li>
-          ))}
+          {paper ? <li><a href={paper.href}>{paper.label}</a></li> : null}
+          {project.links.map((link) => {
+            const label = link.key ? t(link.key as Parameters<typeof t>[0]) : link.label;
+            const target = linkTo(locale, link.href, label);
+            return (
+              <li key={link.href}>
+                <a href={target.href}>{target.label}</a>
+              </li>
+            );
+          })}
         </ul>
       </Section>
     </>

@@ -1,0 +1,106 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "Trang chủ"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Chào mừng bạn đến với trang web của Joshua Tubbs: YouTuber, streamer Twitch, người mê mô phỏng bay và người cổ vũ cho khả năng tiếp cận."
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs là <youtube>YouTuber</youtube>, <twitch>streamer Twitch</twitch>, và thỉnh thoảng còn <stories>viết truyện</stories>."
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "Bạn có thể tìm các liên kết mạng xã hội ở <about>trang Giới thiệu</about>, hoặc xem các dự án và trò chơi được tập hợp ở đây."
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "Xem các dự án"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "Xem các trò chơi"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "Dự án nổi bật"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "Hoạt động gần đây"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "Hoạt động công khai của các dự án nổi bật, nhạc nghe gần đây và bài đăng trên Mastodon."
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "Mã nguồn"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "Âm nhạc"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "Mạng xã hội"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "Hiện chưa xem được hoạt động mã nguồn."
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "Hiện chưa xem được hoạt động của danh sách phát Spotify."
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "Hiện chưa xem được hoạt động âm nhạc."
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "Cần thông tin đăng nhập Last.fm thì hoạt động âm nhạc mới hiện ở đây."
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "Hiện chưa xem được bài đăng Mastodon."
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "Phát hành"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "Commit"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "Bài hát"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "Thêm vào danh sách phát"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "Bài đăng"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "Đã nghe lúc {date}"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "Đã thêm lúc {date}"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "Đã đăng lúc {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "Trang {project}"
+  }
+}

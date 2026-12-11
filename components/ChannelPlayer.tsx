@@ -2,6 +2,8 @@
 
 import "ableplayer/build/ableplayer.min.css";
 import { useEffect, useRef, useState } from "react";
+import { usePageT } from "@/components/i18n/PageMessages";
+import hubText from "@/messages/en/channel-3000.json";
 
 type Song = { slug: string; title: string; src: string };
 // The prototype methods we adjust aren't in Able Player's published types.
@@ -11,6 +13,10 @@ type Able = any;
 // per page, so one setting.
 let autoAdvance = false;
 let patched = false;
+
+// Able Player has its own labels in these languages (and pt for pt-BR). In
+// any other language its controls are English, so they are marked English.
+const ABLE_LANGUAGES = new Set(["en", "de", "es", "fr", "it", "ja", "pl", "pt-BR", "tr"]);
 
 // Changes to Able Player itself, made once for every player on the page.
 function patchAblePlayer(proto: Able) {
@@ -158,18 +164,17 @@ export function ChannelPlayer({ id, songs, autoLabel }: { id: string; songs: Son
   }, [PLAYER_ID]);
 
   const song = songs[current];
+  const t = usePageT("channel-3000", hubText);
+  const english = t.lang === "en" ? undefined : "en";
+  const ableLang = ABLE_LANGUAGES.has(t.lang) ? undefined : "en";
 
   return (
     <div className="space-y-4">
-      <p className="leading-7 text-slate-700">
-        Tab to the timeline, the first control in the player. Your screen reader switches to focus mode
-        there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30
-        seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by
-        reading instead, turn on focus mode yourself (NVDA+Space).
-      </p>
+      <p className="leading-7 text-slate-700">{t("player.help")}</p>
       {/* A wrapper React owns: Able Player rebuilds everything inside it.
           Space on the timeline plays or pauses; held down, it toggles once. */}
       <div
+        lang={ableLang}
         onKeyDown={(e) => {
           if (e.key !== " " || !(e.target as Element).closest(".able-seekbar-head")) return;
           e.preventDefault();
@@ -178,6 +183,7 @@ export function ChannelPlayer({ id, songs, autoLabel }: { id: string; songs: Son
       >
         <audio
           data-heading-level="0"
+          data-lang={ableLang}
           data-seek-interval="30"
           data-show-now-playing="true"
           data-skin="2020"
@@ -205,13 +211,15 @@ export function ChannelPlayer({ id, songs, autoLabel }: { id: string; songs: Son
             {/* Able Player reads "Selected Track:" straight onto this text,
                 so it starts with a space. */}{" "}
             <span className="able-source" data-src={s.src} data-type="audio/mpeg" />
-            <button type="button">{s.title}</button>
+            <button lang={english} type="button">
+              {s.title}
+            </button>
           </li>
         ))}
       </ol>
       <p>
         <a className="font-semibold text-action underline hover:text-action-dark" href={`#${song.slug}`}>
-          Notes for {song.title}
+          {t.rich("player.notes", { title: (text) => (english ? <span lang="en">{text}</span> : text) }, { title: song.title })}
         </a>
       </p>
     </div>

@@ -1,0 +1,466 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "Einen Radiosender für Freight Fate vorschlagen"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "Einen Radiosender vorschlagen"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "Schick dem Freight-Fate-Team einen Sender zur Prüfung."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Dein Konto wird geladen…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "Du hast einen Fahrer? <setup>Verbinde ihn zuerst auf der Seite für die Online-Einrichtung</setup>."
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "Du hast einen Fahrer? Melde dich zuerst mit seinem Konto an."
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "Melde dich an, um einen Sender vorzuschlagen"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "Nimm das Konto, mit dem sich dein Fahrer anmeldet."
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "Richte zuerst deinen Fahrer ein"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>Leg deinen Fahrer auf der Seite für die Online-Einrichtung an</setup> und komm dann hierher zurück."
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "Dieser Vorschlag wurde nicht gesendet"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "Fehler:"
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "(optional)"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "Wie sendet er?"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "Auf AM oder FM, und online"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "Nur online"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "Sendername"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "Streamadresse"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "Rufzeichen"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "Bundesstaat oder Provinz"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "Stadt"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "Frequenz"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "Format"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "Was wir sonst noch wissen sollten"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "Der direkte Link zum Audiostream, oft mit der Endung .mp3, .aac, .pls oder .m3u. Die Webseite eines Senders funktioniert nicht."
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "Zum Beispiel WXYZ oder KABC-FM."
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "Zum Beispiel 101.5 oder 1090."
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "Zum Beispiel Classic Country oder Nachrichten und Talk."
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "Bis zu 280 Zeichen."
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "Die Streamadresse eines Senders finden"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "Wähl einen Bundesstaat oder eine Provinz"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "Vereinigte Staaten"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "Kanada"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "Menschen-Prüfung"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "Die Menschen-Prüfung konnte nicht geladen werden."
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "Die Menschen-Prüfung konnte nicht geladen werden, darum geht das Senden nur mit Anmeldung."
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Bestätige mit dem Kontrollkästchen, dass du ein Mensch bist, und sende dann noch einmal."
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "Wähl mindestens einen Sender."
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Dein Vorschlag konnte nicht gesendet werden. Meist ist die Verbindung abgebrochen. Bitte versuch es noch einmal."
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "Vorschlag senden"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "Sender senden"
+  },
+  "button.sendCount#one": {
+    "en": "Send {count} station",
+    "t": "{count} Sender senden"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "{count} Sender senden"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "Stream wird geprüft..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "Stream wird geprüft."
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "Vorschlag gesendet"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "Noch einen Sender vorschlagen"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "Keine Sender gesendet"
+  },
+  "results.allSent#one": {
+    "en": "{count} station sent",
+    "t": "{count} Sender gesendet"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "{count} Sender gesendet"
+  },
+  "results.someSent#one": {
+    "en": "{sent} of {count} stations sent",
+    "t": "{sent} von {count} Sendern gesendet"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "{sent} von {count} Sendern gesendet"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}: {outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "gesendet"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "nicht gesendet"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "schon auf der Skala"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "schon vorgeschlagen"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "schon abgelehnt"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "Tageslimit erreicht"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "Tageslimit erreicht"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "kein Sendername gefunden"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "eine Webseite, kein Stream"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "kein Ton, den das Radio abspielen kann"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "noch eine Liste von Sendern"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "nicht prüfbar"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "gleich noch einmal versuchen"
+  },
+  "picker.heading#one": {
+    "en": "Choose up to {limit} of {count} station",
+    "t": "Wähl bis zu {limit} von {count} Sendern"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Wähl bis zu {limit} von {count} Sendern"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "Keine mehr übrig"
+  },
+  "picker.left#one": {
+    "en": "{count} left",
+    "t": "Noch {count}"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "Noch {count}"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "Alle auswählen"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "Anhören"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "Stopp"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} wurde nicht abgespielt."
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} wurde nicht abgespielt: {why}."
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "es kam kein Ton an"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "dieser Browser kann diese Art von Stream nicht abspielen"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "ein Teil des Streams hat nicht geladen"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "ein Teil des Streams hat nicht geladen (Fehler {code})"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "der Browser konnte ihn nicht dekodieren"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "der Server des Senders hat mit Fehler {code} geantwortet"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "der Server des Senders hat nicht geantwortet"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "die Playlist des Senders konnte nicht gelesen werden"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "der Server des Senders hat {type} statt Ton geschickt"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "der Server des Senders hat etwas anderes als Ton geschickt"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "Wähl, ob der Sender auf AM oder FM sendet oder nur online spielt."
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "Gib den Namen des Senders an."
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "Der Sendername darf bis zu 60 Zeichen lang sein."
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "Das Format darf bis zu 40 Zeichen lang sein."
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "Die Stadt darf bis zu 60 Zeichen lang sein."
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "Die Notiz darf bis zu 280 Zeichen lang sein."
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "Die Streamadresse sollte mit http oder https beginnen."
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "Ein AM- oder FM-Sender braucht sein Rufzeichen, zum Beispiel WXYZ oder KABC-FM."
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "Die Frequenz sollte eine Zahl auf der AM- oder FM-Skala sein, zum Beispiel 101.5 oder 1090."
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "Ein AM- oder FM-Sender braucht den Bundesstaat oder die Provinz, aus der er sendet."
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "Diese Streamadresse kann von hier aus nicht geprüft werden."
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "Dieser Stream hat nicht geantwortet. Prüf die Adresse und versuch es noch einmal."
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "Diese Adresse ist eine Webseite, kein Stream. Such den direkten Streamlink des Senders."
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "Diese Adresse hat geantwortet, aber nicht mit Ton, den das Radio abspielen kann."
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "Diese Adresse ist eine Liste mit mehreren Sendern. Schlag jeden Sender mit seiner eigenen Streamadresse vor."
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "Diese Playlist kann heute nicht gesendet werden, weil deine 5 Vorschläge aufgebraucht sind. Versuch es morgen wieder."
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "Diese Playlist kann heute nicht gesendet werden, weil die Vorschläge für Besucher aufgebraucht sind. Mit einem angemeldeten Fahrer hast du 5 eigene."
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "Kein Sendername gefunden."
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "Dieser Sender ist schon auf der Skala."
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "Dieser Sender wurde schon vorgeschlagen."
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "Dieser Sender wurde schon vorgeschlagen und abgelehnt."
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "Für heute sind keine Vorschläge mehr frei. Versuch es morgen wieder."
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "Für heute sind keine Vorschläge ohne Anmeldung mehr frei. Melde dich an oder versuch es morgen wieder."
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Bestätige mit dem Kontrollkästchen, dass du ein Mensch bist, und sende dann noch einmal."
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "Einen Moment, dann versuch es noch einmal."
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Dein Fahrer ist auf diesem Computer nicht angemeldet."
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Dein Fahrer ist auf diesem Computer nicht angemeldet."
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "Sendervorschläge sind gerade nicht möglich."
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "Danke. Der Stream hat die Prüfung bestanden, und dein Vorschlag wartet auf die Durchsicht."
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "Danke. Wir konnten den Stream von hier aus nicht erreichen, darum wird er bei der Durchsicht von Hand geprüft."
+  }
+}

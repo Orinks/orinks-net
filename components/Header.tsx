@@ -1,24 +1,36 @@
 import Link from "next/link";
 import Image from "next/image";
 import { AccountNav } from "@/components/AccountNav";
+import { LanguageList } from "@/components/i18n/LanguageList";
+import { linkTo } from "@/lib/i18n/links";
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator } from "@/lib/i18n/messages";
 import { gameModNav, gamesNav, navItems, projectNav, site } from "@/lib/site";
 
 const disclosureNav = {
   "/game-mods": {
-    overviewLabel: "Game Mods Overview",
+    overviewKey: "nav.gameModsOverview",
     links: gameModNav,
   },
   "/games": {
-    overviewLabel: "Games Overview",
+    overviewKey: "nav.gamesOverview",
     links: gamesNav,
   },
   "/projects": {
-    overviewLabel: "Project Overview",
+    overviewKey: "nav.projectsOverview",
     links: projectNav,
   },
-};
+} as const;
 
-export function Header() {
+/**
+ * The site header, in the page's language. On a translated page a nav link
+ * whose target is not translated yet goes to the English page and says so
+ * (see linkTo). Project and game names are names, so they stay as they are.
+ */
+export function Header({ locale = "en" }: { locale?: Locale }) {
+  const t = getTranslator(locale, "common");
+  const home = linkTo(locale, "/", site.name);
+
   return (
     <header className="border-b border-line bg-white">
       <div className="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-5 sm:px-6 lg:px-8">
@@ -31,55 +43,59 @@ export function Header() {
             width="56"
           />
           <div>
-            <Link className="inline-flex min-h-6 items-center text-xl font-bold text-ink hover:text-action" href="/">
+            <Link className="inline-flex min-h-6 items-center text-xl font-bold text-ink hover:text-action" href={home.href}>
               {site.name}
             </Link>
-            <p className="text-sm leading-6 text-slate-700">{site.description}</p>
+            <p className="text-sm leading-6 text-slate-700">{t("site.description")}</p>
           </div>
         </div>
-        <nav aria-label="Primary navigation" className="flex flex-wrap items-start gap-2">
+        <nav aria-label={t("nav.label")} className="flex flex-wrap items-start gap-2">
           {navItems.map((item) => {
             const disclosure = disclosureNav[item.href as keyof typeof disclosureNav];
+            const top = linkTo(locale, item.href, t(item.key));
 
             return disclosure ? (
               <details className="group rounded-md" key={item.href}>
                 <summary className="inline-flex min-h-10 cursor-pointer list-none items-center gap-1 rounded-md px-3 py-2 font-semibold text-slate-800 hover:bg-sky-50 hover:text-action focus:outline-none focus:ring-4 focus:ring-sky-600 [&::-webkit-details-marker]:hidden">
-                  <span>{item.label}</span>
+                  <span>{t(item.key)}</span>
                   <span aria-hidden="true" className="text-xs transition-transform group-open:rotate-180">
                     ▼
                   </span>
                 </summary>
                 <div className="mt-2 flex min-w-52 flex-col rounded-md border border-line bg-white p-2 shadow-sm">
-                  <Link
+                  <NavLink
                     className="inline-flex min-h-10 items-center rounded-md px-3 py-2 font-semibold text-slate-800 hover:bg-sky-50 hover:text-action focus:outline-none focus:ring-4 focus:ring-sky-600"
-                    href={item.href}
-                  >
-                    {disclosure.overviewLabel}
-                  </Link>
+                    link={linkTo(locale, item.href, t(disclosure.overviewKey))}
+                  />
                   {disclosure.links.map((link) => (
-                    <Link
+                    <NavLink
                       className="inline-flex min-h-10 items-center rounded-md px-3 py-2 text-sm font-semibold text-action hover:bg-sky-50 hover:text-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600"
-                      href={link.href}
                       key={link.href}
-                    >
-                      {link.label}
-                    </Link>
+                      link={linkTo(locale, link.href, link.label)}
+                    />
                   ))}
                 </div>
               </details>
             ) : (
-              <Link
+              <NavLink
                 className="inline-flex min-h-10 items-center rounded-md px-3 py-2 font-semibold text-slate-800 hover:bg-sky-50 hover:text-action focus:outline-none focus:ring-4 focus:ring-sky-600"
-                href={item.href}
                 key={item.href}
-              >
-                {item.label}
-              </Link>
+                link={top}
+              />
             );
           })}
           <AccountNav />
         </nav>
+        <LanguageList />
       </div>
     </header>
+  );
+}
+
+function NavLink({ className, link }: { className: string; link: ReturnType<typeof linkTo> }) {
+  return (
+    <Link className={className} href={link.href}>
+      {link.label}
+    </Link>
   );
 }

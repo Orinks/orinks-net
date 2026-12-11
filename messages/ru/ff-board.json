@@ -1,0 +1,198 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "Водители в рейсе"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": ": "
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Сейчас не получается показать, кто в рейсе. На вашу игру и профиль водителя это не влияет. Загляните через несколько минут."
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "Справочник водителей"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "Сейчас никого нет в рейсе."
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "Список проверен в {time} по восточному времени. Обновите страницу, чтобы проверить снова."
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "Обновлено только что."
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "Обновлено {ago}."
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "Рейс окончен."
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "Водители в рейсе"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} в рейсе."
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name}: рейс окончен."
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "Водитель"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}, профиль водителя"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}, профиль водителя {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "Едет из {origin} в {destination}."
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "Едет в {destination}."
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "Едет по маршруту."
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "Стоит на пути из {origin} в {destination}."
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "Стоит на пути в {destination}."
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "Стоит на маршруте."
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "Едет порожняком к месту погрузки."
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "Едет порожняком к месту погрузки: {place}."
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "Пауза."
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "В терминале."
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "Отдых на остановке."
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "Остановлен полицией."
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "Загружено, можно ехать."
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "Погрузка у дока."
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "На месте погрузки."
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "Доставка."
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "В главном меню."
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "Везёт груз: {cargo}."
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "Едет за грузом: {cargo}."
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "Пройдено {percent} пути."
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "Тягач: {truck}."
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "Груз: {cargo}, назначение: {destination}."
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "Доставляет груз ({cargo}) в {destination}."
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "Зона обслуживания {city}."
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "Слушает {station}."
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "Слушает {station}: {song}."
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "В рейсе."
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "Рейсов пока не было."
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "В рейсе последний раз меньше часа назад."
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "В рейсе последний раз {ago}."
+  },
+  "board.count#one": {
+    "en": "{count} driver is on duty.",
+    "t": "В рейсе {count} водитель."
+  },
+  "board.count#few": {
+    "en": "{count} drivers are on duty.",
+    "t": "В рейсе {count} водителя."
+  },
+  "board.count#many": {
+    "en": "{count} drivers are on duty.",
+    "t": "В рейсе {count} водителей."
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "В рейсе {count} водителя."
+  }
+}

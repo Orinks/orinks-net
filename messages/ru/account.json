@@ -1,0 +1,198 @@
+{
+  "signIn.metaTitle": {
+    "en": "Sign in",
+    "t": "Вход"
+  },
+  "signIn.title": {
+    "en": "Sign in",
+    "t": "Вход"
+  },
+  "signIn.loading": {
+    "en": "Loading the sign-in form…",
+    "t": "Загружаем форму входа…"
+  },
+  "signIn.forgot": {
+    "en": "Forgot password?",
+    "t": "Забыли пароль?"
+  },
+  "signUp.metaTitle": {
+    "en": "Create account",
+    "t": "Создание аккаунта"
+  },
+  "signUp.title": {
+    "en": "Create account",
+    "t": "Создание аккаунта"
+  },
+  "signUp.loading": {
+    "en": "Loading the create account form…",
+    "t": "Загружаем форму создания аккаунта…"
+  },
+  "signUp.note1": {
+    "en": "Usernames are shared across orinks.net. You pick your player name in each game later.",
+    "t": "Имя пользователя общее для всего orinks.net. Имя игрока вы выберете потом в каждой игре."
+  },
+  "signUp.note2": {
+    "en": "Passwords that have shown up in a data leak on any site can't be used, so choose a new one.",
+    "t": "Пароли, попавшие в утечку данных на любом сайте, использовать нельзя, поэтому придумайте новый."
+  },
+  "signUp.note3": {
+    "en": "With Google or Apple, you still choose your own username.",
+    "t": "При входе через Google или Apple имя пользователя вы тоже выбираете сами."
+  },
+  "forgot.metaTitle": {
+    "en": "Forgot password",
+    "t": "Забыли пароль"
+  },
+  "forgot.title": {
+    "en": "Forgot password",
+    "t": "Забыли пароль"
+  },
+  "forgot.emailLabel": {
+    "en": "Email",
+    "t": "Электронная почта"
+  },
+  "forgot.sendCode": {
+    "en": "Send code",
+    "t": "Отправить код"
+  },
+  "forgot.sending": {
+    "en": "Sending…",
+    "t": "Отправляем…"
+  },
+  "forgot.signIn": {
+    "en": "Sign in",
+    "t": "Войти"
+  },
+  "forgot.sentCode": {
+    "en": "We sent a code to {email}",
+    "t": "Мы отправили код на {email}"
+  },
+  "forgot.codeLabel": {
+    "en": "Code",
+    "t": "Код"
+  },
+  "forgot.passwordLabel": {
+    "en": "New password",
+    "t": "Новый пароль"
+  },
+  "forgot.confirmLabel": {
+    "en": "Confirm new password",
+    "t": "Повторите новый пароль"
+  },
+  "forgot.setPassword": {
+    "en": "Set password",
+    "t": "Сохранить пароль"
+  },
+  "forgot.settingPassword": {
+    "en": "Setting password…",
+    "t": "Сохраняем пароль…"
+  },
+  "forgot.resendCode": {
+    "en": "Resend code",
+    "t": "Отправить код ещё раз"
+  },
+  "forgot.resent": {
+    "en": "We sent another code.",
+    "t": "Мы отправили ещё один код."
+  },
+  "forgot.successTitle": {
+    "en": "Password updated",
+    "t": "Пароль изменён"
+  },
+  "forgot.successBody": {
+    "en": "You are signed in.",
+    "t": "Вы вошли в аккаунт."
+  },
+  "forgot.continue": {
+    "en": "Continue",
+    "t": "Продолжить"
+  },
+  "forgot.enterEmail": {
+    "en": "Enter your email.",
+    "t": "Введите адрес электронной почты."
+  },
+  "forgot.enterCode": {
+    "en": "Enter the code we sent.",
+    "t": "Введите код, который мы отправили."
+  },
+  "forgot.enterPassword": {
+    "en": "Enter a new password.",
+    "t": "Введите новый пароль."
+  },
+  "forgot.mismatch": {
+    "en": "Passwords do not match.",
+    "t": "Пароли не совпадают."
+  },
+  "forgot.secondFactorTitle": {
+    "en": "Enter a verification code",
+    "t": "Введите код подтверждения"
+  },
+  "forgot.verify": {
+    "en": "Verify",
+    "t": "Подтвердить"
+  },
+  "forgot.verifying": {
+    "en": "Verifying…",
+    "t": "Проверяем…"
+  },
+  "forgot.couldNotReset": {
+    "en": "Could not reset the password.",
+    "t": "Не удалось сбросить пароль."
+  },
+  "delete.metaTitle": {
+    "en": "Delete your account",
+    "t": "Удаление аккаунта"
+  },
+  "delete.title": {
+    "en": "Delete your account",
+    "t": "Удаление аккаунта"
+  },
+  "delete.regionLabel": {
+    "en": "Account deletion",
+    "t": "Удаление аккаунта"
+  },
+  "delete.signedInAs": {
+    "en": "Signed in as <strong>{identifier}</strong>.",
+    "t": "Вы вошли как <strong>{identifier}</strong>."
+  },
+  "delete.identifier": {
+    "en": "{name} ({email})",
+    "t": "{name} ({email})"
+  },
+  "delete.explain": {
+    "en": "Deletion is permanent. It removes your orinks.net account, your Freight Fate driver profile, cloud backups, and online records, as well as saved games and scores tied to this account on orinks.net. Careers saved on your devices stay there.",
+    "t": "Удаление необратимо. Будут удалены ваш аккаунт orinks.net, профиль водителя Freight Fate, облачные копии и онлайн-записи, а также сохранения игр и результаты, привязанные к этому аккаунту на orinks.net. Карьеры на ваших устройствах останутся там."
+  },
+  "delete.confirm": {
+    "en": "I want to permanently delete this account.",
+    "t": "Я хочу навсегда удалить этот аккаунт."
+  },
+  "delete.button": {
+    "en": "Delete account",
+    "t": "Удалить аккаунт"
+  },
+  "delete.deleting": {
+    "en": "Deleting your account…",
+    "t": "Удаляем ваш аккаунт…"
+  },
+  "delete.canceled": {
+    "en": "Verification canceled. Your account was not deleted.",
+    "t": "Подтверждение отменено. Аккаунт не удалён."
+  },
+  "delete.failed": {
+    "en": "Could not confirm deletion. If you are still signed in, try again.",
+    "t": "Не удалось подтвердить удаление. Если вы всё ещё в аккаунте, попробуйте снова."
+  },
+  "delete.done": {
+    "en": "Your account was deleted.",
+    "t": "Ваш аккаунт удалён."
+  },
+  "delete.loading": {
+    "en": "Loading account…",
+    "t": "Загружаем аккаунт…"
+  },
+  "delete.signIn": {
+    "en": "Sign in to delete your account",
+    "t": "Войдите, чтобы удалить аккаунт"
+  }
+}

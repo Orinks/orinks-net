@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Скачать Freight Fate"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Скачать Freight Fate"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Стабильные версии и предварительные сборки Freight Fate."
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate работает на Windows, на Mac с Apple Silicon и на Linux на x64 или ARM64. Для Linux есть архив или AppImage. Предварительная сборка, если она есть, может работать с огрехами, поэтому перед тем как её пробовать, сделайте резервную копию своих карьер."
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "Читать руководство игрока Freight Fate"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "Саундтрек"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Саундтрек Freight Fate: 250 треков, около десяти с половиной часов, от Orinks и Dodecahedron, включая песни Channel 3000. Большая часть написана с помощью музыкальных ИИ-инструментов Suno и Eleven Music."
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "Скачать саундтрек Freight Fate, MP3, 1,4 ГБ"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "Игра с JAWS"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "Обычно JAWS оставляет стрелки себе для команд чтения, поэтому грузовик не слушается, когда вы пытаетесь ехать. Это исправляет небольшой файл раскладки клавиш: он велит JAWS передавать клавиши вождения (стрелки, плюс и минус на цифровой клавиатуре и Backspace) прямо в игру, пока окно игры в фокусе. NVDA и Экранному диктору этот файл не нужен."
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "Скачать раскладку клавиш для JAWS, FreightFate.jkm"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "Как установить:"
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "Скачайте FreightFate.jkm по ссылке выше."
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "Откройте окно JAWS клавишами Insert плюс J или CapsLock плюс J в раскладке для ноутбука."
+  },
+  "jaws.step3": {
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "Откройте меню <name>Utilities</name>, выберите <name>Explore Utilities Folder</name>, затем <name>Explore My Settings</name>. В Проводнике откроется папка."
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "Скопируйте FreightFate.jkm из папки «Загрузки» в эту папку настроек."
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "Запустите Freight Fate. Теперь клавиши вождения доходят до игры."
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "Скачать {product}"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "Скачайте последнюю стабильную версию напрямую или выберите ночную сборку, чтобы получить свежие исправления и новые функции."
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "Скачайте последнюю стабильную версию напрямую или выберите бета-версию, чтобы получить свежие исправления и новые функции."
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "Скачайте последнюю стабильную версию напрямую или выберите предварительную сборку, чтобы получить свежие исправления и новые функции."
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "Стабильная версия"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "Опубликовано {date}"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "дата неизвестна"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "Открыть выпуск целиком"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "На GitHub не нашлось стабильной версии."
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "Последняя ночная сборка"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "Последняя бета-версия"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "Последняя предварительная сборка"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "Ночная сборка целиком: {title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "Бета-версия целиком: {title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "Предварительная сборка целиком: {title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "Список изменений"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "Список изменений (на английском)"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "Сейчас не удаётся показать этот список изменений."
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "Список изменений {title} на GitHub"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "Файлы выпуска на GitHub"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "Всего скачиваний: {count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "Скачивание временно недоступно"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "Попробуйте снова через несколько минут. Ещё {product} можно скачать со страницы выпусков на GitHub."
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "Открыть выпуски на GitHub"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "Образ диска для macOS{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "Установочный пакет для macOS{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "ZIP-архив для macOS{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "AppImage для Linux{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "DEB-пакет для Linux{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "RPM-пакет для Linux{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "Архив tar.gz для macOS{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Архив tar.gz для Linux{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "Архив tar.gz{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Портативная версия для Windows{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Установщик для Windows{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Исполняемый файл для Windows{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "ZIP-архив для Linux{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "ZIP-архив для Windows{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "ZIP-архив{arch}"
+  }
+}

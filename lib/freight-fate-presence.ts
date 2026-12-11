@@ -104,7 +104,17 @@ export type FreightFateDriverDirectory = {
   complete?: boolean;
 };
 
-const coarseRelative = new Intl.RelativeTimeFormat("en-US", { numeric: "auto" });
+/** The words of `lastOnDutyPhrase` in another language: the
+ * `presence.notSeen`, `presence.lastUnderHour` and `presence.lastAgo` lines,
+ * where `{ago}` takes a relative time such as "3 days ago". */
+export type LastOnDutyWords = { lang: string; notSeen: string; underHour: string; ago: string };
+
+const ENGLISH_LAST_ON_DUTY: LastOnDutyWords = {
+  lang: "en-US",
+  notSeen: "Not seen on duty yet.",
+  underHour: "Last on duty less than an hour ago.",
+  ago: "Last on duty {ago}.",
+};
 
 /** "Last on duty three days ago", deliberately coarse.
  *
@@ -114,24 +124,27 @@ const coarseRelative = new Intl.RelativeTimeFormat("en-US", { numeric: "auto" })
  * day, days inside two weeks, weeks inside two months, months beyond. Absent
  * stamps say so rather than guessing.
  */
-export function lastOnDutyPhrase(lastOnDutyAt: number | undefined, asOf: number) {
+export function lastOnDutyPhrase(lastOnDutyAt: number | undefined, asOf: number, words = ENGLISH_LAST_ON_DUTY) {
   if (lastOnDutyAt === undefined || !Number.isFinite(lastOnDutyAt)) {
-    return "Not seen on duty yet.";
+    return words.notSeen;
   }
+  const coarseRelative = new Intl.RelativeTimeFormat(words.lang, { numeric: "auto" });
+  const said = (value: number, unit: Intl.RelativeTimeFormatUnit) =>
+    words.ago.replace("{ago}", coarseRelative.format(-value, unit));
   const ageMs = Math.max(0, asOf - lastOnDutyAt);
   const hour = 3_600_000;
   const day = 24 * hour;
   if (ageMs < hour) {
-    return "Last on duty less than an hour ago.";
+    return words.underHour;
   }
   if (ageMs < 2 * day) {
-    return `Last on duty ${coarseRelative.format(-Math.floor(ageMs / hour), "hour")}.`;
+    return said(Math.floor(ageMs / hour), "hour");
   }
   if (ageMs < 14 * day) {
-    return `Last on duty ${coarseRelative.format(-Math.floor(ageMs / day), "day")}.`;
+    return said(Math.floor(ageMs / day), "day");
   }
   if (ageMs < 61 * day) {
-    return `Last on duty ${coarseRelative.format(-Math.floor(ageMs / (7 * day)), "week")}.`;
+    return said(Math.floor(ageMs / (7 * day)), "week");
   }
-  return `Last on duty ${coarseRelative.format(-Math.floor(ageMs / (30 * day)), "month")}.`;
+  return said(Math.floor(ageMs / (30 * day)), "month");
 }

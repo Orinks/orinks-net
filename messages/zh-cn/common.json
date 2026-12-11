@@ -1,0 +1,74 @@
+{
+  "site.description": {
+    "en": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Joshua Tubbs 的个人网站。他是 YouTube 视频作者、Twitch 主播、飞行模拟爱好者，也是无障碍的推广者。"
+  },
+  "skipLink": {
+    "en": "Skip to main content",
+    "t": "跳到主要内容"
+  },
+  "nav.label": {
+    "en": "Primary",
+    "t": "主要"
+  },
+  "nav.home": {
+    "en": "Home",
+    "t": "首页"
+  },
+  "nav.whatsNew": {
+    "en": "What's New",
+    "t": "最新动态"
+  },
+  "nav.about": {
+    "en": "About",
+    "t": "关于"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "t": "联系"
+  },
+  "nav.playlists": {
+    "en": "Playlists",
+    "t": "歌单"
+  },
+  "nav.projects": {
+    "en": "Projects",
+    "t": "项目"
+  },
+  "nav.games": {
+    "en": "Games",
+    "t": "游戏"
+  },
+  "nav.gameMods": {
+    "en": "Game Mods",
+    "t": "游戏模组"
+  },
+  "nav.projectsOverview": {
+    "en": "Project Overview",
+    "t": "全部项目"
+  },
+  "nav.gamesOverview": {
+    "en": "Games Overview",
+    "t": "全部游戏"
+  },
+  "nav.gameModsOverview": {
+    "en": "Game Mods Overview",
+    "t": "全部模组"
+  },
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label}（英文）"
+  },
+  "footer.heading": {
+    "en": "Site footer",
+    "t": "页脚"
+  },
+  "footer.social": {
+    "en": "Social links",
+    "t": "社交媒体"
+  },
+  "footer.copyright": {
+    "en": "Copyright 2026 Josh's Domain.",
+    "t": "Copyright 2026 Josh's Domain."
+  }
+}

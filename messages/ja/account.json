@@ -1,0 +1,198 @@
+{
+  "signIn.metaTitle": {
+    "en": "Sign in",
+    "t": "ログイン"
+  },
+  "signIn.title": {
+    "en": "Sign in",
+    "t": "ログイン"
+  },
+  "signIn.loading": {
+    "en": "Loading the sign-in form…",
+    "t": "ログインフォームを読み込んでいます…"
+  },
+  "signIn.forgot": {
+    "en": "Forgot password?",
+    "t": "パスワードをお忘れですか？"
+  },
+  "signUp.metaTitle": {
+    "en": "Create account",
+    "t": "アカウントを作成"
+  },
+  "signUp.title": {
+    "en": "Create account",
+    "t": "アカウントを作成"
+  },
+  "signUp.loading": {
+    "en": "Loading the create account form…",
+    "t": "アカウント作成フォームを読み込んでいます…"
+  },
+  "signUp.note1": {
+    "en": "Usernames are shared across orinks.net. You pick your player name in each game later.",
+    "t": "ユーザー名は orinks.net 全体で共通です。プレイヤー名は、あとでゲームごとに選びます。"
+  },
+  "signUp.note2": {
+    "en": "Passwords that have shown up in a data leak on any site can't be used, so choose a new one.",
+    "t": "どこかのサイトのデータ漏えいで見つかったパスワードは使えません。新しいパスワードを選んでください。"
+  },
+  "signUp.note3": {
+    "en": "With Google or Apple, you still choose your own username.",
+    "t": "Google や Apple で登録する場合も、ユーザー名は自分で選びます。"
+  },
+  "forgot.metaTitle": {
+    "en": "Forgot password",
+    "t": "パスワードを忘れた場合"
+  },
+  "forgot.title": {
+    "en": "Forgot password",
+    "t": "パスワードを忘れた場合"
+  },
+  "forgot.emailLabel": {
+    "en": "Email",
+    "t": "メールアドレス"
+  },
+  "forgot.sendCode": {
+    "en": "Send code",
+    "t": "コードを送信"
+  },
+  "forgot.sending": {
+    "en": "Sending…",
+    "t": "送信しています…"
+  },
+  "forgot.signIn": {
+    "en": "Sign in",
+    "t": "ログイン"
+  },
+  "forgot.sentCode": {
+    "en": "We sent a code to {email}",
+    "t": "{email} にコードを送りました"
+  },
+  "forgot.codeLabel": {
+    "en": "Code",
+    "t": "コード"
+  },
+  "forgot.passwordLabel": {
+    "en": "New password",
+    "t": "新しいパスワード"
+  },
+  "forgot.confirmLabel": {
+    "en": "Confirm new password",
+    "t": "新しいパスワード（確認）"
+  },
+  "forgot.setPassword": {
+    "en": "Set password",
+    "t": "パスワードを設定"
+  },
+  "forgot.settingPassword": {
+    "en": "Setting password…",
+    "t": "パスワードを設定しています…"
+  },
+  "forgot.resendCode": {
+    "en": "Resend code",
+    "t": "コードを再送信"
+  },
+  "forgot.resent": {
+    "en": "We sent another code.",
+    "t": "別のコードを送りました。"
+  },
+  "forgot.successTitle": {
+    "en": "Password updated",
+    "t": "パスワードを更新しました"
+  },
+  "forgot.successBody": {
+    "en": "You are signed in.",
+    "t": "ログインしました。"
+  },
+  "forgot.continue": {
+    "en": "Continue",
+    "t": "続ける"
+  },
+  "forgot.enterEmail": {
+    "en": "Enter your email.",
+    "t": "メールアドレスを入力してください。"
+  },
+  "forgot.enterCode": {
+    "en": "Enter the code we sent.",
+    "t": "送られてきたコードを入力してください。"
+  },
+  "forgot.enterPassword": {
+    "en": "Enter a new password.",
+    "t": "新しいパスワードを入力してください。"
+  },
+  "forgot.mismatch": {
+    "en": "Passwords do not match.",
+    "t": "パスワードが一致しません。"
+  },
+  "forgot.secondFactorTitle": {
+    "en": "Enter a verification code",
+    "t": "確認コードを入力"
+  },
+  "forgot.verify": {
+    "en": "Verify",
+    "t": "確認"
+  },
+  "forgot.verifying": {
+    "en": "Verifying…",
+    "t": "確認しています…"
+  },
+  "forgot.couldNotReset": {
+    "en": "Could not reset the password.",
+    "t": "パスワードをリセットできませんでした。"
+  },
+  "delete.metaTitle": {
+    "en": "Delete your account",
+    "t": "アカウントの削除"
+  },
+  "delete.title": {
+    "en": "Delete your account",
+    "t": "アカウントの削除"
+  },
+  "delete.regionLabel": {
+    "en": "Account deletion",
+    "t": "アカウントの削除"
+  },
+  "delete.signedInAs": {
+    "en": "Signed in as <strong>{identifier}</strong>.",
+    "t": "<strong>{identifier}</strong> でログイン中です。"
+  },
+  "delete.identifier": {
+    "en": "{name} ({email})",
+    "t": "{name}（{email}）"
+  },
+  "delete.explain": {
+    "en": "Deletion is permanent. It removes your orinks.net account, your Freight Fate driver profile, cloud backups, and online records, as well as saved games and scores tied to this account on orinks.net. Careers saved on your devices stay there.",
+    "t": "削除すると元に戻せません。orinks.net アカウント、Freight Fate のドライバープロフィール、クラウドバックアップ、オンラインの記録のほか、orinks.net でこのアカウントにひもづいたセーブデータとスコアも削除されます。端末に保存されたキャリアはそのまま残ります。"
+  },
+  "delete.confirm": {
+    "en": "I want to permanently delete this account.",
+    "t": "このアカウントを完全に削除します。"
+  },
+  "delete.button": {
+    "en": "Delete account",
+    "t": "アカウントを削除"
+  },
+  "delete.deleting": {
+    "en": "Deleting your account…",
+    "t": "アカウントを削除しています…"
+  },
+  "delete.canceled": {
+    "en": "Verification canceled. Your account was not deleted.",
+    "t": "確認を取り消しました。アカウントは削除されていません。"
+  },
+  "delete.failed": {
+    "en": "Could not confirm deletion. If you are still signed in, try again.",
+    "t": "削除を確定できませんでした。まだログインしている場合は、もう一度試してください。"
+  },
+  "delete.done": {
+    "en": "Your account was deleted.",
+    "t": "アカウントを削除しました。"
+  },
+  "delete.loading": {
+    "en": "Loading account…",
+    "t": "アカウントを読み込んでいます…"
+  },
+  "delete.signIn": {
+    "en": "Sign in to delete your account",
+    "t": "ログインしてアカウントを削除"
+  }
+}

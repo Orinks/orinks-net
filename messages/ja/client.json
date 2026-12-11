@@ -1,0 +1,162 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label}（英語）"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "言語"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "言語：{language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "このページは AI が翻訳しました。<report>GitHub で翻訳の誤りを報告（英語）</report>。GitHub アカウントが必要です。"
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "アカウント"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "マイアカウント"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "アカウント：{name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "アカウントを読み込んでいます…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "ログイン"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "アカウントを作成"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "パスワードをお忘れですか？"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "アカウントを管理"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "ログアウト"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "時刻と気温"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "現地時刻：{time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "現地時刻を読み込んでいます…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "サイト訪問数：{value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "取得できません"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "集計中…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "累計 {lifetime}、今日 {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "現在の天気を読み込んでいます…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "{time} 更新"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "新しいビルドの通知"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "新しいビルドが公開されたら、ブラウザーに通知が届きます。"
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "このブラウザーは新しいビルドの通知に対応していません。"
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "ブラウザーの通知を準備しています…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "通知はオンになりませんでした。いつでもやり直せます。"
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "新しいビルドの通知はまだ設定されていません。"
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "登録を保存できませんでした。"
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "{product} の新しいビルドの通知をオンにしました。"
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "新しいビルドの通知をオンにできませんでした。"
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "新しいビルドの通知をオフにしています…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "{product} の新しいビルドの通知はオフです。"
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "登録を解除できませんでした。"
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "新しいビルドの通知をオフにできませんでした。"
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "処理しています…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "新しいビルドを通知する"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "通知をオフにする"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "{name} でログイン中"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "ご自身のアカウント"
+  }
+}

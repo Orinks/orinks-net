@@ -1,0 +1,90 @@
+{
+  "meta.description": {
+    "en": "A television station where every voice is a computer's.",
+    "t": "Телеканал, где каждый голос принадлежит компьютеру."
+  },
+  "intro": {
+    "en": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+    "t": "Телеканал, где каждый голос принадлежит компьютеру: певцы VocalWriter, DECtalk, чип SSI-263 и Microsoft Sam, Mike и Mary."
+  },
+  "afterHours.body": {
+    "en": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+    "t": "Целая ночь телевидения, от начала до конца вещания: ситком, мультфильмы, документальный фильм, история любви, новости, история о призраках и космическая драма."
+  },
+  "afterHours.length#few": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} выпуска, {minutes} мин."
+  },
+  "afterHours.length#many": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} выпусков, {minutes} мин."
+  },
+  "afterHours.length#one": {
+    "en": "{count} segment, {minutes} minutes.",
+    "t": "{count} выпуск, {minutes} мин."
+  },
+  "afterHours.length#other": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} выпуска, {minutes} мин."
+  },
+  "afterHours.listen": {
+    "en": "Listen to <name>After Hours</name>",
+    "t": "Слушать <name>After Hours</name>"
+  },
+  "grimatonics.body": {
+    "en": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+    "t": "Мрачные детские стишки, спетые а капелла, каждый перенесён из своего времени в наше."
+  },
+  "grimatonics.length#few": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} песни, {minutes} мин."
+  },
+  "grimatonics.length#many": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} песен, {minutes} мин."
+  },
+  "grimatonics.length#one": {
+    "en": "{count} song, {minutes} minutes.",
+    "t": "{count} песня, {minutes} мин."
+  },
+  "grimatonics.length#other": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} песни, {minutes} мин."
+  },
+  "grimatonics.listen": {
+    "en": "Listen to <name>Grimatonics</name>",
+    "t": "Слушать <name>Grimatonics</name>"
+  },
+  "player": {
+    "en": "Player",
+    "t": "Плеер"
+  },
+  "player.help": {
+    "en": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+    "t": "Перейдите клавишей Tab к шкале времени, первому элементу плеера. Там ваша программа экранного доступа переключится в режим редактирования, и обычные клавиши заработают: Left и Right перематывают на 10 секунд назад и вперёд, Page Up и Page Down на 30 секунд, Home и End переходят в начало и в конец, а Space запускает или ставит на паузу. Если вы попали туда при чтении, включите режим редактирования сами (NVDA+Space)."
+  },
+  "player.notes": {
+    "en": "Notes for <title>{title}</title>",
+    "t": "Заметки к <title>{title}</title>"
+  },
+  "cast": {
+    "en": "Cast",
+    "t": "Состав"
+  },
+  "credits": {
+    "en": "Credits",
+    "t": "Создатели"
+  },
+  "sources": {
+    "en": "Sources",
+    "t": "Источники"
+  },
+  "download": {
+    "en": "Download <title>{title}</title> (MP3, {size} MB)",
+    "t": "Скачать <title>{title}</title> (MP3, {size} МБ)"
+  },
+  "castLine": {
+    "en": "<voice>{name}:</voice> {roles}",
+    "t": "<voice>{name}:</voice> {roles}"
+  }
+}

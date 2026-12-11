@@ -1,0 +1,74 @@
+{
+  "site.description": {
+    "en": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Trang web của Joshua Tubbs: YouTuber, streamer Twitch, người mê mô phỏng bay và người cổ vũ cho khả năng tiếp cận."
+  },
+  "skipLink": {
+    "en": "Skip to main content",
+    "t": "Chuyển đến nội dung chính"
+  },
+  "nav.label": {
+    "en": "Primary",
+    "t": "Chính"
+  },
+  "nav.home": {
+    "en": "Home",
+    "t": "Trang chủ"
+  },
+  "nav.whatsNew": {
+    "en": "What's New",
+    "t": "Có gì mới"
+  },
+  "nav.about": {
+    "en": "About",
+    "t": "Giới thiệu"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "t": "Liên hệ"
+  },
+  "nav.playlists": {
+    "en": "Playlists",
+    "t": "Danh sách phát"
+  },
+  "nav.projects": {
+    "en": "Projects",
+    "t": "Dự án"
+  },
+  "nav.games": {
+    "en": "Games",
+    "t": "Trò chơi"
+  },
+  "nav.gameMods": {
+    "en": "Game Mods",
+    "t": "Bản mod trò chơi"
+  },
+  "nav.projectsOverview": {
+    "en": "Project Overview",
+    "t": "Tất cả dự án"
+  },
+  "nav.gamesOverview": {
+    "en": "Games Overview",
+    "t": "Tất cả trò chơi"
+  },
+  "nav.gameModsOverview": {
+    "en": "Game Mods Overview",
+    "t": "Tất cả bản mod"
+  },
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (tiếng Anh)"
+  },
+  "footer.heading": {
+    "en": "Site footer",
+    "t": "Chân trang"
+  },
+  "footer.social": {
+    "en": "Social links",
+    "t": "Mạng xã hội"
+  },
+  "footer.copyright": {
+    "en": "Copyright 2026 Josh's Domain.",
+    "t": "Copyright 2026 Josh's Domain."
+  }
+}

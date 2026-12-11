@@ -118,11 +118,24 @@ deploy key stays a CI secret; it is never a Worker value.
 
 ## Workers AI (`AI`)
 
-Both Workers carry a Workers AI binding named `AI`. It is for The Mile
-Marker's writers. Only `POST /api/freight-fate/news/write` uses it, and that
-endpoint answers only requests signed with `GAMES_SERVER_SECRET`
-(`lib/freight-fate-paper-writer-sign.ts`). The preview Worker has no secret,
-so its endpoint answers 503.
+Both Workers carry a Workers AI binding named `AI`. Two things use it.
+
+- The Mile Marker's writers. Only `POST /api/freight-fate/news/write` calls
+  the model for them, and that endpoint answers only requests signed with
+  `GAMES_SERVER_SECRET` (`lib/freight-fate-paper-writer-sign.ts`). The
+  preview Worker has no secret, so its endpoint answers 503.
+- Mail translation (`lib/message-translate.ts`). A contact form message
+  (`/api/contact`) or the player's own words in a problem report
+  (`/api/problem-reports`) is sent to `@cf/google/gemma-4-26b-a4b-it` in one
+  call. The model names the language and translates. A message in another
+  language reaches the inbox with the English first and the original below
+  it. An English message is mailed as before. The call runs only after the
+  form's checks pass, waits at most 10 seconds, and skips text over 8,000
+  characters. On a timeout, an error or an answer it cannot read, the mail
+  goes out as written with one line saying the translation was not
+  available. A spent daily allowance is such an error. Logs and attached
+  files are never sent to the model. Both Workers translate, the preview
+  included.
 
 Local and test runs must never call the model. Workers AI has no local copy:
 a call from `vite dev` or a test would run on Cloudflare and use the real

@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { FreightFateDriversBoardLive } from "@/components/FreightFateDriversBoardLive";
+import { PageText } from "@/components/i18n/PageText";
+import { presenceWords } from "@/lib/freight-fate-drivers-i18n";
 import { getFreightFatePresenceBoardSnapshot } from "@/lib/freight-fate-online";
+import { linkTo } from "@/lib/i18n/links";
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator } from "@/lib/i18n/messages";
 
 /** The "who's on duty" list, embedded on the Freight Fate page.
  *
@@ -27,7 +32,8 @@ import { getFreightFatePresenceBoardSnapshot } from "@/lib/freight-fate-online";
  * - Reachable with nobody driving: its own wording, never the failure wording.
  *   An empty road is real information.
  */
-export async function FreightFateDriversBoard() {
+export async function FreightFateDriversBoard({ locale = "en" }: { locale?: Locale } = {}) {
+  const t = getTranslator(locale, "ff-board");
   let board = null;
 
   try {
@@ -37,11 +43,8 @@ export async function FreightFateDriversBoard() {
     // so. No live region -- this is server-rendered, present at first paint,
     // and never changes while the page is open.
     return (
-      <BoardSection>
-        <p>
-          We can&apos;t show who&apos;s on duty right now. This doesn&apos;t affect your game or
-          your driver profile. Check back in a few minutes.
-        </p>
+      <BoardSection heading={t("board.heading")}>
+        <p>{t("board.unreachable")}</p>
       </BoardSection>
     );
   }
@@ -50,11 +53,14 @@ export async function FreightFateDriversBoard() {
     return null;
   }
 
+  const directory = linkTo(locale, "/freight-fate/drivers", t("board.directoryLink"));
   return (
-    <BoardSection>
-      <FreightFateDriversBoardLive initial={board} />
+    <BoardSection heading={t("board.heading")}>
+      <PageText locale={locale} namespaces={["ff-board"]}>
+        <FreightFateDriversBoardLive initial={board} words={locale === "en" ? undefined : presenceWords(locale)} />
+      </PageText>
       <p>
-        <Link href="/freight-fate/drivers">Driver directory</Link>
+        <Link href={directory.href}>{directory.label}</Link>
       </p>
     </BoardSection>
   );
@@ -68,11 +74,11 @@ export async function FreightFateDriversBoard() {
  * home status panel) names its own section for the same reason, and this is
  * the one whose contents move on their own.
  */
-function BoardSection({ children }: { children: React.ReactNode }) {
+function BoardSection({ children, heading }: { children: React.ReactNode; heading: string }) {
   return (
     <section aria-labelledby="drivers-on-duty-heading" className="py-8">
       <h2 className="mb-4 text-2xl font-bold text-ink" id="drivers-on-duty-heading">
-        Drivers on duty
+        {heading}
       </h2>
       <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold prose-li:my-1">
         {children}

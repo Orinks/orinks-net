@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "Abilene'e teslim edilen bir yük."
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "Baskı altında"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "El frenini indirmeden önce havayı tam doldurdun."
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "Alaska'ya teslim edilen bir yük."
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Alaska Highway'in Dawson Creek'ten Delta Junction'a kadar her etabı tek bir kariyerde sürüldü."
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "Alberta'ya teslim edilen bir yük."
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "Her yerde bulundum"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "Haritadaki her bölgede yük taşıdın."
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "Hız treni"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "Tek bir rotada düzlükler, tepeler ve gerçek bir dağ inişi."
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "Full donanım"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "Katalogdaki her yükseltme, takıldı."
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "Sabah Amarillo"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "Sabah Amarillo'ya teslim edilen bir yük."
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "Anchorage'a teslim edilen bir yük."
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "Vadiye dönüş"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "Appalachia'ya teslim edilen bir yük, keman ezgileri gibi kıvrılan yollarda."
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "Biri Teşekkür Etti"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "Kamyon Şoförlerini Takdir Haftası'nda teslim edilen bir yük."
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "Kimsenin enayisi değil"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "1 Nisan'da bir teslimat. Yük gerçekti."
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "Kendi numaralarınla"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "Kendi yetkin aktif. Senin yükün, senin fiyatların ve senin riskin."
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Bakersfield sokakları"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "Bakersfield'a teslim edilen bir yük."
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "Maaşla Baton Rouge"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "Baton Rouge'a teslim edilen bir yük."
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "Patron maaşı"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "4.000 dolardan fazla kazandıran tek bir yük."
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham, sabah 8.30"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "Sabah, kahve etkisini göstermeden Birmingham'a giden bir yük."
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "Dönmek için kırk dönüm"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "Dorsesiz bir çekici hareketi. Dönmek çok daha az yer istiyor."
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "British Columbia'ya ve Atlantik Kanada'ya teslim edilen yükler."
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "Duman, duman, duman"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "Frenleri zayıflayana kadar aşırı ısıttın. Bir sonraki tepede daha düşük bir vites seç."
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "Kahve Molası, Şoför"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "İlk 30 dakikalık molan, verildi."
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "Kanada'ya teslim edilen bir yük."
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "Tek bir taşıyıcı firma için beş yük; ilk ve son yük arasında en az bir hafta var."
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "Bir taşıyıcı firma sizi çıkardı, bir başkası işe aldı."
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "Eğitim filosundan başka bir taşıyıcı firmaya geçtiniz."
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "28 saatlik sınır içinde teslim edilen, her hayvanı ayakta bir sığır yükü."
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "On sığır yükü teslim edildi."
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "Chattanooga Choo Choo"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "Chattanooga'ya teslim edilen bir yük."
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "Zor bir Noel"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "Noel günü teslim edilen bir yük."
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "İlan Panosu Kadar Güzel"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "Neredeyse hiç yeni hasar olmadan bir teslimat. Kamyon hâlâ bir reklam panosuna yetecek kadar güzel."
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "Fantastik yolculuk"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "Kıtanın çoğunu boydan boya geçen bir sefer."
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "Kırk fincan kahve"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "Yirmi beş adet 30 dakikalık mola verildi."
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "Kırk mil kötü yol"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "Bir yol çalışması alanına girdin."
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "Dakota'nın Black Hills'i"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "Dakota'ya teslim edilen bir yük."
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "Kışın Dalton Highway'den kuzeye taşınan bir yük."
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "Here Comes the Sun"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "Şafak sökmeden yola çıktın."
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "Dalton Highway'in sonundaki Deadhorse'a teslim edilen bir yük."
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "Son anda"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "Neredeyse hiç pay kalmadan zamanında teslim edildi."
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "Dipten çıkış"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "Kamyonu yüzde 75 ya da daha fazla hasardan onardın."
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "Serin su"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "Çöl güneybatısına yaz teslimatı, kapı kolunun yaktığı yerde."
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "Rampada oturmak"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "Sahip-şoför olarak bir gönderici seni ücretsiz sürenin ötesinde bekletti, ve bekleme ücreti aldın."
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "Detroit Rock City"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "Detroit'ten çıkarılan bir yük."
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "Çifte bela"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "İlk çift dorsen, bütün olarak teslim edildi."
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "Kenara kay"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "Kusur kaydı olan bir dorseyi alıcıya götürüp onların sahasında bıraktın."
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "Doğuya doğru"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "Doğuya taşınıp teslim edilen bir yük."
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "Gittiğimiz Yerde Yollara İhtiyacımız Var"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "Yüklü bir kamyonla saatte 88 mil. Zaman yolculuğu yok, sadece bir muhakeme hatası."
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "El Paso City"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "El Paso'ya teslim edilen bir yük. Eski baladlar kırık kalple biter. Seninki bir imzayla bitti."
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "Adım adım"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "Eğitim kamyonundan ilk tercihe kadar filonun her kademesini sürdün."
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "Haritadaki her eyalete bir yük teslim edildi."
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "İlkbaharda Fairbanks'e teslim edilen bir yük."
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "Çiftlikte"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "Bir tarım yükü, teslim edildi."
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "On beş eyalet sınırı"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "15 eyalette teslimat."
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "Büyük tekerler dönüyor"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "Elli teslimat. Pano telsiz adını biliyor."
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "55 süremem"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "Burası Trucker değil, ve 90'ların ortası da değil, Jim Kitchen sana ne söylemiş olursa olsun. Şimdi 88'e çık."
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "Otoyolun tutsağı"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "Elli bin mil sürüldü. Yol artık seni bırakmayacak."
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "İlk kez gümrükten geçtiniz."
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "İlk Gün"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "İlk yükün alındı ve mühürlendi. İlk gün başladı."
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "Kamyoncu"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "Bırak beni"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "Alıcıdaki ilk dorse bırakman. Yüklü dorseyi bıraktın ve boş birini bağladın."
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "İlk yükün teslim edildi ve imzalandı."
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "Breaker, Breaker"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "Sevk panosundan aldığın ilk yük. Bir yük numaran ve gidecek bir yerin var."
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "Bırak ve Bağla"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "İlk dorse değişiminiz. Rampa size bir kapı bulmadan yola çıkmıştınız."
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "Geride"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "İlk geç teslimatın. Prim gitti."
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "Altı gün, tam vaktinde"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "Son tarihten önce bir teslimat."
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "Yuvarlan"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "İlk yükün dorsede ve mühürlü."
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "Kamyon durağı sevgilisi"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "İlk dinlenme tesisin. Otomat arkadaşlıktan memnun kaldı."
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "Evet Memur Bey, Bendim"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "İlk hız cezan."
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "Modifiyeli"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "İlk kamyon yükseltmen."
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "Yeniden yollarda"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "Beş teslimat. Şimdiden bir sonrakini bekleyemiyorsun."
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "Ön camdan dünya"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "Beş yüz teslimat."
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "Ve Beş Yüz Daha"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "Bin milden uzun tek bir sevk."
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "Garajda Ne Boşsa"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "Beş farklı çekici sürdün."
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "Garajda İlk Seçim"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "Büyük yataklı, filonun amiral gemisi sana verildi."
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "Daha yeni demir"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "Sevk sana daha yeni bir çekici verdi."
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "Fort Worth aklına geldi"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "Fort Worth'e teslim edilen bir yük."
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "Dört mevsim"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "Dört mevsimin hepsinde teslimat."
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "Batıl inanç"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "13. Cuma günü, neredeyse hasarsız bir teslimat."
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "Boş depoyla"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "Rampaya neredeyse hiç yakıtın kalmadan vardın."
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "Usta eller"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "Bir garajda yapılan onarım. Kamyon yine ekmeğini kazanıyor."
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "Georgia'ya Gece Yükü"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "Gece Georgia'ya yük. Birinci sınıf bilet yok, sadece bir yatak ve bir termos."
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "Kolay sefer yok"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "1.200 milden fazla, zamanında ve neredeyse hasarsız."
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "Saat ikiye kadar Körfez kıyısı"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "Öğleden sonra saat ikiden önce Gulfport, Mississippi'ye teslim edilen bir yük."
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "Money, Money, Money"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "Kariyerin boyunca yarım milyon dolar kazanıldı."
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "Millerce mil"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "Yarım milyon mil sürüldü."
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "Dizel dumanı, tehlikeli yol"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "Yoldaki bir tehlikeden kurtuldun."
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "Dikkatli taşıyın"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "İlk tehlikeli madde levhalı yükün, kazasız teslim edildi."
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "Big John"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "İlk ağır nakliye yükün, teslim edildi."
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "Büyük teker, top güllesi"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "Ağır yük çekicisini aldın. Tepeler tedirgin, yakıt faturası da."
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "Kapalı kasada elmaslar"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "İlk yüksek değerli yükün, mühürleri sağlam teslim edildi."
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "Eve dönüş"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "Arkanda 10 teslimatla, bir yükü eve getirdin."
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "Ne Çıkarsa Bahtınıza"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "Sahadan bir dorse bağladın ve çevre kontrolünde bir kusur buldun."
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "Houston'a bir gün daha yakın"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "Houston'a teslim edilen bir yük."
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "Dönmeye devam"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "Yüz teslimat."
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "Dünya turu"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "150 şehirde teslimat."
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "Para"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "Bankada 100.000 dolar."
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "Beni Otoyolda Bırakın"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "Yüz bin mil sürüldü."
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "Kantarda Polis"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "Bir denetim geçildi, evrakların ve dingil yüklerin yerinde."
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "Jackson'a gidiyoruz"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "Jackson'a teslim edilen bir yük. Tennessee ya da Mississippi, ikisi de sayılır."
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "Black Bear Road"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "Servis frenine dokunmadan iki mil yokuş aşağı."
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "Hiçbir yere gidemiyorsun"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "Bir seferde bir yol çalışması alanı ve bir trafik sıkışıklığı."
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "Jersey devi"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "New Jersey'ye teslim edilen bir yük, U dönüşleri dahil."
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "Kansas City'ye teslim edilen bir yük."
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "Kentucky mavisi"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "Kentucky'ye teslim edilen bir yük. Çimen mavi, para yeşil."
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Laredo sokakları"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "Sınırdaki Laredo'ya teslim edilen bir yük."
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "Laredo'daki bir aktarma sahasında dorse devredildi."
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "Uzun tren koşuyor"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "İlk paralı yol çift dorse seferiniz. İki uzun dorse, her şerit değişimi yarım mil önceden planlandı."
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "Yarı yol"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "Kariyer seviyesi 15, merdivenin yarısı."
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "Helal olsun"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "Kariyer seviyesi 5. Sevk seni iki kez kontrol etmeyi bıraktı."
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "Yolun sonu"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "Kariyer seviyesi 40, en üst seviye."
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "Kırk saatlik hafta"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "Kariyer seviyesi 10, kıdemli şoför."
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "Yolların kralı"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "Yolun ilerisinde"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "Kariyer seviyesi 35."
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "Kariyer seviyesi 30, zirve."
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "Sayfayı çevir"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "Kariyer seviyesi 3. Bir kasaba daha, ve bu daha iyi ödüyor."
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "Kendi numaraların"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "Kariyer seviyesi 25. Kendi işletme yetkini almaya hak kazandın."
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "Zor bir günün gecesi"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "Sefer saatinde bir günden uzun süren tek bir sevk."
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "Hayat bir otoyol"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "900 milden uzun tek bir yüklü sefer."
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "Sisli Dağ Yolu"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "Yoğun siste ya da fırtınada sürdün."
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "Dikiz Aynasında Lubbock"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "Lubbock'tan bir yükle ayrıldın."
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "Vites değiştirme"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "Manuel şanzımanla bir sefer yaptın."
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "Yuvarlan, Big Mama"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "Yasal ağırlık sınırına yakın bir yük, ve kantar geçirdi."
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "Highwayman"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "Kariyer seviyesi 20."
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "Memphis'e teslim edilen bir yük."
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "Yeniden eyerde"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Lou yardımcı şoförünüz olarak çıkageldi; Meridian Freight Lines'tan, kimsenin pek inanmadığı bir hikâyeyle döndü."
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "Gece yarısından sonra"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "Gece yarısı ile sabah 4 arasında teslim edilen bir yük."
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "Bir milyon mil uzakta"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "Bir milyon mil sürüldü."
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "Montana'nın vahşi gökleri"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "Montana'ya teslim edilen bir yük, radyonun gökyüzünden önce bittiği yerde."
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "Otuz gün"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "Kariyer saatinde tam bir ay."
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "Wolf Creek Geçidi"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "Bir dağ inişi, ve yük neredeyse hasarsız indi."
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "Yola devam"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "Bir sevk, dört ya da daha fazla koridor, baştan sona sürüldü."
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "Zorlu yolculuk"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "Tek bir rotada üç eyalet."
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Muskogee'de gurur"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "Muskogee, Oklahoma'ya teslim edilen bir yük."
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "On yıllık kasaba"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "Nashville'e teslim edilen bir yük. Söz yazarları burada yıllarca bekler, senin yükün ilk denemede girdi."
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "Yasayla Hiç Kavga Etmediniz"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "Ceza almadan elli teslimat."
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "Haynesville Woods"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "Kuzey New England'a teslim edilen bir yük, don kabarmaları dahil."
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "City of New Orleans"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "New Orleans'a teslim edilen bir yük."
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "Geri Sayımda Çalışırken"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "Yılbaşı gününün ilk saatlerinde bir teslimat. Onlar geri saydı, sen mil taşlarını saydın."
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "Night Moves"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "Gece yarısı ile sabah 4 arasında teslim edilen on yük."
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "Bedava yolculuk"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "Geçiş ücreti olmadan 300 milden fazla yüklü yol."
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "Sekoyaların arasında"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "California'nın en kuzeyine teslim edilen bir yük, sekoyaların bir dorseyi küçük gösterdiği yerde."
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "Nova Scotia'dan çıkarılan bir yük."
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "Yola bir tane daha"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "Gece yarısından sonra, az yakıtla, kaygan yolda zamanında teslim edildi."
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "Ruhsatta Sizin Adınız"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "Sözleşmeli sahip-şoför olarak katıldın."
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "İşler yolundayken"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "Üst üste beş teslimat zamanında, neredeyse hasarsız ve cezasız."
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "Sen Phoenix'e vardığında"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "Phoenix'e teslim edilen bir yük. Çöl hiç serinlemedi."
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "Batının beyaz çamları"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "Pasifik Kuzeybatı'ya teslim edilen bir yük, yağmurun kendi programı olduğu yerde."
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "Liman ışıkları"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "Bir limandan çıkardığın ilk konteyner."
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "Hiçbir Dağ Yeterince Yüksek Değil"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "Öngörülü hız sabitleyici dik bir yokuştan önce hız kazandı."
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "Kasayı patlatmak"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "Bankada 250.000 dolar."
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "Sonsuz otoyol"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "İki yüz elli bin mil sürüldü."
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "Kışın Quebec eyaletine teslim edilen bir yük."
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "Bütün Frekansları Dolaştınız"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "25 farklı istasyona ayar yaptın."
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "Parazitin İçinde Bir Yerde"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "Bir istasyonu menzil dışına çıkıp sönene kadar dinledin."
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "Meksika radyosu"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "Normal menzilinin çok dışında bir istasyon yakaladın."
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "Radar Love"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "Bir istasyon üç eyalet boyunca seninle kaldı."
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "Yağmuru kim durdurur"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "Yağmurda sürdün."
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "Soğuk, soğuk yük"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "İlk frigorifik yükün, sıcaklık sabitken teslim edildi."
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "Bu dorseyi kendin al"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "Bir dorsede kusur bulup reddettin."
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "Hünerini göster"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "İtibar 90 ya da üstü."
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "34 saatlik bir yeniden başlatma yaptınız."
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "Ana terminalinizde bir yeniden başlatma yaptınız."
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "Başladığınız Yere Geri"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "Bir sonraki yükün doğrudan geldiğin şehre geri gitti."
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "Arıza"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "Arıza yaptın, yol yardımını bekledin ve seferi bitirdin."
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "Sürmeye devam"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "İlk yakıt alımın, terminalde ya da yolda."
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "66'da keyif"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "Eski Route 66 üzerindeki iki kasaba arasında bir sefer."
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "Folsom'u geçip özgürce"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "Sacramento'ya teslim edilen bir yük. Folsom'u geçip yuvarlanmaya devam ettin."
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "Saginaw'a teslim edilen bir yük."
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "San Antonio Rose"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "San Antonio'ya teslim edilen bir yük."
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "Saskatoon'a teslim edilen bir yük."
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "Ağırlık, beş kez"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "Kariyerin boyunca geçilen beş denetim."
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "Bilmeliydin"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "Bir seferde iki hız cezası."
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "Zincirli ve Kontrollü"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "İlk açık kasa yükün, bütün zincirleri hâlâ gergin teslim edildi."
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "İşçinin doktorası"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "Bir ehliyet kursunu kendin ödedin."
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "Hâlâ hareket hâlinde"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "75 şehirde teslimat."
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "On altı ton"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "Tek bir yükte on altı ton. Sevk şimdiden daha fazlasını istiyor."
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "Altmış Dokuz Yazı"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "Tam bir mil boyunca tam olarak saatte 69 mil. Ne yaptığını biliyorsun."
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "Annen seni uyarmıştı"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "Yorgunluk direksiyonu almadan yatağa gittin."
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "Beşe iki"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "Yatakta on saat, ve on bir saat daha yola hazırsın."
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "Güneye doğru"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "Güneye çok uzaklara giden bir teslimat."
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "Otoyol polisine iş yok"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "Bütün bir sefer boyunca tek bir hız cezası yok."
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "Temiz kaçış"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "300 milden fazla, zamanında, neredeyse hasarsız ve cezasız."
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "Alaska'nın ilkbahar ağırlık sınırları altında teslim edilen bir yük."
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "Vaat edilmiş topraklar"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "Yükle geçtiğin ilk eyalet sınırı."
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "Fırtınadaki atlılar"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "Bir gök gürültülü fırtınada sürdün."
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "Bir cumartesi akşamı 6 ile gece yarısı arasında Sudbury'ye teslim edilen bir yük."
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "Highway 17, Sault Ste. Marie'den Thunder Bay'e kadar Lake Superior kıyısı boyunca, kasım ayında sürüldü."
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "Nitro Ekspres"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "İlk tanker yükün, teslim edildi. Çalkantı bütün yol boyunca itti."
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "Ne Uzun, Ne Tuhaf Bir Yol"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "On teslimat. Hikâyeler birikmeye başladı."
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "On-dört günü"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "4 Ekim'de, ten-four gününde hesabı kapatılan bir yük."
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "Uzun beyaz çizgi"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "On bin mil sürüldü."
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "Bütün Yükleriniz Texas'ta"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "Teksas Üçgeni içinde alınıp teslim edilen bir yük."
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "Otuz Eyalet ve Devam"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "30 eyalette teslimat."
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "Beyaz çizgi ateşi"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "Bin mil sürüldü. Artık sana da bulaştı."
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "Yuvarlan tır, yuvarlan"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "Üç yüz teslimat."
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "Nereye gidersen git"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "Üç taşımacılık bölgesinde çalıştın."
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "Kendi Garajınız"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "Üç çekicin var. Sigorta dosyası buna filo diyor."
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "Hayatını sürüp gidiyorsun"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "Bütün bir sefer boyunca galon başına 8 milden iyi yakıt tüketimi."
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "Kuruş kuruş"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "İlk geçiş ücretin, ödendi."
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "Saygı"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "İtibarın zirveye ulaştı. Kanal telsiz adını biliyor, sevk de sözüne güveniyor."
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "Trafik sıkışıklığı"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "Yoğun trafiğe girdin."
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "Ranzadaki Öğretmen"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "Eğitim sınıfınızı yöneten Ray, nasıl yetiştiğinizi görmek için bir yükte sizinle yolculuk etti."
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "Tam kuzey"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "Kuzeye çok uzaklara giden bir teslimat."
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "Tulsa zamanı"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "Tulsa'ya zamanında teslim edilen bir yük."
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "Gezgin"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "25 şehirde teslimat."
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "Hattın biraz ilerisinde"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "Yirmi beş teslimat."
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "Her seferinde bir yük"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "Bankada 25.000 dolar, her seferinde bir yükle."
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "Uzun oyun"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "İki yüz teslimat."
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "Viva Las Vegas"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "Las Vegas'a teslim edilen bir yük. Sadece şerit birleşirken kumar oynadın."
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Russell County sınırı"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "Virginia'ya teslim edilen bir yük."
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "Waco'ya vardım"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "Waco'ya neredeyse hasarsız teslim edilen bir yük."
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "Fırtınalar sürmez"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "Her türlü havada sürdün."
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "Batıya doğru"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "Batıya taşınıp teslim edilen bir yük."
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "Whittier tüneline girdiniz."
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita, hatta"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "Wichita'ya teslim edilen bir yük. Bir hat işçisi el salladı."
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Winslow'da bir köşe"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "Winslow, Arizona'ya teslim edilen bir yük."
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "Aralığı atlattım"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "Ocak ya da şubatta teslim edilen bir yük."
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "Dört güçlü rüzgâr"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "Karda, buzda ya da güçlü rüzgârda sürdün."
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "Bizon diyarı"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "Wyoming'e teslim edilen bir yük. Rüzgâr, antiloplar ve sıfır trafik."
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "otomotiv parçaları"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "dökme malzemeler"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "ambalajlı sanayi kimyasalları"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "soğutulmuş gıda"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "soğutulmuş mallar"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "inşaat malzemeleri"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "konteynerler"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "electronics"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "tarım girdileri"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "taze gıda"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "dökme yakıt"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "genel yük"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "tahıl"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "levhalı tehlikeli madde"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "sıvı gıda ürünleri"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "canlı sığır"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "kereste ve kâğıt ürünleri"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "ağır makineler"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "kargo yükü"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "çift dorseli kargo yükü"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "liman konteynerleri"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "soğuk zincir ürünleri"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "perakende ürünler"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "çelik ürünleri"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "paralı yolda çift dorseli yük"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "Kariyer ve Rütbe"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "Gizli Hazineler"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "Haritadaki Yerler"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "Radyo ve Şarkı Kasabaları"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "Yolda"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "Hava ve Takvim"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "İş Günü"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "çift dorse"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "açık kasa yük bağlama"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "tehlikeli madde"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "ağır yük"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "yüksek değerli"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "canlı hayvan taşıma"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "manuel vites"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "refrigerated"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "tanker aracı"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "TWIC liman kartı"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "garajda ilk seçim"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "uzun yol filosu"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "seçkin filo"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "bölgesel filo"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "standart saha"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "Yetki Belgesi Hazırlık Adayı"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "Yetki Belgesine Hazır Şoför"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "İşletme Hazırlık Şoförü"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "Taşıyıcının Seçkin Şoförü"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "Taşıyıcının Ömürlük Şoförü"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "Taşıyıcı Firma Mentor Şoförü"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "İlk Tercih Taşıyıcı"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "Firma Kariyeri Gazisi"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "Firma Filo Kaptanı"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "Sözleşmeli Taşıyıcı"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "Sözleşmeli Yük Kurucusu"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "Ana Taşıyıcı"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "Daimi Taşıyıcı"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "Sadık Firma Şoförü"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "Doğrudan Yük Hazırlığı"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "Seçkin Filo Şoförü"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "Şoför Konseyi Başkanı"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "Şoför Konseyi Üyesi"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "Şoför Eğitmeni"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "Seçkin Uzman Firma Şoförü"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "Deneyimli Kendi Tırının Sahibi Şoför"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "Deneyimli Firma Şoförü"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "Filonun Kıdemli Şoförü"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Freight Fate Taşıyıcı Sahibi"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Freight Fate Firma Şoförü"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Freight Fate Bağımsızı"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Freight Fate Yol Kaptanı"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "Ağır Yük Şoförü"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "Yüksek Değerli Yük Şoförü"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "Bağımsız Yetki Belgeli Şoför"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "Baş Firma Şoförü"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "Baş Şoför Eğitmeni"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "Filonun Baş Şoförü"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "Taşıyıcıya Bağlanma Adayı"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "Taşıyıcıya Bağlı Kendi Tırının Sahibi Şoför"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "Uzun Yol Firma Şoförü"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "Usta Taşıyıcı Sahibi"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "Usta Firma Şoförü"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "Yeni Firma Şoförü"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "Kendi Tırının Sahibi Şoför Adayı"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "Bağımsız Şoförlerin Mentoru"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "Tercih Edilen Taşıyıcı"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "Seçkin Firma Güzergâhı Şoförü"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "Seçkin Güzergâh Şoförü"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "Seçkin Güzergâh Şoförü"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "Bölgesel Firma Şoförü"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "Bölgenin Müdavimi"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "Yol Ekibi Kaptanı"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "Yol Ekibi Şoförü"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "Direksiyon Sınavı Görevlisi"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "Güvenlik Komitesi Şoförü"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "Kıdemli Taşıyıcı Sahibi"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "Filonun Kıdemli Mentoru"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "Filonun Kıdemli Müdavimi"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "Kıdemli Yol Ekibi Kaptanı"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "Yerleşik Kendi Tırının Sahibi Şoför"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "Tek Başına Firma Şoförü"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "Uzman Firma Şoförü"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "Özel Dorse Şoförü"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "En Kıdemli Firma Şoförü"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "Tır Satın Alma Adayı"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "Dorse Stratejisi Sahibi"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "Emektar Taşıyıcı Sahibi"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "Usta Firma Şoförü"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "Usta Bağımsız Şoför"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "Saha Stajyeri"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "aero kruvazör"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "büyük yataklı konvansiyonel"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "önden kabinli dönüş"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "centurion uzun kaput"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "krom atölye özel"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "şehir mekiği"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "kıta seferi"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "derin yataklı özel yapım"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "rampa gezgini"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "kuru şimşek"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "tarla yolu emekçisi"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "granit yokuş kralı"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "elden düşme yataklı kabin"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "ağır yük tırı"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "üst donanım yataklı kabin"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "otoyol dairesi"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "uzun yol orta tavan"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "gece yarısı uçanı"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "orta tavanlı koşucu"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "dağ donanımlı tır"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "gece bayrağı aero"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "eski uzun burun"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "sahip donanımlı gösteri tırı"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "sade konvansiyonel"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "lüks yataklı kabin"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "sırt yataklı kabin"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "standart tır"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "kısa burunlu kısa mesafe tırı"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "gümüş aero"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "çelik taşıyıcı"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "zirve amiral gemisi"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "gün batımı kabini"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "eğitim günlük kabini"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "geniş süzülen tur tırı"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "saha katırı"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "Главная"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Добро пожаловать на сайт Джошуа Таббса: ютубера, стримера на Twitch, любителя авиасимуляторов и популяризатора доступности."
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Джошуа Таббс — <youtube>ютубер</youtube> и <twitch>стример на Twitch</twitch>, а ещё он иногда <stories>пишет рассказы</stories>."
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "Ссылки на соцсети есть на странице <about>Обо мне</about>. А ещё здесь собраны проекты и игры."
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "Смотреть проекты"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "Смотреть игры"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "Избранные проекты"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "Последние события"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "Публичная активность избранных проектов, недавно прослушанная музыка и посты в Mastodon."
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "Код"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "Музыка"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "Соцсети"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "Активность в коде сейчас недоступна."
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "Изменения плейлистов Spotify сейчас недоступны."
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "Музыкальная активность сейчас недоступна."
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "Чтобы музыкальная активность появилась здесь, нужны учётные данные Last.fm."
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "Посты из Mastodon сейчас недоступны."
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "Релиз"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "Коммит"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "Трек"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "Добавлен в плейлист"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "Пост"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "Прослушан {date}"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "Добавлен {date}"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "Опубликован {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "Страница {project}"
+  }
+}

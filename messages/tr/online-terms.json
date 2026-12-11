@@ -1,0 +1,114 @@
+{
+  "governing": {
+    "en": "This is a translation. If it differs from the <english>English version</english>, the English version applies.",
+    "t": "Bu bir çeviridir. <english>İngilizce sürümden</english> farklıysa İngilizce sürüm geçerlidir."
+  },
+  "privacy.metaTitle": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate çevrim içi özellikleri"
+  },
+  "privacy.title": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate çevrim içi özellikleri"
+  },
+  "privacy.sharingTitle": {
+    "en": "Profile sharing",
+    "t": "Profil paylaşımı"
+  },
+  "privacy.sharing1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Şoför adınızı, doğrulanmış güncel kariyerinizi ve özgeçmişinizi, tüm hesabınızın başarımlarını, görev durumunuzu ve yol günlüğü yazılarınızı orinks.net'te yayımlar. orinks.net'teki haftalık şoför gazetesi kariyeriniz hakkında adınızı vererek yazabilir. Buna tamamladığınız teslimatların yük türü ve şehirleri, zincir zorunluluğu altında taşıdığınız yükler ve sürüş sicilinize işlenenler dahildir: cezalar, ciddi ihlaller, ağır suçlar, sürüş yasağı kararları, kazalar, yük hasar talepleri, bir taşıyıcı firmadan çıkarılma ve bir kredi verenin el koyduğu tır. Profil paylaşımını kapatırsanız gazetenin eski sayıları dahil bunların hepsi herkese açık sayfalardan kaldırılır. Daha önce alınan veriler saklanmaya devam edebilir ve paylaşımı yeniden açarsanız tekrar görünebilir."
+  },
+  "privacy.sharing2": {
+    "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
+    "t": "Güncel kariyerinizi oyunda gerçekten yaptıklarınız belirler. Bir iş kabul etmek, bir sürüşe başlamak, bir teslimatı tamamlamak ya da ekipmanı veya işletme durumunu değiştirmek o kariyeri güncel kariyer yapar. Bir kariyere göz atmak, onu açmak veya yüklemek onu değiştirmez."
+  },
+  "privacy.sharing3": {
+    "en": "Current cash, available credit, precise location, the cargo and destination of a load you are still hauling, customer, cargo value, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Şunlar gizli kalır: şu anki paranız, kullanılabilir krediniz, kesin konumunuz, hâlâ taşıdığınız bir işin yükü ve varış noktası, müşteri, yükün değeri, yorgunluk, çalışma ve dinlenme sürelerinizin tam durumu ve sevkiyattaki itibarınız."
+  },
+  "privacy.sharingBefore1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Şoför adınızı, doğrulanmış güncel kariyerinizi ve özgeçmişinizi, tüm hesabınızın başarımlarını, görev durumunuzu ve yol günlüğü yazılarınızı orinks.net'te yayımlar. Profil paylaşımını kapatırsanız bunlar herkese açık sayfalardan kaldırılır. Daha önce alınan veriler saklanmaya devam edebilir ve paylaşımı yeniden açarsanız tekrar görünebilir."
+  },
+  "privacy.sharingBefore3": {
+    "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Şunlar gizli kalır: şu anki paranız, kullanılabilir krediniz, kesin konumunuz, tam yük, müşteri, yükün değeri, varış noktası, yorgunluk, çalışma ve dinlenme sürelerinizin tam durumu ve sevkiyattaki itibarınız."
+  },
+  "privacy.backupTitle": {
+    "en": "Cloud Backup",
+    "t": "Bulut yedeği"
+  },
+  "privacy.backup1": {
+    "en": "Cloud Backup remains private and is separate from Profile sharing. It automatically keeps up to ten careers for restore, removing the oldest inactive cloud career when space is needed.",
+    "t": "Bulut yedeği gizli kalır ve profil paylaşımından ayrıdır. Geri yüklemek için en fazla on kariyeri otomatik olarak saklar. Yer gerektiğinde en uzun süredir kullanılmayan bulut kariyerini kaldırır."
+  },
+  "privacy.backup2": {
+    "en": "Cloud retention only changes the backups stored online. It never deletes a career stored on your computer, including when you restore an older cloud backup.",
+    "t": "Bu sınır yalnızca çevrim içi saklanan yedekleri etkiler. Daha eski bir bulut yedeğini geri yüklediğinizde bile bilgisayarınızda kayıtlı bir kariyeri asla silmez."
+  },
+  "privacy.deleteTitle": {
+    "en": "Deleting your orinks.net account",
+    "t": "orinks.net hesabınızı silme"
+  },
+  "privacy.delete1": {
+    "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
+    "t": "Şoförünüz, bulut yedekleriniz, yol günlüğünüz ve başarımlarınız siteden kaldırılır. Bilgisayarınızda kayıtlı kariyerlere dokunulmaz."
+  },
+  "privacy.back": {
+    "en": "<setup>Back to Freight Fate online setup</setup>.",
+    "t": "<setup>Freight Fate çevrim içi kurulumuna dön</setup>."
+  },
+  "rules.metaTitle": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate çevrim içi kuralları"
+  },
+  "rules.title": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate çevrim içi kuralları"
+  },
+  "rules.namingTitle": {
+    "en": "Naming rules",
+    "t": "Ad kuralları"
+  },
+  "rules.rule1": {
+    "en": "No slurs or hate speech.",
+    "t": "Hakaret veya nefret söylemi yok."
+  },
+  "rules.rule2": {
+    "en": "No names of hate figures, and no hate symbols or their number codes.",
+    "t": "Nefretle anılan kişilerin adları, nefret sembolleri veya bunların sayı kodları yok."
+  },
+  "rules.rule3": {
+    "en": "No profanity or sexual content.",
+    "t": "Küfür veya cinsel içerik yok."
+  },
+  "rules.rule4": {
+    "en": "No impersonating real people, other players, or Freight Fate staff. A famous name on its own is fine, but a driver can't claim to be that person or use the name to mislead anyone.",
+    "t": "Gerçek kişilerin, diğer oyuncuların veya Freight Fate ekibinin kimliğine bürünmek yok. Ünlü bir ad tek başına sorun değildir, ama bir şoför o kişi olduğunu iddia edemez veya adı kimseyi yanıltmak için kullanamaz."
+  },
+  "rules.rule5": {
+    "en": "No harassment or targeting of other players.",
+    "t": "Diğer oyunculara taciz veya saldırı yok."
+  },
+  "rules.rule6": {
+    "en": "Names must include at least three letters.",
+    "t": "Adlarda en az üç harf olmalıdır."
+  },
+  "rules.meaning": {
+    "en": "The rules cover the plain meaning of a name, not just its exact spelling — swapping in numbers or symbols to sneak a banned word past the filter still breaks the rules.",
+    "t": "Kurallar yalnızca bir adın tam yazımını değil, açık anlamını da kapsar: yasaklı bir kelimeyi filtreden kaçırmak için harflerin yerine rakam veya sembol koymak da kurallara aykırıdır."
+  },
+  "rules.breakTitle": {
+    "en": "What happens if a name breaks the rules",
+    "t": "Bir ad kurallara aykırıysa ne olur"
+  },
+  "rules.break1": {
+    "en": "Names are screened when you save them, so a name that breaks these rules is rejected on the spot and never appears publicly. We may also rename or disable any driver whose name we consider abusive, at our discretion and without notice. If a moderator resets your name, the setup page will ask you to choose a new one before your driver appears publicly again.",
+    "t": "Adlar kaydedilirken denetlenir, bu yüzden bu kurallara aykırı bir ad anında reddedilir ve asla herkese açık görünmez. Ayrıca adını kötüye kullanım saydığımız herhangi bir şoförün adını kendi takdirimizle ve önceden haber vermeden değiştirebilir veya şoförü devre dışı bırakabiliriz. Bir moderatör adınızı sıfırlarsa, şoförünüz yeniden herkese açık görünmeden önce kurulum sayfası sizden yeni bir ad seçmenizi ister."
+  },
+  "rules.report": {
+    "en": "To report a name, including one that impersonates you or someone else, use the <contact>contact page</contact>. A reported name may be changed or removed.",
+    "t": "Sizin veya başka birinin kimliğine bürünen adlar dahil, bir adı bildirmek için <contact>iletişim sayfasını</contact> kullanın. Bildirilen bir ad değiştirilebilir veya kaldırılabilir."
+  }
+}

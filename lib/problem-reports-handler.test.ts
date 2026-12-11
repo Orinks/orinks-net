@@ -170,6 +170,26 @@ describe("POST /api/problem-reports/open", () => {
     expect(d.sent).toHaveLength(0);
   });
 
+  it("gives the form's address in the game's language", async () => {
+    const code = "ab".repeat(20);
+    const cases = [
+      [undefined, `https://orinks.net/report/${code}`],
+      ["en", `https://orinks.net/report/${code}`],
+      ["nl", `https://orinks.net/report/${code}`],
+      [42, `https://orinks.net/report/${code}`],
+      ["pl", `https://orinks.net/pl/report/${code}`],
+      ["pt_BR", `https://orinks.net/pt-br/report/${code}`],
+      ["zh_CN", `https://orinks.net/zh-cn/report/${code}`],
+    ] as const;
+    for (const [language, url] of cases) {
+      const open = createOpenHandler(deps({ stage: async () => code }));
+      const body = language === undefined ? sentAhead : { ...sentAhead, language };
+      const response = await open(post(body));
+      expect(response.status).toBe(201);
+      expect(await response.json()).toEqual({ code, url });
+    }
+  });
+
   it("still checks the report and the game", async () => {
     const d = deps();
     const open = createOpenHandler(d);
@@ -265,19 +285,34 @@ describe("POST /api/problem-reports/<code>", () => {
     const d = withDraft({ takesMail: async (domain) => domain !== "nowhere.invalid" });
     const send = createSendHandler(d);
     expect(await (await send(submit({ description: " ", omit: [] }), code)).json()).toEqual({
+      code: "description.missing",
       error: "Say what happened.",
       field: "description",
     });
     expect(await (await send(submit({ description: "x", reply_to: "", omit: [] }), code)).json()).toEqual({
+      code: "replyTo.missing",
       error: "Enter your email address so a reply can reach you.",
       field: "reply_to",
     });
-    expect(await (await send(submit({ description: "x", reply_to: "nobody", omit: [] }), code)).json()).toMatchObject({
+    expect(await (await send(submit({ description: "x", reply_to: "nobody", omit: [] }), code)).json()).toEqual({
+      code: "replyTo.invalid",
+      error: "Enter an email address like name@example.com.",
       field: "reply_to",
     });
     const noMail = await send(submit({ description: "x", reply_to: "me@nowhere.invalid", omit: [] }), code);
     expect(noMail.status).toBe(422);
-    expect(await noMail.json()).toMatchObject({ field: "reply_to" });
+    expect(await noMail.json()).toEqual({
+      code: "replyTo.undeliverable",
+      error: "Email cannot be delivered to that address. Check it.",
+      field: "reply_to",
+    });
+    const long = await send(submit({ description: "é".repeat(20_001), reply_to: "me@example.com", omit: [] }), code);
+    expect(long.status).toBe(413);
+    expect(await long.json()).toEqual({
+      code: "description.long",
+      error: "Shorten what happened to 20,000 characters or fewer. It is 20,001 now.",
+      field: "description",
+    });
     expect((await send(new Request(`https://orinks.net/api/problem-reports/${code}`, { method: "POST", body: "{" }), code)).status).toBe(400);
     // Every refusal above left the draft for the next try.
     expect((await send(submit({ description: "x", reply_to: "me@example.com", omit: [] }), code)).status).toBe(202);
@@ -304,5 +339,66 @@ describe("POST /api/problem-reports/<code>", () => {
     fail = false;
     expect((await send(submit({ description: "x", reply_to: "me@example.com", omit: [] }), code)).status).toBe(202);
     expect((await send(submit({ description: "x", reply_to: "me@example.com", omit: [] }), code)).status).toBe(404);
+  });
+});
+
+describe("translated problem reports", () => {
+  it("puts the English above the player's own words and leaves the logs alone", async () => {
+    const seen: string[] = [];
+    const d = deps({
+      translate: async (description) => {
+        seen.push(description);
+        return { kind: "translated", language: "Russian", subject: "", message: "The dock menu is empty." };
+      },
+    });
+    const response = await createHandler(d)(post({ ...report, description: "Меню погрузки пустое." }));
+    expect(response.status).toBe(202);
+    expect(seen).toEqual(["Меню погрузки пустое."]);
+    const mail = d.sent[0];
+    expect(mail.subject).toBe("[Freight Fate 1.9.6] The dock menu is empty.");
+    expect(mail.text).toBe(
+      [
+        "Translated from Russian by AI. The original follows the translation.",
+        "",
+        "What happened:",
+        "The dock menu is empty.",
+        "",
+        "Original, in Russian:",
+        "Меню погрузки пустое.",
+        "",
+        "App: Freight Fate 1.9.6",
+        "System: windows x86_64",
+        "Crashed on its last run: no",
+        "Reply to: driver@example.com",
+        "",
+      ].join("\n"),
+    );
+    expect(mail.attachments).toEqual([
+      { filename: "session.log", content: Buffer.from("12:00 INFO started\n").toString("base64") },
+    ]);
+  });
+
+  it("sends an English report as before, and an untranslated one with a note", async () => {
+    const plain = deps();
+    await createHandler(plain)(post(report));
+    const english = deps({ translate: async () => ({ kind: "english" }) });
+    await createHandler(english)(post(report));
+    expect(english.sent[0]).toEqual(plain.sent[0]);
+
+    const failed = deps({ translate: async () => ({ kind: "unavailable" }) });
+    await createHandler(failed)(post(report));
+    expect(failed.sent[0].subject).toBe(plain.sent[0].subject);
+    expect(failed.sent[0].text).toBe(
+      `The AI translation was not available, so this is the report as it was sent.\n\n${plain.sent[0].text}`,
+    );
+  });
+
+  it("still emails the report when the translator throws", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    const d = deps({ translate: async () => { throw new Error("boom"); } });
+    const response = await createHandler(d)(post(report));
+    expect(response.status).toBe(202);
+    expect(d.sent[0].text).toContain("The dock menu is empty.");
+    vi.restoreAllMocks();
   });
 });

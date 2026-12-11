@@ -13,6 +13,12 @@ import { clerkMiddleware } from "@clerk/nextjs/server";
 // pages marked static or `revalidate`.
 //
 // A route that ever needs `auth()` on the server has to be added here.
+//
+// The translated copies of these pages (/es/sign-in) are listed too, with
+// the eleven language prefixes written out: the matcher has to be a literal
+// for the build to read it. Keep the list in step with lib/i18n/locales.ts
+// (middleware.test.ts checks). A pattern the build cannot compile makes the
+// middleware run on every page, so test any change to these lines.
 export default clerkMiddleware();
 
 export const config = {
@@ -26,5 +32,11 @@ export const config = {
     "/games/moderation/:path*",
     "/freight-fate/online/setup/:path*",
     "/freight-fate/suggest-a-station/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/sign-in/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/sign-up/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/forgot-password/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/activate/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/games/connect/:path*",
+    "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/freight-fate/online/setup/:path*",
   ],
 };

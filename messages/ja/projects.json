@@ -1,0 +1,278 @@
+{
+  "page.title": {
+    "en": "Projects",
+    "t": "プロジェクト"
+  },
+  "page.intro": {
+    "en": "Desktop apps for weather, file transfers, internet radio, clocks, and API documentation.",
+    "t": "天気、ファイル転送、インターネットラジオ、時計、API ドキュメントのためのデスクトップアプリです。"
+  },
+  "page.downloads": {
+    "en": "Downloads and releases",
+    "t": "ダウンロードとリリース"
+  },
+  "landing.downloads": {
+    "en": "Downloads",
+    "t": "ダウンロード"
+  },
+  "landing.manual": {
+    "en": "User manual",
+    "t": "ユーザーマニュアル"
+  },
+  "landing.highlights": {
+    "en": "Highlights",
+    "t": "主な機能"
+  },
+  "landing.status": {
+    "en": "Status",
+    "t": "状況"
+  },
+  "landing.links": {
+    "en": "Links",
+    "t": "リンク"
+  },
+  "landing.englishOnly": {
+    "en": "{project} is available in English only.",
+    "t": "{project} は英語版のみです。"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub リポジトリ"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "問題を報告する"
+  },
+  "links.orinksGithub": {
+    "en": "Orinks on GitHub",
+    "t": "GitHub の Orinks"
+  },
+  "downloadsPage.title": {
+    "en": "{project} Downloads",
+    "t": "{project} のダウンロード"
+  },
+  "downloadsPage.back": {
+    "en": "Back to {project}",
+    "t": "{project} に戻る"
+  },
+  "downloadsPage.unavailable": {
+    "en": "Public downloads are not available for {project} yet. The project page will link current builds here when there is a release ready to share.",
+    "t": "{project} の公開ダウンロードはまだありません。公開できるリリースができたら、プロジェクトページからここに最新のビルドへのリンクを載せます。"
+  },
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "無料のデスクトップ天気アプリ。さっと確認するときも、じっくり調べるときにも。"
+  },
+  "accessiweather.summary": {
+    "en": "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
+    "t": "AccessiWeather は、予報、警報、詳しい気象データをひとつにまとめた、Windows、macOS、Linux 用のオープンソースのデスクトップアプリです。すべてがはっきり分かれたセクションに収まっているので、必要な情報へすぐに移動できます。"
+  },
+  "accessiweather.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "安定版とナイトリービルドを公開しています。"
+  },
+  "accessiweather.feature.1": {
+    "en": "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
+    "t": "現在の天気、日ごと・時間ごとの予報、荒天の警報を、それぞれ専用のセクションに整理。じゃまになりません。"
+  },
+  "accessiweather.feature.2": {
+    "en": "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
+    "t": "National Weather Service、Open-Meteo、Pirate Weather による米国内と世界各地のデータ。自動モードでは、地域に合った最適な情報源を組み合わせます。"
+  },
+  "accessiweather.feature.3": {
+    "en": "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
+    "t": "天気好きの方には、大気質、UV 指数、航空気象、過去の天気、海上予報、NOAA Weather Radio、NWS の全文テキストを読める Forecaster Notes も。"
+  },
+  "accessiweather.feature.4": {
+    "en": "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
+    "t": "必要に応じて AI による解説と、OpenRouter 経由の Weather Assistant とのチャットも使えます。予報をわかりやすい言葉で知りたいときに。"
+  },
+  "accessiweather.feature.5": {
+    "en": "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+    "t": "デスクトップ通知（サウンドパックは任意）、1 分ごとの降水の推移、状況に合わせて変わる雨の通知。"
+  },
+  "accessiweather.downloads.intro": {
+    "en": "Stable releases and nightly builds for AccessiWeather.",
+    "t": "AccessiWeather の安定版とナイトリービルドです。"
+  },
+  "accessiweather.downloads.choose": {
+    "en": "Use the stable release for the most dependable build, or choose a nightly when you want the newest fixes and are comfortable with development snapshots.",
+    "t": "いちばん安定したビルドがほしいなら安定版を、最新の修正がほしくて開発中のスナップショットでもかまわないならナイトリービルドを選んでください。"
+  },
+  "accessiweather.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. AccessiWeather updates itself in place from inside the AppImage. It downloads the new version, verifies it, and restarts on its own.",
+    "t": "Linux では <strong>Linux AppImage</strong> をダウンロードしてください。Fedora、Ubuntu、Arch、openSUSE など、最近のディストリビューションならどれでも動きます。ファイルに実行権限を付けてから起動してください。AccessiWeather は AppImage の中から自分で更新します。新しいバージョンをダウンロードし、検証して、自動で再起動します。"
+  },
+  "accessiweather.downloads.tarball": {
+    "en": "The Linux tarball remains available for Ubuntu and Debian systems. Tarball updates download and verify themselves, then tell you where the file was saved so you can install it.",
+    "t": "Ubuntu と Debian 向けには、Linux tar.gz アーカイブも引き続き用意しています。この場合、更新は自動でダウンロードと検証を行い、保存先を知らせるので、そこからインストールしてください。"
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "SFTP、FTP、FTPS、WebDAV に対応したデスクトップのファイル転送クライアント。"
+  },
+  "portkeydrop.summary": {
+    "en": "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
+    "t": "PortkeyDrop は SFTP、FTP、FTPS、WebDAV に対応したデスクトップクライアントです。サーバーに接続し、ファイルを移動し、すべての転送を確認できます。"
+  },
+  "portkeydrop.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "安定版とナイトリービルドを公開しています。"
+  },
+  "portkeydrop.maintainerNote": {
+    "en": "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.",
+    "t": "PortkeyDrop は Orinks が始めたプロジェクトで、現在は Nick6489 がメンテナンスし、GitHub で開発を率いています。"
+  },
+  "portkeydrop.feature.1": {
+    "en": "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
+    "t": "SFTP、FTP、FTPS、WebDAV をひとつのクライアントで。いくつものアプリを使い分ける必要はありません。"
+  },
+  "portkeydrop.feature.2": {
+    "en": "Dual-pane layout for local and remote files.",
+    "t": "ローカルとリモートのファイルを並べる 2 ペイン表示。"
+  },
+  "portkeydrop.feature.3": {
+    "en": "Quick Connect and Site Manager keep your saved servers a keystroke away.",
+    "t": "Quick Connect と Site Manager で、保存したサーバーにキーひとつで接続できます。"
+  },
+  "portkeydrop.feature.4": {
+    "en": "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
+    "t": "接続パスワードはシステムの安全なキーリングに保存し、平文でディスクに書き込むことはありません。"
+  },
+  "portkeydrop.feature.5": {
+    "en": "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+    "t": "転送の進み具合、キュー、エラーはシンプルで読みやすいステータス文で表示されるので、いつでも状況がわかります。"
+  },
+  "portkeydrop.downloads.intro": {
+    "en": "Stable releases and nightly builds for PortkeyDrop.",
+    "t": "PortkeyDrop の安定版とナイトリービルドです。"
+  },
+  "portkeydrop.downloads.choose": {
+    "en": "Use the stable release for regular file transfers, or choose a nightly build when you want the newest transfer and accessibility fixes.",
+    "t": "ふだんのファイル転送には安定版を、転送やアクセシビリティの最新の修正がほしいときはナイトリービルドを選んでください。"
+  },
+  "portkeydrop.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The Linux tarball remains available for Ubuntu and Debian systems.",
+    "t": "Linux では <strong>Linux AppImage</strong> をダウンロードしてください。Fedora、Ubuntu、Arch、openSUSE など、最近のディストリビューションならどれでも動きます。ファイルに実行権限を付けてから起動してください。Ubuntu と Debian 向けには、Linux tar.gz アーカイブも引き続き用意しています。"
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "聴いた曲を、必要なときに記録しておけるインターネットラジオ。"
+  },
+  "station-scout.summary": {
+    "en": "Ever caught a song on an internet radio station and thought \"what was that?\" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.",
+    "t": "インターネットラジオで流れた曲に「今のは何？」と思ったことはありませんか。Shazam を開くころには、もう曲は終わっています。Station Scout は、流れた曲を代わりにすべて記録してくれるインターネットラジオプレーヤーです。Radio Browser で局を探したり、URL を直接貼り付けたり、いつもの局を聴いたりできます。"
+  },
+  "station-scout.status": {
+    "en": "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 は Windows、macOS、Linux で使えます。"
+  },
+  "station-scout.audience": {
+    "en": "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    "t": "聴いた記録を残したいときはトラッキングをオンにします。終わったら、ローカルに保存するか Spotify のプレイリストにするかを選べます。必ず聴きたい番組には、局ごとや番組ごとにタイマーを設定できます。トラッキングは自動で始まって止まるので、時計を気にせずお気に入りのネット DJ のセットを記録できます。"
+  },
+  "station-scout.feature.1": {
+    "en": "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
+    "t": "Radio Browser で何千もの局を探せます。ストリームの URL を直接貼り付ければ、何でも再生できます。"
+  },
+  "station-scout.feature.2": {
+    "en": "Tracking is off by default, turn it on whenever you want a listening session logged.",
+    "t": "トラッキングは最初はオフです。聴いた記録を残したいときにオンにしてください。"
+  },
+  "station-scout.feature.3": {
+    "en": "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
+    "t": "トラッキングした回が終わったら、ローカルに保存するか Spotify のプレイリストにするかを選べます。"
+  },
+  "station-scout.feature.4": {
+    "en": "Scrobbles to Last.fm in real time when you want it to.",
+    "t": "必要なら Last.fm にリアルタイムで Scrobble します。"
+  },
+  "station-scout.feature.5": {
+    "en": "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+    "t": "局ごと・番組ごとのタイマーがトラッキングを自動で開始・停止するので、特定の DJ のセットを記録できます。"
+  },
+  "station-scout.downloads.intro": {
+    "en": "Station Scout v1.0.0 builds for Windows, macOS, and Linux.",
+    "t": "Windows、macOS、Linux 用の Station Scout v1.0.0 です。"
+  },
+  "station-scout.downloads.choose": {
+    "en": "Download the Windows installer for the simplest setup, use the portable ZIP when you want a folder-based Windows build, or choose the macOS and Linux archives for those platforms.",
+    "t": "いちばん簡単にセットアップするなら Windows インストーラーを、フォルダーにまとまった Windows 版がよければポータブル ZIP を、macOS と Linux ではそれぞれのアーカイブを選んでください。"
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "開発予定の Windows 用デスクトップ時計。"
+  },
+  "accessiclock.summary": {
+    "en": "AccessiClock is a planned Windows desktop clock that is in development.",
+    "t": "AccessiClock は、開発中の Windows 用デスクトップ時計です。"
+  },
+  "accessiclock.status": {
+    "en": "In development.",
+    "t": "開発中です。"
+  },
+  "accessiclock.audience": {
+    "en": "Planned for Windows desktop users.",
+    "t": "Windows のデスクトップ向けに予定しています。"
+  },
+  "accessiclock.feature.1": {
+    "en": "Downloads will be added after the first public build is ready.",
+    "t": "最初の公開ビルドができたら、ダウンロードを追加します。"
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "仕様書を開いてリクエストを送れる、OpenAPI ドキュメントブラウザー兼 REST クライアント。"
+  },
+  "spectra.summary": {
+    "en": "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
+    "t": "OpenAPI 3 や Swagger 2 の仕様をファイルや URL から開き、タグごとにエンドポイントを見て、キーボードからリクエストを送れます。"
+  },
+  "spectra.status": {
+    "en": "Available for Windows as a portable ZIP.",
+    "t": "Windows 用のポータブル ZIP があります。"
+  },
+  "spectra.audience": {
+    "en": "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    "t": "OpenAPI の記述、エンドポイント、リクエストの詳細を調べたい開発者向けです。見た目だけが頼りのドキュメント画面と格闘する必要はありません。"
+  },
+  "spectra.feature.1": {
+    "en": "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
+    "t": "見出しとリストを軸に、予測しやすいキーボード操作で OpenAPI を見て回れます。"
+  },
+  "spectra.feature.2": {
+    "en": "REST request workflows that keep response details readable.",
+    "t": "レスポンスの中身を読みやすく保つ REST リクエストの流れ。"
+  },
+  "spectra.feature.3": {
+    "en": "A base URL filled in from the spec's servers, so each request only needs its path.",
+    "t": "ベース URL は仕様のサーバー情報から入るので、各リクエストにはパスだけを書けば済みます。"
+  },
+  "spectra.downloads.body": {
+    "en": "Extract the ZIP and run Spectra.exe from the extracted folder. Nothing is installed.",
+    "t": "ZIP を展開し、展開したフォルダーから Spectra.exe を実行してください。インストールは不要です。"
+  },
+  "accessisky.intro": {
+    "en": "AccessiSky is no longer being actively maintained.",
+    "t": "AccessiSky は現在、積極的にはメンテナンスされていません。"
+  },
+  "accessisky.archived": {
+    "en": "AccessiSky remains available as an archived project, but it is no longer a current Orinks project and should not be treated as maintained software.",
+    "t": "AccessiSky はアーカイブされたプロジェクトとして残っていますが、現在の Orinks のプロジェクトではなく、メンテナンスされているソフトウェアとして扱うべきではありません。"
+  },
+  "accessisky.oldDownloads": {
+    "en": "Existing downloads and release notes remain on GitHub for people who still need the old v0.2.0 pre-release.",
+    "t": "古い v0.2.0 プレリリースがまだ必要な人のために、ダウンロードとリリースノートは GitHub に残しています。"
+  },
+  "accessisky.repo": {
+    "en": "Archived GitHub repository",
+    "t": "アーカイブされた GitHub リポジトリ"
+  },
+  "accessisky.release": {
+    "en": "AccessiSky v0.2.0 release",
+    "t": "AccessiSky v0.2.0 リリース"
+  },
+  "accessisky.downloads.body": {
+    "en": "AccessiSky downloads are kept as archival links only. The project is no longer a current Orinks project and is not being actively maintained.",
+    "t": "AccessiSky のダウンロードは、アーカイブ用のリンクとしてだけ残しています。このプロジェクトは現在の Orinks のプロジェクトではなく、積極的なメンテナンスもされていません。"
+  }
+}

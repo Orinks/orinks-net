@@ -1,0 +1,174 @@
+{
+  "about.title": {
+    "en": "About",
+    "t": "O autorze"
+  },
+  "about.who": {
+    "en": "Welcome to the digital domain of Joshua Tubbs. Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Witaj w cyfrowym zakątku Joshuy Tubbsa. Joshua Tubbs jest <youtube>youtuberem</youtube> i <twitch>streamerem na Twitchu</twitch>, a czasem <stories>pisze też opowiadania</stories>."
+  },
+  "about.platforms": {
+    "en": "You can also find him on these platforms:",
+    "t": "Znajdziesz go też na tych platformach:"
+  },
+  "gameMods.title": {
+    "en": "Game Mods",
+    "t": "Mody do gier"
+  },
+  "gameMods.intro": {
+    "en": "Mods that change existing games, including Eurofly Enhanced Mod.",
+    "t": "Mody, które zmieniają istniejące gry, w tym Eurofly Enhanced Mod."
+  },
+  "gameMods.eurofly": {
+    "en": "Changes Eurofly's menu voice, alerts, reverser tone, and aircraft-system text.",
+    "t": "Zmienia w Eurofly głos menu, komunikaty ostrzegawcze, dźwięk odwracacza ciągu i teksty o systemach samolotu."
+  },
+  "eurofly.intro": {
+    "en": "Are you tired of some of the audio and string choices that were made in the base download of <eurofly>Eurofly</eurofly>, the number one arcade flight simulator for the blind? You are not alone. Eurofly Enhanced Mod changes a number of the default audio and strings to be more realistic.",
+    "t": "Masz dość niektórych dźwięków i tekstów z podstawowej wersji <eurofly>Eurofly</eurofly>, zręcznościowego symulatora lotów numer jeden dla niewidomych? Nie jesteś sam. Eurofly Enhanced Mod zmienia sporo domyślnych dźwięków i tekstów, żeby były bardziej realistyczne."
+  },
+  "eurofly.highlights": {
+    "en": "Feature highlights",
+    "t": "Najważniejsze"
+  },
+  "eurofly.feature.1": {
+    "en": "Changed the menu files to use a different voice.",
+    "t": "Pliki menu używają innego głosu."
+  },
+  "eurofly.feature.2": {
+    "en": "Removed the reverser tone.",
+    "t": "Usunięto dźwięk odwracacza ciągu."
+  },
+  "eurofly.feature.3": {
+    "en": "Changed a number of alerts to be less verbose.",
+    "t": "Część komunikatów ostrzegawczych jest krótsza."
+  },
+  "eurofly.feature.4": {
+    "en": "Changed aircraft-related strings to better reflect real world aircraft systems.",
+    "t": "Teksty o samolocie lepiej oddają prawdziwe systemy samolotów."
+  },
+  "eurofly.changelog": {
+    "en": "Changelog",
+    "t": "Lista zmian"
+  },
+  "eurofly.changelogBody": {
+    "en": "In this recovered backup, the old tasks folder used for translation was removed. Most of those tasks have been added to the English version of the game. A number of tasks in the main campaign still contain typos, but the mod is available again for those who missed the original release.",
+    "t": "W tej odzyskanej kopii zapasowej usunięto stary folder misji używany do tłumaczenia. Większość tych misji trafiła już do angielskiej wersji gry. Kilka misji z głównej kampanii nadal ma literówki, ale mod znów jest dostępny dla tych, którzy przegapili pierwotne wydanie."
+  },
+  "eurofly.download": {
+    "en": "Download",
+    "t": "Pobieranie"
+  },
+  "eurofly.downloadLink": {
+    "en": "Download Eurofly Enhanced Mod V1.4",
+    "t": "Pobierz Eurofly Enhanced Mod V1.4"
+  },
+  "playlists.title": {
+    "en": "Playlists",
+    "t": "Playlisty"
+  },
+  "playlists.intro": {
+    "en": "Spotify playlists I want to share, including personal favorites, LastFM-generated listening snapshots, and selected collaborations.",
+    "t": "Playlisty w Spotify, którymi chcę się podzielić: moje ulubione, migawki z mojego słuchania wygenerowane przez LastFM i kilka wspólnych playlist."
+  },
+  "playlists.updatesIntro": {
+    "en": "Songs recently added to the Spotify playlists shared on this page.",
+    "t": "Piosenki dodane niedawno do playlist Spotify z tej strony."
+  },
+  "playlists.open": {
+    "en": "Open <name>{title}</name> on Spotify",
+    "t": "Otwórz <name>{title}</name> w Spotify"
+  },
+  "playlists.embedTitle": {
+    "en": "{title} Spotify playlist",
+    "t": "Playlista Spotify {title}"
+  },
+  "playlists.snapshots.title": {
+    "en": "Short-window charts",
+    "t": "Listy z krótkich okresów"
+  },
+  "playlists.snapshots.intro": {
+    "en": "These rotate more often, so they are linked separately instead of taking over the page with several similar embeds.",
+    "t": "Te zmieniają się częściej, więc mają osobne linki, zamiast zapełniać stronę kilkoma podobnymi odtwarzaczami."
+  },
+  "whatsNew.title": {
+    "en": "What's New",
+    "t": "Nowości"
+  },
+  "whatsNew.description": {
+    "en": "Announcements and recent activity across the site, the games, and the featured projects.",
+    "t": "Ogłoszenia i ostatnia aktywność na stronie, w grach i w wyróżnionych projektach."
+  },
+  "whatsNew.intro": {
+    "en": "What changed lately: announcements for the site and its games, followed by public activity from the featured project repositories.",
+    "t": "Co się ostatnio zmieniło: ogłoszenia o stronie i jej grach, a potem publiczna aktywność w repozytoriach wyróżnionych projektów."
+  },
+  "whatsNew.feed": {
+    "en": "Prefer a feed reader? <feed>Subscribe to the What's New RSS feed</feed>.",
+    "t": "Wolisz czytnik kanałów? <feed>Subskrybuj kanał RSS Nowości (po angielsku)</feed>."
+  },
+  "whatsNew.announcements": {
+    "en": "Announcements",
+    "t": "Ogłoszenia"
+  },
+  "whatsNew.older": {
+    "en": "Older announcements ({count})",
+    "t": "Starsze ogłoszenia ({count})"
+  },
+  "whatsNew.repos.title": {
+    "en": "From the repositories",
+    "t": "Z repozytoriów"
+  },
+  "whatsNew.repos.intro": {
+    "en": "Releases and commits from the featured project repositories — the same feed the homepage follows.",
+    "t": "Wydania i commity z repozytoriów wyróżnionych projektów, ten sam kanał, który śledzi strona główna."
+  },
+  "playlist.3nDfYlTVy4D1jmxrQfelKS": {
+    "en": "The real trucker-song references behind Freight Fate achievements, ordered by Spotify popularity.",
+    "t": "Prawdziwe piosenki o kierowcach ciężarówek, do których nawiązują osiągnięcia w Freight Fate, według popularności w Spotify."
+  },
+  "playlist.0WcVpFqMZoLyXWsQRu1is5": {
+    "en": "A playlist for underground country discoveries and favorites.",
+    "t": "Playlista z odkryciami i ulubionymi utworami undergroundowego country."
+  },
+  "playlist.51EbaH9V4D4wdOANgUdrSA": {
+    "en": "A LastFM-generated snapshot of my high school-era listening history.",
+    "t": "Migawka wygenerowana przez LastFM z tego, czego słuchałem w liceum."
+  },
+  "playlist.3BOXda0s6NOkJn7F3Hy8FJ": {
+    "en": "A LastFM-generated playlist covering my college-years top tracks.",
+    "t": "Playlista wygenerowana przez LastFM z utworami, których najczęściej słuchałem na studiach."
+  },
+  "playlist.4IaGadLelNoV74kraVC2fg": {
+    "en": "A longer-window LastFM playlist for the past year of listening.",
+    "t": "Playlista LastFM z dłuższego okresu: ostatni rok słuchania."
+  },
+  "playlist.04ZdQaaTb50pt8yI6gTKuB": {
+    "en": "My personal country favorites playlist.",
+    "t": "Moja osobista playlista ulubionego country."
+  },
+  "playlist.0T4QH6Cb3FgvBnwyRAsReP": {
+    "en": "A personal favorites playlist with a wider mix of styles.",
+    "t": "Osobista playlista ulubionych utworów z szerszą mieszanką stylów."
+  },
+  "playlist.5Q4oUBSzxuTBFEheV1V6lL": {
+    "en": "My playlist for favorite cover versions.",
+    "t": "Moja playlista ulubionych coverów."
+  },
+  "playlist.1Q2GN18r7TIGjvzlFdDVOx": {
+    "en": "My role reversal / vanilla femdom playlist.",
+    "t": "Moja playlista o zamianie ról / łagodnym femdomie."
+  },
+  "playlist.31BThqfdbj6F6fYsfTMc9A": {
+    "en": "A weekly LastFM track chart snapshot.",
+    "t": "Tygodniowa migawka listy utworów w LastFM."
+  },
+  "playlist.0b57pSlgQ07vgfOLFWYUw2": {
+    "en": "A short-window LastFM snapshot for the past 30 days.",
+    "t": "Migawka LastFM z krótkiego okresu: ostatnie 30 dni."
+  },
+  "playlist.4ze8nETp2sFK08RTTpkYmp": {
+    "en": "A current-week LastFM snapshot for the past 7 days.",
+    "t": "Migawka LastFM z bieżącego tygodnia: ostatnie 7 dni."
+  }
+}

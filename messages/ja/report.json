@@ -1,0 +1,106 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "問題を報告"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "問題を報告"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "{app} の問題を報告"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "このリンクは期限切れか、報告はすでに送信されています。新しく送るには、ゲームでもう一度「問題を報告」を選ぶか、<contact>お問い合わせフォームから連絡</contact>してください。"
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "バージョン {version}。"
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "バージョン {version}。前回の実行中に予期せず終了しました。"
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "何が起きたか"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "何をして、本来はどうなると思っていましたか？"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "終了したとき、何をしていましたか？"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "メールアドレス"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "返信にだけ使います。"
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "必須。"
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "報告と一緒に送るログ"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "何が起きたかを書いてください。"
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "説明を {limit} 文字以内に短くしてください。いまは {count} 文字です。"
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "返信が届くように、メールアドレスを入力してください。"
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "name@example.com のような形でメールアドレスを入力してください。"
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "このアドレスにはメールを届けられません。確認してください。"
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "少したってからもう一度お試しください。"
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "接続が切れた可能性があります。もう一度お試しください。"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "この報告には問題が {count} 件あります"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "報告を送信できませんでした"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "報告を送信"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "報告を送信しています。"
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "報告を送信しました"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "返信は {address} に届きます。このタブは閉じてかまいません。"
+  }
+}

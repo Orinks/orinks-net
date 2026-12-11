@@ -1,0 +1,20 @@
+{
+  "site.description": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+  "skipLink": "Skip to main content",
+  "nav.label": "Primary",
+  "nav.home": "Home",
+  "nav.whatsNew": "What's New",
+  "nav.about": "About",
+  "nav.contact": "Contact",
+  "nav.playlists": "Playlists",
+  "nav.projects": "Projects",
+  "nav.games": "Games",
+  "nav.gameMods": "Game Mods",
+  "nav.projectsOverview": "Project Overview",
+  "nav.gamesOverview": "Games Overview",
+  "nav.gameModsOverview": "Game Mods Overview",
+  "inEnglish": "{label} (in English)",
+  "footer.heading": "Site footer",
+  "footer.social": "Social links",
+  "footer.copyright": "Copyright 2026 Josh's Domain."
+}

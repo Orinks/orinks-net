@@ -1,0 +1,58 @@
+{
+  "meta.title": {
+    "en": "Games",
+    "t": "Juegos"
+  },
+  "title": {
+    "en": "Games",
+    "t": "Juegos"
+  },
+  "intro": {
+    "en": "Games in the browser and on the desktop for blind and visually impaired players.",
+    "t": "Juegos para el navegador y el escritorio, para jugadores ciegos y con baja visión."
+  },
+  "card.play": {
+    "en": "Play now: {game}",
+    "t": "Jugar ahora: {game}"
+  },
+  "card.preview": {
+    "en": "Play preview: {game}",
+    "t": "Probar la versión preliminar: {game}"
+  },
+  "card.downloads": {
+    "en": "Downloads: {game}",
+    "t": "Descargas: {game}"
+  },
+  "card.details": {
+    "en": "View {game} details",
+    "t": "Detalles de {game}"
+  },
+  "card.link": {
+    "en": "{game}: {link}",
+    "t": "{game}: {link}"
+  },
+  "card.inEnglish": {
+    "en": "The game is in English.",
+    "t": "El juego está en inglés."
+  },
+  "midnightSignal.summary": {
+    "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    "t": "Un roguelite de trivia musical en audio para jugadores ciegos y con baja visión, emitido desde algún lugar más allá del canal 99. Sobrevive a las rondas, recupera las cintas maestras y mantén viva la señal. Se juega directamente en el navegador."
+  },
+  "spaceColony.summary": {
+    "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    "t": "Un juego de audio que mezcla los juegos al estilo Space Invaders con los de gestión de recursos."
+  },
+  "spaceColony.links.prototype": {
+    "en": "Syngen prototype source",
+    "t": "Código del prototipo en Syngen"
+  },
+  "spaceColony.links.original": {
+    "en": "Original project",
+    "t": "Proyecto original"
+  },
+  "spaceColony.links.syngen": {
+    "en": "Syngen on GitHub",
+    "t": "Syngen en GitHub"
+  }
+}

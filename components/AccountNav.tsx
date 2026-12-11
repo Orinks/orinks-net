@@ -3,6 +3,7 @@
 import { Show, SignOutButton, useClerk, useUser } from "@clerk/nextjs";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
+import { useClientT } from "@/components/i18n/ClientMessages";
 import { forgotPasswordHref, signInHref, signUpHref } from "@/lib/account-hrefs";
 import { useReturnPath } from "@/lib/use-return-path";
 import { userDisplayName } from "@/lib/user-name";
@@ -22,6 +23,7 @@ const itemClass =
  * expanded/collapsed state (accessibility-lead reviewed; no ARIA menu roles).
  */
 export function AccountNav() {
+  const t = useClientT();
   const { user, isLoaded, isSignedIn } = useUser();
   const clerk = useClerk();
   const returnPath = useReturnPath();
@@ -61,7 +63,7 @@ export function AccountNav() {
     wasSignedIn.current = isSignedIn;
   }, [isLoaded, isSignedIn]);
 
-  const label = isSignedIn ? userDisplayName(user, "My account") : "Account";
+  const label = isSignedIn ? userDisplayName(user, t("account.myAccount")) : t("account.label");
 
   return (
     <details className="group rounded-md" ref={detailsRef}>
@@ -70,7 +72,7 @@ export function AccountNav() {
           old sr-only prefix was position:absolute, which broke the text run
           and made NVDA read the label as two lines. */}
       <summary
-        aria-label={isSignedIn ? `Account: ${label}` : undefined}
+        aria-label={isSignedIn ? t("account.signedInLabel", { name: label }) : undefined}
         className={summaryClass}
         ref={summaryRef}
       >
@@ -81,27 +83,27 @@ export function AccountNav() {
       </summary>
       <div className="mt-2 flex min-w-52 flex-col rounded-md border border-line bg-white p-2 shadow-sm">
         {!isLoaded ? (
-          <p className="px-3 py-2 text-sm text-slate-600">Loading account…</p>
+          <p className="px-3 py-2 text-sm text-slate-600">{t("account.loading")}</p>
         ) : (
           <>
             <Show when="signed-out">
               <Link className={itemClass} href={signInHref(returnPath)}>
-                Sign in
+                {t("account.signIn")}
               </Link>
               <Link className={itemClass} href={signUpHref(returnPath)}>
-                Create account
+                {t("account.createAccount")}
               </Link>
               <Link className={itemClass} href={forgotPasswordHref(returnPath)}>
-                Forgot password?
+                {t("account.forgotPassword")}
               </Link>
             </Show>
             <Show when="signed-in">
               <button aria-haspopup="dialog" className={itemClass} onClick={() => clerk.openUserProfile()} type="button">
-                Manage account
+                {t("account.manage")}
               </button>
               <SignOutButton>
                 <button className={itemClass} type="button">
-                  Sign out
+                  {t("account.signOut")}
                 </button>
               </SignOutButton>
             </Show>

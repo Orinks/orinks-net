@@ -2,7 +2,9 @@ import { resolveMx } from "node:dns/promises";
 import { gunzipSync } from "node:zlib";
 import { anyApi } from "convex/server";
 import { clientIp } from "@/lib/client-ip";
+import { gamePagePath } from "@/lib/i18n/game-language";
 import { getConvexClient } from "@/lib/convex";
+import { translateMessage, workersAiBinding, type Translation } from "@/lib/message-translate";
 import { gamesServerSecret } from "@/lib/games/stores";
 import {
   composeEmail,
@@ -15,6 +17,7 @@ import {
   parseReport,
   PER_ADDRESS_PER_DAY,
   PER_DAY,
+  reportErrorEnglish,
   reportFromDraft,
   takesApp,
   type ProblemReport,
@@ -56,6 +59,12 @@ export type Deps = {
   read(code: string): Promise<StoredDraft | null>;
   /** Drops the draft once its report was emailed. */
   discard(code: string): Promise<void>;
+  /**
+   * What the player wrote, in English when it was written in another
+   * language; undefined where there is no model. Leave it out and reports
+   * go out as written.
+   */
+  translate?(description: string): Promise<Translation | undefined>;
 };
 
 /**
@@ -154,6 +163,12 @@ async function discardOnConvex(code: string): Promise<void> {
   await d.client.mutation(anyApi.problemReports.discard, { secret: d.secret, code });
 }
 
+/** Workers AI on Cloudflare; off Workers there is no model and nothing changes. */
+async function translateOnWorkers(description: string): Promise<Translation | undefined> {
+  const ai = await workersAiBinding();
+  return ai ? translateMessage(ai, { subject: "", message: description }) : undefined;
+}
+
 export const liveDeps: Deps = {
   allow: convexOrMemoryLimiter(),
   takesMail: mxTakesMail,
@@ -169,6 +184,7 @@ export const liveDeps: Deps = {
   stage: stageOnConvex,
   read: readFromConvex,
   discard: discardOnConvex,
+  translate: translateOnWorkers,
 };
 
 function refuse(status: number, error: string) {
@@ -239,7 +255,7 @@ async function takeIn(
   request: Request,
   deps: Deps,
   options: { emptyDescription?: boolean; limits?: Limits } = {},
-): Promise<{ report: ProblemReport; ip: string | null } | Response> {
+): Promise<{ report: ProblemReport; ip: string | null; language: unknown } | Response> {
   const limits = options.limits ?? REPORT_LIMITS;
   const ip = clientIp(request);
   if (isBlocked(ip, parseBlockList(process.env.PROBLEM_REPORT_BLOCK))) {
@@ -256,7 +272,9 @@ async function takeIn(
     return refuse(429, "too many reports from this address today");
   }
   if (!(await deps.allow(`${limits.key}all`, limits.perDay))) return refuse(429, "too many reports today");
-  return { report, ip };
+  // The game's language, for the form's address; never a reason to refuse.
+  const language = (read.body as Record<string, unknown>).language;
+  return { report, ip, language };
 }
 
 /** Emails `report`; the answer for the route that asked. */
@@ -268,7 +286,15 @@ async function deliver(deps: Deps, report: ProblemReport, env: { from: string; t
       return refuse(422, "the reply address's domain does not take email");
     }
   }
-  const mail = composeEmail(report);
+  // The logs and attached files are never translated, only the player's words.
+  let translation: Translation | undefined;
+  try {
+    translation = deps.translate ? await deps.translate(report.description) : undefined;
+  } catch (error) {
+    console.error("Problem reports: the translation failed", error);
+    translation = { kind: "unavailable" };
+  }
+  const mail = composeEmail(report, translation);
   let response: Response;
   try {
     response = await deps.sendMail({
@@ -302,7 +328,9 @@ export function createHandler(deps: Deps) {
 
 /**
  * POST /api/problem-reports/open: the game's logs, kept for the web form.
- * Answers 201 with the link's `code` and `url`.
+ * Answers 201 with the link's `code` and `url`. A `language` the site knows
+ * (`pl`, `pt_BR`) gives the form's address in that language; none, or one it
+ * does not know, gives the English form.
  */
 export function createOpenHandler(deps: Deps) {
   return async function POST(request: Request) {
@@ -316,7 +344,7 @@ export function createOpenHandler(deps: Deps) {
       return refuse(502, "the report could not be kept");
     }
     if (!code) return refuse(503, "problem reports are not set up on this server");
-    const url = `${new URL(request.url).origin}/report/${code}`;
+    const url = `${new URL(request.url).origin}${gamePagePath(taken.language, `/report/${code}`)}`;
     return Response.json({ code, url }, { status: 201 });
   };
 }
@@ -339,7 +367,14 @@ export function createSendHandler(deps: Deps) {
     }
     const parsed = parseFormSubmission(body);
     if (!parsed.ok) {
-      return Response.json({ error: parsed.error, ...(parsed.field ? { field: parsed.field } : {}) }, { status: parsed.status });
+      return Response.json(
+        {
+          error: parsed.error,
+          ...(parsed.field ? { field: parsed.field } : {}),
+          ...(parsed.code ? { code: parsed.code } : {}),
+        },
+        { status: parsed.status },
+      );
     }
     const env = mailEnv();
     if (!env) return refuse(503, "problem reports are not set up on this server");
@@ -347,7 +382,7 @@ export function createSendHandler(deps: Deps) {
       const domain = parsed.submission.reply_to.slice(parsed.submission.reply_to.lastIndexOf("@") + 1);
       if ((await deps.takesMail(domain)) === false) {
         return Response.json(
-          { error: "Email cannot be delivered to that address. Check it.", field: "reply_to" },
+          { error: reportErrorEnglish("replyTo.undeliverable"), field: "reply_to", code: "replyTo.undeliverable" },
           { status: 422 },
         );
       }

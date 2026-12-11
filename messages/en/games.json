@@ -1,0 +1,16 @@
+{
+  "meta.title": "Games",
+  "title": "Games",
+  "intro": "Games in the browser and on the desktop for blind and visually impaired players.",
+  "card.play": "Play now: {game}",
+  "card.preview": "Play preview: {game}",
+  "card.downloads": "Downloads: {game}",
+  "card.details": "View {game} details",
+  "card.link": "{game}: {link}",
+  "card.inEnglish": "The game is in English.",
+  "midnightSignal.summary": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+  "spaceColony.summary": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+  "spaceColony.links.prototype": "Syngen prototype source",
+  "spaceColony.links.original": "Original project",
+  "spaceColony.links.syngen": "Syngen on GitHub"
+}

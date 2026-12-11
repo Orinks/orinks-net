@@ -1,14 +1,23 @@
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator, type Translator } from "@/lib/i18n/messages";
 import { getRecentUpdateCategories, type UpdateItem } from "@/lib/updates";
 
-function formatUpdateDate(date: string) {
-  return new Intl.DateTimeFormat("en-US", {
+type HomeT = Translator<"home">;
+
+// The page's language; English keeps the "en-US" it always had.
+function intlLang(t: HomeT) {
+  return t.locale === "en" ? "en-US" : t.lang;
+}
+
+function formatUpdateDate(t: HomeT, date: string) {
+  return new Intl.DateTimeFormat(intlLang(t), {
     dateStyle: "medium",
     timeZone: "UTC",
   }).format(new Date(date));
 }
 
-function formatScrobbleDate(date: string) {
-  return new Intl.DateTimeFormat("en-US", {
+function formatScrobbleDate(t: HomeT, date: string) {
+  return new Intl.DateTimeFormat(intlLang(t), {
     day: "numeric",
     hour: "numeric",
     minute: "2-digit",
@@ -19,38 +28,46 @@ function formatScrobbleDate(date: string) {
   }).format(new Date(date));
 }
 
-function updateTimestamp(item: UpdateItem) {
+function updateTimestamp(t: HomeT, item: UpdateItem) {
   if (item.kind === "track") {
-    return `Scrobbled ${formatScrobbleDate(item.publishedAt)}`;
+    return t("updates.scrobbled", { date: formatScrobbleDate(t, item.publishedAt) });
   }
 
   if (item.kind === "playlist-track") {
-    return `Added ${formatScrobbleDate(item.publishedAt)}`;
+    return t("updates.added", { date: formatScrobbleDate(t, item.publishedAt) });
   }
 
   if (item.kind === "mastodon-post") {
-    return `Posted ${formatScrobbleDate(item.publishedAt)}`;
+    return t("updates.posted", { date: formatScrobbleDate(t, item.publishedAt) });
   }
 
-  return formatUpdateDate(item.publishedAt);
+  return formatUpdateDate(t, item.publishedAt);
 }
 
-function kindLabel(kind: UpdateItem["kind"]) {
+function kindLabel(t: HomeT, kind: UpdateItem["kind"]) {
   switch (kind) {
     case "release":
-      return "Release";
+      return t("updates.kind.release");
     case "commit":
-      return "Commit";
+      return t("updates.kind.commit");
     case "track":
-      return "Track";
+      return t("updates.kind.track");
     case "playlist-track":
-      return "Playlist add";
+      return t("updates.kind.playlistTrack");
     case "mastodon-post":
-      return "Post";
+      return t("updates.kind.post");
   }
 }
 
-function UpdateRow({ item }: { item: UpdateItem }) {
+const CATEGORY_TITLE = {
+  code: "updates.code",
+  music: "updates.music",
+  social: "updates.social",
+} as const;
+
+function UpdateRow({ item, t }: { item: UpdateItem; t: HomeT }) {
+  // Titles and posts come from GitHub, Last.fm and Mastodon as written.
+  const liveLang = t.locale === "en" ? undefined : "en";
   const title = item.href ? (
     <a className="text-action hover:text-action-dark" href={item.href}>
       {item.title}
@@ -62,12 +79,12 @@ function UpdateRow({ item }: { item: UpdateItem }) {
   return (
     <li className="border-t border-line py-4 first:border-t-0 first:pt-0 last:pb-0">
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <h4 className="text-base font-bold text-ink">{title}</h4>
+        <h4 className="text-base font-bold text-ink" lang={liveLang}>{title}</h4>
         <p className="text-sm font-semibold text-slate-600">
-          {kindLabel(item.kind)} · {item.source} · {updateTimestamp(item)}
+          {kindLabel(t, item.kind)} · {item.source} · {updateTimestamp(t, item)}
         </p>
       </div>
-      <p className="mt-1 leading-7 text-slate-700">{item.description}</p>
+      <p className="mt-1 leading-7 text-slate-700" lang={liveLang}>{item.description}</p>
     </li>
   );
 }
@@ -84,6 +101,7 @@ type RecentUpdatesProps = {
   headingId?: string;
   /** Open every category disclosure — for pages showing a single category. */
   categoriesOpen?: boolean;
+  locale?: Locale;
 };
 
 export async function RecentUpdates({
@@ -91,11 +109,13 @@ export async function RecentUpdates({
   includeLastFmTracks = true,
   includeMastodon = true,
   includeSpotifyPlaylists = false,
-  intro = "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
-  title = "Recent updates",
+  intro,
+  title,
   headingId = "recent-updates",
   categoriesOpen = false,
+  locale = "en",
 }: RecentUpdatesProps = {}) {
+  const t = getTranslator(locale, "home");
   const categories = await getRecentUpdateCategories({
     includeCode,
     includeLastFmTracks,
@@ -107,9 +127,9 @@ export async function RecentUpdates({
     <section className="py-8" aria-labelledby={headingId}>
       <div className="mb-4 max-w-3xl">
         <h2 className="text-2xl font-bold text-ink" id={headingId}>
-          {title}
+          {title ?? t("updates.title")}
         </h2>
-        <p className="mt-2 leading-7 text-slate-700">{intro}</p>
+        <p className="mt-2 leading-7 text-slate-700">{intro ?? t("updates.intro")}</p>
       </div>
 
       <div className="space-y-4">
@@ -122,20 +142,21 @@ export async function RecentUpdates({
             <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
               {/* Heading inside the summary keeps category names reachable by
                   heading navigation (h2 → h3 → h4, no skipped level). */}
-              <h3 className="inline text-xl font-bold text-ink">{category.title}</h3>
+              <h3 className="inline text-xl font-bold text-ink">{t(CATEGORY_TITLE[category.id])}</h3>
             </summary>
             {category.items.length > 0 ? (
               <ul className="mt-4 p-0">
                 {category.items.map((item) => (
                   <UpdateRow
                     item={item}
+                    t={t}
                     key={`${item.kind}-${item.source}-${item.publishedAt}-${item.title}`}
                   />
                 ))}
               </ul>
             ) : (
               <p className="mt-4 rounded-md border border-line bg-slate-50 p-4 text-slate-700">
-                {category.unavailableMessage}
+                {t(category.unavailableKey)}
               </p>
             )}
           </details>

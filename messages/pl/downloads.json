@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Pobierz Freight Fate"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Pobierz Freight Fate"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Wersje stabilne i wersje testowe Freight Fate."
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate działa na Windows, na Makach z Apple Silicon i na Linuksie na x64 lub ARM64. Na Linuksa jest archiwum albo AppImage. Wersja testowa, jeśli jest dostępna, może mieć niedoróbki, więc przed jej wypróbowaniem zrób kopię zapasową swoich karier."
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "Przeczytaj podręcznik gracza Freight Fate"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "Ścieżka dźwiękowa"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Ścieżka dźwiękowa Freight Fate: 250 utworów, około dziesięciu i pół godziny, autorstwa Orinks i Dodecahedron, razem z piosenkami z Channel 3000. Większość powstała w muzycznych narzędziach AI Suno i Eleven Music."
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "Pobierz ścieżkę dźwiękową Freight Fate, MP3, 1,4 GB"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "Gra z JAWS"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "JAWS zwykle zatrzymuje strzałki dla własnych poleceń czytania, więc ciężarówka nie reaguje, gdy próbujesz jechać. Pomaga mały plik mapy klawiszy: każe JAWS przekazywać klawisze jazdy (strzałki, plus i minus z klawiatury numerycznej oraz Backspace) prosto do gry, gdy okno gry ma fokus. NVDA i Narrator nie potrzebują tego pliku."
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "Pobierz plik mapy klawiszy JAWS, FreightFate.jkm"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "Jak go zainstalować:"
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "Pobierz FreightFate.jkm z linku powyżej."
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "Otwórz okno JAWS klawiszami Insert plus J albo CapsLock plus J w układzie laptopa."
+  },
+  "jaws.step3": {
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "Otwórz menu <name>Utilities</name>, wybierz <name>Explore Utilities Folder</name>, a potem <name>Explore My Settings</name>. W Eksploratorze plików otworzy się folder."
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "Skopiuj FreightFate.jkm z folderu Pobrane do tego folderu ustawień."
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "Uruchom Freight Fate. Klawisze jazdy trafiają teraz do gry."
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "Pobierz {product}"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "Pobierz od razu najnowszą wersję stabilną albo wybierz wersję nocną, żeby mieć najnowsze poprawki i funkcje."
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "Pobierz od razu najnowszą wersję stabilną albo wybierz wersję beta, żeby mieć najnowsze poprawki i funkcje."
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "Pobierz od razu najnowszą wersję stabilną albo wybierz wersję testową, żeby mieć najnowsze poprawki i funkcje."
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "Wersja stabilna"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "Opublikowano {date}"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "nieznana data"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "Zobacz całe wydanie"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "Na GitHubie nie znaleziono wersji stabilnej."
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "Najnowsza wersja nocna"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "Najnowsza wersja beta"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "Najnowsza wersja testowa"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "Cała wersja nocna: {title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "Cała wersja beta: {title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "Cała wersja testowa: {title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "Lista zmian"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "Lista zmian (po angielsku)"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "Nie można teraz wyświetlić tej listy zmian."
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "Lista zmian {title} na GitHubie"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "Zobacz pliki wydania na GitHubie"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "Łącznie pobrań: {count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "Pobieranie jest chwilowo niedostępne"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "Spróbuj ponownie za kilka minut. {product} możesz też pobrać z wydań na GitHubie."
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "Otwórz wydania na GitHubie"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "Obraz dysku dla macOS{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "Pakiet instalacyjny dla macOS{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "Archiwum ZIP dla macOS{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "AppImage dla Linuksa{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "Pakiet DEB dla Linuksa{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "Pakiet RPM dla Linuksa{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "Archiwum tar.gz dla macOS{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Archiwum tar.gz dla Linuksa{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "Archiwum tar.gz{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Wersja przenośna dla Windows{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Instalator dla Windows{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Plik wykonywalny dla Windows{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "Archiwum ZIP dla Linuksa{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "Archiwum ZIP dla Windows{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "Archiwum ZIP{arch}"
+  }
+}

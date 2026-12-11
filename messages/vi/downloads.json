@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Tải Freight Fate"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Tải Freight Fate"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Các bản ổn định và bản xem trước của Freight Fate."
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate chạy trên Windows, máy Mac dùng chip Apple và Linux trên x64 hoặc ARM64. Bản Linux có dạng tệp nén hoặc AppImage. Bản xem trước, nếu có, có thể còn lỗi vặt, nên hãy sao lưu các sự nghiệp của bạn trước khi thử."
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "Đọc hướng dẫn người chơi Freight Fate"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "Nhạc nền"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Nhạc nền Freight Fate: 250 bản nhạc, khoảng mười tiếng rưỡi, của Orinks và Dodecahedron, gồm cả các bài hát của Channel 3000. Phần lớn được sáng tác bằng các công cụ nhạc AI Suno và Eleven Music."
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "Tải nhạc nền Freight Fate, MP3, 1,4 GB"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "Chơi bằng JAWS"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "JAWS thường giữ các phím mũi tên cho lệnh đọc của nó, nên xe tải không phản hồi khi bạn định lái. Một tệp ánh xạ phím nhỏ sẽ khắc phục việc này: nó bảo JAWS chuyển thẳng các phím lái xe (phím mũi tên, phím cộng và trừ trên bàn phím số, và Backspace) cho trò chơi mỗi khi cửa sổ trò chơi đang được chọn. NVDA và Trình tường thuật không cần tệp này."
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "Tải tệp ánh xạ phím JAWS, FreightFate.jkm"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "Cách cài đặt:"
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "Tải FreightFate.jkm bằng liên kết ở trên."
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "Mở cửa sổ JAWS bằng Insert cộng J, hoặc CapsLock cộng J nếu dùng bố cục bàn phím laptop."
+  },
+  "jaws.step3": {
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "Mở menu <name>Utilities</name>, chọn <name>Explore Utilities Folder</name>, rồi chọn <name>Explore My Settings</name>. Một thư mục sẽ mở trong File Explorer."
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "Chép FreightFate.jkm từ thư mục Downloads vào thư mục cài đặt đó."
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "Mở Freight Fate. Giờ các phím lái xe đã đến được trò chơi."
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "Tải {product}"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "Tải thẳng bản ổn định mới nhất, hoặc chọn bản dựng hằng đêm để có các bản sửa lỗi và tính năng mới nhất."
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "Tải thẳng bản ổn định mới nhất, hoặc chọn bản beta để có các bản sửa lỗi và tính năng mới nhất."
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "Tải thẳng bản ổn định mới nhất, hoặc chọn bản xem trước để có các bản sửa lỗi và tính năng mới nhất."
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "Bản ổn định"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "Phát hành ngày {date}"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "không rõ ngày"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "Xem toàn bộ bản phát hành"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "Không tìm thấy bản ổn định nào trên GitHub."
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "Bản dựng hằng đêm mới nhất"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "Bản beta mới nhất"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "Bản xem trước mới nhất"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "Toàn bộ bản dựng hằng đêm: {title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "Toàn bộ bản beta: {title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "Toàn bộ bản xem trước: {title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "Ghi chú phát hành"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "Ghi chú phát hành (tiếng Anh)"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "Hiện chưa hiển thị được ghi chú phát hành này."
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "Ghi chú phát hành {title} trên GitHub"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "Xem các tệp của bản phát hành trên GitHub"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "Tổng lượt tải: {count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "Tạm thời chưa tải về được"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "Vui lòng thử lại sau vài phút. Bạn cũng có thể tải {product} từ trang phát hành trên GitHub."
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "Mở trang phát hành trên GitHub"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "Ảnh đĩa macOS{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "Gói cài đặt macOS{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "Tệp ZIP cho macOS{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "AppImage cho Linux{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "Gói DEB cho Linux{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "Gói RPM cho Linux{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "Tệp tar.gz cho macOS{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Tệp tar.gz cho Linux{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "Tệp tar.gz{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Bản portable cho Windows{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Trình cài đặt cho Windows{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Tệp chạy cho Windows{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "Tệp ZIP cho Linux{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "Tệp ZIP cho Windows{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "Tệp ZIP{arch}"
+  }
+}

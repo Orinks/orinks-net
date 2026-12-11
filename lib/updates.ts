@@ -21,10 +21,15 @@ export type UpdateItem = (
 
 export type UpdateCategory = {
   id: "code" | "music" | "social";
-  title: string;
   defaultOpen: boolean;
   items: UpdateItem[];
-  unavailableMessage?: string;
+  /** The `home` message key of the line shown when the list is empty. */
+  unavailableKey:
+    | "updates.codeUnavailable"
+    | "updates.spotifyUnavailable"
+    | "updates.musicUnavailable"
+    | "updates.musicNeedsLastFm"
+    | "updates.mastodonUnavailable";
 };
 
 // PortkeyDrop is left out: it has a new maintainer, and this feed is Orinks' own activity.
@@ -97,34 +102,31 @@ export async function getRecentUpdateCategories({
   if (includeCode) {
     categories.push({
       id: "code",
-      title: "Code updates",
       defaultOpen: false,
       items: sortByNewest(codeItems).slice(0, 5),
-      unavailableMessage: "Code updates are temporarily unavailable.",
+      unavailableKey: "updates.codeUnavailable",
     });
   }
 
   if (includeLastFmTracks || includeSpotifyPlaylists) {
     categories.push({
       id: "music",
-      title: "Music updates",
       defaultOpen: includeSpotifyPlaylists,
       items: sortByNewest(musicItems).slice(0, includeSpotifyPlaylists ? 10 : 5),
-      unavailableMessage: includeSpotifyPlaylists
-        ? "Spotify playlist updates are temporarily unavailable."
+      unavailableKey: includeSpotifyPlaylists
+        ? "updates.spotifyUnavailable"
         : process.env.LASTFM_API_KEY && process.env.LASTFM_USERNAME
-          ? "Music updates are temporarily unavailable."
-          : "Music updates need Last.fm credentials before they can appear here.",
+          ? "updates.musicUnavailable"
+          : "updates.musicNeedsLastFm",
     });
   }
 
   if (includeMastodon) {
     categories.push({
       id: "social",
-      title: "Social updates",
       defaultOpen: false,
       items: sortByNewest(mastodonItems).slice(0, 10),
-      unavailableMessage: "Mastodon updates are temporarily unavailable.",
+      unavailableKey: "updates.mastodonUnavailable",
     });
   }
 

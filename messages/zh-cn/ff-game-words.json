@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "一单送到Abilene的货。"
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "压力之下"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "你在松开驻车制动前把气压充满了。"
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "一单送到Alaska的货。"
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Alaska Highway从Dawson Creek到Delta Junction的每一段，在同一段职业生涯里全部开完。"
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "一单送到Alberta的货。"
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "处处都去过"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "你已在地图上的每个区域运过货。"
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "过山车"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "一条路线上有平地、丘陵和真正的山区下坡。"
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "满配"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "目录里的每项升级都已安装。"
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "清晨的Amarillo"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "一单在早上送到Amarillo的货。"
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "一单送到Anchorage的货。"
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "回到山谷"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "一单送到Appalachia的货，路弯得像提琴曲。"
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "有人说了谢谢"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "一单在卡车司机感恩周期间送达的货。"
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "谁也骗不了"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "一次在4月1日的交货。货是真的。"
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "用你自己的牌号"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "你自己的运营许可已生效。你的货，你的运价，你的风险。"
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Bakersfield的街道"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "一单送到Bakersfield的货。"
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "带着工资去Baton Rouge"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "一单送到Baton Rouge的货。"
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "老板级报酬"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "一单报酬超过4,000美元的货。"
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham，上午8点30分"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "一单在早上、咖啡还没起效前送到Birmingham的货。"
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "掉头要四十英亩"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "一次不带挂车的单车头调动。掉头需要的地方少多了。"
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "货物送达过British Columbia和Atlantic Canada。"
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "烟，烟，烟"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "你把刹车烧到衰退。下一个坡，挂低一点的挡。"
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "司机，喝杯咖啡歇一歇"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "你的第一次30分钟休息，已完成。"
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "一单送到Canada的货。"
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "为同一家承运商运了五单货，第一单和最后一单相隔一周以上。"
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "一家承运商辞退了你，另一家雇用了你。"
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "你从培训车队调到了另一家承运商。"
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "一单运牛的货，在28小时限制内送达，所有牛都站着。"
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "十单运牛的货已送达。"
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "Chattanooga Choo Choo"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "一单送到Chattanooga的货。"
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "艰难的圣诞"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "一单在圣诞节当天送达的货。"
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "漂亮得能上广告牌"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "一次几乎没有新损伤的交货。卡车依然漂亮得能上广告牌。"
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "奇妙旅程"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "一趟横跨大半个大陆的行程。"
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "四十杯咖啡"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "完成二十五次30分钟休息。"
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "四十英里烂路"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "你驶入了施工区。"
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "Dakota的黑山"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "一单送到Dakota的货。"
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "一单在冬天沿Dalton Highway运上去的货。"
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "太阳出来了"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "你在天亮前出发了。"
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "一单送到Deadhorse的货，那里是Dalton Highway的尽头。"
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "险险赶到"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "准时送达，几乎没有余量。"
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "从谷底爬起"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "你把损伤百分之75或更严重的卡车修好了。"
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "凉水"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "一次夏季送往西南沙漠的交货，那里的车门把手烫手。"
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "坐在月台边"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "作为车主司机，发货方让你等过了免费时间，你拿到了滞留费。"
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "底特律摇滚城"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "一单从Detroit运出的货。"
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "双重麻烦"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "你的第一组双挂车，完好送达。"
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "挪一挪"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "你把一台登记了缺陷的挂车拉到收货方，留在了他们的场站。"
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "一路向东"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "一单向东运送并送达的货。"
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "我们要去的地方，需要公路"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "满载卡车开到每小时88英里。没有时间旅行，只是一时糊涂。"
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "El Paso城"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "一单送到El Paso的货。老歌谣以心碎结尾。你的以一个签名结尾。"
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "一步一步"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "你开过车队的每个等级，从教练车到头号选择。"
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "地图上的每个省都送达过一单货。"
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "一单在春天送到Fairbanks的货。"
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "在牧场"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "一单农用货物，已送达。"
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "十五道州界"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "在15个州交过货。"
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "大轮滚滚"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "五十次交货。调度板认识你的呼号。"
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "开不了55"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "这不是Trucker，也不是90年代中期，不管Jim Kitchen跟你说了什么。现在开到88。"
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "公路的囚徒"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "已行驶五万英里。道路不会放你走了。"
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "你第一次办完了海关手续。"
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "第一天"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "你的第一单货，已提货并封签。第一天开始了。"
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "卡车司机"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "放开我"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "你第一次在收货方甩挂。你留下了重挂，挂上一台空挂车。"
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "你的第一单货，已送达并签收。"
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "呼叫，呼叫"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "你从调度板上接的第一单货。你有了货单号，也有了目的地。"
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "甩挂"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "你的第一次下坠和上钩。在码头给你找到一扇门之前，你已经在滚动了。"
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "晚了"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "你的第一次迟到交货。奖金没了。"
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "六天，准时到"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "一次在期限前完成的交货。"
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "一路向前"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "你的第一单货已装上挂车并封签。"
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "卡车站甜心"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "你的第一个休息站。自动售货机很高兴有人陪。"
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "没错，警官，就是我"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "你的第一张超速罚单。"
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "改装升级"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "你的第一次卡车升级。"
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "再次上路"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "五次交货。你已经等不及下一单了。"
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "挡风玻璃外的世界"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "五百次交货。"
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "再加五百"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "一次超过一千英里的调度。"
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "车场有啥开啥"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "你开过五台不同的牵引车。"
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "车场第一个挑"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "你得到了车队的旗舰，带大卧铺。"
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "更新的铁家伙"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "调度给了你一台更新的牵引车。"
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "你想起了Fort Worth"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "一单送到Fort Worth的货。"
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "四季"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "四个季节都有交货。"
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "迷信"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "一次在13号星期五、几乎无损伤的交货。"
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "油箱见底"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "你几乎没油了才到达装卸月台。"
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "巧手师傅"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "在修理厂完成一次维修。卡车又能挣钱了。"
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "午夜货运去Georgia"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "夜里运往Georgia的货。没有头等舱机票，只有卧铺和保温壶。"
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "没有轻松的路"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "超过1,200英里，准时且几乎无损伤。"
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "两点前到墨西哥湾岸"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "一单在下午两点前送到Gulfport, Mississippi的货。"
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "Money, Money, Money"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "职业生涯共挣得五十万美元。"
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "一英里又一英里"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "已行驶五十万英里。"
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "柴油烟，危险路"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "你避开了一个道路危险。"
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "小心轻放"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "你的第一单挂危险品标牌的货，无事故送达。"
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "大约翰"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "你的第一单重型货物，已送达。"
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "大轮炮弹"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "你买了重型牵引车。山坡紧张了，油费也是。"
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "厢车里的钻石"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "你的第一单高价值货物，封签完好地送达。"
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "回家路上"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "完成10次交货后，你把一单货运回了家乡。"
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "拿到什么算什么"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "你挂上一台场站挂车，在绕车检查时发现了缺陷。"
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "离Houston又近一天"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "一单送到Houston的货。"
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "滚滚向前"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "一百次交货。"
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "环游世界"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "在150个城市交过货。"
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "钱"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "存下100,000美元。"
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "把我留在州际公路上"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "已行驶十万英里。"
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "称重站的警察"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "通过一次检查，文件和轴重都合规。"
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "去Jackson"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "一单送到Jackson的货。Tennessee或Mississippi都算。"
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "Black Bear路"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "两英里下坡，没有碰行车制动。"
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "你哪儿也去不了"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "一趟行程中遇上施工区和堵车。"
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "Jersey巨人"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "一单送到New Jersey的货，连同那些环形掉头路口。"
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "一单送到Kansas City的货。"
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "Kentucky之蓝"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "一单送到Kentucky的货。草是蓝的，钱是绿的。"
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Laredo的街道"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "一单送到边境城市Laredo的货。"
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "在Laredo的中转场站交接了一台挂车。"
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "长列车奔驰"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "你的第一次收费公路双打比赛。两辆长拖车，每次变道都计划在半英里外。"
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "走到一半"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "职业等级15，爬到一半。"
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "好家伙"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "职业等级5。调度不再反复核查你了。"
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "终点站"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "职业等级40，最高级。"
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "四十小时工作周"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "职业等级10，资深司机。"
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "公路之王"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "沿着这条路再往前"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "职业等级35。"
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "职业等级30，最高级。"
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "翻开新一页"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "职业等级3。又一个城镇，这个给钱更多。"
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "你自己的牌号"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "职业等级25。你有资格取得自己的运营许可。"
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "一夜狂欢"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "一次在行程时钟上用了超过一天的调度。"
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "人生是条公路"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "一趟超过900英里的载货行程。"
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "雾山运货"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "你在浓雾或雷暴中行驶。"
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "后视镜里的Lubbock"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "你载着货离开了Lubbock。"
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "换挡"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "你用手动变速箱跑了一趟。"
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "一路向前，大妈妈"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "一单接近法定重量上限的货，过磅也通过了。"
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "公路侠"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "职业等级20。"
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "一单送到Memphis的货。"
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "重返马鞍"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Lou从Meridian Freight Lines回来了，当上你的搭档司机，还带来一个谁都不太相信的故事。"
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "午夜之后"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "一单在午夜到凌晨4点之间送达的货。"
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "百万英里之外"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "已行驶一百万英里。"
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "Montana的狂野天空"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "一单送到Montana的货，那里电台比天空先到尽头。"
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "三十天"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "职业时钟上整整一个月。"
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "Wolf Creek山口"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "一段山区下坡，货物几乎毫发无损地下来了。"
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "继续前进"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "一次调度，四条或更多走廊，从头跑到尾。"
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "艰难旅程"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "一条路线经过三个州。"
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Muskogee的骄傲"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "一单送到Muskogee, Oklahoma的货。"
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "十年之城"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "一单送到Nashville的货。词曲作者在这里一等就是好几年，你的货一次就进去了。"
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "从没跟法律作对"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "五十次交货没有一张罚单。"
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "Haynesville森林"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "一单送到New England北部的货，连同冻胀路面。"
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "New Orleans之城"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "一单送到New Orleans的货。"
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "倒计时里还在工作"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "一次在元旦凌晨头几个小时的交货。他们倒数，你数里程碑。"
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "夜之行动"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "十单在午夜到凌晨4点之间送达的货。"
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "自由行"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "载货行驶超过300英里，没有通行费。"
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "红杉林间"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "一单送到California最北部的货，那里的红杉让挂车显得很小。"
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "一单从Nova Scotia运出的货。"
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "上路前最后一杯"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "午夜后、油不多、路面湿滑，依然准时送达。"
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "产权上写着你的名字"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "你以挂靠车主司机身份加入。"
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "手气正旺"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "连续五次交货准时、几乎无损伤且没有罚单。"
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "当你到达Phoenix时"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "一单送到Phoenix的货。沙漠从来没有凉下来过。"
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "西部白松"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "一单送到太平洋西北地区的货，那里的雨有自己的时间表。"
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "港口灯火"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "你从港口运出的第一个集装箱。"
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "没有翻不过的山"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "预测巡航在陡坡前提前加速。"
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "赢爆庄家"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "存下250,000美元。"
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "无尽的公路"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "已行驶二十五万英里。"
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "一单在冬天送到Quebec省的货。"
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "把整个调频盘转了个遍"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "你已收听过25个不同的电台。"
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "在杂音里某处"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "你一直听一个电台，直到它超出范围消失。"
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "墨西哥电台"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "你收到一个远超正常范围的电台。"
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "雷达之恋"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "一个电台陪你跨越了三个州。"
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "谁能让雨停"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "你冒雨行驶。"
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "冰冷的货"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "你的第一单冷藏货，温度稳定地送达。"
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "这挂车你们自己留着吧"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "你发现挂车有缺陷，并拒收了它。"
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "秀出你自己"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "声望90或以上。"
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "你完成了一次34小时重置。"
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "你在基地完成了一次重置。"
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "又回到了起点"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "你的下一单货直接回到了你出发的城市。"
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "抛锚"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "你抛锚了，等来道路救援，并跑完了行程。"
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "继续开吧"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "你第一次加油，在站场或路上都算。"
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "66号公路上的乐趣"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "一趟往返于两座老66号公路小镇之间的运输。"
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "驶过Folsom，自由前行"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "一单送到Sacramento的货。你驶过Folsom，继续前行。"
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "一单送到Saginaw的货。"
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "San Antonio玫瑰"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "一单送到San Antonio的货。"
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "一单送到Saskatoon的货。"
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "重量，五次"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "职业生涯中通过五次检查。"
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "早该知道"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "一趟行程中两张超速罚单。"
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "绑好，查过"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "你的第一单平板货，所有链条依旧紧固地送达。"
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "打工人的博士学位"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "你自费上了一门资质课程。"
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "仍在路上"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "在75个城市交过货。"
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "十六吨"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "一单货十六吨。调度已经在要更多了。"
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "六十九年的夏天"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "整整一英里保持每小时69英里。你知道你干了什么。"
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "妈妈警告过你"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "你在疲劳接管方向盘之前上床睡觉了。"
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "五乘二"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "在卧铺里睡满十小时，又能再跑十一个小时。"
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "向南"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "一次向南跑了很远的交货。"
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "交警无事可做"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "整趟行程没有一张超速罚单。"
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "干净利落"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "超过300英里，准时，几乎无损伤且没有罚单。"
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "一单在Alaska春季限重期间送达的货。"
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "应许之地"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "你第一次载货越过州界。"
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "暴风雨中的骑手"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "你在雷暴中行驶。"
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "一单在星期六晚上6点到午夜之间送到Sudbury的货。"
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "十一月里，开完沿Lake Superior的Highway 17，从Sault Ste. Marie到Thunder Bay。"
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "硝化甘油快车"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "你的第一单罐车货，已送达。液体晃荡一路都在顶着你。"
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "漫长而奇妙的旅程"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "十次交货。故事开始越攒越多。"
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "Ten-Four日"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "一单在10月4日，也就是ten-four日结算的货。"
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "漫长白线"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "已行驶一万英里。"
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "你的货全在Texas"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "一单在德州三角区内提货并送达的货。"
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "三十个州，还在增加"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "在30个州交过货。"
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "白线热"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "已行驶一千英里。现在你已经染上了。"
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "卡车向前滚"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "三百次交货。"
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "无论你漂泊何方"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "你已在三个货运区域工作过。"
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "自己的车场"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "你拥有三台牵引车。保险文件夹称之为车队。"
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "把人生开走"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "整趟行程油耗优于每加仑8英里。"
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "一角一角地付"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "你的第一笔通行费，已付。"
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "尊重"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "你的声望达到顶峰。频道认识你的呼号，调度相信你说的话。"
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "堵车"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "你遇上了拥堵的车流。"
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "卧铺里的老师"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "带你们培训班的Ray陪你拉了一趟货，看看你如今的本事。"
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "正北"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "一次向北跑了很远的交货。"
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "Tulsa时间"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "一单准时送到Tulsa的货。"
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "旅行者"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "在25个城市交过货。"
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "沿线再远一点"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "二十五次交货。"
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "一次一单"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "存下25,000美元，一单一单攒出来的。"
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "长线游戏"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "两百次交货。"
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "拉斯维加斯万岁"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "一单送到Las Vegas的货。你只在并道时赌了一把。"
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Russell县界"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "一单送到Virginia的货。"
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "到了Waco"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "一单几乎无损伤送到Waco的货。"
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "风暴不会长久"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "你在各种天气里都开过车。"
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "一路向西"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "一单向西运送并送达的货。"
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "你开过了通往Whittier的隧道。"
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita，在线路上"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "一单送到Wichita的货。一位线路工向你挥手。"
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Winslow的街角"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "一单送到Winslow, Arizona的货。"
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "熬过十二月"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "一单在一月或二月送达的货。"
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "四股强风"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "你在雪中、冰面上或强风中行驶。"
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "野牛之乡"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "一单送到Wyoming的货。有风，有羚羊，没有车流。"
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "汽车零部件"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "散装物料"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "包装工业化学品"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "冷藏食品"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "冷藏货物"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "建筑材料"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "集装箱"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "electronics"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "农资"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "生鲜食品"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "散装燃油"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "普通货物"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "谷物"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "需张贴标志的危险品"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "液体食品"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "活牛"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "木材和纸制品"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "重型机械"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "包裹货物"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "双挂车包裹货物"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "港口集装箱"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "冷藏货物"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "零售商品"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "钢材制品"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "收费公路长双挂货物"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "职业与职级"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "冷门珍藏"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "地图上的地方"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "电台与歌里的城镇"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "在路上"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "天气与四季"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "工作日常"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "双挂车"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "平板绑扎"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "危险品"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "重型运输"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "高价值"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "牲畜装运"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "手动变速箱"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "refrigerated"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "罐式车辆"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "TWIC港口卡"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "车场任你先挑"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "长途车队"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "优质车队"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "区域车队"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "场站标准"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "资质准备候选人"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "资质就绪经营者"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "经营准备司机"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "承运商精英司机"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "承运商终身司机"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "承运商导师司机"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "首选承运商"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "公司职业老兵"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "公司车队队长"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "合同承运商"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "合同货运经营者"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "核心承运商"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "专属承运商"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "专职公司司机"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "直接货源准备"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "杰出车队司机"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "司机委员会主席"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "司机委员会委员"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "司机教练"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "精英专业货运公司司机"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "成熟车主司机"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "资深公司司机"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "车队资深司机"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Freight Fate承运车主"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Freight Fate公司司机"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Freight Fate独立司机"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Freight Fate公路队长"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "重货司机"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "高价值公司司机"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "独立资质经营者"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "首席公司司机"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "首席司机教练"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "车队首席司机"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "挂靠申请人"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "挂靠车主司机"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "长途公司司机"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "大师级承运车主"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "大师级公司司机"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "新入职公司司机"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "车主司机候选人"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "车主司机导师"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "优选承运商"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "优质公司线路司机"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "优质线路司机"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "优质线路经营者"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "区域公司司机"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "区域常客"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "路演团队队长"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "路演团队司机"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "路考考官"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "安全委员会司机"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "资深承运车主"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "车队资深导师"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "车队资深常客"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "资深路演团队队长"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "稳定的车主司机"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "独立驾驶公司司机"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "专业货运公司司机"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "特种挂车经营者"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "最高资历公司司机"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "牵引车买断候选人"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "挂车策略车主"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "老牌承运车主"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "资深公司货运司机"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "资深独立经营者"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "场站学徒"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "流线巡航车"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "大铺位长头车"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "平头车复兴"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "百夫长长头车"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "镀铬店特制款"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "城市穿梭车"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "大陆远征"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "深卧铺定制款"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "装卸口跑腿车"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "旱天雷"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "乡间道路老黄牛"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "花岗岩坡道之王"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "二手卧铺车"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "重型牵引车"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "高配卧铺车"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "州际公寓"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "长跑中顶车"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "午夜飞行者"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "中顶跑车"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "山地配置牵引车"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "夜旗流线"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "老长头"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "车主配置展示车"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "朴素长头车"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "总统级卧铺车"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "山脊卧铺车"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "标准卡车"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "短途平头车"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "银色流线"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "钢材运输车"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "巅峰旗舰"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "日落日间驾驶室车"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "培训日间驾驶室车"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "宽体巡游车"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "场内调车"
+  }
+}

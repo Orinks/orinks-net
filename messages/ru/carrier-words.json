@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "Практичный старт в учебном автопарке. Оплата за остановки выше на коротких грузах, а диспетчер чаще даёт короткую учебную работу с чуть большим запасом по сроку доставки. Техника и текущие расходы оплачивает перевозчик. На уровне 4 при полном доверии диспетчера в разделе «Состояние бизнеса» можно перейти к другому перевозчику."
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "больше коротких учебных грузов, больше запаса по времени"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "Сбалансированный путь штатного водителя. Перевозчик назначает и обслуживает тягач, оплачивает топливо и текущий ремонт и платит стабильную зарплату без специализации."
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "сбалансированная диспетчеризация"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "Старт штатным водителем с упором на мили. Минимальная оплата за милю выше, но за остановки платят меньше, поэтому выгоднее стабильный региональный пробег, чем очень короткие поездки. Диспетчер чаще даёт зерно и навалочные грузы внутри региона. Тягач по-прежнему назначает и обслуживает перевозчик."
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "больше направлений внутри региона, больше длинных направлений"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "Старт штатным водителем с оплатой по результату. Хорошие рейсы вовремя оплачиваются лучше, но гарантированный минимум ниже. Диспетчер чаще даёт длинные и ценные направления. Технику, лицензию на перевозки, страховку, топливо и ремонт по-прежнему обеспечивает перевозчик."
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "больше длинных направлений"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "отметка в правах для двойных прицепов"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "сертификат по креплению грузов на платформе"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "отметка в правах на опасные грузы"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "сертификат на тяжеловесные грузы"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "сертификат на ценные грузы"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "сертификат LCV"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "обучение на механической коробке передач"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "сертификат на рефрижераторные грузы"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "отметка в правах на цистерны"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "портовая карта TWIC"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "стандарт площадки"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "премиальный автопарк"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "первый выбор на площадке"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "региональный автопарк"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "магистральный автопарк"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "автозапчасти"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "навалочные грузы"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "электроника"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "сельхозсырьё"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "зерно"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "посылки"
+  }
+}

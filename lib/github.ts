@@ -1,3 +1,4 @@
+import downloadsText from "@/messages/en/downloads.json";
 import { unstable_cache } from "next/cache";
 
 export type GitHubAsset = {
@@ -452,7 +453,30 @@ function channelCopyOfListedAsset(name: string, names: Set<string>) {
   return match !== null && names.has(name.slice(0, match.index) + match[1]);
 }
 
-export function downloadAssetLabel(assetName: string) {
+export type DownloadAssetKind =
+  | "macosDiskImage"
+  | "macosPackage"
+  | "macosZip"
+  | "linuxAppImage"
+  | "linuxDeb"
+  | "linuxRpm"
+  | "macosTarball"
+  | "linuxTarball"
+  | "tarball"
+  | "windowsPortable"
+  | "windowsInstaller"
+  | "windowsExe"
+  | "linuxZip"
+  | "windowsZip"
+  | "zip";
+
+/**
+ * What kind of download a release asset is, and its architecture as the
+ * label's suffix (" x64", " ARM64" or ""). The words for each kind are in
+ * messages/<language>/downloads.json, under `asset.<kind>`. Null when the
+ * file name says nothing the site knows; the label is then the file name.
+ */
+export function downloadAssetKind(assetName: string): { kind: DownloadAssetKind; architecture: string } | null {
   const normalized = assetName.toLowerCase();
   const architecture = normalized.includes("arm64")
     ? " ARM64"
@@ -463,70 +487,76 @@ export function downloadAssetLabel(assetName: string) {
         : "";
 
   if (normalized.endsWith(".dmg")) {
-    return `macOS disk image${architecture}`;
+    return { kind: "macosDiskImage", architecture };
   }
 
   if (normalized.endsWith(".pkg")) {
-    return `macOS installer package${architecture}`;
+    return { kind: "macosPackage", architecture };
   }
 
   if ((normalized.includes("macos") || normalized.includes("darwin")) && normalized.endsWith(".zip")) {
-    return `macOS ZIP archive${architecture}`;
+    return { kind: "macosZip", architecture };
   }
 
   if (normalized.endsWith(".appimage")) {
-    return `Linux AppImage${architecture}`;
+    return { kind: "linuxAppImage", architecture };
   }
 
   if (normalized.endsWith(".deb")) {
-    return `Linux DEB package${architecture}`;
+    return { kind: "linuxDeb", architecture };
   }
 
   if (normalized.endsWith(".rpm")) {
-    return `Linux RPM package${architecture}`;
+    return { kind: "linuxRpm", architecture };
   }
 
   if (
     (normalized.includes("macos") || normalized.includes("darwin")) &&
     (normalized.endsWith(".tar.gz") || normalized.endsWith(".tgz"))
   ) {
-    return `macOS tarball${architecture}`;
+    return { kind: "macosTarball", architecture };
   }
 
   if (
     (normalized.includes("linux") || normalized.includes("ubuntu")) &&
     (normalized.endsWith(".tar.gz") || normalized.endsWith(".tgz"))
   ) {
-    return `Linux tarball${architecture}`;
+    return { kind: "linuxTarball", architecture };
   }
 
   if (normalized.endsWith(".tar.gz") || normalized.endsWith(".tgz")) {
-    return `Tarball${architecture}`;
+    return { kind: "tarball", architecture };
   }
 
   if (normalized.includes("portable")) {
-    return `Windows portable${architecture}`;
+    return { kind: "windowsPortable", architecture };
   }
 
   if (normalized.endsWith(".msi") || normalized.includes("setup")) {
-    return `Windows installer${architecture}`;
+    return { kind: "windowsInstaller", architecture };
   }
 
   if (normalized.endsWith(".exe")) {
-    return `Windows executable${architecture}`;
+    return { kind: "windowsExe", architecture };
   }
 
   if ((normalized.includes("linux") || normalized.includes("ubuntu")) && normalized.endsWith(".zip")) {
-    return `Linux ZIP archive${architecture}`;
+    return { kind: "linuxZip", architecture };
   }
 
   if ((normalized.includes("windows") || normalized.includes("win64") || normalized.includes("win32")) && normalized.endsWith(".zip")) {
-    return `Windows ZIP archive${architecture}`;
+    return { kind: "windowsZip", architecture };
   }
 
   if (normalized.endsWith(".zip")) {
-    return `ZIP archive${architecture}`;
+    return { kind: "zip", architecture };
   }
 
-  return assetName;
+  return null;
+}
+
+/** The English label of a release asset, such as "Windows installer x64". */
+export function downloadAssetLabel(assetName: string) {
+  const kind = downloadAssetKind(assetName);
+  return kind ? downloadsText[`asset.${kind.kind}`].replace("{arch}", kind.architecture) : assetName;
 }

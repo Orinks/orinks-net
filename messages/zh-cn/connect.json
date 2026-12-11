@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "连接游戏"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "连接游戏"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "输入你的游戏读出的代码，把游戏连接到你的 orinks.net 账号。"
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "目前无法连接游戏"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "请稍后再试。"
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "无法识别这个代码，或者它已经过期。代码的有效期是十分钟。请在游戏里重新开始连接，听取新的代码。"
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "请先登录，然后重新输入代码。"
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "请先选择一个玩家名字，然后重新输入代码。"
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "尝试次数太多。请等一分钟后再试。"
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "出了点问题。请稍后再试。"
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "请输入 3 到 48 个字符的玩家名字。"
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "玩家名字至少要包含三个字母或文字。"
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "这个名字不允许使用。请换一个名字。"
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "这个玩家名字已经有人用了。请换一个名字。"
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "正在连接…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "创建玩家并连接"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "连接"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "{game} 已连接"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "游戏已连接"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "你可以回到 {game} 了。"
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "你可以回到游戏了。"
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "选择玩家名字"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "核对你的代码"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "输入你的代码"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "你的游戏发来了 {code}。"
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "代码"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "八个字母和数字，例如 WKQR-3468。连字符可加可不加，大小写都可以。"
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "玩家名字"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "3 到 48 个字符，至少包含三个字母或文字。游戏可能会把它显示给其他玩家。"
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "正在加载你的账号…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "需要登录。"
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "正在检查你的账号…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "登录后继续"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "游戏连接"
+  }
+}

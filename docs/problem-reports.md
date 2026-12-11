@@ -21,7 +21,13 @@ What the route does, in order:
 5. Requires a reply address, then looks up its domain in DNS and refuses
    one with no mail exchanger (422), so a typo is caught while the player
    can still fix it. A lookup that fails is not held against the player.
-6. Sends the email through Resend, from `CONTACT_FROM_EMAIL` to
+6. Translates what the player wrote when it is not in English
+   (`lib/message-translate.ts`, one Workers AI call; see `CLOUDFLARE.md`).
+   The mail then gives the English first, the player's own words below it,
+   and the subject's summary in English. Logs and details are not
+   translated. When the model fails or takes over 10 seconds, the report
+   goes out as written with one line saying so.
+7. Sends the email through Resend, from `CONTACT_FROM_EMAIL` to
    `CONTACT_TO_EMAIL`, with the player's address on Reply-To (400 when the
    address is missing, 502 when the mail does not go out, 503 when mail is
    not configured). The subject reads

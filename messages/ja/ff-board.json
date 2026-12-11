@@ -1,0 +1,186 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "運行中のドライバー"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": "："
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "いまは勤務中のドライバーを表示できません。ゲームとドライバープロフィールには影響ありません。数分後にもう一度ご覧ください。"
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "ドライバー名簿"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "いま勤務中のドライバーはいません。"
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "このリストは米国東部時間 {time} に確認したものです。もう一度確認するにはページを再読み込みしてください。"
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "たったいま更新されました。"
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "{ago}に更新されました。"
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "勤務を終えました。"
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "運行中のドライバー"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} さんが勤務を始めました。"
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name} さんが勤務を終えました。"
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "ドライバー"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}、ドライバープロフィール"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}、ドライバープロフィール {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "{origin} から {destination} へ運転中です。"
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "{destination} へ運転中です。"
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "ルートを運転中です。"
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "{origin} から {destination} への途中で停車中です。"
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "{destination} への途中で停車中です。"
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "ルートの途中で停車中です。"
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "空車で積み込み先へ向かっています。"
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "空車で {place} の積み込み先へ向かっています。"
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "一時停止中です。"
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "ターミナルにいます。"
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "停車地で休息中です。"
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "警察に停車させられています。"
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "積み込み済みで出発の準備ができています。"
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "ドックで積み込み中です。"
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "積み込み施設にいます。"
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "配達中です。"
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "メインメニューにいます。"
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "{cargo}を運んでいます。"
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "{cargo}を積みに行くところです。"
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "道のりの {percent} まで来ています。"
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "トラクター：{truck}。"
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "荷物は {destination} 行きの{cargo}です。"
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "{cargo}を {destination} に配達中です。"
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "{city} 周辺にいます。"
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "{station} を聴いています。"
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "{station} を聴いています：{song}。"
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "勤務中です。"
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "まだ勤務の記録がありません。"
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "最後の勤務は1時間以内です。"
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "最後の勤務は{ago}です。"
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} 人のドライバーが勤務中です。"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "お問い合わせ"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "お問い合わせ"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "お問い合わせフォームはまだ使えません。それまでは <mail>{email}</mail> にメールしてください。"
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "お名前"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "返信では、どうお呼びすればよいですか？"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "メールアドレス"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "返信にだけ使います。"
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "件名"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "用件をひとことで書いてください。"
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "本文"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "{limit} 文字まで。"
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "必須。"
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "エラー："
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "お名前を入力してください。"
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "お名前が長すぎます。{limit} 文字以内にしてください。"
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "お名前に改行は入れられません。"
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "返信が届くように、メールアドレスを入力してください。"
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "メールアドレスが長すぎます。{limit} 文字以内にしてください。"
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "name@example.com のように、メールアドレスをすべて入力してください。"
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "件名を入力してください。"
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "件名が長すぎます。{limit} 文字以内にしてください。"
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "件名に改行は入れられません。"
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "本文を入力してください。"
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "本文が長すぎます。{limit} 文字以内にしてください。"
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "人間であることの確認"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "下のチェックボックスで人間であることを確認してから、もう一度送信してください。"
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "確認の仕組みを読み込めなかったため、フォームから送信できません。代わりに {email} にメールしてください。"
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "確認の仕組みを読み込めませんでした。代わりに {email} にメールしてください。"
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "（Cloudflare エラー {code}。）"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "リクエストを読み取れませんでした。"
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "送信する前に、直していただく項目があります。"
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "人間であることを確認してから、もう一度送信してください。"
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "お問い合わせフォームはまだ設定されていません。代わりに {email} にメールしてください。"
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "確認の有効期限が切れました。もう一度確認してから送信してください。"
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "人間であることを確認できませんでした。もう一度お試しください。"
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "いまはメッセージを送信できませんでした。少したってからもう一度お試しください。"
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "メッセージを送信できませんでした。もう一度お試しください。"
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "メッセージを送信できませんでした。たいていは接続が切れたためです。もう一度お試しください。"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "このフォームには問題が {count} 件あります"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "メッセージを送信できませんでした"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "メッセージを送信"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "送信中..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "メッセージを送信しています。"
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "メッセージを送信しました"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "お問い合わせありがとうございます。返信は入力されたアドレスに届きます。"
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "別のメッセージを送る"
+  }
+}

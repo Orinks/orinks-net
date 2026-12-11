@@ -8,6 +8,10 @@
  * dependency-free so the route and its tests share one set of rules.
  */
 
+import type { Translation } from "@/lib/message-translate";
+import { formatMessage, type MessageValues } from "@/lib/i18n/format";
+import englishReport from "@/messages/en/report.json";
+
 /** The games whose reports are taken, by the name they send, lowercased. */
 export const REPORT_APPS: readonly string[] = ["freight fate", "wicket's", "hello hearken"];
 
@@ -75,16 +79,44 @@ export function looksLikeAddress(text: string): boolean {
   return domain.includes(".") && !/\s/.test(text);
 }
 
-const REPLY_TO_MISSING = "Enter your email address so a reply can reach you.";
-const REPLY_TO_INVALID = "Enter an email address like name@example.com.";
+/**
+ * Why the report page refused a field. The page shows `error.<code>` from the
+ * `report` messages in its own language; the route sends the code beside the
+ * English `error`.
+ */
+export type ReportErrorCode =
+  | "description.missing"
+  | "description.long"
+  | "replyTo.missing"
+  | "replyTo.invalid"
+  | "replyTo.undeliverable";
 
-/** The error for a reply address, or null when it is fine. */
-export function describeReplyTo(email: string): string | null {
+/** The English text of a refusal, with the numbers it names. */
+export function reportErrorEnglish(code: ReportErrorCode, values?: MessageValues): string {
+  return formatMessage(englishReport[`error.${code}`], values, "en");
+}
+
+/** The refusal code for a reply address, or null when it is fine. */
+export function replyToProblem(email: string): ReportErrorCode | null {
   const value = email.trim();
-  if (value === "") return REPLY_TO_MISSING;
+  if (value === "") return "replyTo.missing";
   if ([...value].length > 254 || CONTROL.test(value) || !looksLikeAddress(value)) {
-    return REPLY_TO_INVALID;
+    return "replyTo.invalid";
   }
+  return null;
+}
+
+/** The error for a reply address, in English, or null when it is fine. */
+export function describeReplyTo(email: string): string | null {
+  const code = replyToProblem(email);
+  return code ? reportErrorEnglish(code) : null;
+}
+
+/** The refusal code for a description, and the length it names, or null when it is fine. */
+export function descriptionProblem(description: string): { code: ReportErrorCode; count?: number } | null {
+  if (description.trim() === "") return { code: "description.missing" };
+  const count = [...description].length;
+  if (count > MAX_DESCRIPTION_CHARS) return { code: "description.long", count };
   return null;
 }
 
@@ -104,7 +136,7 @@ export type FormSubmission = { description: string; reply_to: string; omit: stri
 
 export type ParsedForm =
   | { ok: true; submission: FormSubmission }
-  | { ok: false; status: 400 | 413; error: string; field?: "description" | "reply_to" };
+  | { ok: false; status: 400 | 413; error: string; field?: "description" | "reply_to"; code?: ReportErrorCode };
 
 export type ParseOptions = {
   /** For a report sent ahead of the web form, which has no description yet. */
@@ -204,23 +236,21 @@ export function parseFormSubmission(body: unknown): ParsedForm {
     return { ok: false, status: 400, error: "the submission is not an object" };
   }
   const source = body as Record<string, unknown>;
-  const description = source.description;
-  if (typeof description !== "string" || description.trim() === "") {
-    return { ok: false, status: 400, error: "Say what happened.", field: "description" };
-  }
-  const count = [...description].length;
-  if (count > MAX_DESCRIPTION_CHARS) {
+  const description = typeof source.description === "string" ? source.description : "";
+  const problem = descriptionProblem(description);
+  if (problem) {
     return {
       ok: false,
-      status: 413,
-      error: `Shorten what happened to ${MAX_DESCRIPTION_CHARS.toLocaleString("en-US")} characters or fewer. It is ${count.toLocaleString("en-US")} now.`,
+      status: problem.code === "description.long" ? 413 : 400,
+      error: reportErrorEnglish(problem.code, { limit: MAX_DESCRIPTION_CHARS, count: problem.count ?? 0 }),
       field: "description",
+      code: problem.code,
     };
   }
   const address = typeof source.reply_to === "string" ? source.reply_to : "";
-  const replyProblem = describeReplyTo(address);
+  const replyProblem = replyToProblem(address);
   if (replyProblem) {
-    return { ok: false, status: 400, error: replyProblem, field: "reply_to" };
+    return { ok: false, status: 400, error: reportErrorEnglish(replyProblem), field: "reply_to", code: replyProblem };
   }
   const reply_to = address.trim();
   const omit = Array.isArray(source.omit)
@@ -252,24 +282,46 @@ export function takesApp(app: string): boolean {
 /**
  * The subject line: `[Freight Fate 1.9.6] crash: The window closed`, or
  * `[Wicket's 1.6.0, Tightrope] The rope swayed` when the report says where
- * the player was.
+ * the player was. A translated report's summary is the English.
  */
-export function subjectOf(report: ProblemReport): string {
-  const first = report.description.split("\n").map((l) => l.trim()).find((l) => l !== "") ?? "";
+export function subjectOf(report: ProblemReport, translation?: Translation): string {
+  const description = translation?.kind === "translated" ? translation.message : report.description;
+  const first = description.split("\n").map((l) => l.trim()).find((l) => l !== "") ?? "";
   const summary = [...first].slice(0, 80).join("");
   const headline = report.details?.[0]?.value;
   const where = headline ? `, ${headline}` : "";
   return `[${report.app} ${report.version}${where}] ${report.crashed ? "crash: " : ""}${summary}`;
 }
 
+/** The line above a report whose translation did not come back. */
+export const REPORT_TRANSLATION_UNAVAILABLE_NOTICE =
+  "The AI translation was not available, so this is the report as it was sent.";
+
 /**
  * The email body: what the player wrote, under a heading so it reads as the
  * report and not as a repeat of the subject, then the game and system details.
+ * A translated report gives the English first and the player's own words
+ * below it; the logs and details are never translated.
  */
-export function bodyOf(report: ProblemReport): string {
+export function bodyOf(report: ProblemReport, translation?: Translation): string {
+  const written =
+    translation?.kind === "translated"
+      ? [
+          `Translated from ${translation.language} by AI. The original follows the translation.`,
+          "",
+          "What happened:",
+          translation.message.trim(),
+          "",
+          `Original, in ${translation.language}:`,
+          report.description.trim(),
+        ]
+      : [
+          ...(translation?.kind === "unavailable" ? [REPORT_TRANSLATION_UNAVAILABLE_NOTICE, ""] : []),
+          "What happened:",
+          report.description.trim(),
+        ];
   const lines = [
-    "What happened:",
-    report.description.trim(),
+    ...written,
     "",
     `App: ${report.app} ${report.version}${report.commit ? ` (commit ${report.commit})` : ""}`,
     ...(report.details ?? []).map((d) => `${d.name}: ${d.value}`),
@@ -288,10 +340,10 @@ export type Email = {
 };
 
 /** The email for `report`, its logs attached as text files (Base64 for Resend). */
-export function composeEmail(report: ProblemReport): Email {
+export function composeEmail(report: ProblemReport, translation?: Translation): Email {
   return {
-    subject: subjectOf(report),
-    text: bodyOf(report),
+    subject: subjectOf(report, translation),
+    text: bodyOf(report, translation),
     ...(report.reply_to ? { reply_to: report.reply_to } : {}),
     attachments: report.attachments.map((a) => ({
       filename: a.name,

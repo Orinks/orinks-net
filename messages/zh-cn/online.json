@@ -1,0 +1,410 @@
+{
+  "meta.activateTitle": {
+    "en": "Activate Freight Fate",
+    "t": "激活 Freight Fate"
+  },
+  "meta.setupTitle": {
+    "en": "Freight Fate Online Setup",
+    "t": "Freight Fate 在线设置"
+  },
+  "activate.intro": {
+    "en": "Confirm the activation code Freight Fate is showing to connect this computer to your orinks.net account.",
+    "t": "确认 Freight Fate 显示的激活码，把这台电脑连接到你的 orinks.net 账号。"
+  },
+  "setup.intro": {
+    "en": "Sign in with your orinks.net account to create a Freight Fate driver and get a posting token for the game.",
+    "t": "用你的 orinks.net 账号登录，创建 Freight Fate 司机，并为游戏获取发布令牌。"
+  },
+  "unavailable.title": {
+    "en": "Online setup unavailable",
+    "t": "在线设置不可用"
+  },
+  "unavailable.body": {
+    "en": "Freight Fate online setup is unavailable here.",
+    "t": "这里无法使用 Freight Fate 在线设置。"
+  },
+  "account.loading": {
+    "en": "Loading your account…",
+    "t": "正在加载你的账号…"
+  },
+  "account.signInRequired": {
+    "en": "Sign in required.",
+    "t": "需要登录。"
+  },
+  "account.signInTitle": {
+    "en": "Sign in to continue",
+    "t": "登录后继续"
+  },
+  "name.label": {
+    "en": "Driver name",
+    "t": "司机名字"
+  },
+  "name.hint": {
+    "en": "3 to 48 characters, including at least three letters. Names must follow the <rules>driver naming rules</rules>. Your driver name is public while Profile sharing is on.",
+    "t": "3 到 48 个字符，至少包含三个字母或文字。名字必须遵守<rules>司机命名规则</rules>。开启主页分享时，你的司机名字是公开的。"
+  },
+  "name.length": {
+    "en": "Enter a driver name of 3 to 48 characters.",
+    "t": "请输入 3 到 48 个字符的司机名字。"
+  },
+  "name.letters": {
+    "en": "Driver names must include at least three letters. Choose a different name.",
+    "t": "司机名字至少要包含三个字母或文字。请换一个名字。"
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
+    "t": "这个名字不允许使用。请换一个名字，或查看司机命名规则。"
+  },
+  "name.taken": {
+    "en": "That driver name is already taken. Choose a different name.",
+    "t": "这个司机名字已经有人用了。请换一个名字。"
+  },
+  "menuItem": {
+    "en": "Set up this computer with orinks.net",
+    "t": "用orinks.net设置这台电脑"
+  },
+  "activate.error.unknownCode": {
+    "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "t": "无法识别这个激活码，或者它已经过期。激活码的有效期是十分钟。请在 Freight Fate 里重新开始设置，获取新的激活码。"
+  },
+  "activate.error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "请先登录，然后重新输入激活码。"
+  },
+  "activate.error.noDriver": {
+    "en": "Set up your driver first, then come back here.",
+    "t": "请先设置你的司机，然后再回到这里。"
+  },
+  "activate.error.noDriverLink": {
+    "en": "Open the Freight Fate setup page",
+    "t": "打开 Freight Fate 设置页面"
+  },
+  "activate.error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
+    "t": "你连接的电脑已达到上限。同一台电脑重新设置也会再占一个名额，所以请注销不再用来玩游戏的电脑，然后重新输入激活码。"
+  },
+  "activate.error.tooManyComputersLink": {
+    "en": "Your computers on the Freight Fate setup page",
+    "t": "Freight Fate 设置页面上的你的电脑"
+  },
+  "activate.error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "尝试次数太多。请等一分钟后再试。"
+  },
+  "activate.error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "出了点问题。请稍后再试。"
+  },
+  "activate.busyCreate": {
+    "en": "Setting up and connecting…",
+    "t": "正在创建司机并连接…"
+  },
+  "activate.busy": {
+    "en": "Connecting…",
+    "t": "正在连接…"
+  },
+  "activate.submitCreate": {
+    "en": "Create driver and connect this computer",
+    "t": "创建司机并连接这台电脑"
+  },
+  "activate.submit": {
+    "en": "Connect this computer",
+    "t": "连接这台电脑"
+  },
+  "activate.doneTitle": {
+    "en": "Computer connected",
+    "t": "电脑已连接"
+  },
+  "activate.doneBody": {
+    "en": "You can return to Freight Fate.",
+    "t": "你可以回到 Freight Fate 了。"
+  },
+  "activate.formTitleCreate": {
+    "en": "Create your driver and activate Freight Fate",
+    "t": "创建你的司机并激活 Freight Fate"
+  },
+  "activate.formTitle": {
+    "en": "Connect this computer",
+    "t": "连接这台电脑"
+  },
+  "activate.noDriverYet": {
+    "en": "This orinks.net account does not have a Freight Fate driver yet, so this page will also create one.",
+    "t": "这个 orinks.net 账号还没有 Freight Fate 司机，所以这个页面也会帮你创建一个。"
+  },
+  "activate.enterCode": {
+    "en": "Enter the activation code Freight Fate is showing on this computer.",
+    "t": "输入 Freight Fate 在这台电脑上显示的激活码。"
+  },
+  "activate.receivedCode": {
+    "en": "We received a code from Freight Fate: {code}. Check it matches the one the game is showing.",
+    "t": "我们收到了 Freight Fate 发来的激活码：{code}。请确认它和游戏里显示的一致。"
+  },
+  "activate.codeLabel": {
+    "en": "Activation code",
+    "t": "激活码"
+  },
+  "activate.codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does not matter whether you use upper or lower case.",
+    "t": "八个字母和数字，例如 WKQR-3468。连字符可加可不加，大小写都可以。"
+  },
+  "activate.computerLabel": {
+    "en": "Name this computer",
+    "t": "给这台电脑起名"
+  },
+  "activate.computerHint": {
+    "en": "Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it blank for “{defaultName}”.",
+    "t": "只给你自己看，用来区分你的电脑，例如“台式机”或“笔记本”。留空就叫“{defaultName}”。"
+  },
+  "activate.defaultComputer": {
+    "en": "My computer",
+    "t": "我的电脑"
+  },
+  "activate.checkingDriver": {
+    "en": "Checking your driver…",
+    "t": "正在检查你的司机…"
+  },
+  "activate.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — then enter the activation code Freight Fate is showing on this computer.",
+    "t": "Freight Fate 司机和 orinks.net 账号绑定。请登录或创建账号，然后输入 Freight Fate 在这台电脑上显示的激活码。"
+  },
+  "activate.regionLabel": {
+    "en": "Freight Fate activation",
+    "t": "Freight Fate 激活"
+  },
+  "setup.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to set up your driver identity, then connect Freight Fate to it from the game.",
+    "t": "Freight Fate 司机和 orinks.net 账号绑定。请登录或创建账号来设置你的司机身份，然后在游戏里把 Freight Fate 连接到它。"
+  },
+  "setup.regionLabel": {
+    "en": "Freight Fate driver setup",
+    "t": "Freight Fate 司机设置"
+  },
+  "setup.yourDriver": {
+    "en": "Your driver",
+    "t": "你的司机"
+  },
+  "setup.setUpDriver": {
+    "en": "Set up your driver",
+    "t": "设置你的司机"
+  },
+  "setup.loadingDriver": {
+    "en": "Loading your driver…",
+    "t": "正在加载你的司机…"
+  },
+  "setup.signOutCanceled": {
+    "en": "Sign out of {computer} canceled.",
+    "t": "已取消注销{computer}。"
+  },
+  "setup.driverReady": {
+    "en": "Driver settings ready.",
+    "t": "司机设置已就绪。"
+  },
+  "setup.saving": {
+    "en": "Saving changes.",
+    "t": "正在保存更改。"
+  },
+  "setup.settingUp": {
+    "en": "Setting up your driver.",
+    "t": "正在设置你的司机。"
+  },
+  "setup.createdSharingOn": {
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "司机已就绪。主页分享已开启。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+  },
+  "setup.createdSharingOff": {
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "司机已就绪。主页分享已关闭。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+  },
+  "setup.savedSharingOn": {
+    "en": "Changes saved. Profile sharing is on.",
+    "t": "更改已保存。主页分享已开启。"
+  },
+  "setup.savedSharingOff": {
+    "en": "Changes saved. Profile sharing is off.",
+    "t": "更改已保存。主页分享已关闭。"
+  },
+  "setup.saveFailed": {
+    "en": "Save failed. Your changes were not applied. Please try again.",
+    "t": "保存失败。你的更改没有生效。请再试一次。"
+  },
+  "setup.everyComputer": {
+    "en": "every computer",
+    "t": "所有电脑"
+  },
+  "setup.confirmRotateAll": {
+    "en": "Press again to confirm signing out every computer.",
+    "t": "再按一次，确认注销所有电脑。"
+  },
+  "setup.rotatingAll": {
+    "en": "Signing out all computers.",
+    "t": "正在注销所有电脑。"
+  },
+  "setup.rotatedAll": {
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "完成。所有电脑都已注销，每台都需要重新激活：打开 Freight Fate，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+  },
+  "setup.rotateAllFailed": {
+    "en": "Signing out all computers failed. Nothing changed. Please try again.",
+    "t": "注销所有电脑失败。没有任何变化。请再试一次。"
+  },
+  "setup.originalToken": {
+    "en": "the original token",
+    "t": "原始令牌"
+  },
+  "setup.confirmSignOut": {
+    "en": "Press again to confirm signing out {computer}.",
+    "t": "再按一次，确认注销{computer}。"
+  },
+  "setup.stillSigningOut": {
+    "en": "Still signing out another computer. Try again in a moment.",
+    "t": "还在注销另一台电脑。请稍后再试。"
+  },
+  "setup.legacySignedOut": {
+    "en": "Original token signed out. Any computer still using it will need a new token.",
+    "t": "原始令牌已注销。仍在使用它的电脑都需要新的令牌。"
+  },
+  "setup.computerSignedOut": {
+    "en": "{computer} signed out. That computer will need a new token to post again.",
+    "t": "{computer}已注销。这台电脑需要新的令牌才能再次发布。"
+  },
+  "setup.signOutFailed": {
+    "en": "Signing out {computer} failed. Nothing changed. Please try again.",
+    "t": "注销{computer}失败。没有任何变化。请再试一次。"
+  },
+  "setup.legacyLabel": {
+    "en": "Original token (from before this computer list)",
+    "t": "原始令牌（这个电脑列表出现之前的）"
+  },
+  "setup.computersTitle": {
+    "en": "Your computers",
+    "t": "你的电脑"
+  },
+  "setup.computersIntro": {
+    "en": "Each computer you play on gets its own token. Connecting a new one never signs out the others, so your desktop keeps working when you set up a laptop.",
+    "t": "你玩游戏的每台电脑都有自己的令牌。连接新电脑不会注销其他电脑，所以设置笔记本时，你的台式机照常可用。"
+  },
+  "setup.loadingComputers": {
+    "en": "Loading your computers…",
+    "t": "正在加载你的电脑…"
+  },
+  "setup.noComputers": {
+    "en": "No computers are connected yet.",
+    "t": "还没有连接任何电脑。"
+  },
+  "setup.added": {
+    "en": "Added {date}.",
+    "t": "添加于 {date}。"
+  },
+  "setup.legacyNote": {
+    "en": "Still works anywhere it was pasted; sign it out once every computer has its own token.",
+    "t": "在粘贴过它的地方仍然有效。等每台电脑都有了自己的令牌，再注销它。"
+  },
+  "setup.lastPlayed": {
+    "en": "Last played {date}.",
+    "t": "上次游玩：{date}。"
+  },
+  "setup.notUsed": {
+    "en": "Not used yet.",
+    "t": "还没用过。"
+  },
+  "setup.signingOutLabel": {
+    "en": "Signing out {computer}",
+    "t": "正在注销{computer}"
+  },
+  "setup.confirmSignOutLabel": {
+    "en": "Confirm sign out of {computer}",
+    "t": "确认注销{computer}"
+  },
+  "setup.signOutLabel": {
+    "en": "Sign out {computer}",
+    "t": "注销{computer}"
+  },
+  "setup.signingOut": {
+    "en": "Signing out…",
+    "t": "正在注销…"
+  },
+  "setup.confirmSignOutButton": {
+    "en": "Confirm sign out",
+    "t": "确认注销"
+  },
+  "setup.signOutButton": {
+    "en": "Sign out",
+    "t": "注销"
+  },
+  "setup.addComputer": {
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "要添加电脑，请打开 Freight Fate，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+  },
+  "setup.rotateHelp": {
+    "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
+    "t": "如果令牌可能泄露了，就一次注销全部：所有电脑都会停止发布，每台电脑（包括这台）都需要重新激活。"
+  },
+  "setup.rotateConfirmButton": {
+    "en": "Confirm: sign out all computers",
+    "t": "确认：注销所有电脑"
+  },
+  "setup.rotateButton": {
+    "en": "Sign out all computers",
+    "t": "注销所有电脑"
+  },
+  "setup.renameNotice": {
+    "en": "A moderator reset your driver name because it broke the driver naming rules. Choose a new name below and save your changes.",
+    "t": "你的司机名字违反了司机命名规则，管理员已将其重置。请在下面选择一个新名字并保存更改。"
+  },
+  "setup.editIntro": {
+    "en": "Update your driver name or profile sharing. Tokens for each of your computers are managed below.",
+    "t": "修改你的司机名字或主页分享。每台电脑的令牌在下面管理。"
+  },
+  "setup.createIntro": {
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "创建你的司机身份。之后要把 Freight Fate 连接到它，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+  },
+  "setup.required": {
+    "en": "Fields marked with * are required.",
+    "t": "标有 * 的项为必填项。"
+  },
+  "setup.sharingLegend": {
+    "en": "Profile sharing",
+    "t": "主页分享"
+  },
+  "setup.sharingLabel": {
+    "en": "Profile sharing",
+    "t": "主页分享"
+  },
+  "setup.sharingHelp": {
+    "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
+    "t": "在 orinks.net 上显示你的司机主页、值班状态、行车日志文章和成就。职业统计来自一个已被接受的云备份。关闭后，这些内容会从公开页面上移除。"
+  },
+  "setup.sharingDetailsLink": {
+    "en": "Profile sharing and Cloud Backup details",
+    "t": "主页分享和云备份详情"
+  },
+  "setup.savingButton": {
+    "en": "Saving…",
+    "t": "正在保存…"
+  },
+  "setup.settingUpButton": {
+    "en": "Setting up…",
+    "t": "正在设置…"
+  },
+  "setup.saveButton": {
+    "en": "Save changes",
+    "t": "保存更改"
+  },
+  "setup.setUpButton": {
+    "en": "Set up driver",
+    "t": "设置司机"
+  },
+  "setup.sharingOff": {
+    "en": "Profile sharing is off.",
+    "t": "主页分享已关闭。"
+  },
+  "setup.viewUnlisted": {
+    "en": "View your shared-by-link driver profile",
+    "t": "查看你通过链接分享的司机主页"
+  },
+  "setup.viewPublic": {
+    "en": "View your public driver profile",
+    "t": "查看你的公开司机主页"
+  }
+}

@@ -86,6 +86,31 @@ describe("startFreightFateActivation", () => {
     expect(started!.expires_in).toBeLessThanOrEqual(600);
   });
 
+  test("points at the activation page in the game's language when given one", async () => {
+    mocks.mutation.mockResolvedValue({
+      deviceCode: "a".repeat(64),
+      userCode: "WKQR3468",
+      expiresAt: Date.now() + 600_000,
+    });
+
+    const cases = [
+      [undefined, "https://orinks.net/activate"],
+      ["en", "https://orinks.net/activate"],
+      ["pl", "https://orinks.net/pl/activate"],
+      ["pt-br", "https://orinks.net/pt-br/activate"],
+      ["zh-cn", "https://orinks.net/zh-cn/activate"],
+    ] as const;
+    for (const [locale, uri] of cases) {
+      const started = await startFreightFateActivation({
+        clientKey: "203.0.113.7",
+        siteOrigin: "https://orinks.net",
+        ...(locale ? { locale } : {}),
+      });
+      expect(started!.verification_uri).toBe(uri);
+      expect(started!.verification_uri_complete).toBe(`${uri}?code=WKQR-3468`);
+    }
+  });
+
   test("truncates an overlong client key rather than passing it through", async () => {
     mocks.mutation.mockResolvedValue({
       deviceCode: "b".repeat(64),

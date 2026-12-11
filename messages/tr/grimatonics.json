@@ -1,0 +1,558 @@
+{
+  "meta.description": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on Channel 3000.",
+    "t": "Channel 3000'de bilgisayar seslerince a cappella söylenen karanlık çocuk tekerlemeleri."
+  },
+  "intro": {
+    "en": "Dark nursery rhymes, sung a cappella by computer voices on <hub>Channel 3000</hub>. Each song starts in the rhyme’s own time and walks it into ours. They run from the lightest to the darkest.",
+    "t": "<hub>Channel 3000</hub>'de bilgisayar seslerince a cappella söylenen karanlık çocuk tekerlemeleri. Her şarkı tekerlemenin kendi zamanında başlar ve onu bizim zamanımıza getirir. En hafifinden en karanlığına doğru sıralanırlar."
+  },
+  "autoLabel": {
+    "en": "Play the next song automatically when one ends",
+    "t": "Bir şarkı bitince sonrakini otomatik oynat"
+  },
+  "songs": {
+    "en": "Songs",
+    "t": "Şarkılar"
+  },
+  "songs.intro": {
+    "en": "Many famous “dark origins” were made up long after the rhymes. Each song’s notes keep what is on record apart from what is only folklore.",
+    "t": "Ünlü \"karanlık kökenlerin\" çoğu, tekerlemelerden çok sonra uydurulmuştur. Her şarkının notları, kayıtlarda olanı yalnızca halk inanışı olandan ayırır."
+  },
+  "line": {
+    "en": "{tagline} From {origin}, {duration}.",
+    "t": "{tagline} Köken: {origin}, {duration}."
+  },
+  "note.tune": {
+    "en": "Tune and key",
+    "t": "Ezgi ve ton"
+  },
+  "note.onRecord": {
+    "en": "On record",
+    "t": "Kayıtlarda olan"
+  },
+  "note.folklore": {
+    "en": "Folklore",
+    "t": "Halk inanışı"
+  },
+  "note.modern": {
+    "en": "Today",
+    "t": "Bugün"
+  },
+  "note.trivia": {
+    "en": "Trivia",
+    "t": "İlginç bilgiler"
+  },
+  "note.singers": {
+    "en": "Who sings",
+    "t": "Kimler söylüyor"
+  },
+  "note.lyrics": {
+    "en": "Lyrics",
+    "t": "Sözler"
+  },
+  "showLyrics": {
+    "en": "Show the words to <title>{title}</title>",
+    "t": "Sözleri göster: <title>{title}</title>"
+  },
+  "cast.intro": {
+    "en": "Every part is a singer. Instruments only open and close a few songs.",
+    "t": "Her rol bir şarkıcıdır. Çalgılar yalnızca birkaç şarkıyı açar ve kapatır."
+  },
+  "credits.1": {
+    "en": "Grimatonics borrows its idea, and the way this page works, from <robatonics>Robatonics at L-Works</robatonics>, a group of robot singers who bring you songbook standards. Go and listen to them.",
+    "t": "Grimatonics fikrini ve bu sayfanın işleyişini, standart şarkıları seslendiren robot şarkıcılardan oluşan bir grup olan <robatonics>L-Works'teki Robatonics</robatonics>'ten ödünç aldı. Gidip onları dinleyin."
+  },
+  "credits.2": {
+    "en": "Arranged with Claude and sung by <vw>VocalWriter Studio</vw>. The player is <able>Able Player</able>.",
+    "t": "Claude ile düzenlendi ve <vw>VocalWriter Studio</vw> ile söylendi. Oynatıcı <able>Able Player</able>."
+  },
+  "credits.3": {
+    "en": "The traditional tunes are in the public domain. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> and <r>Who Killed Cock Robin</r> are set to new tunes.",
+    "t": "Geleneksel ezgiler kamu malıdır. <r>Wee Willie Winkie</r>, <r>The Old Woman Who Lived in a Shoe</r> ve <r>Who Killed Cock Robin</r> yeni ezgilerle söyleniyor."
+  },
+  "baa-baa-black-sheep.tagline": {
+    "en": "The platform takes its cut.",
+    "t": "Platform payını alır."
+  },
+  "baa-baa-black-sheep.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "baa-baa-black-sheep.tune": {
+    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
+    "t": "Twinkle Twinkle ezgisi, \"Ah! vous dirai-je, maman\" (1761), Do minörde; uygulamanın jingle'ı majörde."
+  },
+  "baa-baa-black-sheep.onRecord": {
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
+    "t": "İlk kez 1744'te Londra'da basıldı; orada üç çuvalın üçü de verilir. 1765 dolaylarında yeni bir son ortaya çıkar: \"Ama sokakta ağlayan küçük çocuğa hiç yok\"; üstünde de bir ders yazar: \"Kötü alışkanlıklar yarın değil, bugün daha kolay yenilir.\""
+  },
+  "baa-baa-black-sheep.folklore": {
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
+    "t": "Üç çuvalın ortaçağdan kalma bir yün vergisi olduğu, üçte birinin krala, üçte birinin kiliseye gittiği iddiası 1930'dan kalmadır ve hiçbir kanıtı yoktur. Gerçek bir yün ihracat vergisi 1275'te başladı, ama çuval başına sabit bir ücretti. Tekerlemenin 1980'lerdeki \"yasaklanması\" büyük ölçüde magazin basınının uydurmasıydı."
+  },
+  "baa-baa-black-sheep.modern": {
+    "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
+    "t": "Koyun, platform işçisidir: bir çuval uygulamaya, bir çuval algoritmaya, beş yıldız, kırkımı yapana da her yıl biraz daha az."
+  },
+  "baa-baa-black-sheep.singers": {
+    "en": "Robert leads; Sarah is the driver, Abe the master and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert solist; Sarah sürücü, Abe efendi, Desmond uygulama; Richard basları söyler; Tracy, Andy ve Webster mırıldanır."
+  },
+  "baa-baa-black-sheep.trivia.1": {
+    "en": "The oldest known recording of computer music is a Ferranti Mark 1 in Manchester playing this tune, recorded by the BBC in 1951.",
+    "t": "Bilinen en eski bilgisayar müziği kaydı, Manchester'daki bir Ferranti Mark 1'in bu ezgiyi çalmasıdır; BBC 1951'de kaydetmiştir."
+  },
+  "baa-baa-black-sheep.trivia.2": {
+    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
+    "t": "\"Yes sir, yes sir, three bags full, sir\" en az 1910'dan beri dalkavuk bir astı anlatır."
+  },
+  "pop-goes-the-weasel.tagline": {
+    "en": "Pawn it on Monday, buy it back on payday.",
+    "t": "Pazartesi rehine ver, maaş günü geri al."
+  },
+  "pop-goes-the-weasel.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "pop-goes-the-weasel.tune": {
+    "en": "The 1850s dance tune, in C minor, 6/8.",
+    "t": "1850'lerin dans ezgisi, Do minörde, 6/8."
+  },
+  "pop-goes-the-weasel.onRecord": {
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
+    "t": "1850'ler Londra'sında moda olan bir dans ezgisi; City Road kıtası 1856'da basılmıştı. The Eagle, City Road'da gerçek bir birahaneydi ve 1825'te müzikhol olarak yeniden yapıldı; \"pop\" da argoda bir şeyi rehine vermek demekti."
+  },
+  "pop-goes-the-weasel.folklore": {
+    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
+    "t": "\"Gelincik\"in ne olduğunu kimse bilmiyor. Bilinen tahminler bir terzi ütüsü ve palto için kafiyeli argo (\"weasel and stoat\")."
+  },
+  "pop-goes-the-weasel.modern": {
+    "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
+    "t": "Haftalık rehine verip geri alma döngüsü hiç bitmedi: bugün maaş günü kredisi ve şimdi al, sonra öde uygulaması."
+  },
+  "pop-goes-the-weasel.singers": {
+    "en": "Robert and Sarah lead, Abe is the pawnbroker and Desmond the app; Richard sings the bass; Tracy, Andy and Webster hum.",
+    "t": "Robert ile Sarah solist, Abe tefeci, Desmond uygulama; Richard basları söyler; Tracy, Andy ve Webster mırıldanır."
+  },
+  "pop-goes-the-weasel.trivia.1": {
+    "en": "It is the tune most jack-in-the-box toys play before the lid pops open.",
+    "t": "Çoğu yaylı sürpriz kutusunun, kapağı fırlamadan önce çaldığı ezgidir."
+  },
+  "london-bridge.tagline": {
+    "en": "Who will pay when the concrete cracks?",
+    "t": "Beton çatladığında bedeli kim ödeyecek?"
+  },
+  "london-bridge.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "london-bridge.tune": {
+    "en": "The traditional tune, in E minor, as a slow dance in 3/4.",
+    "t": "Geleneksel ezgi, Mi minörde, 3/4'lük ağır bir dans olarak."
+  },
+  "london-bridge.onRecord": {
+    "en": "The stone bridge stood from 1209 on 19 arches, with houses on it. In 1269 Henry III gave its income to Queen Eleanor; in the winter of 1281 ice took out five arches, and in 1282 the City set up a trust so the tolls paid for repairs. Traitors' heads were boiled, tarred and set over its gate from 1305 to 1661.",
+    "t": "Taş köprü 1209'dan itibaren üzerinde evlerle 19 kemer üzerinde durdu. 1269'da III. Henry köprünün gelirini Kraliçe Eleanor'a verdi; 1281 kışında buz beş kemeri yıktı, 1282'de de City, geçiş ücretleri onarımları karşılasın diye bir vakıf kurdu. 1305'ten 1661'e kadar hainlerin başları haşlanıp katranlanarak kapısının üstüne dikildi."
+  },
+  "london-bridge.folklore": {
+    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "\"Güzel hanım\"ın Kraliçe Eleanor olduğu (1744 tarihli en eski metinde \"Dance over my Lady Lee\" yazar), temellere bir çocuğun gömüldüğü (hiç kalıntı bulunmadı) ya da tekerlemenin 1014'teki bir Viking saldırısını anlattığı (bir çevirmen 1844'te tekerleme dizesini ödünç aldı) hikâyelerini destekleyen hiçbir şey yok."
+  },
+  "london-bridge.modern": {
+    "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
+    "t": "Hissedarlar geçiş ücretini alır, temettüler durmadan artar, beton çatladığında da kimse bedel ödemez."
+  },
+  "london-bridge.singers": {
+    "en": "Robert leads; Andy calls each line, and Desmond, Abe and Webster shout it back; Sarah is the lady; Abe and Richard sing the heads on the gate; Richard sings the falling bass.",
+    "t": "Robert solist; her dizeyi Andy söyler, Desmond, Abe ve Webster bağırarak karşılık verir; Sarah hanım; Abe ile Richard kapıdaki başları söyler; Richard inen bası söyler."
+  },
+  "london-bridge.trivia.1": {
+    "en": "In 1968 the 1831 bridge was sold to Robert McCulloch and rebuilt at Lake Havasu City, Arizona. The story that he thought he was buying Tower Bridge is false.",
+    "t": "1968'de 1831 tarihli köprü Robert McCulloch'a satıldı ve Arizona'daki Lake Havasu City'de yeniden kuruldu. Tower Bridge'i aldığını sandığı hikâyesi doğru değildir."
+  },
+  "london-bridge.trivia.2": {
+    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "\"London Bridge is down\", Kraliçe II. Elizabeth'in ölümü için kullanılan şifreli sözdü."
+  },
+  "wee-willie-winkie.tagline": {
+    "en": "Always at the window.",
+    "t": "Hep pencerede."
+  },
+  "wee-willie-winkie.origin": {
+    "en": "Scotland",
+    "t": "İskoçya"
+  },
+  "wee-willie-winkie.tune": {
+    "en": "A new tune in A Dorian, with Scottish short-long rhythms over a sung bagpipe drone.",
+    "t": "La Dor makamında yeni bir ezgi; sesle söylenen bir gayda deminin üzerinde İskoç tarzı kısa-uzun ritimler."
+  },
+  "wee-willie-winkie.onRecord": {
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
+    "t": "Glasgow'lu bir tornacı olan William Miller, onu 1841'de İskoçça yayımladı: Willie geceliğiyle kasabada koşar, \"pencereye vurur, kilitte bağırır\". İlk kıta daha eskidir, 1820 dolaylarından. Miller 1872'de yoksul öldü ve isimsiz bir mezara gömüldü; sonradan dikilen bir anıt ona \"Çocuk Odasının Ünlü Şairi\" dedi."
+  },
+  "wee-willie-winkie.folklore": {
+    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "\"Willie Winkie\", Kral III. William'ın lakabıydı, ama tekerlemeyi ona bağlayan hiçbir şey yok."
+  },
+  "wee-willie-winkie.modern": {
+    "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
+    "t": "Penceredeki gözcü artık bir kapı zili kamerası ya da gece lambasındaki bir cam göz; hoparlörden de bir yabancının sesi gelir."
+  },
+  "wee-willie-winkie.singers": {
+    "en": "Robert leads; Sarah and Webster add harmony, then Andy; Richard and Abe hold the drone; Desmond knocks.",
+    "t": "Robert solist; Sarah ile Webster armoni ekler, sonra Andy; Richard ile Abe demi tutar; Desmond kapıyı çalar."
+  },
+  "wee-willie-winkie.trivia.1": {
+    "en": "Rudyard Kipling used the name for a story in 1888, and Shirley Temple starred in the 1937 film.",
+    "t": "Rudyard Kipling bu adı 1888'de bir öyküsünde kullandı, Shirley Temple de 1937 yapımı filmde başrol oynadı."
+  },
+  "sing-a-song-of-sixpence.tagline": {
+    "en": "The king counts; the maid bleeds.",
+    "t": "Kral sayar; hizmetçi kanar."
+  },
+  "sing-a-song-of-sixpence.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "sing-a-song-of-sixpence.tune": {
+    "en": "The traditional British tune, sung as a barbershop quartet in F.",
+    "t": "Geleneksel İngiliz ezgisi, Fa'da barbershop dörtlüsü olarak söylenir."
+  },
+  "sing-a-song-of-sixpence.onRecord": {
+    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "1744'teki ilk baskı turtanın içine \"yirmi dört yaramaz oğlan\" koyar; 1780 dolaylarında yerlerini karatavuklar alır. En eski tam metinde hizmetçinin burnunu bir saksağan koparır. Canlı kuşlu turtalar gerçekti: 1598'de İngilizce basılan bir yemek kitabı, kesildiğinde kuşlar uçup çıksın diye böyle bir turtanın nasıl yapılacağını anlatır."
+  },
+  "sing-a-song-of-sixpence.folklore": {
+    "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
+    "t": "Onu VIII. Henry ve eşlerine, günün 24 saatine ya da İncil basımı için bir şifreye bağlayan hiçbir kanıt yok. Karasakal'ın bu tekerlemeyle korsan topladığı hikâyesi, Snopes'un 1999'da yerleştirdiği bir şakaydı."
+  },
+  "sing-a-song-of-sixpence.modern": {
+    "en": "Fortunes are counted in billions while warehouses fill with machines. A worker's injury is filed as the cost of doing business.",
+    "t": "Servetler milyarlarla sayılırken depolar makinelerle dolar. Bir işçinin yaralanması işin maliyeti diye dosyalanır."
+  },
+  "sing-a-song-of-sixpence.singers": {
+    "en": "Robert sings the tune, Andy the tenor, Webster the baritone and Richard the bass; Sarah sings the 1744 ending alone.",
+    "t": "Ezgiyi Robert, tenoru Andy, baritonu Webster, bası Richard söyler; 1744 sonunu Sarah tek başına söyler."
+  },
+  "sing-a-song-of-sixpence.trivia.1": {
+    "en": "Sixpence coins were minted from 1551 to 1980.",
+    "t": "Altı penilik madeni paralar 1551'den 1980'e kadar basıldı."
+  },
+  "sing-a-song-of-sixpence.trivia.2": {
+    "en": "A gentler verse, added in the 1800s, sends little Jenny Wren to put the maid's nose back on.",
+    "t": "1800'lerde eklenen daha yumuşak bir kıta, hizmetçinin burnunu yerine takması için küçük Jenny Wren'i gönderir."
+  },
+  "the-old-woman-who-lived-in-a-shoe.tagline": {
+    "en": "One cramped room.",
+    "t": "Tek bir dar oda."
+  },
+  "the-old-woman-who-lived-in-a-shoe.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "the-old-woman-who-lived-in-a-shoe.tune": {
+    "en": "A new tune in D minor, sung in mono: every voice in the middle, in one room.",
+    "t": "Re minörde yeni bir ezgi, mono söylenir: bütün sesler ortada, tek bir odada."
+  },
+  "the-old-woman-who-lived-in-a-shoe.onRecord": {
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
+    "t": "İlk kez 1784 dolaylarında basıldı. 1797 tarihli bir sürümde kadın ödünç aldığı bir tokmakla çocukların kafasına vurur ve tabut ısmarlar; 1843'te basılan bir İskoç sürümü onları \"hepsi ölü yatarken\", sonra \"hepsi gülerek yatarken\" bulur."
+  },
+  "the-old-woman-who-lived-in-a-shoe.folklore": {
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
+    "t": "Kadının Kraliçe Caroline ya da II. George olduğunu veya ayakkabının bir bereket tılsımı olduğunu kimse göstermedi. \"Mother Goose\"un Boston'da yaşamış gerçek bir kadın olduğu, 1864'ten kalma bir hikâyedir."
+  },
+  "the-old-woman-who-lived-in-a-shoe.modern": {
+    "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
+    "t": "Aileler tek odada yaşar ve hiç gelmeyen bebek yataklarını bekler; altı hafta bir yıla dönüşür."
+  },
+  "the-old-woman-who-lived-in-a-shoe.singers": {
+    "en": "Sarah is the mother; Tracy, Andy, Desmond and Webster are the children.",
+    "t": "Sarah anne; Tracy, Andy, Desmond ve Webster çocuklar."
+  },
+  "the-old-woman-who-lived-in-a-shoe.trivia.1": {
+    "en": "Old shoes, many of them children's, have been found hidden in the walls and chimneys of old houses; one museum's index lists about 2,000.",
+    "t": "Eski evlerin duvarlarında ve bacalarında gizlenmiş eski ayakkabılar bulundu, çoğu çocuk ayakkabısı; bir müzenin dizini yaklaşık 2.000 tanesini listeler."
+  },
+  "ring-a-ring-o-roses.tagline": {
+    "en": "We all fall down, and we forget.",
+    "t": "Hepimiz düşeriz ve unuturuz."
+  },
+  "ring-a-ring-o-roses.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "ring-a-ring-o-roses.tune": {
+    "en": "The familiar playground chant, in D.",
+    "t": "Bilinen oyun alanı tekerlemesi, Re'de."
+  },
+  "ring-a-ring-o-roses.onRecord": {
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
+    "t": "En eski akrabası Almandır, 1796'dan: üç çocuk bir mürver çalısının altına oturur ve hep birlikte \"husch\" der. 1883'te hapşırık zaten bir oyun sesiydi, \"düşmek\" de bir reverans."
+  },
+  "ring-a-ring-o-roses.folklore": {
+    "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
+    "t": "Veba yorumu, halk inanışı hakkında bir halk inanışıdır: İkinci Dünya Savaşı sonrasına kadar kimse tekerlemeyi basılı olarak vebaya bağlamadı, belirtiler de uymuyor."
+  },
+  "ring-a-ring-o-roses.modern": {
+    "en": "A pandemic brings masks and lockdowns, then is quickly forgotten while the next outbreaks gather.",
+    "t": "Bir salgın maskeleri ve karantinaları getirir, sonra sonraki salgınlar toplanırken çabucak unutulur."
+  },
+  "ring-a-ring-o-roses.singers": {
+    "en": "Everyone sings in unison; two voices leave after each verse until Robert is alone.",
+    "t": "Herkes bir ağızdan söyler; her kıtadan sonra iki ses ayrılır, sonunda Robert tek başına kalır."
+  },
+  "ring-a-ring-o-roses.trivia.1": {
+    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
+    "t": "1949 tarihli bir parodi şöyleydi: \"A pocket full of uranium, Hiro, shima, all fall down!\""
+  },
+  "ring-a-ring-o-roses.trivia.2": {
+    "en": "In 2020 it was suggested as a hand-washing song.",
+    "t": "2020'de el yıkama şarkısı olarak önerildi."
+  },
+  "ladybird-ladybird.tagline": {
+    "en": "Your house is on fire.",
+    "t": "Evin yanıyor."
+  },
+  "ladybird-ladybird.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "ladybird-ladybird.tune": {
+    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "Alman ninnisi \"Schlaf, Kindlein, schlaf\" (1781) ezgisiyle söylenir; ton her kıtada yarım ses yükselir."
+  },
+  "ladybird-ladybird.onRecord": {
+    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
+    "t": "1744'teki ilk baskı \"Çocukların yanacak\" diye biter; 1780 dolaylarında bir matbaacı bunu \"gittiler\" diye yumuşattı. 1840 dolaylarından daha uzun bir sürüm, yatak ısıtıcısının altına saklanan küçük Ann'i kurtarır. \"Lady\", Meryem Ana'dır."
+  },
+  "ladybird-ladybird.folklore": {
+    "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
+    "t": "Çiftçilerin şerbetçiotu tarlalarını uğur böcekleriyle birlikte yaktığına ya da Protestan İngiltere'de Katoliklerin avlandığına dair erken bir kanıt yok."
+  },
+  "ladybird-ladybird.modern": {
+    "en": "Wildfire takes the house, and the insurer is gone before the smoke. The children breathe it.",
+    "t": "Orman yangını evi alır, sigortacı da dumandan önce ortadan kaybolur. Çocuklar o dumanı solur."
+  },
+  "ladybird-ladybird.singers": {
+    "en": "Robert and Sarah, alone.",
+    "t": "Yalnızca Robert ve Sarah."
+  },
+  "ladybird-ladybird.trivia.1": {
+    "en": "Iona and Peter Opie began their lifetime's work on nursery rhymes after one of them said this rhyme to a ladybird.",
+    "t": "Iona ve Peter Opie, ikisinden biri bu tekerlemeyi bir uğur böceğine söyledikten sonra çocuk tekerlemeleri üzerine ömür boyu sürecek çalışmalarına başladı."
+  },
+  "ladybird-ladybird.trivia.2": {
+    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
+    "t": "Alman ikizi \"Maikäfer, flieg!\" aynı ninniyle söylenir: \"Baba savaşta, Pomeranya yandı.\""
+  },
+  "malbrough.tagline": {
+    "en": "He'll never come back.",
+    "t": "Bir daha asla dönmeyecek."
+  },
+  "malbrough.origin": {
+    "en": "France and Spain",
+    "t": "Fransa ve İspanya"
+  },
+  "malbrough.tune": {
+    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
+    "t": "\"For He's a Jolly Good Fellow\" ezgisi, Fa'da, marş olarak."
+  },
+  "malbrough.onRecord": {
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "Malbrough, Marlborough Dükü'dür. Şarkı 1760'larda ortaya çıkar: savaşa gider, hanımı kulesine çıkar, siyahlar giymiş bir uşak onun gömüldüğü haberini getirir ve herkes yatmaya gider, \"kimi karısıyla, kimi yalnız\". 1781'de Marie Antoinette'in onu duymasından sonra çok moda oldu."
+  },
+  "malbrough.folklore": {
+    "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
+    "t": "Nasıl doğduğuna dair iki hikâyenin hiçbir dayanağı yok: Marlborough'nun 1709'da yanlışlıkla ölü bildirildiği sırada bir askerin onu uydurduğu ve ezginin Haçlı Seferleri'nden geldiği."
+  },
+  "malbrough.modern": {
+    "en": "Soldiers still go to war and families still wait. Some of the dead come home without a name.",
+    "t": "Askerler hâlâ savaşa gidiyor, aileler hâlâ bekliyor. Ölenlerin bazıları eve isimsiz dönüyor."
+  },
+  "malbrough.singers": {
+    "en": "Robert tells it, Abe is the page and Sarah the lady; Webster, Desmond, Andy, Abe and Richard roar the refrain; Desmond plays the drum.",
+    "t": "Hikâyeyi Robert anlatır, Abe uşak, Sarah hanım; nakaratı Webster, Desmond, Andy, Abe ve Richard gürler; davulu Desmond çalar."
+  },
+  "malbrough.trivia.1": {
+    "en": "Beethoven used the tune for the French army in Wellington's Victory (1813).",
+    "t": "Beethoven bu ezgiyi Wellington'ın Zaferi'nde (1813) Fransız ordusu için kullandı."
+  },
+  "malbrough.trivia.2": {
+    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
+    "t": "Amerika'da aynı ezgi \"The Bear Went Over the Mountain\" oldu."
+  },
+  "brahms-lullaby.tagline": {
+    "en": "If God wills, you'll wake again.",
+    "t": "Tanrı izin verirse yine uyanacaksın."
+  },
+  "brahms-lullaby.origin": {
+    "en": "Germany",
+    "t": "Almanya"
+  },
+  "brahms-lullaby.tune": {
+    "en": "Brahms's own tune (1868), in E-flat.",
+    "t": "Brahms'ın kendi ezgisi (1868), Mi bemolde."
+  },
+  "brahms-lullaby.onRecord": {
+    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
+    "t": "Sözler 1808'de basılmış bir halk tekerlemesidir: \"yarın sabah, Tanrı izin verirse, yine uyandırılacaksın.\" Brahms bunu, arkadaşı Bertha Faber'in ikinci oğlu doğduğunda onun için besteledi ve piyano partisine, kadının eskiden ona söylediği bir şarkıyı gizledi. Çoğu insanın söylediği, 1886'ya kadar basılmış İngilizce metin \"Tanrı izin verirse\" kısmını çıkarır."
+  },
+  "brahms-lullaby.folklore": {
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
+    "t": "Dizenin gece ölen bebekler hakkında olduğu fikri yenidir. Almancada sıradan bir \"inşallah\"tır."
+  },
+  "brahms-lullaby.modern": {
+    "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
+    "t": "Sirenler çalarken çocuklar koridorlarda ve banyolarda yatırılır; gökyüzünde hedefleri makineler seçer."
+  },
+  "brahms-lullaby.singers": {
+    "en": "Sarah sings it, with Robert; Webster and Tracy hum; Andy and Desmond are the siren.",
+    "t": "Sarah, Robert ile birlikte söyler; Webster ile Tracy mırıldanır; Andy ile Desmond siren."
+  },
+  "brahms-lullaby.trivia.1": {
+    "en": "It was first performed in Vienna in 1869, with Clara Schumann at the piano.",
+    "t": "İlk kez 1869'da Viyana'da, piyanoda Clara Schumann ile seslendirildi."
+  },
+  "row-row-row-your-boat.tagline": {
+    "en": "Gently down the stream.",
+    "t": "Usulca, akıntıyla aşağı."
+  },
+  "row-row-row-your-boat.origin": {
+    "en": "USA",
+    "t": "ABD"
+  },
+  "row-row-row-your-boat.tune": {
+    "en": "The 1881 tune, in D, ending as a round.",
+    "t": "1881 ezgisi, Re'de, bir kanonla biter."
+  },
+  "row-row-row-your-boat.onRecord": {
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
+    "t": "Sözler ilk kez 1852'de, yüzleri siyaha boyanmış minstrel sahnesinden bir şarkıda, başka bir ezgiyle görülür; nakaratı şöyleydi: \"Geçmiş olan gitti, bilirsin, gelecek de bir rüyadan ibaret.\" Bugünkü ezgi ve \"Hayat bir rüyadan ibaret\" ilk kez 1881'de, kanon olarak görülür."
+  },
+  "row-row-row-your-boat.folklore": {
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
+    "t": "Kayığın ölülerin kayığı ya da şarkının bir Budist öğretisi olduğu fikri yenidir. İnternetteki \"soğuk, buz gibi nehir\" kıtaları başka bir şarkıya, \"Michael, Row the Boat Ashore\"a aittir."
+  },
+  "row-row-row-your-boat.modern": {
+    "en": "Small boats set out with too many aboard, and some never reach the shore.",
+    "t": "Küçük tekneler fazla insanla yola çıkar, bazıları kıyıya hiç varamaz."
+  },
+  "row-row-row-your-boat.singers": {
+    "en": "Robert and Sarah sing the verses; Andy and Webster join the round; Richard rows.",
+    "t": "Kıtaları Robert ile Sarah söyler; Andy ile Webster kanona katılır; Richard kürek çeker."
+  },
+  "row-row-row-your-boat.trivia.1": {
+    "en": "The 1881 tune is credited to E. O. Lyte, who was ten years old in 1852.",
+    "t": "1881 ezgisi, 1852'de on yaşında olan E. O. Lyte'a atfedilir."
+  },
+  "row-row-row-your-boat.trivia.2": {
+    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
+    "t": "Lewis Carroll'ın 1871 tarihli şiiri \"akıntıyla aşağı\" süzülür ve sorar: \"Hayat, rüyadan başka nedir ki?\""
+  },
+  "oranges-and-lemons.tagline": {
+    "en": "The bells call in the debts.",
+    "t": "Çanlar borçları çağırır."
+  },
+  "oranges-and-lemons.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "oranges-and-lemons.tune": {
+    "en": "The traditional tune and bass line (Walter Crane, 1877), in A.",
+    "t": "Geleneksel ezgi ve bas hattı (Walter Crane, 1877), La'da."
+  },
+  "oranges-and-lemons.onRecord": {
+    "en": "The first printing, around 1744, is a list of London bells and their sayings, with no candle and no chopper; those lines appear about a hundred years later. In 1605 Robert Dowe paid for a bellman at St Sepulchre's, opposite Newgate prison, to ring a handbell outside the condemned cell at midnight and recite a verse. The handbell is still in the church.",
+    "t": "1744 dolaylarındaki ilk baskı, Londra çanlarının ve sözlerinin bir listesidir; ne mum vardır ne de satır; o dizeler yaklaşık yüz yıl sonra ortaya çıkar. 1605'te Robert Dowe, Newgate hapishanesinin karşısındaki St Sepulchre's'te bir tellala, gece yarısı idam mahkûmlarının hücresi önünde el çanı çalması ve bir dize okuması için para ödedi. El çanı hâlâ kilisededir."
+  },
+  "oranges-and-lemons.folklore": {
+    "en": "The churches don't mark the road to the gallows (they're in the wrong direction), and nothing ties it to Henry VIII's wives. Debtors were jailed, not hanged.",
+    "t": "Kiliseler darağacına giden yolu göstermez (yanlış yöndeler) ve onu VIII. Henry'nin eşlerine bağlayan hiçbir şey yok. Borçlular asılmadı, hapse atıldı."
+  },
+  "oranges-and-lemons.modern": {
+    "en": "The bells ring for bailiffs, letters and arrears, then for long days in jail and the midnights the state still keeps.",
+    "t": "Çanlar icra memurları, ihtarnameler ve birikmiş borçlar için çalar, sonra hapiste geçen uzun günler ve devletin hâlâ sürdürdüğü gece yarıları için."
+  },
+  "oranges-and-lemons.singers": {
+    "en": "Robert leads, with Sarah and Webster at the end; five singers ring the bells; Richard sings the bass bell and Abe tolls; a whisper reads the bellman's verse; Tracy and Andy chant.",
+    "t": "Robert solist, sonunda Sarah ile Webster de katılır; beş şarkıcı çanları çalar; Richard bas çanını söyler, Abe de ölüm çanını çalar; bir fısıltı tellalın dizesini okur; Tracy ile Andy tekdüze okur."
+  },
+  "oranges-and-lemons.trivia.1": {
+    "en": "George Orwell wove this rhyme through Nineteen Eighty-Four.",
+    "t": "George Orwell bu tekerlemeyi Bin Dokuz Yüz Seksen Dört'ün baştan sona her yerine işledi."
+  },
+  "oranges-and-lemons.trivia.2": {
+    "en": "Children at St Clement Danes are still given an orange and a lemon at an annual service.",
+    "t": "St Clement Danes'te çocuklara her yıl yapılan bir ayinde hâlâ birer portakal ve limon verilir."
+  },
+  "who-killed-cock-robin.tagline": {
+    "en": "The rest got away.",
+    "t": "Ötekiler sıyrıldı."
+  },
+  "who-killed-cock-robin.origin": {
+    "en": "England",
+    "t": "İngiltere"
+  },
+  "who-killed-cock-robin.tune": {
+    "en": "A new tune in B minor.",
+    "t": "Si minörde yeni bir ezgi."
+  },
+  "who-killed-cock-robin.onRecord": {
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
+    "t": "İlk dört kıta 1744'te, cenazenin tamamı 1770 dolaylarında basıldı. \"Bir serçenin ok attığını gördüm\" diye bir parça 1400'lerden kalmıştır. 1800'lerin başından bir halk kitapçığı Serçe'yi yargılar ve şöyle biter: \"Ötekiler sıyrıldı.\""
+  },
+  "who-killed-cock-robin.folklore": {
+    "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",
+    "t": "Robert Walpole'un 1742'deki düşüşü, İskandinav tanrısı Baldr ya da Robin Hood üzerine yorumların hiçbir kanıtı yok, üstelik tekerleme Walpole'dan yüzyıllarca eski."
+  },
+  "who-killed-cock-robin.modern": {
+    "en": "Many hands are in one death: the maker, the checker, the council, the software, the drone. No one is charged.",
+    "t": "Tek bir ölümde çok el vardır: üretici, denetçi, belediye, yazılım, dron. Kimse suçlanmaz."
+  },
+  "who-killed-cock-robin.singers": {
+    "en": "Everyone asks; Andy, Sarah, Abe, Webster, Desmond, Robert and Richard answer; Robert, Andy, Webster and Richard sing the funeral chorale; Sarah ends it.",
+    "t": "Herkes sorar; Andy, Sarah, Abe, Webster, Desmond, Robert ve Richard cevap verir; cenaze ilahisini Robert, Andy, Webster ve Richard söyler; Sarah bitirir."
+  },
+  "who-killed-cock-robin.trivia.1": {
+    "en": "Walter Potter's 1861 taxidermy tableau of the funeral used 98 species of British birds.",
+    "t": "Walter Potter'ın 1861 tarihli cenaze tablosunda 98 İngiliz kuş türünün doldurulmuş örnekleri kullanıldı."
+  },
+  "who-killed-cock-robin.trivia.2": {
+    "en": "In Disney's 1935 cartoon the judge sentences all three suspects to hang because he can't tell which one did it.",
+    "t": "Disney'in 1935 tarihli çizgi filminde yargıç, hangisinin yaptığını ayırt edemediği için üç şüphelinin üçünü de asılmaya mahkûm eder."
+  },
+  "cast.robert": {
+    "en": "The lead and the narrator.",
+    "t": "Solist ve anlatıcı."
+  },
+  "cast.sarah": {
+    "en": "The mother, the lady and the driver.",
+    "t": "Anne, hanım ve sürücü."
+  },
+  "cast.webster": {
+    "en": "Harmony and baritone.",
+    "t": "Armoni ve bariton."
+  },
+  "cast.andy": {
+    "en": "The tenor, and the builder who calls each line.",
+    "t": "Tenor ve her dizeyi söyleyen yapı ustası."
+  },
+  "cast.abe": {
+    "en": "The master, the page, the tolling bell and the low drones.",
+    "t": "Efendi, uşak, ölüm çanı ve pes dem sesleri."
+  },
+  "cast.desmond": {
+    "en": "The app and the software; knocks and drums.",
+    "t": "Uygulama ve yazılım; vuruşlar ve davullar."
+  },
+  "cast.richard": {
+    "en": "The bass, the bells and the oars.",
+    "t": "Bas, çanlar ve kürekler."
+  },
+  "cast.tracy": {
+    "en": "The children, a bell and the high hums.",
+    "t": "Çocuklar, bir çan ve tiz mırıltılar."
+  }
+}

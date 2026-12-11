@@ -1,0 +1,74 @@
+{
+  "site.description": {
+    "en": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "YouTuber, Twitch yayıncısı, uçuş simülasyonu meraklısı ve erişilebilirlik savunucusu Joshua Tubbs’ın sitesi."
+  },
+  "skipLink": {
+    "en": "Skip to main content",
+    "t": "Ana içeriğe geç"
+  },
+  "nav.label": {
+    "en": "Primary",
+    "t": "Ana"
+  },
+  "nav.home": {
+    "en": "Home",
+    "t": "Ana sayfa"
+  },
+  "nav.whatsNew": {
+    "en": "What's New",
+    "t": "Yenilikler"
+  },
+  "nav.about": {
+    "en": "About",
+    "t": "Hakkında"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "t": "İletişim"
+  },
+  "nav.playlists": {
+    "en": "Playlists",
+    "t": "Çalma listeleri"
+  },
+  "nav.projects": {
+    "en": "Projects",
+    "t": "Projeler"
+  },
+  "nav.games": {
+    "en": "Games",
+    "t": "Oyunlar"
+  },
+  "nav.gameMods": {
+    "en": "Game Mods",
+    "t": "Oyun modları"
+  },
+  "nav.projectsOverview": {
+    "en": "Project Overview",
+    "t": "Tüm projeler"
+  },
+  "nav.gamesOverview": {
+    "en": "Games Overview",
+    "t": "Tüm oyunlar"
+  },
+  "nav.gameModsOverview": {
+    "en": "Game Mods Overview",
+    "t": "Tüm modlar"
+  },
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (İngilizce)"
+  },
+  "footer.heading": {
+    "en": "Site footer",
+    "t": "Sayfa altı"
+  },
+  "footer.social": {
+    "en": "Social links",
+    "t": "Sosyal medya"
+  },
+  "footer.copyright": {
+    "en": "Copyright 2026 Josh's Domain.",
+    "t": "Copyright 2026 Josh's Domain."
+  }
+}

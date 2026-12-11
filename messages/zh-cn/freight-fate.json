@@ -1,0 +1,70 @@
+{
+  "tagline": {
+    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
+    "t": "一款面向盲人和视障玩家的音频卡车模拟游戏，覆盖美国 600 多座城市。"
+  },
+  "summary": {
+    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
+    "t": "Freight Fate 是一款面向盲人和视障玩家的音频卡车模拟游戏，覆盖美国 600 多座城市。在真实的公路和街道上驾驶，接下第一单货，开始你的卡车司机生涯。"
+  },
+  "downloads": {
+    "en": "Downloads",
+    "t": "下载"
+  },
+  "manual": {
+    "en": "Player manual",
+    "t": "玩家手册"
+  },
+  "platforms": {
+    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
+    "t": "免费，支持 Windows、Apple 芯片的 Mac，以及 x64 或 ARM64 的 Linux。"
+  },
+  "driving.title": {
+    "en": "Driving and freight",
+    "t": "驾驶与货运"
+  },
+  "driving.body": {
+    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
+    "t": "驾驶带离合器的十挡手动挡或自动挡卡车，下坡时用发动机制动，在 600 多座城市之间沿真实的车道、匝道和城市街道运货。到港口、铁路货运站、农场和工厂提货。限速遵循各州法律，路上还能收到美国国家气象局的天气报告和各州的道路施工信息。"
+  },
+  "driving.assists": {
+    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
+    "t": "GPS 会提前提醒弯道、坡道和降低的限速。驾驶辅助可以帮你保持车道、过弯、驶出匝道并在装卸平台停车，每一项都能单独调整。"
+  },
+  "career.title": {
+    "en": "Career and radio",
+    "t": "职业与电台"
+  },
+  "career.body": {
+    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
+    "t": "从公司卡车起步，或者当车主司机，解锁货运驾照签注，按驾驶工时规划行程，并处理检查、承运商记录和保险。"
+  },
+  "career.radio": {
+    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
+    "t": "数千个真实电台会随着行驶进入信号范围，又渐渐消失。游戏也有自己的电台和原创歌曲，你还可以播放自己的歌单，或者听游戏在你开车时创作的音乐。"
+  },
+  "community.title": {
+    "en": "Community and source",
+    "t": "社区与源代码"
+  },
+  "links.carriers": {
+    "en": "Freight Fate carriers",
+    "t": "Freight Fate 的承运商"
+  },
+  "links.suggestStation": {
+    "en": "Suggest a radio station",
+    "t": "推荐一个电台"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub 仓库"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "报告问题"
+  },
+  "links.paper": {
+    "en": "{paper}, the weekly driver newspaper",
+    "t": "{paper}，司机们的周报"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "meta.description": {
+    "en": "A television station where every voice is a computer's.",
+    "t": "Một đài truyền hình mà mọi giọng nói đều là của máy tính."
+  },
+  "intro": {
+    "en": "A television station where every voice is a computer's: VocalWriter's singers, DECtalk, the SSI-263 chip, and Microsoft Sam, Mike and Mary.",
+    "t": "Một đài truyền hình mà mọi giọng nói đều là của máy tính: các ca sĩ của VocalWriter, DECtalk, chip SSI-263, cùng Microsoft Sam, Mike và Mary."
+  },
+  "afterHours.body": {
+    "en": "A whole night of television, from sign-on to closedown: a sitcom, cartoons, a documentary, a love story, the news, a ghost story and a space drama.",
+    "t": "Trọn một đêm truyền hình, từ lúc mở sóng đến lúc tắt sóng: một bộ phim hài tình huống, phim hoạt hình, một phim tài liệu, một chuyện tình, bản tin, một chuyện ma và một phim chính kịch không gian."
+  },
+  "afterHours.length#other": {
+    "en": "{count} segments, {minutes} minutes.",
+    "t": "{count} đoạn, {minutes} phút."
+  },
+  "afterHours.listen": {
+    "en": "Listen to <name>After Hours</name>",
+    "t": "Nghe <name>After Hours</name>"
+  },
+  "grimatonics.body": {
+    "en": "Dark nursery rhymes, sung a cappella, each carried from its own time into ours.",
+    "t": "Những bài đồng dao u tối, hát a cappella, mỗi bài được đưa từ thời của nó đến thời của chúng ta."
+  },
+  "grimatonics.length#other": {
+    "en": "{count} songs, {minutes} minutes.",
+    "t": "{count} bài, {minutes} phút."
+  },
+  "grimatonics.listen": {
+    "en": "Listen to <name>Grimatonics</name>",
+    "t": "Nghe <name>Grimatonics</name>"
+  },
+  "player": {
+    "en": "Player",
+    "t": "Trình phát"
+  },
+  "player.help": {
+    "en": "Tab to the timeline, the first control in the player. Your screen reader switches to focus mode there, and plain keys work: Left and Right go back and forward 10 seconds, Page Up and Page Down 30 seconds, Home and End go to the start and end, and Space plays or pauses. If you reach it by reading instead, turn on focus mode yourself (NVDA+Space).",
+    "t": "Nhấn Tab đến thanh thời gian, nút điều khiển đầu tiên của trình phát. Tại đó trình đọc màn hình chuyển sang chế độ tương tác và các phím thường sẽ hoạt động: Left và Right lùi và tiến 10 giây, Page Up và Page Down 30 giây, Home và End về đầu và cuối, còn Space để phát hoặc tạm dừng. Nếu bạn đến đó khi đang đọc, hãy tự bật chế độ tương tác (NVDA+Space)."
+  },
+  "player.notes": {
+    "en": "Notes for <title>{title}</title>",
+    "t": "Ghi chú về <title>{title}</title>"
+  },
+  "cast": {
+    "en": "Cast",
+    "t": "Diễn viên"
+  },
+  "credits": {
+    "en": "Credits",
+    "t": "Thực hiện"
+  },
+  "sources": {
+    "en": "Sources",
+    "t": "Nguồn"
+  },
+  "download": {
+    "en": "Download <title>{title}</title> (MP3, {size} MB)",
+    "t": "Tải <title>{title}</title> (MP3, {size} MB)"
+  },
+  "castLine": {
+    "en": "<voice>{name}:</voice> {roles}",
+    "t": "<voice>{name}:</voice> {roles}"
+  }
+}

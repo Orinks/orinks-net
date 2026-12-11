@@ -1,0 +1,162 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (tiếng Anh)"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "Ngôn ngữ"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "Ngôn ngữ: {language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "Trang này do AI dịch. <report>Báo lỗi dịch trên GitHub (tiếng Anh)</report>. Bạn cần có tài khoản GitHub."
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "Tài khoản"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "Tài khoản của tôi"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "Tài khoản: {name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "Đang tải tài khoản…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "Đăng nhập"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "Tạo tài khoản"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "Quên mật khẩu?"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "Quản lý tài khoản"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "Đăng xuất"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "Giờ và nhiệt độ"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "Giờ địa phương: {time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "đang tải giờ địa phương…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "Lượt truy cập: {value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "không có dữ liệu"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "đang đếm…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "tổng cộng {lifetime}, hôm nay {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "Đang tải thời tiết hiện tại…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "Cập nhật lúc {time}"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "Thông báo phiên bản mới"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "Nhận thông báo trên trình duyệt khi có phiên bản mới."
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "Trình duyệt này không hỗ trợ thông báo phiên bản mới."
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "Đang chuẩn bị thông báo trình duyệt…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "Thông báo chưa được bật. Bạn có thể thử lại bất cứ lúc nào."
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "Thông báo phiên bản mới chưa được thiết lập."
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "Không lưu được đăng ký."
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "Đã bật thông báo phiên bản mới cho {product}."
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "Không bật được thông báo phiên bản mới."
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "Đang tắt thông báo phiên bản mới…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "Đã tắt thông báo phiên bản mới cho {product}."
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "Không hủy được đăng ký."
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "Không tắt được thông báo phiên bản mới."
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "Đang xử lý…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "Báo cho tôi khi có phiên bản mới"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "Tắt thông báo"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "Đã đăng nhập với tên {name}"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "tài khoản của bạn"
+  }
+}

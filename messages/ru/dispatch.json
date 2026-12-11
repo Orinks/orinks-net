@@ -1,0 +1,126 @@
+{
+  "tagline": {
+    "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
+    "t": "Руководите диспетчерской перевозчика. Каждый грузовик, каждый груз и каждый звонок на вас."
+  },
+  "summary": {
+    "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
+    "t": "Freight Fate: Dispatch — аудиоигра-менеджер для незрячих и слабовидящих игроков для Windows, macOS и Linux. Вы руководите диспетчерской нового перевозчика: решаете, кто что везёт, удерживаете клиентов и водителей и не даёте компании уйти в минус."
+  },
+  "intro.1": {
+    "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
+    "t": "Freight Fate: Dispatch — аудиоигра для незрячих и слабовидящих игроков. Она сажает вас в горячее кресло перевозчика, который еле держится на плаву: каждый звонок, каждый неожиданный кризис и каждая сорванная доставка могут вас разорить."
+  },
+  "intro.2": {
+    "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
+    "t": "Игру ведут хлёсткие тексты, музыка и резкий звонок офисного телефона, который возвещает о каждом новом событии. Здесь нет аркадных таймеров и лихорадочных кликов. Время идёт только тогда, когда вы действуете, и оставляет вас наедине с кофе, журналами и решениями."
+  },
+  "download": {
+    "en": "Download Freight Fate: Dispatch",
+    "t": "Скачать Freight Fate: Dispatch"
+  },
+  "platforms": {
+    "en": "Windows, macOS, Linux",
+    "t": "Windows, macOS, Linux"
+  },
+  "inEnglish": {
+    "en": "The game is in English.",
+    "t": "Игра на английском языке."
+  },
+  "cover.title": {
+    "en": "Cover the Freight",
+    "t": "Обеспечьте перевозки"
+  },
+  "cover.body": {
+    "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
+    "t": "Клиенты по контракту присылают завтрашние грузы накануне, и память у них долгая и беспощадная."
+  },
+  "cover.commitments": {
+    "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
+    "t": "<b>Держите слово:</b> доставляйте вовремя, и они будут давать стабильные грузы по приличным ставкам. Откажете или пропустите окно доставки, и они тихо урежут объёмы, а потом и вовсе уйдут."
+  },
+  "cover.spot": {
+    "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
+    "t": "<b>Играйте на спотовом рынке:</b> брокеры заполняют остаток доски дешёвыми спотовыми грузами и гонором. Выбейте ставку получше, и, может быть, нарастите маржу, а может, увидите, как груз уходит перевозчику, который от отчаяния повезёт его за гроши."
+  },
+  "drivers.title": {
+    "en": "Know Your Drivers",
+    "t": "Знайте своих водителей"
+  },
+  "drivers.body": {
+    "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
+    "t": "Двух одинаковых водителей не бывает, а их недостатки вы узнаёте, только когда они застряли за три штата от базы. Один всегда гонит, пишет в журнал 80 миль в час и собирает штрафы за превышение, как сувениры. Другой надёжен как скала, но пропадает со связи на двенадцать часов подряд. Одни ни за что не поедут на северо-восток, другие не повезут рефрижератор. Давайте им честные мили и возвращайте домой к семьям, и они останутся верны. Загоняете их или оставите простаивать без оплаты, и к вечеру воскресенья у вас на столе будет заявление с двухнедельным предупреждением."
+  },
+  "legal.title": {
+    "en": "Stay Legal (Or Gamble at the Scales)",
+    "t": "Соблюдайте закон (или рискните на весах)"
+  },
+  "legal.body": {
+    "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
+    "t": "Правила режима труда и отдыха здесь настоящие: 11 часов вождения, 14-часовой рабочий день и 70 часов за 8 дней. Когда у водителя кончились часы, а на кону срочная доставка, выбор за вами: остановить его и смириться с потерей или велеть ехать всё равно и молиться, чтобы он проскочил пункт весового контроля. Проверки, нарушения в журнале и приостановленные права добавляют баллы к вашему рейтингу безопасности. Поднимется слишком высоко — и приедут аудиторы DOT с планшетами и плохими новостями."
+  },
+  "phone.title": {
+    "en": "Answer the Phone",
+    "t": "Отвечайте на звонки"
+  },
+  "phone.body": {
+    "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
+    "t": "К полудню утренний план отправок уже мёртв. Звонит офисный телефон и приносит новую волну хаоса: грузовик сломался в метель на I-80, грузоотправитель часами держит вашего водителя у рампы без оплаты простоя, или брокер звонит со срочным, хорошо оплачиваемым грузом, которому нужен грузовик прямо сейчас. Каждый звонок требует решения, и у каждого ответа есть цена."
+  },
+  "money.title": {
+    "en": "Make the Money Work",
+    "t": "Заставьте деньги работать"
+  },
+  "money.body": {
+    "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
+    "t": "За перевозку не платят в день доставки. Брокеры и клиенты оплачивают счёт через тридцать дней или позже. А дизель, зарплата водителей, ежемесячные платежи за грузовики, страховка и аренда терминала ждать не будут."
+  },
+  "money.factor": {
+    "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
+    "t": "Продайте счета факторинговой компании, чтобы получить деньги уже завтра в обмен на долю от каждого счёта."
+  },
+  "money.hold": {
+    "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
+    "t": "Дождитесь полной оплаты и перекройте разрыв кредитной линией банка. Только не держите её на пределе целый месяц, иначе банк потребует вернуть кредит и повесит замок на двери."
+  },
+  "grow.title": {
+    "en": "Grow the Carrier",
+    "t": "Растите компанию"
+  },
+  "grow.body": {
+    "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
+    "t": "Каждое воскресенье заканчивается недельным отчётом. Пока ваша репутация с трудом ползёт вверх, крупные грузоотправители начинают отвечать на ваши звонки, постоянные клиенты предлагают выгодные выделенные маршруты, и наконец вы можете позволить себе второй терминал в новом городе."
+  },
+  "grow.crew": {
+    "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
+    "t": "<b>Приведите свою команду:</b> уже ездили в <ff>Freight Fate</ff>? Импортируйте опытных водителей прямо из файлов карьеры, чтобы они стали основой вашего нового состава."
+  },
+  "links.title": {
+    "en": "Links",
+    "t": "Ссылки"
+  },
+  "links.freightFate": {
+    "en": "Freight Fate, the driving game",
+    "t": "Freight Fate, игра про вождение"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Репозиторий на GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Сообщить о проблеме"
+  },
+  "downloads.title": {
+    "en": "Freight Fate: Dispatch Downloads",
+    "t": "Загрузки Freight Fate: Dispatch"
+  },
+  "downloads.description": {
+    "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
+    "t": "Скачайте Freight Fate: Dispatch для Windows, macOS на Apple Silicon или Linux."
+  },
+  "downloads.unzip": {
+    "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
+    "t": "В Windows распакуйте игру куда угодно, только не в Program Files. Игра хранит карьеры в своей папке, а туда Windows не даёт ей записывать."
+  }
+}
