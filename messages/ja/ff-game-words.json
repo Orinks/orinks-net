@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "Abileneへ配達した積荷です。"
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "アンダー・プレッシャー"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "駐車ブレーキを解除する前に、エアを満タンにしました。"
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "Alaskaへ配達した積荷です。"
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Dawson CreekからDelta Junctionまで、Alaska Highwayの全区間を一つのキャリアで走りました。"
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "アルバータ州へ配達した積荷です。"
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "どこへでも行った"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "地図上のすべての地域で荷を運びました。"
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "ジェットコースター"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "一つのルートに平地、丘、本格的な山の下り坂があります。"
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "フル装備"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "カタログのアップグレードをすべて取り付けました。"
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "朝のAmarillo"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "朝にAmarilloへ配達した積荷です。"
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "Anchorageへ配達した積荷です。"
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "山あいへ帰る"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "Appalachiaへ配達した積荷です。道はフィドルの旋律のように曲がりくねっています。"
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "誰かがありがとうと言った"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "トラックドライバー感謝週間に配達した積荷です。"
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "誰のバカでもない"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "4月1日の配達です。積荷は本物でした。"
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "自分の番号で"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "自分の事業許可が有効になりました。自分の貨物、自分の運賃、自分のリスクです。"
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Bakersfieldの通り"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "Bakersfieldへ配達した積荷です。"
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "給料を持ってBaton Rougeへ"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "Baton Rougeへ配達した積荷です。"
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "ボス並みの稼ぎ"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "4,000ドルを超える支払いのあった一つの積荷です。"
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham、午前8時30分"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "朝、コーヒーが効く前にBirminghamへ届けた積荷です。"
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "方向転換に40エーカー"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "トレーラーなしのボブテール移動です。方向転換にずっと場所を取りません。"
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "ブリティッシュコロンビア州とカナダ大西洋岸の州に配達した積荷です。"
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "スモーク、スモーク、スモーク"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "ブレーキが効かなくなるまで過熱させました。次の坂では低いギアを選びましょう。"
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "コーヒーブレイクだよ、ドライバー"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "最初の30分休憩を取りました。"
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "カナダへ配達した積荷です。"
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "同じ運送会社の積荷を5件。最初と最後は1週間以上あいています。"
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "運送会社に契約を切られ、別の運送会社に雇われました。"
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "研修用の保有車両から、別の運送会社へステップアップしました。"
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "牛の積荷を28時間の制限内に届け、全頭が立ったままでした。"
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "牛の積荷を10件届けました。"
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "チャタヌガ・チュー・チュー"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "Chattanoogaへ配達した積荷です。"
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "つらいクリスマス"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "クリスマスの日に配達した積荷です。"
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "看板のように美しく"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "新しい損傷がほとんどない配達です。トラックはまだ看板に載せられるほどきれいです。"
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "ファンタスティック・ボヤージュ"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "大陸の大半を横断する一回の運行です。"
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "40杯のコーヒー"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "30分休憩を25回取りました。"
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "40マイルの悪路"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "工事区間に入りました。"
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "ダコタのブラックヒルズ"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "Dakotaへ配達した積荷です。"
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "冬にDalton Highwayを北上して運んだ積荷です。"
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "ヒア・カムズ・ザ・サン"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "夜明け前に出発しました。"
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "Dalton Highwayの終点、Deadhorseへ配達した積荷です。"
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "ぎりぎりで到着"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "ほとんど余裕なしで時間どおりに配達しました。"
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "どん底から"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "損傷75パーセント以上の状態からトラックを修理しました。"
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "クール・ウォーター"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "砂漠の南西部への夏の配達です。ドアの取っ手が焼けるように熱いです。"
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "ドックに座って"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "オーナーオペレーターとして荷主に無料時間を超えて待たされ、待機料を受け取りました。"
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "デトロイト・ロック・シティ"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "Detroitから運び出した積荷です。"
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "ダブル・トラブル"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "最初のダブルストレーラーを、無事に配達しました。"
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "ちょっと詰めて"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "不具合記録のあるトレーラーを荷受人まで運び、そのヤードに置いてきました。"
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "東へまっしぐら"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "東へ運んで配達した積荷です。"
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "これから行く場所には、道が必要だ"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "積載トラックで時速88マイル。タイムトラベルはなし、判断ミスだけです。"
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "エルパソ・シティ"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "El Pasoへ配達した積荷です。古いバラッドは失恋で終わります。あなたのはサインで終わりました。"
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "ステップ・バイ・ステップ"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "訓練車から一番手まで、フリートのすべての等級を運転しました。"
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "地図にあるすべての州に配達した積荷です。"
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "春にFairbanksへ配達した積荷です。"
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "牧場で"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "農産物の積荷を配達しました。"
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "15の州境"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "15州への配達。"
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "大きな車輪が回る"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "配達50件。ボードがあなたのハンドルネームを知っています。"
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "55じゃ走れない"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "これはTruckerではありませんし、90年代半ばでもありません。Jim Kitchenが何と言おうとです。さあ88を出しましょう。"
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "ハイウェイの囚人"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "50,000マイル走りました。道はもうあなたを離しません。"
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "初めて税関を通過しました。"
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "初日"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "最初の積荷を受け取り、封印しました。初日が始まりました。"
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "トラック野郎"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "リリース・ミー"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "荷受人での最初のドロップです。積んだトレーラーを置き、空のトレーラーを連結しました。"
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "最初の積荷を配達し、受領のサインをもらいました。"
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "ブレーカー、ブレーカー"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "配車ボードから取った最初の積荷です。積荷番号と行き先があります。"
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "切り離して、つなぐ"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "初めてのドロップ・アンド・フックです。ドックが扉を見つけるより先に走り出していました。"
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "遅れて"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "最初の遅配です。ボーナスはなくなりました。"
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "6日間、時間どおり"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "期限前の配達です。"
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "ロール・オン"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "最初の積荷がトレーラーに載り、封印されました。"
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "トラックストップの恋人"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "最初の休憩所です。自販機が話し相手を喜んでいました。"
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "はい、お巡りさん、それは私です"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "最初のスピード違反の切符です。"
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "チューンアップ"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "最初のトラックのアップグレードです。"
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "また旅に出よう"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "配達5件。もう次が待ちきれません。"
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "フロントガラス越しの世界"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "配達500件。"
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "そしてさらに500マイル"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "1,000マイルを超える一つの配車です。"
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "車庫で空いている車なら何でも"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "5台の異なるトラクターを運転しました。"
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "車庫の一番乗り"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "大きなスリーパー付きの、フリートの旗艦を任されました。"
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "新しい鉄"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "配車係が新しいトラクターをくれました。"
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "Fort Worthが頭をよぎった"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "Fort Worthへ配達した積荷です。"
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "四季すべて"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "四季すべてでの配達です。"
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "迷信"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "13日の金曜日の、ほぼ無傷の配達です。"
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "空っぽで走る"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "燃料がほとんど残っていない状態でドックに着きました。"
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "便利屋"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "整備工場で修理しました。トラックがまた稼ぎ始めます。"
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "Georgiaへの真夜中の貨物"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "夜のGeorgiaへの貨物です。ファーストクラスの切符はなく、スリーパーと魔法瓶だけです。"
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "楽な運行はない"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "1,200マイル超、時間どおりで、損傷はほとんどありません。"
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "2時までにメキシコ湾岸へ"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "午後2時までにGulfport, Mississippiへ配達した積荷です。"
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "マネー・マネー・マネー"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "キャリアを通じて50万ドルを稼ぎました。"
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "何マイルも何マイルも"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "500,000マイル走りました。"
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "ディーゼルの煙、危険な道"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "道路上の危険をかわしました。"
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "取扱注意"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "最初の危険物標識付きの積荷を、事故なく配達しました。"
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "ビッグ・ジョン"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "最初の重量物の積荷を配達しました。"
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "ビッグ・ホイール・キャノンボール"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "ヘビーホーラーを買いました。坂道は落ち着かず、燃料代も同じです。"
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "ドライバンのダイヤモンド"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "最初の高価な積荷を、封印を破らずに配達しました。"
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "家路"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "配達10件をこなして、積荷を地元へ運びました。"
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "出てきたものを受け取るしかない"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "ヤードのトレーラーを連結し、周回点検で不具合を見つけました。"
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "Houstonに一日近づいた"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "Houstonへ配達した積荷です。"
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "回り続けろ"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "配達100件。"
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "世界一周"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "150都市への配達。"
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "マネー"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "100,000ドルを貯めました。"
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "インターステートに置いていって"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "100,000マイル走りました。"
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "計量所のスモーキー"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "点検に合格しました。書類も軸重も問題ありません。"
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "Jacksonへ行こう"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "Jacksonへ配達した積荷です。TennesseeでもMississippiでも数えられます。"
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "ブラック・ベア・ロード"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "常用ブレーキに触れずに2マイルの下り坂を走りました。"
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "どこにも行けない"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "一回の運行で工事区間と渋滞の両方。"
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "ジャージーの巨人"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "New Jerseyへ配達した積荷です。ジャグハンドルも込みで。"
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "Kansas Cityへ配達した積荷です。"
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "ケンタッキー・ブルー"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "Kentuckyへ配達した積荷です。草は青く、お金は緑です。"
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Laredoの通り"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "国境の町Laredoへ配達した積荷です。"
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "Laredoの積み替えヤードでトレーラーを引き渡しました。"
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "ロング・トレイン・ランニン"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "初めてのターンパイク・ダブルスの運行です。長いトレーラー2台、車線変更はどれも半マイル手前から計画しました。"
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "半分まで"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "キャリアレベル15、はしごの中ほど。"
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "やるじゃないか"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "キャリアレベル5。配車係があなたを二重に確認しなくなりました。"
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "終点"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "キャリアレベル40、最高レベルです。"
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "週40時間"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "キャリアレベル10、ベテランドライバー。"
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "キング・オブ・ザ・ロード"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "この道のずっと先へ"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "キャリアレベル35。"
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "キャリアレベル30、頂点。"
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "ページをめくれ"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "キャリアレベル3。また別の町で、今度の町は払いがいいです。"
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "自分の番号"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "キャリアレベル25。自分の運送事業許可を取る資格ができました。"
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "ハード・デイズ・ナイト"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "運行時計で丸一日以上かかった一つの配車です。"
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "人生はハイウェイ"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "900マイルを超える積載運行です。"
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "霧の山越え"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "濃い霧か雷雨の中を走りました。"
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "バックミラーの中のLubbock"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "積荷を載せてLubbockを出発しました。"
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "ギアチェンジ"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "マニュアルトランスミッションで運行しました。"
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "ロール・オン、ビッグ・ママ"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "法定重量の上限に近い積荷で、計量所も通りました。"
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "ハイウェイマン"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "キャリアレベル20。"
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "Memphisへ配達した積荷です。"
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "再び鞍の上へ"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Louが相棒の運転手としてやって来ました。Meridian Freight Linesから戻ってきて、誰もあまり信じない話を抱えています。"
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "真夜中すぎ"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "午前0時から午前4時の間に配達した積荷です。"
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "100万マイルの彼方"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "1,000,000マイル走りました。"
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "ワイルド・モンタナ・スカイ"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "Montanaへ配達した積荷です。そこでは空より先にラジオが途切れます。"
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "30日"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "キャリアの時計で丸1か月。"
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "ウルフ・クリーク峠"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "山の下り坂で、貨物はほとんど無傷で降りてきました。"
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "ムーヴィン・オン"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "一つの配車で4つ以上の区間を端から端まで走りました。"
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "つらい旅"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "一つのルートで3つの州。"
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Muskogeeの誇り"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "Muskogee, Oklahomaへ配達した積荷です。"
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "十年の町"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "Nashvilleへ配達した積荷です。ソングライターはここで何年も待ちますが、あなたの貨物は一度で入りました。"
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "法と戦わずに"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "違反切符なしで配達50件。"
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "ヘインズビルの森"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "New England北部へ配達した積荷です。凍上も込みで。"
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "シティ・オブ・ニューオーリンズ"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "New Orleansへ配達した積荷です。"
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "カウントダウン中も仕事"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "元日の最初の数時間の配達です。みんながカウントダウンする間、あなたはマイル標識を数えていました。"
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "ナイト・ムーヴス"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "午前0時から午前4時の間に配達した積荷が10件。"
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "フリー・ライド"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "通行料なしで300マイルを超える積載走行。"
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "レッドウッドの間で"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "California最北部へ配達した積荷です。レッドウッドの前ではトレーラーも小さく見えます。"
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "ノバスコシア州から運び出した積荷です。"
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "最後の一杯"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "真夜中すぎ、燃料わずか、滑りやすい路面で、時間どおりに配達しました。"
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "名義は自分"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "リース契約のオーナーオペレーターとして参入しました。"
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "ツイてるとき"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "時間どおり、ほぼ無傷、違反切符なしの配達を5件連続で達成しました。"
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "君がPhoenixに着く頃"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "Phoenixへ配達した積荷です。砂漠は一度も涼しくなりませんでした。"
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "西部の白松"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "太平洋岸北西部へ配達した積荷です。そこでは雨が自分の予定で降ります。"
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "港の灯"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "港から運び出した最初のコンテナです。"
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "越えられない山はない"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "予測クルーズが急な上り坂の前に速度を上げました。"
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "大当たり"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "250,000ドルを貯めました。"
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "果てしないハイウェイ"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "250,000マイル走りました。"
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "冬にケベック州へ配達した積荷です。"
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "ダイヤルを一周"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "25の異なる局を受信しました。"
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "雑音のどこかで"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "放送局を、圏外で聞こえなくなるまで聞いていました。"
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "メキシカン・ラジオ"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "通常の受信範囲をはるかに超えた局を受信しました。"
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "レーダー・ラブ"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "一つの局が3つの州にわたって聞こえ続けました。"
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "雨を止めるのは誰"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "雨の中を走りました。"
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "冷たい、冷たい貨物"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "最初の冷凍冷蔵の積荷を、温度を安定させたまま配達しました。"
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "このトレーラーは持っていけ"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "トレーラーの不具合を見つけ、受け取りを断りました。"
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "見せつけてやれ"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "評判90以上。"
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "34時間リスタートを取りました。"
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "本拠地でリスタートを取りました。"
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "元いた場所へ逆戻り"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "次の積荷は、来た町へそのまま戻りました。"
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "故障"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "故障し、ロードサービスを待って、運行を終えました。"
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "キープ・オン・トラッキン"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "最初の給油です。ターミナルでも道中でもかまいません。"
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "66号線で楽しく"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "旧Route 66沿いの二つの町を結ぶ運行です。"
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "Folsomを過ぎて自由に"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "Sacramentoへ配達した積荷です。Folsomを過ぎて走り続けました。"
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "Saginawへ配達した積荷です。"
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "サンアントニオ・ローズ"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "San Antonioへ配達した積荷です。"
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "Saskatoonへ配達した積荷です。"
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "重さ、5回"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "キャリアを通じて5回の点検に合格しました。"
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "わかっていたはず"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "一回の運行でスピード違反の切符が2枚。"
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "チェーン掛け、点検済み"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "最初の平台の積荷を、チェーンをすべて締めたまま配達しました。"
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "働く者の博士号"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "資格講習の費用を自分で払いました。"
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "まだ動いている"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "75都市への配達。"
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "16トン"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "一つの積荷で16トン。配車係はもう追加を求めています。"
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "69年の夏"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "ちょうど時速69マイルで丸1マイル。何をしたかはわかっていますね。"
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "ママは警告した"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "疲労がハンドルを握る前に寝床に入りました。"
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "ファイブ・バイ・ツー"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "スリーパーで10時間、これでまた11時間走れる。"
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "南へ"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "はるか南へ向かった配達です。"
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "ハイウェイパトロールの出番なし"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "スピード違反の切符を一枚も切られずに走りきった運行です。"
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "きれいな逃走"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "300マイル超、時間どおり、損傷はほとんどなく、違反切符もなし。"
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "Alaskaの春の重量制限のもとで配達した積荷です。"
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "約束の地"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "貨物を積んで越えた最初の州境です。"
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "嵐の中の騎手"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "雷雨の中を走りました。"
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "土曜の午後6時から真夜中までの間にSudburyへ配達した積荷です。"
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "11月に、Lake Superior沿いのHighway 17を、Sault Ste. MarieからThunder Bayまで走りました。"
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "ニトロ・エクスプレス"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "最初のタンクの積荷を配達しました。揺れる液体がずっと押し返してきました。"
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "長く奇妙な運搬の旅"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "配達10件。話の種がたまってきました。"
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "テン・フォーの日"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "10月4日、テン・フォーの日に精算した積荷です。"
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "長い白線"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "10,000マイル走りました。"
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "積荷はみんなTexas暮らし"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "テキサス・トライアングルの中で受け取り、配達した積荷です。"
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "30州、まだまだ増加中"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "30州への配達。"
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "白線熱"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "1,000マイル走りました。もうすっかりとりつかれています。"
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "走れトラック"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "配達300件。"
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "どこへ行こうとも"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "3つの貨物地域で働きました。"
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "自分の車庫"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "トラクターを3台持っています。保険のファイルはそれをフリートと呼びます。"
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "人生を走り去る"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "一回の運行を通して1ガロンあたり8マイルを超える燃費。"
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "一枚ずつの小銭"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "最初の通行料を支払いました。"
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "リスペクト"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "評判が頂点に達しました。無線仲間はあなたのハンドルネームを知り、配車係はあなたの言葉を信じます。"
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "渋滞"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "激しい渋滞に巻き込まれました。"
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "寝台の先生"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "研修クラスを担当したRayが、成長ぶりを見るために1回の積荷に同乗しました。"
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "真北へ"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "はるか北へ向かった配達です。"
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "Tulsa時間"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "Tulsaへ時間どおりに配達した積荷です。"
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "旅の男"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "25都市への配達。"
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "もう少し先の線路で"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "配達25件。"
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "一度に一つの積荷"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "一つずつ積荷を運んで、25,000ドルを貯めました。"
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "長期戦"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "配達200件。"
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "ビバ・ラスベガス"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "Las Vegasへ配達した積荷です。賭けたのは合流のときだけでした。"
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Russell郡境"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "Virginiaへ配達した積荷です。"
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "Wacoまでたどり着いた"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "ほぼ無傷でWacoへ配達した積荷です。"
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "嵐は続かない"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "あらゆる天候の中を走りました。"
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "西へまっしぐら"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "西へ運んで配達した積荷です。"
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "Whittierへ通じるトンネルを走りました。"
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita、電線の上"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "Wichitaへ配達した積荷です。電線工が手を振ってくれました。"
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Winslowの街角"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "Winslow, Arizonaへ配達した積荷です。"
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "12月を乗りきった"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "1月か2月に配達した積荷です。"
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "四つの強い風"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "雪、凍結、または強風の中を走りました。"
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "バッファローの地"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "Wyomingへ配達した積荷です。風とアンテロープ、そして車はいません。"
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "自動車部品"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "バルク資材"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "包装済みの工業用化学品"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "冷蔵食品"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "冷蔵品"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "建設資材"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "輸送用コンテナ"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "電子機器"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "農業資材"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "生鮮食品"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "燃料のバルク輸送"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "一般貨物"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "穀物"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "標識付きの危険物"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "液体食品"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "生きた牛"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "木材と紙製品"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "重機"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "小口貨物"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "2連トレーラーの小口貨物"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "港のコンテナ"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "冷凍品"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "小売品"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "鉄鋼製品"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "ターンパイク・ダブルスの貨物"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "キャリアとランク"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "隠し実績"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "地図上の場所"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "ラジオと歌の町"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "路上にて"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "天気と季節"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "働く一日"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "ダブルス"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "平台の固縛"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "危険物"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "重量物輸送"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "高額貨物"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "家畜取扱"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "マニュアル変速"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "冷凍品"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "タンク車両"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "TWICの港湾カード"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "ヤードの一番手"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "長距離の保有車両"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "上位の保有車両"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "地域の保有車両"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "ヤード標準"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "運送許可準備の候補"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "運送許可の準備ができた事業者"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "事業準備ドライバー"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "運送会社のエリートドライバー"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "運送会社の生涯ドライバー"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "運送会社の指導ドライバー"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "指名される運送会社"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "会社キャリアのベテラン"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "保有車両のキャプテン"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "契約運送会社"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "契約貨物の開拓者"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "主力運送会社"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "専属運送会社"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "生涯社員ドライバー志向"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "直接取引の準備"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "保有車両の名誉ドライバー"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "ドライバー協議会議長"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "ドライバー協議会委員"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "ドライバー教官"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "エリート特殊貨物社員ドライバー"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "一人前のオーナードライバー"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "ベテラン社員ドライバー"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "保有車両の上級ドライバー"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Freight Fate 運送事業主"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Freight Fate カンパニードライバー"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Freight Fate インディペンデント"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Freight Fate ロードキャプテン"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "重量貨物ドライバー"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "高額貨物社員ドライバー"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "独立運送許可の事業者"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "主任社員ドライバー"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "主任ドライバー教官"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "保有車両の主任ドライバー"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "業務委託の志願者"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "業務委託オーナードライバー"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "長距離社員ドライバー"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "熟練運送事業主"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "マスター社員ドライバー"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "新人社員ドライバー"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "オーナードライバー候補"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "オーナードライバーの指導役"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "優先運送会社"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "会社の上位ルートドライバー"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "上位ルートドライバー"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "上位ルートの事業者"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "地域社員ドライバー"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "地域の常連"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "ロードチームキャプテン"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "ロードチームドライバー"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "技能試験官"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "安全委員会ドライバー"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "上級運送事業主"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "保有車両の上級指導役"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "保有車両の上級常連"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "上級ロードチームキャプテン"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "安定したオーナードライバー"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "単独社員ドライバー"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "特殊貨物社員ドライバー"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "特殊トレーラーの事業者"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "最古参社員ドライバー"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "トラクター買い取り候補"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "トレーラー戦略のオーナー"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "ベテラン運送事業主"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "ベテラン社員ドライバー"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "ベテラン独立事業者"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "ヤード研修生"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "エアロクルーザー"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "大型寝台のボンネット車"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "キャブオーバー・リバイバル"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "センチュリオン・ロングフード"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "クローム仕立ての特注車"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "シティシャトル"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "コンチネンタル・エクスペディション"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "ディープスリーパー特注車"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "ドック巡り"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "ドライ・ライトニング"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "農道の働き者"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "グラナイト・グレードキング"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "お下がりのスリーパー"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "重量級トラクター"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "上級スリーパー"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "インターステート・コンドミニアム"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "ロングラン・ミッドルーフ"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "ミッドナイト・フライヤー"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "ミッドルーフ・ランナー"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "山岳仕様トラック"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "ナイトフラッグ・エアロ"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "古いロングノーズ"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "オーナー仕様の見せ物"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "飾り気なしのボンネット車"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "最高級スリーパー"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "リッジライン・スリーパー"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "標準トラック"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "短距離用ショートノーズ"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "シルバーエアロ"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "鉄鋼運び"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "サミット・フラッグシップ"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "サンセット・デイキャブ"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "研修用デイキャブ"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "ワイドグライド・ツアラー"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "ヤード用トラクター"
+  }
+}

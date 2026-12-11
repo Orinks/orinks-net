@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "Un carico consegnato ad Abilene."
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "Sotto pressione"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "Hai caricato l'aria al massimo prima di rilasciare il freno di stazionamento."
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "Un carico consegnato in Alaska."
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Ogni tratta della Alaska Highway, da Dawson Creek a Delta Junction, percorsa in un'unica carriera."
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "Un carico consegnato in Alberta."
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "Sono stato ovunque"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "Hai trasportato merce in ogni regione della mappa."
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "Montagne russe"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "Pianure, colline e una vera discesa di montagna su un percorso."
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "Completamente accessoriato"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "Ogni potenziamento del catalogo, installato."
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "Amarillo al mattino"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "Un carico consegnato ad Amarillo al mattino."
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "Un carico consegnato ad Anchorage."
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "Ritorno alla valle"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "Un carico consegnato negli Appalachi, su strade che curvano come melodie di violino."
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "Qualcuno ha detto grazie"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "Un carico consegnato durante la Settimana di apprezzamento dei camionisti."
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "Lo stupido di nessuno"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "Una consegna il 1º aprile. Il carico era vero."
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "Con i tuoi numeri"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "La tua autorizzazione è attiva. La tua merce, le tue tariffe e il tuo rischio."
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Strade di Bakersfield"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "Un carico consegnato a Bakersfield."
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "Baton Rouge con lo stipendio"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "Un carico consegnato a Baton Rouge."
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "Paga da capo"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "Un carico che ha pagato oltre 4.000 dollari."
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham, 8:30 del mattino"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "Un carico a Birmingham al mattino, prima che il caffè facesse effetto."
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "Quaranta acri per girarsi"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "Uno spostamento senza rimorchio. Girarsi richiede molto meno spazio."
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "Carichi consegnati in Columbia Britannica e nel Canada atlantico."
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "Fumo, fumo, fumo"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "Hai surriscaldato i freni finché non hanno perso efficacia. Alla prossima salita, usa una marcia più bassa."
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "Pausa caffè, autista"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "La tua prima pausa di 30 minuti, fatta."
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "Un carico consegnato in Canada."
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "Cinque carichi per la stessa ditta, il primo e l'ultimo a una settimana o più di distanza."
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "Una ditta ti ha lasciato andare e un'altra ti ha assunto."
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "Sei passato dalla flotta di formazione a un'altra ditta."
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "Un carico di bestiame consegnato entro il limite di 28 ore con tutti gli animali in piedi."
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "Dieci carichi di bestiame consegnati."
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "Chattanooga Choo Choo"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "Un carico consegnato a Chattanooga."
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "Natale difficile"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "Un carico consegnato il giorno di Natale."
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "Bello come un cartellone"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "Una consegna quasi senza nuovi danni. Il camion è ancora abbastanza bello per un cartellone."
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "Viaggio fantastico"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "Un viaggio attraverso quasi tutto il continente."
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "Quaranta tazze di caffè"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "Venticinque pause di 30 minuti fatte."
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "Quaranta miglia di strada brutta"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "Sei entrato in una zona di lavori."
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "Black Hills del Dakota"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "Un carico consegnato nei Dakota."
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "Un carico portato su per la Dalton Highway in inverno."
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "Here Comes the Sun"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "Sei partito prima delle prime luci."
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "Un carico consegnato a Deadhorse, in fondo alla Dalton Highway."
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "Al pelo"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "Consegnato in orario quasi senza margine."
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "Risalito dal fondo"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "Hai riparato il camion dal 75 per cento di danni o più."
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "Acqua fresca"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "Una consegna estiva nel sud-ovest desertico, dove la maniglia della portiera scotta."
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "Seduto alla banchina"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "Come padroncino, un mittente ti ha trattenuto oltre il tempo libero, e ti hanno pagato la sosta."
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "Detroit Rock City"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "Un carico portato fuori da Detroit."
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "Doppio guaio"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "Il tuo primo doppio rimorchio, consegnato intero."
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "Fatti più in là"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "Hai portato un rimorchio segnalato difettoso al destinatario e l'hai lasciato nel suo piazzale."
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "Verso est"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "Un carico portato a est e consegnato."
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "Dove stiamo andando, le strade servono"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "88 miglia orarie in un camion carico. Nessun viaggio nel tempo, solo un errore di giudizio."
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "El Paso City"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "Un carico consegnato a El Paso. Le vecchie ballate finiscono con un cuore spezzato. La tua è finita con una firma."
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "Passo dopo passo"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "Hai guidato ogni livello della flotta, dal camion scuola alla prima scelta."
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "Un carico consegnato in ogni provincia della mappa."
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "Un carico consegnato a Fairbanks in primavera."
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "Al ranch"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "Un carico di merce agricola, consegnato."
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "Quindici confini di stato"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "Consegne in 15 stati."
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "Grandi ruote che girano"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "Cinquanta consegne. La bacheca conosce il tuo nominativo."
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "Non riesco ad andare a 55"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "Questo non è Trucker, e non siamo a metà degli anni 90, qualunque cosa ti abbia detto Jim Kitchen. Ora arriva a 88."
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "Prigioniero dell'autostrada"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "Cinquantamila miglia percorse. La strada non ti lascerà andare."
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "Hai passato la dogana per la prima volta."
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "Primo giorno"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "Il tuo primo carico, ritirato e sigillato. Il primo giorno è iniziato."
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "Camionista"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "Lasciami andare"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "Il tuo primo scambio dal destinatario. Hai lasciato il rimorchio carico e agganciato uno vuoto."
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "Il tuo primo carico, consegnato e firmato."
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "Breaker, Breaker"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "Il tuo primo carico dalla bacheca di smistamento. Hai un numero di carico e un posto dove andare."
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "Sgancia e aggancia"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "Il tuo primo scambio di rimorchio. Eri già ripartito prima che una banchina ti trovasse una porta."
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "In ritardo"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "La tua prima consegna in ritardo. Il bonus è perso."
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "Sei giorni, puntuale"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "Una consegna prima della scadenza."
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "Continua a rotolare"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "Il tuo primo carico è sul rimorchio e sigillato."
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "Amore da area di servizio"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "La tua prima area di sosta. Il distributore automatico ha gradito la compagnia."
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "Sì, agente, ero io"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "La tua prima multa per eccesso di velocità."
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "Truccato"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "Il tuo primo potenziamento del camion."
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "Di nuovo in strada"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "Cinque consegne. Non vedi già l'ora della prossima."
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "Il mondo attraverso un parabrezza"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "Cinquecento consegne."
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "E altre cinquecento"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "Un incarico di oltre mille miglia."
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "Quello che il piazzale ha di libero"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "Hai guidato cinque trattori diversi."
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "Prima scelta del piazzale"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "Ti hanno dato l'ammiraglia della flotta, con la cuccetta grande."
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "Ferro più nuovo"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "Lo smistamento ti ha dato un trattore più nuovo."
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "Fort Worth ti è venuta in mente"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "Un carico consegnato a Fort Worth."
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "Tutte e quattro le stagioni"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "Consegne in tutte e quattro le stagioni."
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "Superstizione"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "Una consegna di venerdì 13 quasi senza danni."
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "A secco"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "Hai raggiunto la banchina quasi senza carburante."
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "Tuttofare"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "Una riparazione fatta in officina. Il camion torna a guadagnarsi da vivere."
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "Merce di mezzanotte per la Georgia"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "Merce in Georgia di notte. Niente biglietto di prima classe, solo una cuccetta e un thermos."
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "Nessun viaggio facile"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "Oltre 1.200 miglia, puntuale e quasi senza danni."
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "Costa del Golfo entro le due"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "Un carico consegnato a Gulfport, nel Mississippi, prima delle due del pomeriggio."
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "Money, Money, Money"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "Mezzo milione di dollari guadagnati nella tua carriera."
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "Miglia e miglia"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "Mezzo milione di miglia percorse."
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "Fumo di diesel, strada pericolosa"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "Hai evitato un pericolo sulla strada."
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "Maneggiare con cura"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "Il tuo primo carico con pannelli di pericolo, consegnato senza incidenti."
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "Big John"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "Il tuo primo trasporto pesante, consegnato."
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "Ruota grande, palla di cannone"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "Hai comprato il trasporto pesante. Le colline sono nervose, e anche il conto del carburante."
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "Diamanti nel furgone"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "Il tuo primo carico di alto valore, consegnato con i sigilli intatti."
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "Verso casa"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "Con 10 consegne alle spalle, hai portato un carico a casa."
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "Prendi quello che c'è"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "Hai agganciato un rimorchio del piazzale e hai trovato un difetto nel giro di controllo."
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "Un giorno più vicino a Houston"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "Un carico consegnato a Houston."
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "Continua a girare"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "Cento consegne."
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "Giro del mondo"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "Consegne in 150 città."
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "Soldi"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "100.000 dollari in banca."
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "Lasciami sull'interstatale"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "Centomila miglia percorse."
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "La polizia alla pesa"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "Un'ispezione superata, con documenti e peso per asse in regola."
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "Verso Jackson"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "Un carico consegnato a Jackson. Tennessee o Mississippi, valgono entrambe."
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "Black Bear Road"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "Due miglia di discesa senza toccare il freno di servizio."
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "Non vai da nessuna parte"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "Una zona di lavori e un ingorgo in un solo viaggio."
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "Gigante del Jersey"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "Un carico consegnato nel New Jersey, inversioni a U e tutto."
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "Un carico consegnato a Kansas City."
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "Blu del Kentucky"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "Un carico consegnato in Kentucky. L'erba è blu e i soldi sono verdi."
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Strade di Laredo"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "Un carico consegnato a Laredo, sul confine."
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "Un rimorchio consegnato in un piazzale di trasferimento a Laredo."
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "Lungo treno in corsa"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "Il tuo primo viaggio con doppio rimorchio sulla turnpike. Due rimorchi lunghi, e ogni cambio di corsia pianificato mezzo miglio prima."
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "A metà strada"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "Livello di carriera 15, a metà della scala."
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "Figlio di buona donna"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "Livello di carriera 5. Lo smistamento non ti ricontrolla più."
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "Capolinea"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "Livello di carriera 40, il più alto."
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "Settimana da quaranta ore"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "Livello di carriera 10, autista esperto."
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "Re della strada"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "Più avanti lungo la strada"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "Livello di carriera 35."
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "Livello di carriera 30, la cima."
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "Volta pagina"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "Livello di carriera 3. Un'altra città, e questa paga meglio."
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "I tuoi numeri"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "Livello di carriera 25. Puoi ottenere la tua autorizzazione operativa."
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "La notte di una giornata dura"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "Un incarico durato più di un giorno sull'orologio del viaggio."
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "La vita è un'autostrada"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "Un viaggio carico di oltre 900 miglia."
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "Viaggio nella nebbia di montagna"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "Hai guidato nella nebbia fitta o in un temporale."
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "Lubbock nello specchietto"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "Hai lasciato Lubbock con un carico."
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "Cambio marce"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "Hai fatto un viaggio con il cambio manuale."
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "Continua, Big Mama"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "Un carico vicino al limite di peso legale, e la pesa l'ha approvato."
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "Highwayman"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "Livello di carriera 20."
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "Un carico consegnato a Memphis."
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "Di nuovo in sella"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Lou si è presentato come tuo secondo autista, di ritorno dalla Meridian Freight Lines con una storia a cui nessuno crede del tutto."
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "Dopo mezzanotte"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "Un carico consegnato tra mezzanotte e le 4 del mattino."
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "A un milione di miglia"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "Un milione di miglia percorse."
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "Cieli selvaggi del Montana"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "Un carico consegnato nel Montana, dove la radio finisce prima del cielo."
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "Trenta giorni"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "Un mese intero sull'orologio della carriera."
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "Wolf Creek Pass"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "Una discesa di montagna, e la merce è scesa quasi senza danni."
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "Andare avanti"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "Un incarico, quattro o più corridoi, percorsi da capo a fondo."
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "Viaggio duro"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "Tre stati su un percorso."
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Orgoglioso a Muskogee"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "Un carico consegnato a Muskogee, in Oklahoma."
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "La città dei dieci anni"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "Un carico consegnato a Nashville. I cantautori aspettano anni qui, e la tua merce è entrata al primo tentativo."
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "Mai contro la legge"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "Cinquanta consegne senza una multa."
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "Haynesville Woods"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "Un carico consegnato nel nord del New England, con le gobbe del gelo e tutto."
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "City of New Orleans"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "Un carico consegnato a New Orleans."
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "Al lavoro durante il conto alla rovescia"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "Una consegna nelle prime ore di Capodanno. Loro hanno fatto il conto alla rovescia, e tu hai contato i cippi miliari."
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "Night Moves"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "Dieci carichi consegnati tra mezzanotte e le 4 del mattino."
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "Viaggio libero"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "Oltre 300 miglia a carico senza pedaggi."
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "Tra le sequoie"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "Un carico consegnato nell'estremo nord della California, dove le sequoie fanno sembrare piccolo un rimorchio."
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "Un carico partito dalla Nuova Scozia."
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "L'ultimo per la strada"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "Consegnato in orario dopo mezzanotte, con poco carburante, su una strada scivolosa."
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "Il tuo nome sul libretto"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "Sei entrato come padroncino affiliato."
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "Quando sei in forma"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "Cinque consegne di fila puntuali, quasi senza danni e senza multe."
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "Quando arrivasti a Phoenix"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "Un carico consegnato a Phoenix. Il deserto non si è mai rinfrescato."
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "Pini bianchi dell'ovest"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "Un carico consegnato nel Pacifico nord-occidentale, dove la pioggia ha i suoi orari."
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "Luci del porto"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "Il tuo primo container portato fuori da un porto."
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "Nessuna montagna è troppo alta"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "Il cruise control predittivo ha preso velocità prima di una salita ripida."
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "Sbancare"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "250.000 dollari in banca."
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "Autostrada senza fine"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "Duecentocinquantamila miglia percorse."
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "Un carico consegnato nella provincia del Québec in inverno."
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "Tutta la manopola"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "Hai sintonizzato 25 stazioni diverse."
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "Da qualche parte nel fruscio"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "Hai ascoltato una stazione finché non è svanita fuori portata."
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "Radio messicana"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "Hai captato una stazione ben oltre la sua portata normale."
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "Radar Love"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "Una stazione ti ha accompagnato attraverso tre stati."
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "Chi fermerà la pioggia"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "Hai guidato sotto la pioggia."
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "Merce fredda, fredda"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "Il tuo primo carico refrigerato, consegnato con la temperatura stabile."
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "Tieniti questo rimorchio"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "Hai trovato un difetto su un rimorchio e l'hai rifiutato."
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "Fai vedere chi sei"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "Reputazione di 90 o più."
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "Hai fatto un azzeramento di 34 ore."
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "Hai fatto un azzeramento nella tua sede."
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "Di nuovo al punto di partenza"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "Il tuo carico successivo è tornato dritto alla città da cui venivi."
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "Guasto"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "Sei rimasto in panne, hai aspettato il soccorso stradale e hai finito il viaggio."
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "Vai avanti"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "Il tuo primo rifornimento, al terminal o in strada."
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "Divertimento sulla 66"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "Un viaggio tra due vecchie città della Route 66."
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "Oltre Folsom, liberi"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "Un carico consegnato a Sacramento. Hai superato Folsom e hai continuato."
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "Un carico consegnato a Saginaw."
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "San Antonio Rose"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "Un carico consegnato a San Antonio."
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "Un carico consegnato a Saskatoon."
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "Il peso, cinque volte"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "Cinque ispezioni superate nella tua carriera."
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "Avresti dovuto saperlo"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "Due multe per eccesso di velocità in un viaggio."
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "Catene e controlli"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "Il tuo primo carico su pianale, consegnato con tutte le catene ancora tese."
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "Il dottorato del lavoratore"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "Hai pagato da solo un corso di abilitazione."
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "Ancora in movimento"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "Consegne in 75 città."
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "Sedici tonnellate"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "Sedici tonnellate in un carico. Lo smistamento ne chiede già di più."
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "L'estate del sessantanove"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "Esattamente 69 miglia orarie per un miglio intero. Sai cosa hai fatto."
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "La mamma ti aveva avvisato"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "Sei andato a dormire prima che la stanchezza prendesse il volante."
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "Cinque per due"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "Dieci ore in cuccetta, e sei pronto per altre undici."
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "Verso sud"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "Una consegna che è andata molto a sud."
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "Niente per la polizia stradale"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "Un viaggio intero senza una multa per eccesso di velocità."
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "Fuga pulita"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "Oltre 300 miglia, puntuale, quasi senza danni e senza multe."
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "Un carico consegnato con i limiti di peso primaverili dell'Alaska."
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "Terra promessa"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "Il tuo primo confine di stato con merce a bordo."
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "Cavalieri nella tempesta"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "Hai guidato in un temporale."
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "Un carico consegnato a Sudbury di sabato, tra le 6 di sera e la mezzanotte."
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "La Highway 17 lungo il lago Superiore, da Sault Ste. Marie a Thunder Bay, percorsa a novembre."
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "Espresso alla nitro"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "Il tuo primo carico in cisterna, consegnato. L'ondeggiamento ha spinto per tutto il tragitto."
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "Che viaggio lungo e strano"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "Dieci consegne. Le storie cominciano ad accumularsi."
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "Giorno del dieci-quattro"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "Un carico saldato il 4 ottobre, il giorno del ten-four."
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "Lunga linea bianca"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "Diecimila miglia percorse."
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "Tutti i tuoi carichi vivono in Texas"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "Un carico ritirato e consegnato dentro il Triangolo del Texas."
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "Trenta stati e si continua"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "Consegne in 30 stati."
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "Febbre della linea bianca"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "Mille miglia percorse. Ormai ti ha preso."
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "Corri, camion, corri"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "Trecento consegne."
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "Ovunque tu vada"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "Hai lavorato in tre regioni di trasporto."
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "Un piazzale tutto tuo"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "Possiedi tre trattori. La cartella dell'assicurazione la chiama flotta."
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "Guidando la tua vita via"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "Un viaggio intero a più di 8 miglia per gallone."
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "Un centesimo alla volta"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "Il tuo primo pedaggio, pagato."
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "Rispetto"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "La tua reputazione ha raggiunto il massimo. Il canale conosce il tuo nominativo, e lo smistamento si fida della tua parola."
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "Ingorgo"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "Hai trovato traffico intenso."
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "L'istruttore in cuccetta"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "Ray, che teneva il tuo corso di formazione, ha fatto un carico con te per vedere come sei venuto su."
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "Nord vero"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "Una consegna che è andata molto a nord."
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "L'ora di Tulsa"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "Un carico consegnato puntuale a Tulsa."
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "Viaggiatore"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "Consegne in 25 città."
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "Un po' più avanti sulla linea"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "Venticinque consegne."
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "Un carico alla volta"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "25.000 dollari in banca, un carico alla volta."
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "La partita lunga"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "Duecento consegne."
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "Viva Las Vegas"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "Un carico consegnato a Las Vegas. Hai scommesso solo nell'immissione."
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Confine della contea di Russell"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "Un carico consegnato in Virginia."
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "Arrivato a Waco"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "Un carico consegnato a Waco quasi senza danni."
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "Le tempeste non durano mai"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "Hai guidato con ogni tipo di tempo."
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "Verso ovest"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "Un carico portato a ovest e consegnato."
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "Hai percorso il tunnel per Whittier."
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita, sulla linea"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "Un carico consegnato a Wichita. Un guardafili ha salutato."
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Un angolo a Winslow"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "Un carico consegnato a Winslow, in Arizona."
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "Superato dicembre"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "Un carico consegnato a gennaio o a febbraio."
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "Quattro venti forti"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "Hai guidato con neve, ghiaccio o vento forte."
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "Terra dei bisonti"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "Un carico consegnato nel Wyoming. Vento, antilopi e niente traffico."
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "ricambi auto"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "materiali sfusi"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "prodotti chimici industriali confezionati"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "alimenti refrigerati"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "merci refrigerate"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "materiali da costruzione"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "container"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "electronics"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "forniture agricole"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "alimenti freschi"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "carburante sfuso"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "merci generiche"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "cereali"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "merci pericolose con cartelli"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "prodotti alimentari liquidi"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "bestiame vivo"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "legname e prodotti di carta"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "macchinari pesanti"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "pacchi"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "pacchi su doppio rimorchio"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "container portuali"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "merci refrigerate"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "beni al dettaglio"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "prodotti siderurgici"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "merci in doppio rimorchio sulla turnpike"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "Carriera e grado"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "Chicche nascoste"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "Luoghi sulla mappa"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "La radio e le città delle canzoni"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "In strada"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "Meteo e calendario"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "La giornata di lavoro"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "doppio rimorchio"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "fissaggio su pianale"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "merci pericolose"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "trasporti pesanti"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "alto valore"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "gestione del bestiame"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "cambio manuale"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "refrigerated"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "veicoli cisterna"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "tessera portuale TWIC"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "prima scelta del piazzale"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "flotta lungo raggio"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "flotta di pregio"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "flotta regionale"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "standard del piazzale"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "Candidato alla licenza propria"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "Operatore pronto per la licenza propria"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "Autista in preparazione aziendale"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "Autista d'élite della ditta"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "Autista a vita della ditta"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "Autista tutor della ditta"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "Vettore di prima scelta"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "Veterano della carriera aziendale"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "Capitano della flotta aziendale"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "Vettore a contratto"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "Costruttore di contratti"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "Vettore di fiducia"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "Vettore dedicato"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "Autista dipendente fedele"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "Preparazione ai carichi diretti"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "Autista illustre della flotta"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "Presidente del consiglio degli autisti"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "Membro del consiglio degli autisti"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "Istruttore di guida"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "Autista dipendente specializzato d'élite"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "Padroncino affermato"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "Autista dipendente esperto"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "Autista senior della flotta"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Autotrasportatore di Freight Fate"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Autista dipendente di Freight Fate"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Indipendente di Freight Fate"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Capitano di strada di Freight Fate"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "Autista di carichi pesanti"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "Autista dipendente per merci di valore"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "Operatore indipendente con licenza propria"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "Autista dipendente capofila"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "Capo istruttore di guida"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "Autista capofila della flotta"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "Aspirante convenzionato"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "Padroncino convenzionato"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "Autista dipendente di lungo raggio"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "Maestro autotrasportatore"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "Maestro autista dipendente"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "Autista dipendente neoassunto"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "Candidato padroncino"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "Tutor dei padroncini"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "Vettore preferito"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "Autista dipendente di rotte di pregio"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "Autista di rotte di pregio"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "Operatore di rotte di pregio"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "Autista dipendente regionale"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "Habitué regionale"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "Capitano della squadra su strada"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "Autista della squadra su strada"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "Esaminatore di guida"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "Autista del comitato sicurezza"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "Autotrasportatore senior"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "Tutor senior della flotta"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "Habitué senior della flotta"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "Capitano senior della squadra su strada"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "Padroncino avviato"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "Autista dipendente in solitaria"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "Autista dipendente specializzato"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "Operatore di rimorchi specializzati"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "Autista dipendente di massima anzianità"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "Candidato al riscatto della motrice"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "Padroncino stratega dei rimorchi"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "Autotrasportatore veterano"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "Trasportatore dipendente veterano"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "Operatore indipendente veterano"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "Apprendista di piazzale"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "incrociatore aerodinamico"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "convenzionale a cuccetta grande"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "ritorno della cabina avanzata"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "centurione muso lungo"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "speciale cromato"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "navetta cittadina"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "spedizione continentale"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "cuccetta profonda su misura"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "saltabanchine"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "fulmine secco"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "cavallo da tiro di campagna"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "re delle pendenze di granito"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "cuccetta di seconda mano"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "camion pesante"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "cuccetta di lusso"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "condominio dell'interstatale"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "tetto medio di lunga corsa"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "volante di mezzanotte"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "corridore a tetto medio"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "allestimento montagna"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "ammiraglia aerodinamica notturna"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "vecchio muso lungo"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "gioiello da proprietario"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "convenzionale spartano"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "cuccetta presidenziale"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "cuccetta del crinale"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "camion standard"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "musetto corto da corto raggio"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "freccia d'argento"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "trasportatore d'acciaio"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "ammiraglia della vetta"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "cabina corta del tramonto"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "cabina corta scuola"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "granturismo a cabina larga"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "mulo da piazzale"
+  }
+}

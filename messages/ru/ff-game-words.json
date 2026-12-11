@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "Груз доставлен в Abilene."
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "Под давлением"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "Ты накачал полный воздух, прежде чем отпустить стояночный тормоз."
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "Груз доставлен в штат Alaska."
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Каждый перегон Alaska Highway, от Dawson Creek до Delta Junction, пройден за одну карьеру."
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "Груз доставлен в провинцию Alberta."
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "Я был везде"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "Ты возил грузы во всех регионах карты."
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "Американские горки"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "Равнины, холмы и настоящий горный спуск на одном маршруте."
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "Полная комплектация"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "Все улучшения из каталога установлены."
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "Amarillo утром"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "Груз доставлен в Amarillo утром."
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "Груз доставлен в Anchorage."
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "Обратно в лощину"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "Груз доставлен в Appalachia, по дорогам, которые вьются, как скрипичные мелодии."
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "Кто-то сказал спасибо"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "Груз доставлен во время Недели признательности водителям грузовиков."
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "Ничей не дурак"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "Доставка 1 апреля. Груз был настоящий."
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "Под своими номерами"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "Твоя собственная лицензия активна. Твой груз, твои ставки и твой риск."
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Улицы Bakersfield"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "Груз доставлен в Bakersfield."
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "Baton Rouge с получкой"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "Груз доставлен в Baton Rouge."
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "Начальничья получка"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "Один груз, который принёс больше 4 000 долларов."
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham, 8:30 утра"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "Груз в Birmingham утром, до того как подействовал кофе."
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "Сорок акров на разворот"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "Перегон без прицепа. Для разворота нужно гораздо меньше места."
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "Грузы доставлены в British Columbia и в Атлантическую Канаду."
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "Дым, дым, дым"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "Ты перегрел тормоза, пока они не ослабли. На следующем спуске выбери передачу пониже."
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "Кофе-брейк, водитель"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "Твой первый 30-минутный перерыв сделан."
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "Груз доставлен в Канаду."
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "Пять грузов для одного перевозчика, между первым и последним прошла неделя или больше."
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "Один перевозчик вас уволил, а другой взял на работу."
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "Вы перешли из учебного автопарка к другому перевозчику."
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "Груз скота доставлен в пределах 28 часов, все животные на ногах."
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "Десять грузов скота доставлено."
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "Chattanooga Choo Choo"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "Груз доставлен в Chattanooga."
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "Тяжёлое Рождество"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "Груз доставлен в Рождество."
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "Хорош, как на рекламном щите"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "Доставка почти без новых повреждений. Грузовик всё ещё достаточно хорош для рекламного щита."
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "Фантастическое путешествие"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "Один рейс через бо́льшую часть континента."
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "Сорок чашек кофе"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "Двадцать пять 30-минутных перерывов сделано."
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "Сорок миль плохой дороги"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "Ты въехал в зону дорожных работ."
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "Black Hills в Dakota"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "Груз доставлен в Dakota."
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "Груз доставлен зимой по Dalton Highway на север."
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "Here Comes the Sun"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "Ты выехал до рассвета."
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "Груз доставлен в Deadhorse, в конце Dalton Highway."
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "Впритык"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "Доставлено вовремя почти без запаса."
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "Со дна"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "Ты отремонтировал грузовик с 75 процентами повреждений или больше."
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "Прохладная вода"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "Летняя доставка на пустынный юго-запад, где дверная ручка обжигает."
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "Сижу у рампы"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "Как частного перевозчика, отправитель задержал тебя сверх бесплатного времени, и тебе заплатили за простой."
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "Detroit Rock City"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "Груз вывезен из Detroit."
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "Двойная беда"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "Твой первый автопоезд с двумя прицепами, доставлен целым."
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "Подвинься"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "Ты отвёз прицеп с записанной неисправностью получателю и оставил его у него во дворе."
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "На восток"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "Груз отвезён на восток и доставлен."
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "Туда, куда мы едем, дороги нужны"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "88 миль в час в гружёном грузовике. Никаких путешествий во времени, только помутнение рассудка."
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "El Paso City"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "Груз доставлен в El Paso. Старые баллады кончаются разбитым сердцем. Твоя кончилась подписью."
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "Шаг за шагом"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "Ты водил все уровни автопарка, от учебной машины до первого выбора."
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "Груз доставлен в каждую провинцию на карте."
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "Груз доставлен в Fairbanks весной."
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "На ранчо"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "Сельскохозяйственный груз, доставлен."
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "Пятнадцать границ штатов"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "Доставки в 15 штатах."
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "Большие колёса катятся"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "Пятьдесят доставок. Доска знает твой позывной."
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "Не могу ехать 55"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "Это не Trucker, и сейчас не середина 90-х, что бы ни говорил тебе Jim Kitchen. Теперь разгонись до 88."
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "Пленник шоссе"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "Пятьдесят тысяч миль пройдено. Дорога тебя уже не отпустит."
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "Вы впервые прошли таможенное оформление."
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "Первый день"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "Твой первый груз забран и опломбирован. Первый день начался."
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "Дальнобойщик"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "Отпусти меня"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "Твоя первая замена у получателя. Ты оставил гружёный прицеп и прицепил пустой."
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "Твой первый груз доставлен и подписан."
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "Брейк, брейк"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "Твой первый груз с доски диспетчера. У тебя есть номер груза и место назначения."
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "Отцепил и прицепил"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "Ваша первая замена прицепа без погрузки. Вы уже ехали, пока на рампе вам ещё искали бы ворота."
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "С опозданием"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "Твоя первая доставка с опозданием. Бонус пропал."
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "Шесть дней, точно в срок"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "Доставка до крайнего срока."
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "Катись дальше"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "Твой первый груз в прицепе и опломбирован."
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "Красотка со стоянки"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "Твоя первая стоянка для отдыха. Торговый автомат был рад компании."
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "Да, офицер, это был я"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "Твой первый штраф за превышение скорости."
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "Прокачан"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "Твоё первое улучшение грузовика."
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "Снова в пути"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "Пять доставок. Тебе уже не терпится взять следующую."
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "Мир через лобовое стекло"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "Пятьсот доставок."
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "И ещё пятьсот"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "Один заказ больше тысячи миль."
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "Что найдётся свободного на стоянке"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "Ты водил пять разных тягачей."
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "Первый выбор на стоянке"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "Тебе дали флагман автопарка, с большим спальником."
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "Железо поновее"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "Диспетчер дал тебе тягач поновее."
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "Ты вспомнил о Fort Worth"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "Груз доставлен в Fort Worth."
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "Все четыре сезона"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "Доставки во все четыре сезона."
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "Суеверие"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "Доставка в пятницу 13-го почти без повреждений."
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "На последних каплях"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "Ты добрался до рампы почти без топлива."
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "Мастер на все руки"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "Ремонт в мастерской. Грузовик снова зарабатывает на себя."
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "Полуночный груз в Georgia"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "Груз в Georgia ночью. Без билета первого класса, только спальник и термос."
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "Лёгких рейсов не бывает"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "Больше 1 200 миль, вовремя и почти без повреждений."
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "Побережье Залива к двум"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "Груз доставлен в Gulfport, Mississippi, до двух часов дня."
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "Money, Money, Money"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "Полмиллиона долларов заработано за карьеру."
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "Мили и мили"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "Полмиллиона миль пройдено."
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "Дизельный дым, опасная дорога"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "Ты ушёл от опасности на дороге."
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "Обращаться осторожно"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "Твой первый опасный груз с табличками, доставлен без происшествий."
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "Big John"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "Твой первый тяжеловесный груз, доставлен."
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "Большое колесо, пушечное ядро"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "Ты купил тяжёлый тягач. Холмы нервничают, и счёт за топливо тоже."
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "Бриллианты в фургоне"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "Твой первый ценный груз, доставлен с целыми пломбами."
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "Домой"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "С 10 доставками за плечами ты привёз груз домой."
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "Что дали, то и берёте"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "Ты прицепил прицеп со двора и нашёл неисправность при обходе."
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "На день ближе к Houston"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "Груз доставлен в Houston."
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "Катись без остановки"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "Сто доставок."
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "Вокруг света"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "Доставки в 150 городах."
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "Деньги"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "100 000 долларов на счету."
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "Оставьте меня на трассе"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "Сто тысяч миль пройдено."
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "Смоки на весах"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "Проверка пройдена, документы и нагрузка на оси в порядке."
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "Едем в Jackson"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "Груз доставлен в Jackson. Tennessee или Mississippi, засчитывается любой."
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "Black Bear Road"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "Две мили спуска без рабочего тормоза."
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "Ты никуда не едешь"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "Зона дорожных работ и пробка за один рейс."
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "Великан из Jersey"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "Груз доставлен в New Jersey, со всеми его разворотами."
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "Груз доставлен в Kansas City."
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "Синева Kentucky"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "Груз доставлен в Kentucky. Трава синяя, а деньги зелёные."
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Улицы Laredo"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "Груз доставлен в Laredo, на границе."
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "Прицеп передан на перевалочном дворе в Laredo."
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "Длинный поезд в пути"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "Ваш первый рейс с двойным автопоездом по платной трассе. Два длинных прицепа, и каждое перестроение спланировано за полмили."
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "На полпути"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "Уровень карьеры 15, середина пути."
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "Ай да молодец"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "Уровень карьеры 5. Диспетчер перестал перепроверять тебя."
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "Конечная остановка"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "Уровень карьеры 40, высший."
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "Сорокачасовая неделя"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "Уровень карьеры 10, старший водитель."
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "Король дороги"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "Дальше по дороге"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "Уровень карьеры 35."
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "Уровень карьеры 30, вершина."
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "Переверни страницу"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "Уровень карьеры 3. Ещё один город, и этот платит лучше."
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "Свои номера"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "Уровень карьеры 25. Ты можешь получить собственную лицензию перевозчика."
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "Вечер трудного дня"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "Один заказ, который занял больше суток на часах рейса."
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "Жизнь как шоссе"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "Один гружёный рейс длиннее 900 миль."
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "Туманный горный рейс"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "Ты проехал через густой туман или грозу."
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "Lubbock в зеркале заднего вида"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "Ты выехал из Lubbock с грузом."
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "Переключение передач"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "Ты проехал рейс на механической коробке."
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "Катись, Big Mama"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "Груз около допустимого предела веса, и весы его пропустили."
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "Highwayman"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "Уровень карьеры 20."
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "Груз доставлен в Memphis."
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "Снова в седле"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Lou оказался вашим напарником, вернулся из Meridian Freight Lines с историей, в которую никто толком не верит."
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "После полуночи"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "Груз доставлен между полуночью и 4 часами утра."
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "За миллион миль отсюда"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "Миллион миль пройдено."
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "Дикое небо Montana"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "Груз доставлен в Montana, где радио кончается раньше неба."
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "Тридцать дней"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "Полный месяц на часах карьеры."
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "Wolf Creek Pass"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "Горный спуск, и груз спустился почти без повреждений."
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "Двигаемся дальше"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "Один заказ, четыре или больше коридоров, пройдены от начала до конца."
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "Тяжёлая дорога"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "Три штата на одном маршруте."
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Гордость Muskogee"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "Груз доставлен в Muskogee, Oklahoma."
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "Город десяти лет"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "Груз доставлен в Nashville. Авторы песен ждут здесь годами, а твой груз прошёл с первой попытки."
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "Никогда не спорил с законом"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "Пятьдесят доставок без штрафа."
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "Haynesville Woods"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "Груз доставлен в северную New England, со всеми морозными вспучиваниями."
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "City of New Orleans"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "Груз доставлен в New Orleans."
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "Работа во время обратного отсчёта"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "Доставка в первые часы Нового года. Они отсчитывали секунды, а ты считал мильные столбы."
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "Night Moves"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "Десять грузов доставлено между полуночью и 4 часами утра."
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "Свободная дорога"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "Больше 300 миль с грузом без платных дорог."
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "Среди секвой"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "Груз доставлен на крайний север California, где секвойи делают прицеп маленьким."
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "Груз вывезен из Nova Scotia."
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "Посошок"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "Доставлено вовремя после полуночи, почти без топлива, по скользкой дороге."
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "Ваше имя в документах"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "Ты вошёл в дело как прикреплённый частный перевозчик."
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "Когда везёт"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "Пять доставок подряд вовремя, почти без повреждений и без штрафов."
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "Когда ты доберёшься до Phoenix"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "Груз доставлен в Phoenix. Пустыня так и не остыла."
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "Западные белые сосны"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "Груз доставлен на тихоокеанский северо-запад, где у дождя своё расписание."
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "Огни порта"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "Твой первый контейнер вывезен из порта."
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "Нет такой высокой горы"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "Предиктивный круиз-контроль набрал скорость перед крутым подъёмом."
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "Сорвать банк"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "250 000 долларов на счету."
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "Бесконечное шоссе"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "Двести пятьдесят тысяч миль пройдено."
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "Груз доставлен зимой в провинцию Квебек."
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "Прошли всю шкалу"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "Ты настроился на 25 разных станций."
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "Где-то в помехах"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "Ты слушал станцию, пока она не угасла за пределами приёма."
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "Мексиканское радио"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "Ты поймал станцию далеко за пределами её обычного приёма."
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "Radar Love"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "Одна станция была с тобой через три штата."
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "Кто остановит дождь"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "Ты проехал под дождём."
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "Холодный, холодный груз"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "Твой первый рефрижераторный груз, доставлен при стабильной температуре."
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "Забирайте свой прицеп"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "Ты нашёл неисправность в прицепе и отказался от него."
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "Покажи себя"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "Репутация 90 или выше."
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "Вы взяли 34-часовой перезапуск."
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "Вы взяли перезапуск на домашней базе."
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "Туда, откуда начали"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "Твой следующий груз пошёл прямо обратно в город, откуда ты приехал."
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "Поломка"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "Ты сломался, дождался техпомощи и закончил рейс."
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "Продолжай ехать"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "Твоя первая заправка, на терминале или в дороге."
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "Удовольствие на 66-й"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "Рейс между двумя старыми городами на Route 66."
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "Мимо Folsom, на свободе"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "Груз доставлен в Sacramento. Ты проехал Folsom и покатил дальше."
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "Груз доставлен в Saginaw."
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "San Antonio Rose"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "Груз доставлен в San Antonio."
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "Груз доставлен в Saskatoon."
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "Вес, пять раз"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "Пять пройденных проверок за карьеру."
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "Надо было знать"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "Два штрафа за превышение скорости за один рейс."
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "Закреплено и проверено"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "Твой первый груз на платформе, доставлен со всеми цепями по-прежнему натянутыми."
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "Учёная степень работяги"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "Ты сам оплатил курс допуска."
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "Всё ещё в движении"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "Доставки в 75 городах."
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "Шестнадцать тонн"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "Шестнадцать тонн в одном грузе. Диспетчер уже просит ещё."
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "Лето шестьдесят девятого"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "Ровно 69 миль в час целую милю. Ты знаешь, что сделал."
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "Мама предупреждала"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "Ты лёг спать раньше, чем усталость взяла руль."
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "Пять на два"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "Десять часов в спальнике, и ты готов ещё на одиннадцать."
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "На юг"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "Доставка, которая ушла далеко на юг."
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "Ничего для дорожной полиции"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "Целый рейс без штрафа за превышение скорости."
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "Чистый уход"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "Больше 300 миль, вовремя, почти без повреждений и без штрафов."
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "Груз доставлен при весенних ограничениях массы на Alaska."
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "Земля обетованная"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "Твоя первая граница штата с грузом на борту."
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "Всадники в грозу"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "Ты проехал через грозу."
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "Груз доставлен в Sudbury в субботу между 6 вечера и полночью."
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "Highway 17 вдоль Lake Superior, от Sault Ste. Marie до Thunder Bay, пройден в ноябре."
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "Нитро-экспресс"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "Твой первый наливной груз, доставлен. Плескание толкало всю дорогу."
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "Долгий, странный рейс"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "Десять доставок. Истории начинают копиться."
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "День десять-четыре"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "Груз оформлен 4 октября, в день ten-four."
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "Длинная белая линия"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "Десять тысяч миль пройдено."
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "Все ваши грузы живут в Texas"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "Груз забран и доставлен внутри Texas Triangle."
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "Тридцать штатов и дальше"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "Доставки в 30 штатах."
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "Лихорадка белой линии"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "Тысяча миль пройдена. Теперь она тебя подхватила."
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "Катись, грузовик, катись"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "Триста доставок."
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "Куда бы ты ни шёл"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "Ты поработал в трёх грузовых регионах."
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "Своя стоянка"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "У тебя три тягача. Папка со страховкой называет это автопарком."
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "Проезжая свою жизнь"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "Целый рейс с расходом лучше 8 миль на галлон."
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "Монета за монетой"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "Твоя первая платная дорога, оплачено."
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "Уважение"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "Твоя репутация достигла вершины. Канал знает твой позывной, а диспетчер верит тебе на слово."
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "Пробка"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "Ты попал в плотный поток."
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "Учитель в спальнике"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "Ray, который вёл вашу учебную группу, проехал с вами один рейс, чтобы посмотреть, что из вас вышло."
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "Точно на север"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "Доставка, которая ушла далеко на север."
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "Время Tulsa"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "Груз доставлен в Tulsa вовремя."
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "Путешественник"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "Доставки в 25 городах."
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "Чуть дальше по линии"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "Двадцать пять доставок."
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "По одному грузу"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "25 000 долларов на счету, по одному грузу за раз."
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "Долгая игра"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "Двести доставок."
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "Viva Las Vegas"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "Груз доставлен в Las Vegas. Ты рисковал только при перестроении."
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Граница округа Russell"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "Груз доставлен в Virginia."
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "Добрался до Waco"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "Груз доставлен в Waco почти без повреждений."
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "Бури не вечны"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "Ты ездил в любую погоду."
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "На запад"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "Груз отвезён на запад и доставлен."
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "Вы проехали по тоннелю в Whittier."
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita, на линии"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "Груз доставлен в Wichita. Монтёр на линии помахал."
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Угол в Winslow"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "Груз доставлен в Winslow, Arizona."
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "Пережил декабрь"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "Груз доставлен в январе или феврале."
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "Четыре сильных ветра"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "Ты проехал через снег, гололёд или сильный ветер."
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "Земля бизонов"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "Груз доставлен в Wyoming. Ветер, антилопы и никакого движения."
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "автозапчасти"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "навалочные грузы"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "фасованные промышленные химикаты"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "охлаждённые продукты"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "охлаждённые товары"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "стройматериалы"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "морские контейнеры"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "электроника"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "сельхозсырьё"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "свежие продукты"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "наливное топливо"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "генеральные грузы"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "зерно"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "опасные грузы со знаками опасности"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "жидкие пищевые продукты"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "живой скот"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "лесоматериалы и бумажная продукция"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "тяжёлая техника"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "посылки"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "посылки на сцепке из двух прицепов"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "портовые контейнеры"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "охлаждённые грузы"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "товары для розницы"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "стальная продукция"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "груз в сцепке из двух прицепов по платной магистрали"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "Карьера и ранг"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "Редкие находки"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "Места на карте"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "Радио и песенные города"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "В дороге"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "Погода и календарь"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "Рабочий день"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "двойные прицепы"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "крепление на платформе"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "опасные грузы"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "тяжеловесные грузы"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "ценные грузы"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "обращение со скотом"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "механическая коробка передач"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "рефрижераторный груз"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "цистерна"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "портовая карта TWIC"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "первый выбор на площадке"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "магистральный автопарк"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "премиальный автопарк"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "региональный автопарк"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "стандарт площадки"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "Кандидат на подготовку к самостоятельной работе"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "Готов к самостоятельной работе"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "Водитель на подготовке к бизнесу"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "Элитный водитель перевозчика"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "Пожизненный водитель перевозчика"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "Водитель-наставник перевозчика"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "Перевозчик первого выбора"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "Ветеран карьеры в компании"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "Капитан автопарка компании"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "Контрактный перевозчик"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "Строитель контрактных перевозок"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "Основной перевозчик"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "Постоянный перевозчик"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "Преданный штатный водитель"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "Подготовка к прямым грузам"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "Заслуженный водитель автопарка"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "Председатель совета водителей"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "Член совета водителей"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "Инструктор водителей"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "Элитный штатный водитель спецгрузов"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "Состоявшийся водитель-собственник"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "Опытный штатный водитель"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "Старший водитель автопарка"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Перевозчик Freight Fate"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Штатный водитель Freight Fate"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Независимый водитель Freight Fate"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Капитан дорог Freight Fate"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "Водитель тяжёлых грузов"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "Штатный водитель ценных грузов"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "Самостоятельный перевозчик"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "Ведущий штатный водитель"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "Главный инструктор водителей"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "Ведущий водитель автопарка"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "Кандидат на работу по договору"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "Водитель-собственник по договору с перевозчиком"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "Штатный водитель дальних рейсов"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "Мастер-перевозчик"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "Мастер штатного вождения"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "Новый штатный водитель"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "Кандидат в водители-собственники"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "Наставник водителей-собственников"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "Предпочтительный перевозчик"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "Штатный водитель выгодных направлений"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "Водитель выгодных направлений"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "Оператор выгодных направлений"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "Региональный штатный водитель"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "Опытный региональный водитель"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "Капитан представительской команды"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "Водитель представительской команды"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "Экзаменатор по вождению"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "Водитель в комитете безопасности"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "Старший перевозчик"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "Старший наставник автопарка"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "Старший постоянный водитель автопарка"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "Старший капитан представительской команды"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "Освоившийся водитель-собственник"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "Самостоятельный штатный водитель"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "Штатный водитель спецгрузов"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "Оператор специализированных прицепов"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "Штатный водитель с наибольшим стажем"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "Кандидат на выкуп тягача"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "Владелец с прицепной стратегией"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "Перевозчик-ветеран"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "Ветеран перевозок компании"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "Опытный самостоятельный перевозчик"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "Стажёр на площадке"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "аэрокрейсер"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "капотник с большой койкой"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "возрождённый бескапотник"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "длинноносый центурион"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "хромированный особый"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "городской челнок"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "континентальная экспедиция"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "просторный спальник на заказ"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "доковый работяга"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "сухая молния"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "трудяга сельских дорог"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "гранитный король уклонов"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "подержанный тягач со спальником"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "тяжёлый тягач"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "тягач со спальником класса люкс"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "дом на трассе"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "тягач со средней крышей для дальних рейсов"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "полуночный летун"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "тягач со средней крышей"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "горный тягач"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "ночной флагман аэро"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "старый длинноносый"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "выставочный образец для владельца"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "простой капотник"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "президентский тягач со спальником"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "спальник «Хребет»"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "стандартный тягач"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "короткий тягач для коротких плеч"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "серебряный аэро"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "сталевоз"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "флагман вершин"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "закатная дневная кабина"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "учебный тягач с дневной кабиной"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "широкий турист"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "площадочный тягач"
+  }
+}
