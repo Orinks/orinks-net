@@ -1,0 +1,154 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label}（英文）"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "语言"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "语言：{language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "本页由 AI 翻译。<report>在 GitHub 上报告翻译错误（英文）</report>。需要 GitHub 账号。"
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "账号"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "我的账号"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "账号：{name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "正在加载账号…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "登录"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "注册账号"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "忘记密码？"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "管理账号"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "退出登录"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "时间和气温"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "当地时间：{time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "正在加载当地时间…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "网站访问：{value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "暂不可用"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "正在统计…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "累计 {lifetime}，今天 {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "正在加载当前天气…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "更新于 {time}"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "新版本通知"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "有新版本发布时，在浏览器里收到通知。"
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "这个浏览器不支持新版本通知。"
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "正在准备浏览器通知…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "通知没有开启。你随时可以再试一次。"
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "新版本通知还没有设置好。"
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "无法保存订阅。"
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "{product} 的新版本通知已开启。"
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "无法开启新版本通知。"
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "正在关闭新版本通知…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "{product} 的新版本通知已关闭。"
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "无法取消订阅。"
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "无法关闭新版本通知。"
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "请稍候…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "有新版本时通知我"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "关闭新版本通知"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "首页"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "欢迎来到 Joshua Tubbs 的个人网站。他是 YouTube 视频作者、Twitch 主播、飞行模拟爱好者，也是无障碍的推广者。"
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs 是一名 <youtube>YouTube 视频作者</youtube>和 <twitch>Twitch 主播</twitch>，偶尔还会<stories>写点故事</stories>。"
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "在<about>关于页面</about>可以找到他的社交媒体链接，也可以看看这里收录的项目和游戏。"
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "浏览项目"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "浏览游戏"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "精选项目"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "近期动态"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "精选项目的公开动态、最近听过的音乐，以及 Mastodon 上的帖子。"
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "代码"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "音乐"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "社交媒体"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "代码动态暂时无法显示。"
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "Spotify 歌单动态暂时无法显示。"
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "音乐动态暂时无法显示。"
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "需要 Last.fm 的登录信息，音乐动态才能显示在这里。"
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "Mastodon 帖子暂时无法显示。"
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "发布"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "提交"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "歌曲"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "加入歌单"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "帖子"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "收听于 {date}"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "添加于 {date}"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "发布于 {date}"
+  }
+}

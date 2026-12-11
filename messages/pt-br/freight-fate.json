@@ -1,0 +1,82 @@
+{
+  "tagline": {
+    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
+    "t": "Um simulador de caminhão em áudio para jogadores cegos e com baixa visão, por mais de 600 cidades dos Estados Unidos."
+  },
+  "summary": {
+    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
+    "t": "Freight Fate é um simulador de caminhão em áudio para jogadores cegos e com baixa visão, por mais de 600 cidades dos Estados Unidos. Dirija por rodovias e ruas reais, pegue sua primeira carga e construa uma carreira de caminhoneiro."
+  },
+  "downloads": {
+    "en": "Downloads",
+    "t": "Downloads"
+  },
+  "manual": {
+    "en": "Player manual",
+    "t": "Manual do jogador"
+  },
+  "platforms": {
+    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
+    "t": "Grátis para Windows, Macs com Apple Silicon e Linux em x64 ou ARM64."
+  },
+  "driving.title": {
+    "en": "Driving and freight",
+    "t": "Direção e carga"
+  },
+  "driving.body": {
+    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
+    "t": "Dirija um câmbio manual de dez marchas com embreagem ou um automático, use o freio motor nas descidas e leve carga por faixas, rampas e ruas reais entre mais de 600 cidades. Carregue em portos, terminais ferroviários, fazendas e fábricas. Os limites de velocidade seguem as leis de cada estado, e os boletins do Serviço Nacional de Meteorologia e as informações de obras de cada estado ficam disponíveis na rota."
+  },
+  "driving.assists": {
+    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
+    "t": "O GPS avisa das curvas, das rampas e dos limites de velocidade mais baixos à frente. Os assistentes de direção podem manter você na faixa, fazer curvas e saídas e parar na doca, e você pode ajustar cada um."
+  },
+  "career.title": {
+    "en": "Career and radio",
+    "t": "Carreira e rádio"
+  },
+  "career.body": {
+    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
+    "t": "Comece com um caminhão da transportadora ou como motorista autônomo, conquiste endossos de carga, planeje suas horas de serviço e cuide de fiscalizações, do histórico da transportadora e do seguro."
+  },
+  "career.radio": {
+    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
+    "t": "Milhares de rádios reais entram no alcance e somem enquanto você viaja. O jogo também tem rádios próprias com músicas originais, e você pode ouvir sua playlist ou músicas que o jogo compõe enquanto você dirige."
+  },
+  "community.title": {
+    "en": "Community and source",
+    "t": "Comunidade e código-fonte"
+  },
+  "links.carriers": {
+    "en": "Freight Fate carriers",
+    "t": "Transportadoras do Freight Fate"
+  },
+  "links.suggestStation": {
+    "en": "Suggest a radio station",
+    "t": "Sugerir uma rádio"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Repositório no GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Informar um problema"
+  },
+  "links.paper": {
+    "en": "{paper}, the weekly driver newspaper",
+    "t": "{paper}, o jornal semanal dos motoristas"
+  },
+  "live.title": {
+    "en": "Drivers",
+    "t": "Motoristas"
+  },
+  "live.drivers": {
+    "en": "Driver directory",
+    "t": "Lista de motoristas"
+  },
+  "live.updates": {
+    "en": "Freight Fate updates",
+    "t": "Novidades do Freight Fate"
+  }
+}

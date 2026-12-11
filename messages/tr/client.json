@@ -1,0 +1,154 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (İngilizce)"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "Dil"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "Dil: {language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "Bu sayfayı yapay zekâ çevirdi. <report>GitHub’da çeviri hatası bildirin (İngilizce)</report>. Bunun için bir GitHub hesabı gerekir."
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "Hesap"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "Hesabım"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "Hesap: {name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "Hesap yükleniyor…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "Giriş yap"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "Hesap oluştur"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "Şifrenizi mi unuttunuz?"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "Hesabı yönet"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "Çıkış yap"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "Saat ve sıcaklık"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "Yerel saat: {time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "yerel saat yükleniyor…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "Site ziyaretleri: {value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "şu an alınamıyor"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "sayılıyor…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "toplam {lifetime}, bugün {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "Güncel hava durumu yükleniyor…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "Güncelleme: {time}"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "Yeni sürüm bildirimleri"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "Yeni bir sürüm yayımlandığında tarayıcınızdan bildirim alın."
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "Bu tarayıcı yeni sürüm bildirimlerini desteklemiyor."
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "Tarayıcı bildirimleri hazırlanıyor…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "Bildirimler açılmadı. İstediğiniz zaman yeniden deneyebilirsiniz."
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "Yeni sürüm bildirimleri henüz ayarlanmadı."
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "Abonelik kaydedilemedi."
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "{product} için yeni sürüm bildirimleri açık."
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "Yeni sürüm bildirimleri açılamadı."
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "Yeni sürüm bildirimleri kapatılıyor…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "{product} için yeni sürüm bildirimleri kapalı."
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "Abonelik kaldırılamadı."
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "Yeni sürüm bildirimleri kapatılamadı."
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "Bir dakika…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "Yeni sürümlerden haberdar et"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "Bildirimleri kapat"
+  }
+}

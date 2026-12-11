@@ -76,3 +76,34 @@ reader nothing they need, delete it.
 Pull requests are disabled on this repository (owner rule, 2026-10-23).
 Never open one, or try to. Commit to `dev` and push it directly; `main` is
 the release branch.
+
+## Translations
+
+Some pages exist in the game's eleven other languages, at addresses with a
+prefix: `/es/freight-fate`, `/pt-br/freight-fate/downloads`, `/ja`. English
+addresses have no prefix and do not change.
+
+- English text lives in `messages/en/<namespace>.json`, a flat map of key to
+  text. The English pages read it too, so there is one source.
+- Each language has `messages/<language>/<namespace>.json`. Every key holds
+  the English it was translated from (`en`) and the translation (`t`).
+- Placeholders are written `{name}`. A link or emphasis inside a sentence is
+  a tag, `<about>about page</about>`, mapped to a component by the page.
+  Never build a sentence from separate pieces: word order differs.
+- A plural takes one key per form (`key#one`, `key#other`, and `#few` or
+  `#many` where a language needs them). `t.plural()` picks the form.
+- Pages use `getTranslator(locale, namespace)` from `lib/i18n/messages.ts`.
+  Client components use `useClientT()` and the `client` namespace only.
+- Links go through `linkTo()` in `lib/i18n/links.ts`. A link to a page that
+  is not translated yet goes to the English page and says so.
+- A page joins the translated site with its route under `app/[lang]/`, its
+  message files, and its address in `TRANSLATED_PAGES` (`lib/i18n/pages.ts`).
+- Changing English text on a translated page means updating the same key in
+  all eleven language files in the same change. `node scripts/i18n-sync.mjs`
+  adds and removes keys. Then `npm test` runs the check
+  (`lib/i18n/translations.test.ts`): it fails on a missing, extra, empty or
+  stale line, a lost placeholder or tag, or a missing plural form.
+- Game words follow the game's glossaries (`lang/glossary/` in the
+  freight-fate repository) and the game's form of address.
+- Text that stays English inside a translated page, such as release notes or
+  weather lines, is marked `lang="en"`.

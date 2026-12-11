@@ -1,0 +1,74 @@
+{
+  "site.description": {
+    "en": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Le site de Joshua Tubbs : youtubeur, streamer sur Twitch, passionné de simulation de vol et ambassadeur de l’accessibilité."
+  },
+  "skipLink": {
+    "en": "Skip to main content",
+    "t": "Aller au contenu principal"
+  },
+  "nav.label": {
+    "en": "Primary",
+    "t": "Principale"
+  },
+  "nav.home": {
+    "en": "Home",
+    "t": "Accueil"
+  },
+  "nav.whatsNew": {
+    "en": "What's New",
+    "t": "Nouveautés"
+  },
+  "nav.about": {
+    "en": "About",
+    "t": "À propos"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "t": "Contact"
+  },
+  "nav.playlists": {
+    "en": "Playlists",
+    "t": "Playlists"
+  },
+  "nav.projects": {
+    "en": "Projects",
+    "t": "Projets"
+  },
+  "nav.games": {
+    "en": "Games",
+    "t": "Jeux"
+  },
+  "nav.gameMods": {
+    "en": "Game Mods",
+    "t": "Mods de jeux"
+  },
+  "nav.projectsOverview": {
+    "en": "Project Overview",
+    "t": "Tous les projets"
+  },
+  "nav.gamesOverview": {
+    "en": "Games Overview",
+    "t": "Tous les jeux"
+  },
+  "nav.gameModsOverview": {
+    "en": "Game Mods Overview",
+    "t": "Tous les mods"
+  },
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (en anglais)"
+  },
+  "footer.heading": {
+    "en": "Site footer",
+    "t": "Pied de page"
+  },
+  "footer.social": {
+    "en": "Social links",
+    "t": "Réseaux sociaux"
+  },
+  "footer.copyright": {
+    "en": "Copyright 2026 Josh's Domain.",
+    "t": "Copyright 2026 Josh's Domain."
+  }
+}

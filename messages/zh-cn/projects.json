@@ -1,0 +1,22 @@
+{
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "免费的桌面天气应用。随手看一眼，或者深入了解都可以。"
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "桌面文件传输客户端，支持 SFTP、FTP、FTPS 和 WebDAV。"
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "网络电台播放器，只要你愿意，它就会记住你听过的歌。"
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "计划中的 Windows 桌面时钟。"
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "OpenAPI 文档浏览器和 REST 客户端，用来打开规范文件并发送请求。"
+  }
+}

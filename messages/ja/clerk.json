@@ -1,0 +1,22 @@
+{
+  "signUp.continue.title": {
+    "en": "Choose a username",
+    "t": "ユーザー名を選んでください"
+  },
+  "signUp.continue.subtitle": {
+    "en": "Pick any username you like. It doesn't have to match your Google or Apple name.",
+    "t": "好きなユーザー名を選べます。Google や Apple の名前と同じでなくてもかまいません。"
+  },
+  "errors.passwordPwned": {
+    "en": "This password has shown up in a data leak on another site, so it can't be used here. Choose one you haven't used anywhere else.",
+    "t": "このパスワードはほかのサイトのデータ漏えいで見つかっているため、ここでは使えません。ほかで使っていないパスワードを選んでください。"
+  },
+  "errors.passwordPwnedSignIn": {
+    "en": "This password has shown up in a data leak on another site. Reset your password to keep your account safe.",
+    "t": "このパスワードはほかのサイトのデータ漏えいで見つかっています。アカウントを守るため、パスワードを再設定してください。"
+  },
+  "errors.usernameExists": {
+    "en": "Someone already has that username. Try another one.",
+    "t": "そのユーザー名はすでに使われています。別の名前をお試しください。"
+  }
+}

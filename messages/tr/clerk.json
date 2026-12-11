@@ -1,0 +1,22 @@
+{
+  "signUp.continue.title": {
+    "en": "Choose a username",
+    "t": "Bir kullanıcı adı seçin"
+  },
+  "signUp.continue.subtitle": {
+    "en": "Pick any username you like. It doesn't have to match your Google or Apple name.",
+    "t": "İstediğiniz kullanıcı adını seçin. Google ya da Apple adınızla aynı olması gerekmez."
+  },
+  "errors.passwordPwned": {
+    "en": "This password has shown up in a data leak on another site, so it can't be used here. Choose one you haven't used anywhere else.",
+    "t": "Bu şifre başka bir sitedeki veri sızıntısında ortaya çıktı, bu yüzden burada kullanılamaz. Başka hiçbir yerde kullanmadığınız bir şifre seçin."
+  },
+  "errors.passwordPwnedSignIn": {
+    "en": "This password has shown up in a data leak on another site. Reset your password to keep your account safe.",
+    "t": "Bu şifre başka bir sitedeki veri sızıntısında ortaya çıktı. Hesabınızı korumak için şifrenizi sıfırlayın."
+  },
+  "errors.usernameExists": {
+    "en": "Someone already has that username. Try another one.",
+    "t": "Bu kullanıcı adı zaten alınmış. Başka bir tane deneyin."
+  }
+}

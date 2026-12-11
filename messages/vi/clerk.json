@@ -1,0 +1,22 @@
+{
+  "signUp.continue.title": {
+    "en": "Choose a username",
+    "t": "Chọn tên người dùng"
+  },
+  "signUp.continue.subtitle": {
+    "en": "Pick any username you like. It doesn't have to match your Google or Apple name.",
+    "t": "Chọn tên người dùng nào bạn thích. Không cần giống tên Google hay Apple của bạn."
+  },
+  "errors.passwordPwned": {
+    "en": "This password has shown up in a data leak on another site, so it can't be used here. Choose one you haven't used anywhere else.",
+    "t": "Mật khẩu này đã xuất hiện trong một vụ rò rỉ dữ liệu ở trang khác, nên không dùng được ở đây. Hãy chọn mật khẩu bạn chưa dùng ở đâu khác."
+  },
+  "errors.passwordPwnedSignIn": {
+    "en": "This password has shown up in a data leak on another site. Reset your password to keep your account safe.",
+    "t": "Mật khẩu này đã xuất hiện trong một vụ rò rỉ dữ liệu ở trang khác. Hãy đặt lại mật khẩu để giữ an toàn cho tài khoản."
+  },
+  "errors.usernameExists": {
+    "en": "Someone already has that username. Try another one.",
+    "t": "Tên người dùng này đã có người dùng. Hãy thử tên khác."
+  }
+}

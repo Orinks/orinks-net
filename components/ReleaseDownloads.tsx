@@ -1,27 +1,59 @@
 import { ButtonLink } from "@/components/ButtonLink";
 import { BuildNotificationSignup } from "@/components/BuildNotificationSignup";
 import {
-  formatDate,
   getReleaseGroups,
-  downloadAssetLabel,
+  downloadAssetKind,
   listedDownloadAssets,
   releaseTitle,
   repoSlug,
   selectedDownloadAssets,
   type GitHubRelease,
 } from "@/lib/github";
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator, type Translator } from "@/lib/i18n/messages";
+
+/** What a product calls its pre-release builds. */
+export type PrereleaseKind = "nightly" | "beta" | "preview";
 
 type ReleaseDownloadsProps = {
   repo: "AccessiWeather" | "PortkeyDrop" | "station-scout" | "Freight-Fate" | "saltwake" | "Spectra" | "wickets" | "freight-fate-dispatch";
   productName: string;
-  prereleaseLabel?: string;
+  prerelease?: PrereleaseKind;
   buildNotifications?: boolean;
   // False when the page's own title already says "downloads": the list then
   // starts at the release, and every heading in it moves up one level.
   heading?: boolean;
+  locale?: Locale;
 };
 
-function DownloadList({ release }: { release: GitHubRelease }) {
+type DownloadsT = Translator<"downloads">;
+
+// GitHub names a pre-release "Developer snapshot ..."; the page shows the
+// product's own word for it. Release names are English, on every page.
+const PRERELEASE_NAME: Record<PrereleaseKind, string> = {
+  nightly: "Nightly build",
+  beta: "Beta release",
+  preview: "Preview snapshot",
+};
+
+function assetLabel(t: DownloadsT, assetName: string) {
+  const kind = downloadAssetKind(assetName);
+  return kind ? t(`asset.${kind.kind}`, { arch: kind.architecture }) : assetName;
+}
+
+// The page's language; English keeps the "en-US" it always had.
+function formatDate(t: DownloadsT, date: string | null) {
+  if (!date) {
+    return t("release.unknownDate");
+  }
+
+  return new Intl.DateTimeFormat(t.locale === "en" ? "en-US" : t.lang, {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(new Date(date));
+}
+
+function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT }) {
   const downloadable = selectedDownloadAssets(release.assets);
   const assets = listedDownloadAssets(downloadable);
   // The hidden updater copy's downloads are real installs, so they still count.
@@ -30,7 +62,7 @@ function DownloadList({ release }: { release: GitHubRelease }) {
   if (assets.length === 0) {
     return (
       <p>
-        <a href={release.html_url}>View release assets on GitHub</a>
+        <a href={release.html_url}>{t("release.assetsOnGitHub")}</a>
       </p>
     );
   }
@@ -44,13 +76,13 @@ function DownloadList({ release }: { release: GitHubRelease }) {
               className="block rounded-md border border-line bg-white px-4 py-3 font-semibold text-action hover:border-action hover:bg-sky-50 focus:outline-none focus:ring-4 focus:ring-sky-600"
               href={asset.browser_download_url}
             >
-              {downloadAssetLabel(asset.name)}
+              {assetLabel(t, asset.name)}
             </a>
           </li>
         ))}
       </ul>
       <p className="mt-3 text-sm font-semibold text-slate-700">
-        Total downloads: {totalDownloads.toLocaleString("en-US")}
+        {t("release.totalDownloads", { count: totalDownloads })}
       </p>
     </>
   );
@@ -75,11 +107,17 @@ function Notes({
   release,
   headingLevel,
   title,
+  t,
 }: {
   release: GitHubRelease;
   headingLevel: 3 | 4 | 5;
   title: string;
+  t: DownloadsT;
 }) {
+  // Release notes are written in English. On a translated page they are
+  // marked so, once for the whole block, and the disclosure says so.
+  const translated = t.locale !== "en";
+
   if (!(release.body_html || release.body)?.trim()) {
     return null;
   }
@@ -92,9 +130,9 @@ function Notes({
   if (!release.body_html) {
     return (
       <p className="mt-5 text-sm leading-6 text-slate-700">
-        These release notes could not be formatted right now.{" "}
+        {t("release.notesFailed")}{" "}
         <a className="font-semibold text-action underline" href={release.html_url}>
-          {title} release notes on GitHub
+          {t("release.notesOnGitHub", { title })}
         </a>
         .
       </p>
@@ -104,42 +142,35 @@ function Notes({
   return (
     <details className="mt-5 rounded-md border border-line bg-white p-4">
       <summary className="cursor-pointer list-none font-semibold text-ink [&::-webkit-details-marker]:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 focus-visible:ring-offset-2">
-        Release notes
+        {translated ? t("release.notesInEnglish") : t("release.notes")}
       </summary>
       <div
         className="prose mt-4 max-w-none text-sm leading-6 text-slate-700"
+        lang={translated ? "en" : undefined}
         dangerouslySetInnerHTML={{ __html: rebaseNoteHeadings(release.body_html, headingLevel) }}
       />
     </details>
   );
 }
 
-function titleCaseFirst(value: string) {
-  return value ? value.charAt(0).toUpperCase() + value.slice(1) : value;
-}
-
-function prereleaseTitle(release: GitHubRelease, singularLabel: string) {
-  return releaseTitle(release).replace(
-    /^Developer snapshot\b/u,
-    titleCaseFirst(singularLabel),
-  );
+function prereleaseTitle(release: GitHubRelease, kind: PrereleaseKind) {
+  return releaseTitle(release).replace(/^Developer snapshot\b/u, PRERELEASE_NAME[kind]);
 }
 
 export async function ReleaseDownloads({
   repo,
   productName,
-  prereleaseLabel = "nightly builds",
+  prerelease = "nightly",
   buildNotifications = true,
   heading = true,
+  locale = "en",
 }: ReleaseDownloadsProps) {
+  const t = getTranslator(locale, "downloads");
   const GroupHeading = heading ? "h3" : "h2";
   const ReleaseHeading = heading ? "h4" : "h3";
 
   try {
     const { stable, nightlies } = await getReleaseGroups(repo);
-    const singularPrereleaseLabel = prereleaseLabel.endsWith("s")
-      ? prereleaseLabel.slice(0, -1)
-      : prereleaseLabel;
 
     return (
       <section
@@ -149,13 +180,10 @@ export async function ReleaseDownloads({
         {heading ? (
           <div>
             <h2 id={`${repo.toLowerCase()}-downloads`} className="text-2xl font-bold text-ink">
-              Download {productName}
+              {t("release.download", { product: productName })}
             </h2>
             {stable && nightlies.length > 0 ? (
-              <p className="mt-2 max-w-3xl text-slate-700">
-                Download the latest stable release directly, or choose the {singularPrereleaseLabel}{" "}
-                for the newest fixes and features.
-              </p>
+              <p className="mt-2 max-w-3xl text-slate-700">{t(`release.choose.${prerelease}`)}</p>
             ) : null}
           </div>
         ) : null}
@@ -163,49 +191,50 @@ export async function ReleaseDownloads({
 
         {stable ? (
           <article className="rounded-lg border border-line bg-soft-green p-5">
-            <p className="font-semibold text-emerald-900">Stable release</p>
+            <p className="font-semibold text-emerald-900">{t("release.stable")}</p>
             <GroupHeading className="mt-1 text-xl font-bold text-ink">{releaseTitle(stable)}</GroupHeading>
             <p className="mt-1 text-sm text-slate-700">
-              Published {formatDate(stable.published_at)}
+              {t("release.published", { date: formatDate(t, stable.published_at) })}
             </p>
             <div className="mt-4">
-              <DownloadList release={stable} />
+              <DownloadList release={stable} t={t} />
             </div>
             <div className="mt-4">
               <ButtonLink href={stable.html_url} variant="secondary">
-                View full release
+                {t("release.viewFull")}
               </ButtonLink>
             </div>
-            <Notes headingLevel={heading ? 4 : 3} release={stable} title={releaseTitle(stable)} />
+            <Notes headingLevel={heading ? 4 : 3} release={stable} t={t} title={releaseTitle(stable)} />
           </article>
         ) : nightlies.length === 0 ? (
-          <p>No stable release was found on GitHub.</p>
+          <p>{t("release.noStable")}</p>
         ) : null}
 
         {nightlies.length > 0 ? (
           <div>
-            <GroupHeading className="mb-3 text-xl font-bold text-ink">Latest {singularPrereleaseLabel}</GroupHeading>
+            <GroupHeading className="mb-3 text-xl font-bold text-ink">{t(`release.latest.${prerelease}`)}</GroupHeading>
             <div className="space-y-4">
               {nightlies.map((release) => (
                 <article className="rounded-lg border border-line bg-white p-5" key={release.tag_name}>
                   <ReleaseHeading className="text-lg font-bold text-ink">
-                    {prereleaseTitle(release, singularPrereleaseLabel)}
+                    {prereleaseTitle(release, prerelease)}
                   </ReleaseHeading>
                   <p className="mt-1 text-sm text-slate-700">
-                    Published {formatDate(release.published_at)}
+                    {t("release.published", { date: formatDate(t, release.published_at) })}
                   </p>
                   <div className="mt-4">
-                    <DownloadList release={release} />
+                    <DownloadList release={release} t={t} />
                   </div>
                   <p className="mt-4">
                     <a href={release.html_url}>
-                      Full {singularPrereleaseLabel}: {prereleaseTitle(release, singularPrereleaseLabel)}
+                      {t(`release.full.${prerelease}`, { title: prereleaseTitle(release, prerelease) })}
                     </a>
                   </p>
                   <Notes
                     headingLevel={heading ? 5 : 4}
                     release={release}
-                    title={prereleaseTitle(release, singularPrereleaseLabel)}
+                    t={t}
+                    title={prereleaseTitle(release, prerelease)}
                   />
                 </article>
               ))}
@@ -219,13 +248,10 @@ export async function ReleaseDownloads({
 
     return (
       <section className="rounded-lg border border-amber-300 bg-soft-gold p-5">
-        <h2 className="text-xl font-bold text-ink">Downloads are temporarily unavailable</h2>
-        <p className="mt-2 text-slate-800">
-          Please try again in a few minutes. You can also download {productName} from GitHub
-          releases.
-        </p>
+        <h2 className="text-xl font-bold text-ink">{t("release.unavailable.title")}</h2>
+        <p className="mt-2 text-slate-800">{t("release.unavailable.body", { product: productName })}</p>
         <p className="mt-4">
-          <a href={`https://github.com/${repoSlug(repo)}/releases`}>Open GitHub releases</a>
+          <a href={`https://github.com/${repoSlug(repo)}/releases`}>{t("release.unavailable.link")}</a>
         </p>
       </section>
     );

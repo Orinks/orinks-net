@@ -1,0 +1,22 @@
+{
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "無料のデスクトップ天気アプリ。さっと確認するときも、じっくり調べるときにも。"
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "SFTP、FTP、FTPS、WebDAV に対応したデスクトップのファイル転送クライアント。"
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "聴いた曲を、必要なときに記録しておけるインターネットラジオ。"
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "開発予定の Windows 用デスクトップ時計。"
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "仕様書を開いてリクエストを送れる、OpenAPI ドキュメントブラウザー兼 REST クライアント。"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate 下载"
+  },
+  "title": {
+    "en": "Freight Fate Downloads",
+    "t": "Freight Fate 下载"
+  },
+  "intro": {
+    "en": "Stable releases and preview snapshots for Freight Fate.",
+    "t": "Freight Fate 的稳定版和预览版。"
+  },
+  "platforms": {
+    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
+    "t": "Freight Fate 可在 Windows、Apple 芯片的 Mac，以及 x64 或 ARM64 的 Linux 上运行。Linux 版提供压缩包或 AppImage。预览版（如果有的话）可能还不够完善，试用前请先备份你的职业存档。"
+  },
+  "manualLink": {
+    "en": "Read the Freight Fate player manual",
+    "t": "阅读 Freight Fate 玩家手册"
+  },
+  "soundtrack.title": {
+    "en": "Soundtrack",
+    "t": "原声音乐"
+  },
+  "soundtrack.body": {
+    "en": "The Freight Fate soundtrack: 250 tracks, about ten and a half hours, by Orinks and Dodecahedron, including the songs from Channel 3000. Most of it was composed with the AI music tools Suno and Eleven Music.",
+    "t": "Freight Fate 原声音乐：250 首曲目，约十个半小时，由 Orinks 和 Dodecahedron 制作，包括 Channel 3000 的歌曲。大部分曲目是用 AI 音乐工具 Suno 和 Eleven Music 创作的。"
+  },
+  "soundtrack.link": {
+    "en": "Download the Freight Fate soundtrack, MP3, 1.4 GB",
+    "t": "下载 Freight Fate 原声音乐，MP3，1.4 GB"
+  },
+  "jaws.title": {
+    "en": "Playing with JAWS",
+    "t": "使用 JAWS 游玩"
+  },
+  "jaws.body": {
+    "en": "JAWS normally keeps the arrow keys for its own reading commands, so the truck does not respond when you try to drive. A small keymap file fixes this: it tells JAWS to pass the driving keys, the arrows, NumPad plus and minus, and Backspace, straight through to the game whenever the game window is focused. NVDA and Narrator do not need this file.",
+    "t": "JAWS 通常会把方向键留给自己的阅读命令，所以你想开车时卡车没有反应。一个小小的按键映射文件可以解决这个问题：只要游戏窗口处于焦点，它就让 JAWS 把驾驶按键（方向键、数字键盘的加号和减号，以及 Backspace）直接交给游戏。NVDA 和讲述人不需要这个文件。"
+  },
+  "jaws.link": {
+    "en": "Download the JAWS keymap file, FreightFate.jkm",
+    "t": "下载 JAWS 按键映射文件 FreightFate.jkm"
+  },
+  "jaws.install": {
+    "en": "To install it:",
+    "t": "安装方法："
+  },
+  "jaws.step1": {
+    "en": "Download FreightFate.jkm with the link above.",
+    "t": "用上面的链接下载 FreightFate.jkm。"
+  },
+  "jaws.step2": {
+    "en": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
+    "t": "按 Insert 加 J 打开 JAWS 窗口；笔记本键盘布局下按 CapsLock 加 J。"
+  },
+  "jaws.step3": {
+    "en": "Open the Utilities menu, choose Explore Utilities Folder, then choose Explore My Settings. A folder opens in File Explorer.",
+    "t": "打开 Utilities 菜单，选择 Explore Utilities Folder，再选择 Explore My Settings。文件资源管理器中会打开一个文件夹。"
+  },
+  "jaws.step4": {
+    "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
+    "t": "把 FreightFate.jkm 从“下载”文件夹复制到这个设置文件夹里。"
+  },
+  "jaws.step5": {
+    "en": "Start Freight Fate. The driving keys now reach the game.",
+    "t": "启动 Freight Fate。现在驾驶按键可以传到游戏里了。"
+  },
+  "release.download": {
+    "en": "Download {product}",
+    "t": "下载 {product}"
+  },
+  "release.choose.nightly": {
+    "en": "Download the latest stable release directly, or choose the nightly build for the newest fixes and features.",
+    "t": "可以直接下载最新稳定版，也可以选择每日构建版，获得最新的修复和功能。"
+  },
+  "release.choose.beta": {
+    "en": "Download the latest stable release directly, or choose the beta release for the newest fixes and features.",
+    "t": "可以直接下载最新稳定版，也可以选择测试版，获得最新的修复和功能。"
+  },
+  "release.choose.preview": {
+    "en": "Download the latest stable release directly, or choose the preview snapshot for the newest fixes and features.",
+    "t": "可以直接下载最新稳定版，也可以选择预览版，获得最新的修复和功能。"
+  },
+  "release.stable": {
+    "en": "Stable release",
+    "t": "稳定版"
+  },
+  "release.published": {
+    "en": "Published {date}",
+    "t": "发布于 {date}"
+  },
+  "release.unknownDate": {
+    "en": "Unknown date",
+    "t": "日期未知"
+  },
+  "release.viewFull": {
+    "en": "View full release",
+    "t": "查看完整版本"
+  },
+  "release.noStable": {
+    "en": "No stable release was found on GitHub.",
+    "t": "在 GitHub 上没有找到稳定版。"
+  },
+  "release.latest.nightly": {
+    "en": "Latest nightly build",
+    "t": "最新每日构建版"
+  },
+  "release.latest.beta": {
+    "en": "Latest beta release",
+    "t": "最新测试版"
+  },
+  "release.latest.preview": {
+    "en": "Latest preview snapshot",
+    "t": "最新预览版"
+  },
+  "release.full.nightly": {
+    "en": "Full nightly build: {title}",
+    "t": "完整每日构建版：{title}"
+  },
+  "release.full.beta": {
+    "en": "Full beta release: {title}",
+    "t": "完整测试版：{title}"
+  },
+  "release.full.preview": {
+    "en": "Full preview snapshot: {title}",
+    "t": "完整预览版：{title}"
+  },
+  "release.notes": {
+    "en": "Release notes",
+    "t": "更新说明"
+  },
+  "release.notesInEnglish": {
+    "en": "Release notes (in English)",
+    "t": "更新说明（英文）"
+  },
+  "release.notesFailed": {
+    "en": "These release notes could not be formatted right now.",
+    "t": "暂时无法显示这些更新说明。"
+  },
+  "release.notesOnGitHub": {
+    "en": "{title} release notes on GitHub",
+    "t": "GitHub 上的 {title} 更新说明"
+  },
+  "release.assetsOnGitHub": {
+    "en": "View release assets on GitHub",
+    "t": "在 GitHub 上查看版本文件"
+  },
+  "release.totalDownloads": {
+    "en": "Total downloads: {count}",
+    "t": "总下载次数：{count}"
+  },
+  "release.unavailable.title": {
+    "en": "Downloads are temporarily unavailable",
+    "t": "下载暂时不可用"
+  },
+  "release.unavailable.body": {
+    "en": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
+    "t": "请过几分钟再试。你也可以从 GitHub 的版本发布页下载 {product}。"
+  },
+  "release.unavailable.link": {
+    "en": "Open GitHub releases",
+    "t": "打开 GitHub 版本发布页"
+  },
+  "asset.macosDiskImage": {
+    "en": "macOS disk image{arch}",
+    "t": "macOS 磁盘映像{arch}"
+  },
+  "asset.macosPackage": {
+    "en": "macOS installer package{arch}",
+    "t": "macOS 安装包{arch}"
+  },
+  "asset.macosZip": {
+    "en": "macOS ZIP archive{arch}",
+    "t": "macOS ZIP 压缩包{arch}"
+  },
+  "asset.linuxAppImage": {
+    "en": "Linux AppImage{arch}",
+    "t": "Linux AppImage{arch}"
+  },
+  "asset.linuxDeb": {
+    "en": "Linux DEB package{arch}",
+    "t": "Linux DEB 软件包{arch}"
+  },
+  "asset.linuxRpm": {
+    "en": "Linux RPM package{arch}",
+    "t": "Linux RPM 软件包{arch}"
+  },
+  "asset.macosTarball": {
+    "en": "macOS tarball{arch}",
+    "t": "macOS tar.gz 压缩包{arch}"
+  },
+  "asset.linuxTarball": {
+    "en": "Linux tarball{arch}",
+    "t": "Linux tar.gz 压缩包{arch}"
+  },
+  "asset.tarball": {
+    "en": "Tarball{arch}",
+    "t": "tar.gz 压缩包{arch}"
+  },
+  "asset.windowsPortable": {
+    "en": "Windows portable{arch}",
+    "t": "Windows 便携版{arch}"
+  },
+  "asset.windowsInstaller": {
+    "en": "Windows installer{arch}",
+    "t": "Windows 安装程序{arch}"
+  },
+  "asset.windowsExe": {
+    "en": "Windows executable{arch}",
+    "t": "Windows 可执行文件{arch}"
+  },
+  "asset.linuxZip": {
+    "en": "Linux ZIP archive{arch}",
+    "t": "Linux ZIP 压缩包{arch}"
+  },
+  "asset.windowsZip": {
+    "en": "Windows ZIP archive{arch}",
+    "t": "Windows ZIP 压缩包{arch}"
+  },
+  "asset.zip": {
+    "en": "ZIP archive{arch}",
+    "t": "ZIP 压缩包{arch}"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "title": {
+    "en": "Home",
+    "t": "ホーム"
+  },
+  "intro": {
+    "en": "Welcome to the digital domain of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Joshua Tubbs のサイトへようこそ。YouTuber、Twitch 配信者、フライトシミュレーター好き、そしてアクセシビリティの伝道師です。"
+  },
+  "who": {
+    "en": "Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs は <youtube>YouTuber</youtube> で <twitch>Twitch 配信者</twitch>、ときどき<stories>小説も書いています</stories>。"
+  },
+  "visit": {
+    "en": "Visit the <about>about page</about> to find social links, or browse the projects and games collected here.",
+    "t": "SNS へのリンクは<about>プロフィールページ</about>にあります。ここに集めたプロジェクトやゲームもご覧ください。"
+  },
+  "browseProjects": {
+    "en": "Browse projects",
+    "t": "プロジェクトを見る"
+  },
+  "browseGames": {
+    "en": "Browse games",
+    "t": "ゲームを見る"
+  },
+  "featured": {
+    "en": "Featured projects",
+    "t": "注目のプロジェクト"
+  },
+  "updates.title": {
+    "en": "Recent updates",
+    "t": "最近の動き"
+  },
+  "updates.intro": {
+    "en": "Public activity from featured projects, recent music scrobbles, and Mastodon posts.",
+    "t": "注目のプロジェクトの公開アクティビティ、最近聴いた音楽、Mastodon への投稿です。"
+  },
+  "updates.code": {
+    "en": "Code updates",
+    "t": "コード"
+  },
+  "updates.music": {
+    "en": "Music updates",
+    "t": "音楽"
+  },
+  "updates.social": {
+    "en": "Social updates",
+    "t": "SNS"
+  },
+  "updates.codeUnavailable": {
+    "en": "Code updates are temporarily unavailable.",
+    "t": "コードの動きは今は表示できません。"
+  },
+  "updates.spotifyUnavailable": {
+    "en": "Spotify playlist updates are temporarily unavailable.",
+    "t": "Spotify のプレイリストの動きは今は表示できません。"
+  },
+  "updates.musicUnavailable": {
+    "en": "Music updates are temporarily unavailable.",
+    "t": "音楽の動きは今は表示できません。"
+  },
+  "updates.musicNeedsLastFm": {
+    "en": "Music updates need Last.fm credentials before they can appear here.",
+    "t": "音楽の動きを表示するには Last.fm の認証情報が必要です。"
+  },
+  "updates.mastodonUnavailable": {
+    "en": "Mastodon updates are temporarily unavailable.",
+    "t": "Mastodon の投稿は今は表示できません。"
+  },
+  "updates.kind.release": {
+    "en": "Release",
+    "t": "リリース"
+  },
+  "updates.kind.commit": {
+    "en": "Commit",
+    "t": "コミット"
+  },
+  "updates.kind.track": {
+    "en": "Track",
+    "t": "曲"
+  },
+  "updates.kind.playlistTrack": {
+    "en": "Playlist add",
+    "t": "プレイリストに追加"
+  },
+  "updates.kind.post": {
+    "en": "Post",
+    "t": "投稿"
+  },
+  "updates.scrobbled": {
+    "en": "Scrobbled {date}",
+    "t": "{date} に再生"
+  },
+  "updates.added": {
+    "en": "Added {date}",
+    "t": "{date} に追加"
+  },
+  "updates.posted": {
+    "en": "Posted {date}",
+    "t": "{date} に投稿"
+  }
+}

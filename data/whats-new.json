@@ -2,6 +2,16 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-11-freight-fate-pages-in-eleven-languages",
+      "date": "2026-12-11",
+      "project": "Freight Fate",
+      "title": "Freight Fate's pages in the game's eleven languages",
+      "body": [
+        "The home page, the Freight Fate page and the Freight Fate downloads page are now available in the same eleven languages as the game: Spanish, French, German, Brazilian Portuguese, Italian, Russian, Polish, Simplified Chinese, Japanese, Turkish and Vietnamese. The Language list near the top of these pages switches between them. English addresses have not changed.",
+        "An AI model translated the pages. Each translated page has a link for reporting a translation mistake. Release notes and the weather report stay in English. More pages will follow."
+      ]
+    },
+    {
       "id": "2026-12-11-mile-marker-writers",
       "date": "2026-12-11",
       "project": "Site",

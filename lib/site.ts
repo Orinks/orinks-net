@@ -1,19 +1,27 @@
+import common from "@/messages/en/common.json";
+import freightFateText from "@/messages/en/freight-fate.json";
+import projectText from "@/messages/en/projects.json";
+
+// English text that a translated page also shows lives in messages/en/, and
+// is read from there, so both versions share one source.
+
 export const site = {
   name: "Josh's Domain",
-  description:
-    "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+  description: common["site.description"],
   url: "https://orinks.net",
 };
 
+const navItem = (href: string, key: keyof typeof common) => ({ href, key, label: common[key] });
+
 export const navItems = [
-  { href: "/", label: "Home" },
-  { href: "/whats-new", label: "What's New" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
-  { href: "/playlists", label: "Playlists" },
-  { href: "/projects", label: "Projects" },
-  { href: "/games", label: "Games" },
-  { href: "/game-mods", label: "Game Mods" },
+  navItem("/", "nav.home"),
+  navItem("/whats-new", "nav.whatsNew"),
+  navItem("/about", "nav.about"),
+  navItem("/contact", "nav.contact"),
+  navItem("/playlists", "nav.playlists"),
+  navItem("/projects", "nav.projects"),
+  navItem("/games", "nav.games"),
+  navItem("/game-mods", "nav.gameMods"),
 ];
 
 export const projectNav = [
@@ -52,7 +60,8 @@ export type ProjectPage = {
   status?: string;
   audience?: string;
   features?: string[];
-  links: { href: string; label: string }[];
+  /** `key` names the label in the page's message namespace, for translated pages. */
+  links: { href: string; label: string; key?: string }[];
   downloadsHref?: string;
   manualHref?: string;
   maintainerNote?: string;
@@ -70,16 +79,15 @@ export type GameSummary = {
 export const freightFate: ProjectPage = {
   href: "/freight-fate",
   title: "Freight Fate",
-  tagline: "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
-  summary:
-    "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
+  tagline: freightFateText.tagline,
+  summary: freightFateText.summary,
   downloadsHref: "/freight-fate/downloads",
   manualHref: "/freight-fate/user-manual",
   links: [
-    { href: "/freight-fate/carriers", label: "Freight Fate carriers" },
-    { href: "/freight-fate/suggest-a-station", label: "Suggest a radio station" },
-    { href: "https://github.com/orinks-games/Freight-Fate", label: "GitHub repository" },
-    { href: "https://github.com/orinks-games/Freight-Fate/issues", label: "Report an issue" },
+    { href: "/freight-fate/carriers", label: freightFateText["links.carriers"], key: "links.carriers" },
+    { href: "/freight-fate/suggest-a-station", label: freightFateText["links.suggestStation"], key: "links.suggestStation" },
+    { href: "https://github.com/orinks-games/Freight-Fate", label: freightFateText["links.github"], key: "links.github" },
+    { href: "https://github.com/orinks-games/Freight-Fate/issues", label: freightFateText["links.issues"], key: "links.issues" },
   ],
 };
 
@@ -176,7 +184,7 @@ export const projectSummaries: ProjectPage[] = [
   {
     href: "/accessiweather",
     title: "AccessiWeather",
-    tagline: "A free desktop weather app. For the casual check-in or the deep dive.",
+    tagline: projectText["accessiweather.tagline"],
     summary:
       "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
     status: "Stable releases and nightly builds are available.",
@@ -197,7 +205,7 @@ export const projectSummaries: ProjectPage[] = [
   {
     href: "/portkeydrop",
     title: "PortkeyDrop",
-    tagline: "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    tagline: projectText["portkeydrop.tagline"],
     summary:
       "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
     status: "Stable releases and nightly builds are available.",
@@ -218,7 +226,7 @@ export const projectSummaries: ProjectPage[] = [
   {
     href: "/station-scout",
     title: "Station Scout",
-    tagline: "Internet radio that remembers what you heard, when you want it to.",
+    tagline: projectText["station-scout.tagline"],
     summary:
       'Ever caught a song on an internet radio station and thought "what was that?" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.',
     status: "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
@@ -240,7 +248,7 @@ export const projectSummaries: ProjectPage[] = [
   {
     href: "/accessiclock",
     title: "AccessiClock",
-    tagline: "A planned Windows desktop clock.",
+    tagline: projectText["accessiclock.tagline"],
     summary: "AccessiClock is a planned Windows desktop clock that is in development.",
     status: "In development.",
     audience: "Planned for Windows desktop users.",
@@ -253,7 +261,7 @@ export const projectSummaries: ProjectPage[] = [
   {
     href: "/spectra",
     title: "Spectra",
-    tagline: "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    tagline: projectText["spectra.tagline"],
     summary:
       "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
     status: "Available for Windows as a portable ZIP.",

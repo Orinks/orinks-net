@@ -25,7 +25,7 @@ export default function FreightFateDispatchDownloadsPage() {
       <ReleaseDownloads
         productName="Freight Fate: Dispatch"
         repo="freight-fate-dispatch"
-        prereleaseLabel="beta releases"
+        prerelease="beta"
         buildNotifications={false}
         heading={false}
       />

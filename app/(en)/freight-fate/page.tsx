@@ -2,10 +2,12 @@ import { FreightFateDriversBoard } from "@/components/FreightFateDriversBoard";
 import { FreightFateUpdates } from "@/components/FreightFateUpdates";
 import { FreightFateIntro, FreightFatePitch } from "@/components/FreightFateLanding";
 import { paperLink } from "@/lib/freight-fate-paper-page";
+import { languageAlternates } from "@/lib/i18n/pages";
 import { getGame } from "@/lib/site";
 
 export const metadata = {
   title: "Freight Fate",
+  alternates: languageAlternates("/freight-fate"),
 };
 
 // This window governs the still frame the page is BUILT from -- what a

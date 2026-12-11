@@ -1,0 +1,154 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (po angielsku)"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "Język"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "Język: {language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "Tę stronę przetłumaczyła sztuczna inteligencja. <report>Zgłoś błąd w tłumaczeniu na GitHubie (po angielsku)</report>. Potrzebne jest konto na GitHubie."
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "Konto"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "Moje konto"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "Konto: {name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "Wczytywanie konta…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "Zaloguj się"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "Załóż konto"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "Nie pamiętasz hasła?"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "Zarządzaj kontem"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "Wyloguj się"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "Czas i temperatura"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "Czas lokalny: {time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "wczytywanie czasu lokalnego…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "Odwiedziny strony: {value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "niedostępne"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "liczenie…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "łącznie {lifetime}, dzisiaj {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "Wczytywanie aktualnej pogody…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "Zaktualizowano: {time}"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "Powiadomienia o nowych wersjach"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "Dostań powiadomienie w przeglądarce, gdy pojawi się nowa wersja."
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "Ta przeglądarka nie obsługuje powiadomień o nowych wersjach."
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "Przygotowywanie powiadomień przeglądarki…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "Powiadomienia nie zostały włączone. Możesz spróbować ponownie w dowolnej chwili."
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "Powiadomienia o nowych wersjach nie są jeszcze skonfigurowane."
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "Nie udało się zapisać subskrypcji."
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "Powiadomienia o nowych wersjach {product} są włączone."
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "Nie udało się włączyć powiadomień o nowych wersjach."
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "Wyłączanie powiadomień o nowych wersjach…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "Powiadomienia o nowych wersjach {product} są wyłączone."
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "Nie udało się usunąć subskrypcji."
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "Nie udało się wyłączyć powiadomień o nowych wersjach."
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "Chwileczkę…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "Powiadamiaj mnie o nowych wersjach"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "Wyłącz powiadomienia"
+  }
+}

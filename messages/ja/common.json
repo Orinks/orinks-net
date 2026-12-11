@@ -1,0 +1,74 @@
+{
+  "site.description": {
+    "en": "The digital home of Joshua Tubbs, a YouTuber, Twitch streamer, flight simulation enthusiast, and accessibility evangelist.",
+    "t": "Joshua Tubbs のサイトです。YouTuber、Twitch 配信者、フライトシミュレーター好き、そしてアクセシビリティの伝道師です。"
+  },
+  "skipLink": {
+    "en": "Skip to main content",
+    "t": "メインコンテンツへ移動"
+  },
+  "nav.label": {
+    "en": "Primary",
+    "t": "メインメニュー"
+  },
+  "nav.home": {
+    "en": "Home",
+    "t": "ホーム"
+  },
+  "nav.whatsNew": {
+    "en": "What's New",
+    "t": "新着情報"
+  },
+  "nav.about": {
+    "en": "About",
+    "t": "プロフィール"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "t": "お問い合わせ"
+  },
+  "nav.playlists": {
+    "en": "Playlists",
+    "t": "プレイリスト"
+  },
+  "nav.projects": {
+    "en": "Projects",
+    "t": "プロジェクト"
+  },
+  "nav.games": {
+    "en": "Games",
+    "t": "ゲーム"
+  },
+  "nav.gameMods": {
+    "en": "Game Mods",
+    "t": "ゲーム Mod"
+  },
+  "nav.projectsOverview": {
+    "en": "Project Overview",
+    "t": "プロジェクト一覧"
+  },
+  "nav.gamesOverview": {
+    "en": "Games Overview",
+    "t": "ゲーム一覧"
+  },
+  "nav.gameModsOverview": {
+    "en": "Game Mods Overview",
+    "t": "Mod 一覧"
+  },
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label}（英語）"
+  },
+  "footer.heading": {
+    "en": "Site footer",
+    "t": "フッター"
+  },
+  "footer.social": {
+    "en": "Social links",
+    "t": "SNS"
+  },
+  "footer.copyright": {
+    "en": "Copyright 2026 Josh's Domain.",
+    "t": "Copyright 2026 Josh's Domain."
+  }
+}

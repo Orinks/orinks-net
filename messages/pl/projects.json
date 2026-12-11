@@ -1,0 +1,22 @@
+{
+  "accessiweather.tagline": {
+    "en": "A free desktop weather app. For the casual check-in or the deep dive.",
+    "t": "Darmowa aplikacja pogodowa na komputer. Na szybki rzut oka albo dokładną analizę."
+  },
+  "portkeydrop.tagline": {
+    "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
+    "t": "Program na komputer do przesyłania plików przez SFTP, FTP, FTPS i WebDAV."
+  },
+  "station-scout.tagline": {
+    "en": "Internet radio that remembers what you heard, when you want it to.",
+    "t": "Radio internetowe, które pamięta, czego słuchasz, kiedy tylko chcesz."
+  },
+  "accessiclock.tagline": {
+    "en": "A planned Windows desktop clock.",
+    "t": "Planowany zegar na pulpit dla Windows."
+  },
+  "spectra.tagline": {
+    "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
+    "t": "Przeglądarka dokumentacji OpenAPI i klient REST do otwierania specyfikacji i wysyłania zapytań."
+  }
+}

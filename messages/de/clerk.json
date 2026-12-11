@@ -1,0 +1,22 @@
+{
+  "signUp.continue.title": {
+    "en": "Choose a username",
+    "t": "Wähle einen Benutzernamen"
+  },
+  "signUp.continue.subtitle": {
+    "en": "Pick any username you like. It doesn't have to match your Google or Apple name.",
+    "t": "Nimm einen Benutzernamen, der dir gefällt. Er muss nicht zu deinem Google- oder Apple-Namen passen."
+  },
+  "errors.passwordPwned": {
+    "en": "This password has shown up in a data leak on another site, so it can't be used here. Choose one you haven't used anywhere else.",
+    "t": "Dieses Passwort ist bei einem Datenleck auf einer anderen Website aufgetaucht und kann hier nicht verwendet werden. Wähle eins, das du nirgendwo sonst benutzt."
+  },
+  "errors.passwordPwnedSignIn": {
+    "en": "This password has shown up in a data leak on another site. Reset your password to keep your account safe.",
+    "t": "Dieses Passwort ist bei einem Datenleck auf einer anderen Website aufgetaucht. Setz dein Passwort zurück, um dein Konto zu schützen."
+  },
+  "errors.usernameExists": {
+    "en": "Someone already has that username. Try another one.",
+    "t": "Diesen Benutzernamen gibt es schon. Versuch einen anderen."
+  }
+}

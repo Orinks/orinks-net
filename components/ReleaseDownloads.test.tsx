@@ -201,7 +201,7 @@ describe("ReleaseDownloads", () => {
     const markup = renderToStaticMarkup(
       await ReleaseDownloads({
         buildNotifications: false,
-        prereleaseLabel: "beta releases",
+        prerelease: "beta",
         productName: "Freight Fate: Dispatch",
         repo: "freight-fate-dispatch",
       }),

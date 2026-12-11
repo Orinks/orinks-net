@@ -1,0 +1,154 @@
+{
+  "inEnglish": {
+    "en": "{label} (in English)",
+    "t": "{label} (на английском)"
+  },
+  "languages.label": {
+    "en": "Language",
+    "t": "Язык"
+  },
+  "languages.summary": {
+    "en": "Language: {language}",
+    "t": "Язык: {language}"
+  },
+  "aiNotice.text": {
+    "en": "This page was translated by AI. <report>Report a translation error on GitHub (in English)</report>. You need a GitHub account.",
+    "t": "Эту страницу перевёл ИИ. <report>Сообщить об ошибке перевода на GitHub (на английском)</report>. Нужна учётная запись GitHub."
+  },
+  "account.label": {
+    "en": "Account",
+    "t": "Аккаунт"
+  },
+  "account.myAccount": {
+    "en": "My account",
+    "t": "Мой аккаунт"
+  },
+  "account.signedInLabel": {
+    "en": "Account: {name}",
+    "t": "Аккаунт: {name}"
+  },
+  "account.loading": {
+    "en": "Loading account…",
+    "t": "Загрузка аккаунта…"
+  },
+  "account.signIn": {
+    "en": "Sign in",
+    "t": "Войти"
+  },
+  "account.createAccount": {
+    "en": "Create account",
+    "t": "Создать аккаунт"
+  },
+  "account.forgotPassword": {
+    "en": "Forgot password?",
+    "t": "Забыли пароль?"
+  },
+  "account.manage": {
+    "en": "Manage account",
+    "t": "Управление аккаунтом"
+  },
+  "account.signOut": {
+    "en": "Sign out",
+    "t": "Выйти"
+  },
+  "status.heading": {
+    "en": "Time & Temperature",
+    "t": "Время и температура"
+  },
+  "status.localTime": {
+    "en": "Local time: {time}",
+    "t": "Местное время: {time}"
+  },
+  "status.loadingTime": {
+    "en": "Loading local time...",
+    "t": "загрузка местного времени…"
+  },
+  "status.visits": {
+    "en": "Site visits: {value}",
+    "t": "Посещения сайта: {value}"
+  },
+  "status.visitsUnavailable": {
+    "en": "Unavailable",
+    "t": "недоступно"
+  },
+  "status.visitsCounting": {
+    "en": "Counting...",
+    "t": "подсчёт…"
+  },
+  "status.visitCounts": {
+    "en": "{lifetime} lifetime, {today} today",
+    "t": "всего {lifetime}, сегодня {today}"
+  },
+  "status.loadingWeather": {
+    "en": "Loading current conditions...",
+    "t": "Загрузка текущей погоды…"
+  },
+  "status.weatherUpdated": {
+    "en": "Updated {time}",
+    "t": "Обновлено: {time}"
+  },
+  "builds.heading": {
+    "en": "Build notifications",
+    "t": "Уведомления о новых версиях"
+  },
+  "builds.intro": {
+    "en": "Get a browser notification when a new build is published.",
+    "t": "Получайте уведомление в браузере, когда выходит новая версия."
+  },
+  "builds.unsupported": {
+    "en": "This browser does not support build notifications.",
+    "t": "Этот браузер не поддерживает уведомления о новых версиях."
+  },
+  "builds.preparing": {
+    "en": "Preparing browser notifications...",
+    "t": "Подготовка уведомлений браузера…"
+  },
+  "builds.notEnabled": {
+    "en": "Notifications were not enabled. You can try again whenever you like.",
+    "t": "Уведомления не включены. Можно попробовать снова в любое время."
+  },
+  "builds.notConfigured": {
+    "en": "Build notifications are not configured yet.",
+    "t": "Уведомления о новых версиях пока не настроены."
+  },
+  "builds.saveFailed": {
+    "en": "The subscription could not be saved.",
+    "t": "Не удалось сохранить подписку."
+  },
+  "builds.on": {
+    "en": "Build notifications are on for {product}.",
+    "t": "Уведомления о новых версиях {product} включены."
+  },
+  "builds.enableFailed": {
+    "en": "Build notifications could not be enabled.",
+    "t": "Не удалось включить уведомления о новых версиях."
+  },
+  "builds.turningOff": {
+    "en": "Turning off build notifications...",
+    "t": "Отключение уведомлений о новых версиях…"
+  },
+  "builds.off": {
+    "en": "Build notifications are off for {product}.",
+    "t": "Уведомления о новых версиях {product} отключены."
+  },
+  "builds.removeFailed": {
+    "en": "The subscription could not be removed.",
+    "t": "Не удалось удалить подписку."
+  },
+  "builds.turnOffFailed": {
+    "en": "Build notifications could not be turned off.",
+    "t": "Не удалось отключить уведомления о новых версиях."
+  },
+  "builds.working": {
+    "en": "Working...",
+    "t": "Подождите…"
+  },
+  "builds.notify": {
+    "en": "Notify me about new builds",
+    "t": "Сообщать о новых версиях"
+  },
+  "builds.turnOff": {
+    "en": "Turn off build notifications",
+    "t": "Отключить уведомления"
+  }
+}

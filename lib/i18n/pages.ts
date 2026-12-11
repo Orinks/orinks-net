@@ -1,0 +1,72 @@
+import { LOCALES, isTranslatedLocale, type Locale } from "@/lib/i18n/locales";
+
+/**
+ * English addresses of the pages that exist in every language. The language
+ * list, the `hreflang` alternates and `localeHref` all read this list, so a
+ * page joins the translated site by adding its `app/[lang]/` route, its
+ * message files, and its address here.
+ */
+export const TRANSLATED_PAGES = ["/", "/freight-fate", "/freight-fate/downloads"] as const;
+
+export type TranslatedPage = (typeof TRANSLATED_PAGES)[number];
+
+export function isTranslatedPage(path: string): path is TranslatedPage {
+  return (TRANSLATED_PAGES as readonly string[]).includes(path);
+}
+
+function prefixed(locale: Locale, path: string) {
+  if (locale === "en") return path;
+  return path === "/" ? `/${locale}` : `/${locale}${path}`;
+}
+
+/** The address of a translated page in one language. */
+export function localizedPath(locale: Locale, path: TranslatedPage): string {
+  return prefixed(locale, path);
+}
+
+export type LocalizedHref = {
+  href: string;
+  /** True when a translated page links to a page that exists only in English. */
+  english: boolean;
+};
+
+/**
+ * Where a link on a page in `locale` should go. A site address that exists in
+ * that language gets its prefix; anything else (an English-only page, another
+ * site) keeps its address. `english` says the target is an English-only site
+ * page, so the link can carry `hreflang="en"` and say so.
+ */
+export function localeHref(locale: Locale, href: string): LocalizedHref {
+  if (locale === "en" || !href.startsWith("/") || href.startsWith("//")) {
+    return { href, english: false };
+  }
+  const cut = href.search(/[?#]/);
+  const path = cut === -1 ? href : href.slice(0, cut);
+  const rest = cut === -1 ? "" : href.slice(cut);
+  if (isTranslatedPage(path)) {
+    return { href: prefixed(locale, path) + rest, english: false };
+  }
+  return { href, english: true };
+}
+
+/** Splits a request path into its language and its English address. */
+export function stripLocale(pathname: string): { locale: Locale; path: string } {
+  const match = /^\/([a-z]{2}(?:-[a-z]{2})?)(\/.*)?$/.exec(pathname);
+  if (match && isTranslatedLocale(match[1])) {
+    return { locale: match[1], path: match[2] || "/" };
+  }
+  return { locale: "en", path: pathname || "/" };
+}
+
+/**
+ * `alternates` for a translated page's metadata, the same for every language
+ * of it: all twelve versions, with English as the default.
+ */
+export function languageAlternates(path: TranslatedPage) {
+  const languages: Record<string, string> = {};
+  for (const locale of LOCALES) {
+    languages[locale.lang] = prefixed(locale.id, path);
+  }
+  languages["x-default"] = path;
+  return { languages };
+}
