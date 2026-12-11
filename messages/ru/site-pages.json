@@ -1,0 +1,174 @@
+{
+  "about.title": {
+    "en": "About",
+    "t": "Обо мне"
+  },
+  "about.who": {
+    "en": "Welcome to the digital domain of Joshua Tubbs. Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Добро пожаловать в цифровой уголок Джошуа Таббса. Джошуа Таббс — <youtube>ютубер</youtube> и <twitch>стример на Twitch</twitch>, а ещё он иногда <stories>пишет рассказы</stories>."
+  },
+  "about.platforms": {
+    "en": "You can also find him on these platforms:",
+    "t": "Его можно найти и на этих площадках:"
+  },
+  "gameMods.title": {
+    "en": "Game Mods",
+    "t": "Моды для игр"
+  },
+  "gameMods.intro": {
+    "en": "Mods that change existing games, including Eurofly Enhanced Mod.",
+    "t": "Моды, которые меняют существующие игры, в том числе Eurofly Enhanced Mod."
+  },
+  "gameMods.eurofly": {
+    "en": "Changes Eurofly's menu voice, alerts, reverser tone, and aircraft-system text.",
+    "t": "Меняет в Eurofly голос меню, предупреждения, тон реверса и тексты о системах самолёта."
+  },
+  "eurofly.intro": {
+    "en": "Are you tired of some of the audio and string choices that were made in the base download of <eurofly>Eurofly</eurofly>, the number one arcade flight simulator for the blind? You are not alone. Eurofly Enhanced Mod changes a number of the default audio and strings to be more realistic.",
+    "t": "Надоели некоторые звуки и тексты в базовой версии <eurofly>Eurofly</eurofly>, аркадного авиасимулятора номер один для незрячих? Вы не одиноки. Eurofly Enhanced Mod меняет ряд стандартных звуков и текстов, чтобы они были реалистичнее."
+  },
+  "eurofly.highlights": {
+    "en": "Feature highlights",
+    "t": "Главное"
+  },
+  "eurofly.feature.1": {
+    "en": "Changed the menu files to use a different voice.",
+    "t": "Файлы меню озвучены другим голосом."
+  },
+  "eurofly.feature.2": {
+    "en": "Removed the reverser tone.",
+    "t": "Убран тон реверса."
+  },
+  "eurofly.feature.3": {
+    "en": "Changed a number of alerts to be less verbose.",
+    "t": "Ряд предупреждений стал короче."
+  },
+  "eurofly.feature.4": {
+    "en": "Changed aircraft-related strings to better reflect real world aircraft systems.",
+    "t": "Тексты о самолёте точнее отражают настоящие авиационные системы."
+  },
+  "eurofly.changelog": {
+    "en": "Changelog",
+    "t": "Список изменений"
+  },
+  "eurofly.changelogBody": {
+    "en": "In this recovered backup, the old tasks folder used for translation was removed. Most of those tasks have been added to the English version of the game. A number of tasks in the main campaign still contain typos, but the mod is available again for those who missed the original release.",
+    "t": "В этой восстановленной резервной копии убрана старая папка с заданиями, которая использовалась для перевода. Большинство этих заданий уже добавлено в английскую версию игры. В нескольких заданиях основной кампании ещё есть опечатки, но мод снова доступен для тех, кто пропустил первоначальный выпуск."
+  },
+  "eurofly.download": {
+    "en": "Download",
+    "t": "Загрузка"
+  },
+  "eurofly.downloadLink": {
+    "en": "Download Eurofly Enhanced Mod V1.4",
+    "t": "Скачать Eurofly Enhanced Mod V1.4"
+  },
+  "playlists.title": {
+    "en": "Playlists",
+    "t": "Плейлисты"
+  },
+  "playlists.intro": {
+    "en": "Spotify playlists I want to share, including personal favorites, LastFM-generated listening snapshots, and selected collaborations.",
+    "t": "Плейлисты Spotify, которыми я хочу поделиться: личные любимые, снимки моих прослушиваний от LastFM и несколько совместных подборок."
+  },
+  "playlists.updatesIntro": {
+    "en": "Songs recently added to the Spotify playlists shared on this page.",
+    "t": "Песни, недавно добавленные в плейлисты Spotify с этой страницы."
+  },
+  "playlists.open": {
+    "en": "Open <name>{title}</name> on Spotify",
+    "t": "Открыть <name>{title}</name> в Spotify"
+  },
+  "playlists.embedTitle": {
+    "en": "{title} Spotify playlist",
+    "t": "Плейлист Spotify {title}"
+  },
+  "playlists.snapshots.title": {
+    "en": "Short-window charts",
+    "t": "Чарты за короткий период"
+  },
+  "playlists.snapshots.intro": {
+    "en": "These rotate more often, so they are linked separately instead of taking over the page with several similar embeds.",
+    "t": "Они меняются чаще, поэтому у них отдельные ссылки, а не несколько похожих плееров на странице."
+  },
+  "whatsNew.title": {
+    "en": "What's New",
+    "t": "Что нового"
+  },
+  "whatsNew.description": {
+    "en": "Announcements and recent activity across the site, the games, and the featured projects.",
+    "t": "Объявления и последние события на сайте, в играх и в избранных проектах."
+  },
+  "whatsNew.intro": {
+    "en": "What changed lately: announcements for the site and its games, followed by public activity from the featured project repositories.",
+    "t": "Что изменилось в последнее время: объявления о сайте и его играх, а затем публичная активность в репозиториях избранных проектов."
+  },
+  "whatsNew.feed": {
+    "en": "Prefer a feed reader? <feed>Subscribe to the What's New RSS feed</feed>.",
+    "t": "Удобнее читать в RSS-ридере? <feed>Подпишитесь на RSS-ленту «Что нового» (на английском)</feed>."
+  },
+  "whatsNew.announcements": {
+    "en": "Announcements",
+    "t": "Объявления"
+  },
+  "whatsNew.older": {
+    "en": "Older announcements ({count})",
+    "t": "Более ранние объявления ({count})"
+  },
+  "whatsNew.repos.title": {
+    "en": "From the repositories",
+    "t": "Из репозиториев"
+  },
+  "whatsNew.repos.intro": {
+    "en": "Releases and commits from the featured project repositories — the same feed the homepage follows.",
+    "t": "Выпуски и коммиты из репозиториев избранных проектов, та же лента, что и на главной странице."
+  },
+  "playlist.3nDfYlTVy4D1jmxrQfelKS": {
+    "en": "The real trucker-song references behind Freight Fate achievements, ordered by Spotify popularity.",
+    "t": "Настоящие песни дальнобойщиков, на которые ссылаются достижения Freight Fate, по популярности в Spotify."
+  },
+  "playlist.0WcVpFqMZoLyXWsQRu1is5": {
+    "en": "A playlist for underground country discoveries and favorites.",
+    "t": "Плейлист с находками и любимыми песнями андеграундного кантри."
+  },
+  "playlist.51EbaH9V4D4wdOANgUdrSA": {
+    "en": "A LastFM-generated snapshot of my high school-era listening history.",
+    "t": "Снимок от LastFM: что я слушал в старших классах."
+  },
+  "playlist.3BOXda0s6NOkJn7F3Hy8FJ": {
+    "en": "A LastFM-generated playlist covering my college-years top tracks.",
+    "t": "Плейлист от LastFM с песнями, которые я чаще всего слушал в колледже."
+  },
+  "playlist.4IaGadLelNoV74kraVC2fg": {
+    "en": "A longer-window LastFM playlist for the past year of listening.",
+    "t": "Плейлист LastFM за долгий период: что я слушал за последний год."
+  },
+  "playlist.04ZdQaaTb50pt8yI6gTKuB": {
+    "en": "My personal country favorites playlist.",
+    "t": "Мой личный плейлист любимого кантри."
+  },
+  "playlist.0T4QH6Cb3FgvBnwyRAsReP": {
+    "en": "A personal favorites playlist with a wider mix of styles.",
+    "t": "Личный плейлист любимых песен с более широким набором стилей."
+  },
+  "playlist.5Q4oUBSzxuTBFEheV1V6lL": {
+    "en": "My playlist for favorite cover versions.",
+    "t": "Мой плейлист любимых каверов."
+  },
+  "playlist.1Q2GN18r7TIGjvzlFdDVOx": {
+    "en": "My role reversal / vanilla femdom playlist.",
+    "t": "Мой плейлист про смену ролей / мягкий фемдом."
+  },
+  "playlist.31BThqfdbj6F6fYsfTMc9A": {
+    "en": "A weekly LastFM track chart snapshot.",
+    "t": "Еженедельный снимок чарта песен LastFM."
+  },
+  "playlist.0b57pSlgQ07vgfOLFWYUw2": {
+    "en": "A short-window LastFM snapshot for the past 30 days.",
+    "t": "Снимок LastFM за короткий период: последние 30 дней."
+  },
+  "playlist.4ze8nETp2sFK08RTTpkYmp": {
+    "en": "A current-week LastFM snapshot for the past 7 days.",
+    "t": "Снимок LastFM за текущую неделю: последние 7 дней."
+  }
+}

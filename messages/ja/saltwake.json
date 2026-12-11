@@ -1,0 +1,58 @@
+{
+  "saltwake.tagline": {
+    "en": "A watersports roguelite where the sea remembers.",
+    "t": "海がすべてを覚えている、マリンスポーツのローグライト。"
+  },
+  "saltwake.summary": {
+    "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
+    "t": "Saltwake は、目の見えない人、見えにくい人のための、オーディオのマリンスポーツ・ローグライトです。Windows、macOS、Linux に対応しています。記憶をなくし、なぜか溺れない癖だけを持って Greywater Quay に流れ着いたあなたは、潮に乗って海へ出ます。外洋の航海には、ボートレース、水上バイクのスラローム、素潜り、嵐の横断、釣り、救助が待っています。航海のたびに、沈んだ町、消えたフェリー、そして海があなたに返させようとしている借りをめぐる、長編小説ほどの物語が深まっていきます。"
+  },
+  "saltwake.status": {
+    "en": "Stable releases and developer snapshots are available.",
+    "t": "安定版と開発スナップショットを公開しています。"
+  },
+  "saltwake.feature.1": {
+    "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
+    "t": "ステレオで位置を示す効果音と、それぞれに対応する読み上げに導かれる、六つのマリンスポーツ競技。レース、スラローム、ダイビング、嵐の航海、釣り、救助の曳航。"
+  },
+  "saltwake.feature.2": {
+    "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
+    "t": "どの航海も無駄にならないローグライトの構成。枝分かれする海図、航海ごとの恩恵、ボスのいる四つの海域、そして回収品の半分を残してくれる難破船。物語はすべてを覚えています。"
+  },
+  "saltwake.feature.3": {
+    "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
+    "t": "百を超える場面で航海をまたいで語られる三幕のミステリー。六人の登場人物の物語は、あなたの名声、行い、訪問に合わせて育っていきます。"
+  },
+  "saltwake.feature.4": {
+    "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
+    "t": "十八曲のサウンドトラックとすべての効果音をコードで合成しているので、音はすべてソースから作り直せます。"
+  },
+  "saltwake.feature.5": {
+    "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
+    "t": "やり込み要素。より深い海を開く名声レベル、六隻の船、永続する装備、クリア後の難易度マーク。"
+  },
+  "saltwake.feature.6": {
+    "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
+    "t": "もともとポータブル。セーブデータはゲーム自身のフォルダーに保存されます。展開してすぐ遊べ、インストーラーは不要です。"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub リポジトリ"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "問題を報告"
+  },
+  "downloads.intro": {
+    "en": "Stable releases and developer snapshots for Saltwake.",
+    "t": "Saltwake の安定版と開発スナップショットです。"
+  },
+  "downloads.body": {
+    "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
+    "t": "ふだんの航海には安定版を使いましょう。新機能や修正を安定版より先に試したいときは、開発スナップショットを選んでください。Windows 版と macOS 版はポータブルです。展開してすぐ遊べ、インストーラーは不要です。"
+  },
+  "downloads.linux": {
+    "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
+    "t": "Linux では <b>Linux AppImage</b> をダウンロードしてください。Fedora、Ubuntu、Arch、openSUSE など、最近のディストリビューションならどれでも動きます。ファイルに実行権限を付けてから起動してください。ゲームは AppImage の中から自分で更新します。自分で展開するフォルダーのほうがよければ、Linux 用の tar アーカイブも引き続き用意しています。"
+  }
+}

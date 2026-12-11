@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "実践的な研修用の運送会社でのスタートです。短い積荷では停車手当が良く、配車は期限に少し余裕のある短い研修向けの仕事が中心です。装備と日常の費用は運送会社持ちのままです。レベル4で配車係の信頼がフルなら、事業状況から別の運送会社に移れます。"
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "短い研修用の積荷が多め、予約時間の余裕が多め"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "バランス型の社員ドライバーの道です。運送会社がトラクターを割り当てて整備し、燃料と日常の修理を払い、特色のない安定した給料を払います。"
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "バランス型の配車"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "距離重視の社員ドライバーのスタートです。1マイルあたりの最低給は高い一方で停車手当は低いので、ごく短い移動より安定した地域の走行距離が有利です。配車は同じ地域の穀物とバルクの仕事が中心です。トラクターの割り当てと整備は今も運送会社がします。"
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "同じ地域のルートが多め、長いルートが多め"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "成績が物を言う社員ドライバーのスタートです。期限内の良い運行ほど稼げますが、保証される最低額は小さめです。配車は長めのルートと高額のルートが中心です。装備、運送許可、保険、燃料、修理は今も運送会社が用意します。"
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "長いルートが多め"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "ダブルスの免許付記"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "平台固縛の修了証"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "危険物の免許付記"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "重量物輸送の修了証"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "高額貨物の修了証"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "LCVの修了証"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "マニュアル変速の研修"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "冷凍の修了証"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "タンク車両の免許付記"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "TWICの港湾カード"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "ヤード標準"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "上位の保有車両"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "ヤードの一番手"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "地域の保有車両"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "長距離の保有車両"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "自動車部品"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "バルク資材"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "電子機器"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "農業資材"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "穀物"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "小口貨物"
+  }
+}

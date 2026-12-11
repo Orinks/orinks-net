@@ -1,7 +1,16 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
-import { describeReplyTo, MAX_DESCRIPTION_CHARS } from "@/lib/problem-reports";
+import { usePageT } from "@/components/i18n/PageMessages";
+import { pluralKey, type MessageValues } from "@/lib/i18n/format";
+import { localeHref } from "@/lib/i18n/pages";
+import {
+  descriptionProblem,
+  MAX_DESCRIPTION_CHARS,
+  replyToProblem,
+  type ReportErrorCode,
+} from "@/lib/problem-reports";
+import englishReport from "@/messages/en/report.json";
 
 // The web form a game opens for a problem report. The game already sent its
 // logs; they are listed here with a box each, so a player can leave one out.
@@ -23,24 +32,26 @@ type Props = {
   logs: { name: string; bytes: number }[];
 };
 
-/** The error for a description, or null when it is fine. */
-export function describeProblem(description: string): string | null {
-  if (description.trim() === "") return "Say what happened.";
-  const count = [...description].length;
-  if (count > MAX_DESCRIPTION_CHARS) {
-    return `Shorten what happened to ${MAX_DESCRIPTION_CHARS.toLocaleString("en-US")} characters or fewer. It is ${count.toLocaleString("en-US")} now.`;
-  }
-  return null;
-}
+const ERROR_CODES: readonly ReportErrorCode[] = [
+  "description.missing",
+  "description.long",
+  "replyTo.missing",
+  "replyTo.invalid",
+  "replyTo.undeliverable",
+];
 
 export function ProblemReportForm({ code, version, crashed, details, logs }: Props) {
+  const t = usePageT("report", englishReport);
+  // Keys built from a refusal code; the message files hold them all.
+  const m = t as unknown as (key: string, values?: MessageValues) => string;
+  const lang = t.lang;
   const [description, setDescription] = useState("");
   const [replyTo, setReplyTo] = useState("");
   const [attached, setAttached] = useState<Record<string, boolean>>(
     () => Object.fromEntries(logs.map((log) => [log.name, true])),
   );
-  const [errors, setErrors] = useState<Partial<Record<Field, string>>>({});
-  const [formError, setFormError] = useState("");
+  const [errors, setErrors] = useState<Partial<Record<Field, ReportErrorCode>>>({});
+  const [formError, setFormError] = useState<"" | "error.tryAgain" | "error.dropped">("");
   const [linkExpired, setLinkExpired] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
   // Bumped whenever the summary should take focus, including a repeated
@@ -72,10 +83,10 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
     setFormError("");
     setLinkExpired(false);
 
-    const found: Partial<Record<Field, string>> = {};
-    const problem = describeProblem(description);
-    if (problem) found.description = problem;
-    const replyProblem = describeReplyTo(replyTo);
+    const found: Partial<Record<Field, ReportErrorCode>> = {};
+    const problem = descriptionProblem(description);
+    if (problem) found.description = problem.code;
+    const replyProblem = replyToProblem(replyTo);
     if (replyProblem) found.reply_to = replyProblem;
     setErrors(found);
     if (Object.keys(found).length > 0) {
@@ -94,24 +105,25 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
         headers: { "Content-Type": "application/json" },
         method: "POST",
       });
-      const payload = (await response.json().catch(() => ({}))) as { error?: string; field?: Field; ok?: boolean };
+      const payload = (await response.json().catch(() => ({}))) as { code?: string; field?: Field; ok?: boolean };
       if (response.ok && payload.ok) {
         setStatus("sent");
         return;
       }
       setStatus("idle");
-      if (payload.field && payload.error) {
-        setErrors({ [payload.field]: payload.error });
+      const refused = ERROR_CODES.find((known) => known === payload.code);
+      if (payload.field && refused) {
+        setErrors({ [payload.field]: refused });
       } else if (response.status === 404) {
         setLinkExpired(true);
       } else {
         // The route's reasons are for its logs; the logs are still here for another try.
-        setFormError("Please try again in a moment.");
+        setFormError("error.tryAgain");
       }
       setSummaryFocus((n) => n + 1);
     } catch {
       setStatus("idle");
-      setFormError("The connection probably dropped. Please try again.");
+      setFormError("error.dropped");
       setSummaryFocus((n) => n + 1);
     }
   }
@@ -124,19 +136,23 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
         ref={successRef}
         tabIndex={-1}
       >
-        <h2 className="text-2xl font-bold text-ink">Your report was sent</h2>
-        <p className="mt-3 text-slate-700">
-          Any reply will go to {address}. You can close this tab.
-        </p>
+        <h2 className="text-2xl font-bold text-ink">{m("sent.heading")}</h2>
+        <p className="mt-3 text-slate-700">{m("sent.body", { address })}</p>
       </div>
     );
   }
 
+  const errorText = (field: Field) => {
+    const refusal = errors[field];
+    if (!refusal) return "";
+    return m(`error.${refusal}`, { limit: MAX_DESCRIPTION_CHARS, count: [...description].length });
+  };
   const fields: Field[] = ["description", "reply_to"];
   const problems = fields
     .filter((field) => errors[field])
-    .map((field) => ({ key: field, message: errors[field] as string, targetId: fieldId(field) }));
+    .map((field) => ({ key: field, message: errorText(field), targetId: fieldId(field) }));
   const showSummary = problems.length > 0 || Boolean(formError) || linkExpired;
+  const detailsText = details.map((d) => `${d.name}: ${d.value}`).join(". ");
   const inputClass = (invalid: boolean) =>
     `mt-2 w-full rounded-md border bg-white px-3 py-3 text-ink focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 ${
       invalid ? "border-2 border-red-700" : "border-line-strong"
@@ -172,23 +188,22 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
         {showSummary ? (
           <div className="rounded-lg border-2 border-red-700 bg-red-50 p-5">
             <h2 className="text-xl font-bold text-red-900">
-              {problems.length > 1
-                ? `There are ${problems.length} problems with this report`
-                : problems.length === 1
-                  ? "There is 1 problem with this report"
-                  : "This report could not be sent"}
+              {problems.length > 0
+                ? m(pluralKey("summary.problems", problems.length, lang), { count: problems.length })
+                : m("summary.notSent")}
             </h2>
             {linkExpired ? (
               <p className="mt-2 text-red-900">
-                This link has expired, or the report was already sent. To send a new one, choose Report a problem in the
-                game again, or{" "}
-                <a className="font-semibold underline hover:no-underline" href="/contact">
-                  write through the contact form
-                </a>
-                .
+                {t.rich("expired", {
+                  contact: (chunks) => (
+                    <a className="font-semibold underline hover:no-underline" href={localeHref(t.locale, "/contact").href}>
+                      {chunks}
+                    </a>
+                  ),
+                })}
               </p>
             ) : null}
-            {formError ? <p className="mt-2 text-red-900">{formError}</p> : null}
+            {formError ? <p className="mt-2 text-red-900">{m(formError)}</p> : null}
             {problems.length === 1 ? (
               <p className="mt-2">{problemLink(problems[0])}</p>
             ) : problems.length > 1 ? (
@@ -203,19 +218,26 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
       </div>
 
       <p className="text-slate-700">
-        Version {version}
-        {crashed ? ", which closed unexpectedly the last time it ran" : ""}.
-        {details.length > 0 ? ` ${details.map((d) => `${d.name}: ${d.value}`).join(". ")}.` : ""}
+        {m(crashed ? "versionCrashed" : "version", { version })}
+        {/* Where the player was, as the game said it: English. */}
+        {details.length === 0 ? null : lang === "en" ? (
+          ` ${detailsText}.`
+        ) : (
+          <>
+            {" "}
+            <span lang="en">{detailsText}.</span>
+          </>
+        )}
       </p>
 
       <div className="mt-6 space-y-6">
         <div>
           <label className="block font-semibold text-ink" htmlFor={fieldId("description")}>
-            What happened
+            {m("field.description.label")}
           </label>
           <p className="mt-1 text-sm text-slate-700" id={hintId("description")}>
-            <span aria-hidden="true">Required. </span>
-            {crashed ? "What were you doing when it closed?" : "What did you do, and what did you expect instead?"}
+            <span aria-hidden="true">{`${m("field.required")} `}</span>
+            {crashed ? m("field.description.hintCrashed") : m("field.description.hint")}
           </p>
           <textarea
             aria-describedby={[errors.description ? errorId("description") : null, hintId("description")]
@@ -235,18 +257,18 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
           />
           {errors.description ? (
             <p className="mt-2 font-semibold text-red-900" id={errorId("description")}>
-              {errors.description}
+              {errorText("description")}
             </p>
           ) : null}
         </div>
 
         <div>
           <label className="block font-semibold text-ink" htmlFor={fieldId("reply_to")}>
-            Your email address
+            {m("field.replyTo.label")}
           </label>
           <p className="mt-1 text-sm text-slate-700" id={hintId("reply_to")}>
-            <span aria-hidden="true">Required. </span>
-            Only used to reply to you.
+            <span aria-hidden="true">{`${m("field.required")} `}</span>
+            {m("field.replyTo.hint")}
           </p>
           <input
             aria-describedby={[errors.reply_to ? errorId("reply_to") : null, hintId("reply_to")]
@@ -267,14 +289,14 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
           />
           {errors.reply_to ? (
             <p className="mt-2 font-semibold text-red-900" id={errorId("reply_to")}>
-              {errors.reply_to}
+              {errorText("reply_to")}
             </p>
           ) : null}
         </div>
 
         {logs.length > 0 ? (
           <fieldset>
-            <legend className="font-semibold text-ink">Logs to send with the report</legend>
+            <legend className="font-semibold text-ink">{m("logs.legend")}</legend>
             <div className="mt-2 space-y-2">
               {logs.map((log) => {
                 const id = `${baseId}-log-${log.name}`;
@@ -305,12 +327,12 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
             className="rounded-md bg-action px-5 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
             type="submit"
           >
-            Send report
+            {m("button.send")}
           </button>
           {/* Visible and live: Enter in the email field submits without the
               button having focus, so this is what says the send started. */}
           <p className="text-slate-700" role="status">
-            {status === "submitting" ? "Sending your report." : ""}
+            {status === "submitting" ? m("status.sending") : ""}
           </p>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { unstable_noStore as noStore } from "next/cache";
 import { ButtonLink } from "@/components/ButtonLink";
 import { BuildNotificationSignup } from "@/components/BuildNotificationSignup";
 import {
@@ -245,6 +246,11 @@ export async function ReleaseDownloads({
     );
   } catch (error) {
     console.error("Unable to load GitHub releases", error);
+    // Keep this render out of the page cache. Stored, it would stand in for
+    // the downloads page until the page's own revalidate window ran out
+    // (five minutes on Freight Fate's), long after GitHub had recovered. The
+    // next visitor asks again; github.ts already spaces those asks out.
+    noStore();
 
     return (
       <section className="rounded-lg border border-amber-300 bg-soft-gold p-5">

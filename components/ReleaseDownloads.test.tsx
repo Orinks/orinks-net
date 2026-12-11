@@ -2,6 +2,12 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
 const getReleaseGroupsMock = vi.hoisted(() => vi.fn());
+const noStoreMock = vi.hoisted(() => vi.fn());
+
+vi.mock("next/cache", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("next/cache")>()),
+  unstable_noStore: noStoreMock,
+}));
 
 vi.mock("@/lib/github", async (importOriginal) => {
   const actual = await importOriginal<typeof import("@/lib/github")>();
@@ -17,6 +23,7 @@ import { ReleaseDownloads } from "./ReleaseDownloads";
 describe("ReleaseDownloads", () => {
   beforeEach(() => {
     getReleaseGroupsMock.mockReset();
+    noStoreMock.mockReset();
   });
 
   test("shows plain retry guidance and a native fallback link", async () => {
@@ -31,6 +38,14 @@ describe("ReleaseDownloads", () => {
     expect(markup).toContain('href="https://github.com/orinks-games/Freight-Fate/releases"');
     expect(markup).not.toContain("403");
     expect(markup).not.toContain('role="status"');
+    // A failed lookup is never stored as the page.
+    expect(noStoreMock).toHaveBeenCalledTimes(1);
+  });
+
+  test("a good lookup leaves the page cacheable", async () => {
+    getReleaseGroupsMock.mockResolvedValue({ stable: undefined, nightlies: [] });
+    renderToStaticMarkup(await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate" }));
+    expect(noStoreMock).not.toHaveBeenCalled();
   });
 
   test("keeps rendered note headings inside each release hierarchy", async () => {

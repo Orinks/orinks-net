@@ -1,0 +1,58 @@
+{
+  "saltwake.tagline": {
+    "en": "A watersports roguelite where the sea remembers.",
+    "t": "Một trò chơi roguelite thể thao dưới nước, nơi biển cả không quên."
+  },
+  "saltwake.summary": {
+    "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
+    "t": "Saltwake là trò chơi roguelite thể thao dưới nước bằng âm thanh dành cho người chơi mù và khiếm thị, cho Windows, macOS và Linux. Bạn dạt vào bờ Greywater Quay, mất trí nhớ và có cái tật mãi không chết đuối, rồi ra khơi theo con nước: những chuyến đi trên biển khơi đầy đua thuyền, lượn cọc bằng mô tô nước, lặn tự do, vượt bão, câu cá và cứu hộ. Mỗi chuyến đi lại đào sâu một câu chuyện dài như tiểu thuyết về một thị trấn chìm, một chuyến phà mất tích và món nợ mà biển cả đang chờ bạn trả."
+  },
+  "saltwake.status": {
+    "en": "Stable releases and developer snapshots are available.",
+    "t": "Đã có bản ổn định và bản dựng phát triển."
+  },
+  "saltwake.feature.1": {
+    "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
+    "t": "Sáu môn thi thể thao dưới nước dẫn đường bằng âm thanh định vị stereo, mỗi âm thanh đều có lời nói đi kèm: đua, lượn cọc, lặn, vượt bão, câu cá và kéo cứu hộ."
+  },
+  "saltwake.feature.2": {
+    "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
+    "t": "Cấu trúc roguelite không có chuyến đi nào uổng phí: hải đồ rẽ nhánh, phần thưởng cho từng chuyến, bốn vùng biển có trùm, và một xác tàu giữ lại một nửa đồ trục vớt trong khi câu chuyện giữ lại tất cả."
+  },
+  "saltwake.feature.3": {
+    "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
+    "t": "Một bí ẩn ba hồi được kể qua nhiều chuyến đi trong hơn một trăm cảnh truyện, với sáu nhân vật có câu chuyện lớn dần theo danh tiếng, việc làm và những lần ghé thăm của bạn."
+  },
+  "saltwake.feature.4": {
+    "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
+    "t": "Bộ nhạc nền mười tám bản và mọi hiệu ứng âm thanh đều được tổng hợp bằng mã, nên toàn bộ âm thanh có thể tái tạo từ mã nguồn."
+  },
+  "saltwake.feature.5": {
+    "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
+    "t": "Tiến trình lâu dài: các cấp danh tiếng mở ra vùng nước sâu hơn, sáu con thuyền, trang bị vĩnh viễn và các mốc độ khó sau khi chiến thắng."
+  },
+  "saltwake.feature.6": {
+    "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
+    "t": "Gọn nhẹ ngay từ thiết kế: bản lưu nằm trong thư mục của chính trò chơi. Giải nén là chơi, không cần cài đặt."
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Kho mã trên GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Báo lỗi"
+  },
+  "downloads.intro": {
+    "en": "Stable releases and developer snapshots for Saltwake.",
+    "t": "Các bản ổn định và bản dựng phát triển của Saltwake."
+  },
+  "downloads.body": {
+    "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
+    "t": "Dùng bản ổn định cho những con nước hằng ngày, hoặc chọn bản dựng phát triển nếu bạn muốn có tính năng mới và bản sửa lỗi trước khi chúng vào bản ổn định. Bản cho Windows và macOS đều là bản di động: giải nén là chơi, không cần cài đặt."
+  },
+  "downloads.linux": {
+    "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
+    "t": "Trên Linux, hãy chọn bản tải <b>Linux AppImage</b>. Nó chạy trên mọi bản phân phối hiện nay, kể cả Fedora, Ubuntu, Arch và openSUSE. Đánh dấu tệp là có thể thực thi rồi chạy nó. Trò chơi tự cập nhật ngay bên trong AppImage. Tệp nén tar cho Linux vẫn còn nếu bạn thích tự giải nén vào một thư mục."
+  }
+}

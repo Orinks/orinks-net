@@ -1,0 +1,106 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "Báo lỗi"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "Báo lỗi"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "Báo lỗi trong {app}"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "Liên kết này đã hết hạn, hoặc báo cáo đã được gửi. Để gửi báo cáo mới, hãy chọn lại Báo lỗi trong trò chơi, hoặc <contact>viết qua biểu mẫu liên hệ</contact>."
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "Phiên bản {version}."
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "Phiên bản {version}, lần chạy trước đã bị đóng bất ngờ."
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "Chuyện gì đã xảy ra"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "Bạn đã làm gì, và bạn mong điều gì xảy ra thay vào đó?"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "Bạn đang làm gì khi nó bị đóng?"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "Địa chỉ email của bạn"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Chỉ dùng để trả lời bạn."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Bắt buộc."
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "Nhật ký gửi kèm báo cáo"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "Hãy cho biết chuyện gì đã xảy ra."
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "Hãy rút ngắn phần mô tả còn tối đa {limit} ký tự. Hiện tại là {count} ký tự."
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Hãy nhập địa chỉ email để thư trả lời đến được với bạn."
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "Hãy nhập địa chỉ email dạng ten@example.com."
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "Không thể gửi thư đến địa chỉ này. Hãy kiểm tra lại."
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "Hãy thử lại sau ít phút."
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "Có lẽ đã mất kết nối. Hãy thử lại."
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "Báo cáo này có {count} lỗi"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "Không gửi được báo cáo này"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "Gửi báo cáo"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "Đang gửi báo cáo của bạn."
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "Báo cáo của bạn đã được gửi"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "Nếu có thư trả lời, thư sẽ được gửi đến {address}. Bạn có thể đóng thẻ này."
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "tagline": {
+    "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
+    "t": "Bir taşıyıcı firmanın sevkiyat masasını yönetin. Her tır, her yük ve her telefon sizin sorumluluğunuzda."
+  },
+  "summary": {
+    "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
+    "t": "Freight Fate: Dispatch, görme engelli ve az gören oyuncular için Windows, macOS ve Linux’ta oynanan sesli bir yönetim oyunu. Yeni bir taşıyıcı firmanın sevkiyat masasını yönetirsiniz: kimin neyi taşıyacağına karar verir, müşterilerinizi ve şoförlerinizi elde tutar, firmayı zarardan uzak tutarsınız."
+  },
+  "intro.1": {
+    "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
+    "t": "Freight Fate: Dispatch, görme engelli ve az gören oyuncular için sesli bir oyun. Sizi zor günler geçiren bir taşıyıcı firmanın sıcak koltuğuna oturtur; çalan her telefon, her beklenmedik kriz ve kaçırılan her teslimat firmayı batırabilir."
+  },
+  "intro.2": {
+    "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
+    "t": "Oyunu keskin metinler, müzik ve her yeni olayı haber veren masa telefonunun sert zili yürütür. Burada atari sayaçları ya da telaşlı tıklamalar yok. Zaman yalnızca siz bir şey yaptığınızda ilerler; geriye kahveniz, kayıtlarınız ve kararlarınızla baş başa kalırsınız."
+  },
+  "download": {
+    "en": "Download Freight Fate: Dispatch",
+    "t": "Freight Fate: Dispatch oyununu indirin"
+  },
+  "platforms": {
+    "en": "Windows, macOS, Linux",
+    "t": "Windows, macOS, Linux"
+  },
+  "inEnglish": {
+    "en": "The game is in English.",
+    "t": "Oyun İngilizcedir."
+  },
+  "cover.title": {
+    "en": "Cover the Freight",
+    "t": "Yükleri karşılayın"
+  },
+  "cover.body": {
+    "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
+    "t": "Sözleşmeli müşterileriniz yarının yüklerini bir gün önceden gönderir ve hiçbir şeyi unutmaz, kolay kolay affetmez."
+  },
+  "cover.commitments": {
+    "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
+    "t": "<b>Sözünüzü tutun:</b> Zamanında teslim ederseniz size makul ücretlerle düzenli yük verirler. Reddeder ya da teslimat aralığını kaçırırsanız sessizce hacmi azaltır, sonunda hesabı tamamen çekerler."
+  },
+  "cover.spot": {
+    "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
+    "t": "<b>Spot piyasada şansınızı deneyin:</b> Komisyoncular panonun geri kalanını ucuz spot yüklerle ve bolca kabadayılıkla doldurur. Daha iyi bir ücret için zorlarsanız kârınızı artırabilir ya da yükün, onu üç kuruşa taşıyacak kadar çaresiz bir firmaya gittiğini görebilirsiniz."
+  },
+  "drivers.title": {
+    "en": "Know Your Drivers",
+    "t": "Şoförlerinizi tanıyın"
+  },
+  "drivers.body": {
+    "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
+    "t": "Hiçbir şoför bir diğerine benzemez ve kusurlarını ancak üç eyalet ötede yolda kaldıklarında öğrenirsiniz. Biri hep gazdadır, kayda saatte 80 mil yazar ve hız cezalarını hatıra gibi biriktirir. Bir diğeri kilise kadar güvenlidir ama on iki saat boyunca telsizden ses vermez. Kimi Kuzeydoğu’ya hiç gitmek istemez, kimi frigorifik dorse çekmez. Onlara adil mil verin ve ailelerinin yanına döndürün, size sadık kalırlar. Onları tüketir ya da maaşsız bekletirseniz pazar akşamına kadar masanızda iki haftalık bir istifa bildirimi bulursunuz."
+  },
+  "legal.title": {
+    "en": "Stay Legal (Or Gamble at the Scales)",
+    "t": "Yasalara uyun (ya da kantarda kumar oynayın)"
+  },
+  "legal.body": {
+    "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
+    "t": "Çalışma ve dinlenme süreleri kuralları gerçek kurallardır: 11 saat sürüş, 14 saatlik iş günü ve 8 günde 70 saat. Bir şoförün saati dolduğunda ve sıkışık bir teslimat söz konusu olduğunda seçim sizindir: onu durdurup zararı göze alırsınız ya da yine de sürmesini söyleyip kantar istasyonuna takılmaması için dua edersiniz. Denetimler, seyir defteri ihlalleri ve askıya alınan ehliyetler güvenlik puanınıza puan ekler. Puan fazla yükselirse DOT denetçileri ellerinde klipsli dosyalar ve kötü haberlerle kapınıza dayanır."
+  },
+  "phone.title": {
+    "en": "Answer the Phone",
+    "t": "Telefonu açın"
+  },
+  "phone.body": {
+    "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
+    "t": "Sabahki sevkiyat planı öğlene kadar çöpe gider. Masa telefonu çalar ve yeni bir kaos dalgası getirir: I-80’de tipide bir tır arızalanmıştır, bir gönderici şoförünüzü rampada saatlerce ücretsiz bekletmektedir ya da bir komisyoncu hemen bir tır isteyen acil ve iyi ödeyen bir yükle arar. Her kesinti bir karar ister, her cevabın bir bedeli vardır."
+  },
+  "money.title": {
+    "en": "Make the Money Work",
+    "t": "Parayı döndürün"
+  },
+  "money.body": {
+    "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
+    "t": "Yük, teslim edildiği gün para getirmez. Komisyoncular ve müşteriler bir faturayı ödemek için otuz gün ya da daha fazla bekler. Ama mazot, şoför maaşları, aylık tır taksitleri, sigorta ve terminal kirası beklemez."
+  },
+  "money.factor": {
+    "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
+    "t": "Faturalarınızı bir faktoring şirketine satarak her faturadan bir pay karşılığında parayı yarın alın."
+  },
+  "money.hold": {
+    "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
+    "t": "Tam ödemeyi bekleyin ve aradaki boşluğu bankanın kredi limitiyle kapatın. Yalnız limiti koca bir ay boyunca dolu tutmayın, yoksa banka krediyi geri çağırır ve kapılara kilit vurur."
+  },
+  "grow.title": {
+    "en": "Grow the Carrier",
+    "t": "Firmayı büyütün"
+  },
+  "grow.body": {
+    "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
+    "t": "Her pazar haftalık karnenizle kapanır. İtibarınız zahmetle yükseldikçe büyük göndericiler satış aramalarınıza cevap vermeye başlar, sadık müşteriler kârlı özel hatlar önerir ve sonunda yeni bir şehirde ikinci bir terminal açabilirsiniz."
+  },
+  "grow.crew": {
+    "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
+    "t": "<b>Ekibinizi getirin:</b> <ff>Freight Fate</ff> oyununda yol yaptınız mı? Deneyimli şoförlerinizi mevcut kariyer dosyalarınızdan doğrudan aktarıp yeni sevkiyat kadronuzun belkemiği yapın."
+  },
+  "links.title": {
+    "en": "Links",
+    "t": "Bağlantılar"
+  },
+  "links.freightFate": {
+    "en": "Freight Fate, the driving game",
+    "t": "Sürüş oyunu Freight Fate"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub deposu"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Sorun bildirin"
+  },
+  "downloads.title": {
+    "en": "Freight Fate: Dispatch Downloads",
+    "t": "Freight Fate: Dispatch indirmeleri"
+  },
+  "downloads.description": {
+    "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
+    "t": "Freight Fate: Dispatch oyununu Windows, Apple Silicon’lı macOS ya da Linux için indirin."
+  },
+  "downloads.unzip": {
+    "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
+    "t": "Windows’ta oyunu Program Files dışında bir yere çıkarın. Oyun kariyerlerinizi kendi klasöründe tutar ve Windows oraya yazmasına izin vermez."
+  }
+}

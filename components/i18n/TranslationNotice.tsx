@@ -28,7 +28,8 @@ export function translationReportUrl(locale: Locale, pathname: string): string {
   const params = new URLSearchParams({
     template: "translation.yml",
     language: FORM_LANGUAGE[locale] ?? "Another language",
-    where: `${SITE_URL}${pathname}`,
+    // A problem report's code opens its draft, so it stays out of a public issue.
+    where: `${SITE_URL}${pathname.replace(/\/report\/[0-9a-f]{40}$/, "/report")}`,
   });
   return `https://github.com/orinks-games/freight-fate/issues/new?${params.toString()}`;
 }

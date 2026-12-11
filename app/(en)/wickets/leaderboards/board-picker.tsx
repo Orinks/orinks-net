@@ -3,9 +3,10 @@
 import { useEffect, useState, type MouseEvent } from "react";
 import { hasRelaxed, type BoardPace, type Period, type WicketsBoard } from "@/lib/wickets-leaderboards";
 import { periodEnd, periodKey } from "@/lib/wickets-leaderboards/periods";
-import { ALL_GAMES, STEP, boardId, boardTime, oldest, whenPhrase, type Choice } from "@/lib/wickets-leaderboards/choice";
+import { ALL_GAMES, boardId, boardTime, oldest, type Choice } from "@/lib/wickets-leaderboards/choice";
 import { overview } from "@/lib/wickets-leaderboards/overview";
 import { BoardTable } from "./board-table";
+import { useBoardT, type BoardKey, type BoardTranslator } from "./board-text";
 import { OverviewTable } from "./overview-table";
 
 /** A game and the boards the page has already read: every one on the
@@ -22,29 +23,24 @@ export type PickerGame = {
   boards: Record<string, Partial<Record<BoardPace, WicketsBoard>>>;
 };
 
-export const PERIOD_LABELS: Record<Period, string> = {
-  daily: "Today",
-  weekly: "This week",
-  monthly: "This month",
-};
+const PERIODS: Period[] = ["daily", "weekly", "monthly"];
 
-const PERIODS = Object.keys(PERIOD_LABELS) as Period[];
-
-export const PACE_LABELS: Record<BoardPace, string> = {
-  main: "Normal and Quick",
-  relaxed: "Relaxed",
-};
-
-const PACES = Object.keys(PACE_LABELS) as BoardPace[];
+const PACES: BoardPace[] = ["main", "relaxed"];
 
 const focusRing = "focus:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2";
 const button = `inline-flex min-h-10 items-center justify-center rounded-md border border-line-strong px-4 py-2 font-semibold text-ink hover:bg-paper ${focusRing}`;
 const pressedButton = `inline-flex min-h-10 items-center justify-center rounded-md border border-action bg-action px-4 py-2 font-semibold text-white ${focusRing}`;
 
 /** "Safecracker, today" or "Sonar Dive, December 1, Relaxed pace". */
-export function boardTitle(game: PickerGame, choice: { period: Period; ago: number }, pace: BoardPace, now: number) {
-  const when = whenPhrase(choice, now);
-  return hasRelaxed(game, choice.period) && pace === "relaxed" ? `${game.name}, ${when}, Relaxed pace` : `${game.name}, ${when}`;
+export function boardTitle(
+  game: PickerGame,
+  choice: { period: Period; ago: number },
+  pace: BoardPace,
+  now: number,
+  bt: BoardTranslator,
+) {
+  const values = { game: game.name, when: bt.when(choice, now) };
+  return bt.rich(hasRelaxed(game, choice.period) && pace === "relaxed" ? "board.titleRelaxed" : "board.title", values);
 }
 
 /** The game picker, the board buttons and the board they choose. It is a
@@ -57,7 +53,17 @@ function kindOf(game: string, period: Period, pace: BoardPace) {
   return `${game}-${period}${pace === "relaxed" ? "-relaxed" : ""}`;
 }
 
-export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: Choice }) {
+export function BoardPicker({
+  games,
+  initial,
+  action = "/wickets/leaderboards",
+}: {
+  games: PickerGame[];
+  initial: Choice;
+  /** The page's own address, for the buttons without scripts. */
+  action?: string;
+}) {
+  const bt = useBoardT();
   const [choice, setChoice] = useState(initial);
   const [read, setRead] = useState<Record<string, Read>>({});
   // A game not in the list (one not out yet, for a player who is not its
@@ -106,17 +112,18 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
     };
   }, [missingKey, choice.period, choice.ago]);
 
-  const title = game ? boardTitle(game, choice, pace, now) : `All games, ${whenPhrase(choice, now)}`;
+  const title = game ? boardTitle(game, choice, pace, now, bt) : bt.t("board.titleAll", { when: bt.when(choice, now) });
   let body;
   if (failed) {
-    body = <p>The scores could not be read. Try again later.</p>;
+    body = <p>{bt.t("board.failed")}</p>;
   } else if (missing.length > 0) {
-    body = <p>Reading the scores…</p>;
+    body = <p>{bt.t("board.reading")}</p>;
   } else if (game) {
-    body = <BoardTable board={shown[0].board!} ended={ended} labelledBy="leaderboard-title" />;
+    body = <BoardTable board={shown[0].board!} bt={bt} ended={ended} labelledBy="leaderboard-title" />;
   } else {
     body = (
       <OverviewTable
+        bt={bt}
         endsAt={shown[0].board!.endsAt}
         ended={ended}
         labelledBy="leaderboard-title"
@@ -143,11 +150,11 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
   }
 
   return (
-    <form action="/wickets/leaderboards" method="get">
+    <form action={action} method="get">
       <div className="flex flex-wrap items-end gap-6">
         <div>
           <label className="block font-semibold text-ink" htmlFor="leaderboard-game">
-            Game
+            {bt.t("board.game")}
           </label>
           <select
             className={`mt-2 rounded-md border border-line-strong bg-white px-3 py-2 text-ink ${focusRing}`}
@@ -156,9 +163,9 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
             onChange={(event) => choose({ ...choice, game: event.target.value })}
             value={game?.id ?? ALL_GAMES}
           >
-            <option value={ALL_GAMES}>All games</option>
+            <option value={ALL_GAMES}>{bt.t("board.allGames")}</option>
             {games.map((g) => (
-              <option key={g.id} value={g.id}>
+              <option key={g.id} lang={bt.english ? undefined : "en"} value={g.id}>
                 {g.name}
               </option>
             ))}
@@ -168,7 +175,7 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
             the page reads the last value of each. */}
         <input name="board" type="hidden" value={choice.period} />
         <input name="ago" type="hidden" value={choice.ago} />
-        <div aria-label="Board" className="flex flex-wrap gap-3" role="group">
+        <div aria-label={bt.t("board.group")} className="flex flex-wrap gap-3" role="group">
           {PERIODS.map((period) => (
             <button
               aria-pressed={choice.period === period && choice.ago === 0}
@@ -179,26 +186,26 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
               type="submit"
               value={period}
             >
-              {PERIOD_LABELS[period]}
+              {bt.t(`board.period.${period}` as BoardKey)}
             </button>
           ))}
         </div>
-        <div aria-label="Earlier boards" className="flex flex-wrap gap-3" role="group">
+        <div aria-label={bt.t("board.earlier")} className="flex flex-wrap gap-3" role="group">
           <Step
             disabled={choice.ago >= furthest}
-            label={`Previous ${STEP[choice.period]}`}
+            label={bt.t(`board.previous.${choice.period}` as BoardKey)}
             onPress={(event) => press(event, { ...choice, game: game?.id ?? ALL_GAMES, ago: choice.ago + 1 })}
             value={choice.ago + 1}
           />
           <Step
             disabled={choice.ago === 0}
-            label={`Next ${STEP[choice.period]}`}
+            label={bt.t(`board.next.${choice.period}` as BoardKey)}
             onPress={(event) => press(event, { ...choice, game: game?.id ?? ALL_GAMES, ago: choice.ago - 1 })}
             value={choice.ago - 1}
           />
         </div>
         {game && paced ? (
-          <div aria-label="Pace" className="flex flex-wrap gap-3" role="group">
+          <div aria-label={bt.t("board.pace")} className="flex flex-wrap gap-3" role="group">
             <input name="pace" type="hidden" value={pace} />
             {PACES.map((p) => (
               <button
@@ -210,7 +217,7 @@ export function BoardPicker({ games, initial }: { games: PickerGame[]; initial: 
                 type="submit"
                 value={p}
               >
-                {PACE_LABELS[p]}
+                {bt.t(`board.pace.${p}` as BoardKey)}
               </button>
             ))}
           </div>

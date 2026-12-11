@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "Pratik bir eğitim filosu başlangıcı. Kısa yüklerde durak ücreti daha iyi, sevkiyat da daha kısa eğitim işlerini ve biraz daha geniş teslim süresini tercih eder. Ekipman ve olağan giderler taşıyıcı firmadan. Seviye 4'te ve sevkiyat güveni tamken, İşletme durumu ekranından başka bir taşıyıcı firmaya geçebilirsiniz."
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "daha çok kısa eğitim yükü, randevularda daha çok esneklik"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "Dengeli bir firma şoförü yolu. Tırı taşıyıcı firma verir ve bakımını yapar, yakıtı ve olağan onarımları öder, uzmanlık olmadan düzenli ücret öder."
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "dengeli sevkiyat"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "Mil odaklı bir firma başlangıcı. Mil başına taban ücret daha yüksek ama durak ücreti daha düşük; çok kısa seferler yerine düzenli bölgesel mesafeyi ödüllendirir. Sevkiyat bölge içi tahıl ve dökme yük işlerini tercih eder. Tırı yine taşıyıcı firma verir ve bakımını yapar."
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "daha çok bölge içi hat, daha çok uzun hat"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "Performansa duyarlı bir firma başlangıcı. Zamanında biten seferler daha iyi kazandırır, ama garanti taban ücret daha düşük. Sevkiyat daha uzun ve daha değerli hatları tercih eder. Ekipman, yetki belgesi, sigorta, yakıt ve onarımlar yine taşıyıcı firmadan."
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "daha çok uzun hat"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "çift dorse ehliyet eki"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "açık kasa yük bağlama sertifikası"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "tehlikeli madde ehliyet eki"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "ağır yük sertifikası"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "yüksek değerli yük sertifikası"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "LCV sertifikası"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "manuel vites eğitimi"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "frigorifik sertifikası"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "tanker aracı ehliyet eki"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "TWIC liman kartı"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "standart saha"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "seçkin filo"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "garajda ilk seçim"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "bölgesel filo"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "uzun yol filosu"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "otomotiv parçaları"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "dökme malzemeler"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "elektronik"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "tarım girdileri"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "tahıl"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "kargo yükü"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "Ein praktischer Start in einer Ausbildungsflotte. Auf kurzen Aufträgen gibt es mehr Geld pro Haltepunkt, und die Disposition gibt dir eher kürzere Ausbildungsfahrten mit etwas mehr Zeit bis zum Liefertermin. Ausrüstung und laufende Kosten zahlt die Spedition. Ab Level 4 und mit vollem Vertrauen der Disposition kannst du unter Geschäftsstatus zu einer anderen Spedition wechseln."
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "mehr kurze Ausbildungsaufträge, mehr Spielraum bei Terminen"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "Ein ausgewogener Weg als angestellter Fahrer. Die Spedition stellt und wartet die Zugmaschine, zahlt Kraftstoff und laufende Reparaturen und zahlt stetigen Lohn ohne besonderen Schwerpunkt."
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "ausgewogene Disposition"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "Ein Start als Angestellter mit Fokus auf Meilen. Der Mindestlohn pro Meile ist höher, aber es gibt weniger Geld pro Haltepunkt, also lohnen sich stetige regionale Meilen mehr als sehr kurze Fahrten. Die Disposition gibt dir eher Getreide- und Schüttgutfahrten in derselben Region. Die Spedition stellt und wartet weiterhin die Zugmaschine."
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "mehr Strecken in derselben Region, mehr längere Strecken"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "Ein leistungsabhängiger Start als Angestellter. Pünktliche Fahrten zahlen besser, aber der garantierte Mindestlohn ist niedriger. Die Disposition gibt dir eher längere und hochwertigere Strecken. Die Spedition stellt weiterhin Ausrüstung, Lizenz, Versicherung, Kraftstoff und Reparaturen."
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "mehr längere Strecken"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "Zusatzberechtigung Doppelauflieger"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "Zertifikat für Ladungssicherung auf dem Pritschenauflieger"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "Zusatzberechtigung Gefahrgut"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "Schwerlast-Zertifikat"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "Zertifikat für hochwertige Fracht"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "LCV-Zertifikat"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "Schulung für Schaltgetriebe"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "Kühlfracht-Zertifikat"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "Zusatzberechtigung Tankfahrzeug"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "TWIC-Hafenkarte"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "Hof-Standard"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "Premiumflotte"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "erste Wahl auf dem Hof"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "Regionalflotte"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "Fernverkehrsflotte"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "Autoteile"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "Schüttgut"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "Elektronik"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "landwirtschaftliche Betriebsmittel"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "Getreide"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "Paketfracht"
+  }
+}

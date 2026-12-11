@@ -20,7 +20,7 @@ export type FreightFateCarrier = {
   favoredFreight: string[];
 };
 
-type TrainingRow = { label: string; level?: number; tier: string };
+type TrainingRow = { key: string; label: string; level?: number; tier: string };
 
 const CARRIER_ROWS = invariants.carriers as Record<string, Omit<FreightFateCarrier, "key">>;
 
@@ -34,28 +34,41 @@ export const FREIGHT_FATE_FLEET_TIERS: readonly { minLevel: number; label: strin
 // game keeps its title fork and the buy-in level in lockstep.
 export const FREIGHT_FATE_BUY_IN_LEVEL: number = invariants.companyRankForkLevel;
 
-const TRAINING_ROWS = Object.values(invariants.endorsements as Record<string, TrainingRow>);
+const TRAINING_ROWS: readonly TrainingRow[] = Object.entries(
+  invariants.endorsements as Record<string, Omit<TrainingRow, "key">>,
+).map(([key, row]) => ({ key, ...row }));
 
-/** Carrier-sponsored training, grouped by the level (and credential kind) it comes at. */
-export const FREIGHT_FATE_SPONSORED_TRAINING: readonly { level: number; tier: string; labels: string[] }[] = (() => {
-  const groups = new Map<string, { level: number; tier: string; labels: string[] }>();
+/**
+ * Carrier-sponsored training, grouped by the level (and credential kind) it
+ * comes at. `keys` names the same credentials as `labels`, in the same order,
+ * for the translated pages.
+ */
+export const FREIGHT_FATE_SPONSORED_TRAINING: readonly { level: number; tier: string; labels: string[]; keys: string[] }[] = (() => {
+  const groups = new Map<string, { level: number; tier: string; rows: TrainingRow[] }>();
   for (const row of TRAINING_ROWS) {
     if (row.level === undefined) continue;
     const id = `${row.level}:${row.tier}`;
-    const group = groups.get(id) ?? { level: row.level, tier: row.tier, labels: [] };
-    group.labels.push(row.label);
+    const group = groups.get(id) ?? { level: row.level, tier: row.tier, rows: [] };
+    group.rows.push(row);
     groups.set(id, group);
   }
   return [...groups.values()]
     .sort((a, b) => a.level - b.level || a.tier.localeCompare(b.tier))
-    .map((group) => ({ ...group, labels: group.labels.sort() }));
+    .map(({ level, tier, rows }) => {
+      const sorted = [...rows].sort((a, b) => (a.label < b.label ? -1 : a.label > b.label ? 1 : 0));
+      return { level, tier, labels: sorted.map((row) => row.label), keys: sorted.map((row) => row.key) };
+    });
 })();
 
-/** Credentials no carrier sponsors by level: only their own course earns them. */
-export const FREIGHT_FATE_COURSE_ONLY_TRAINING: readonly string[] = TRAINING_ROWS
+const COURSE_ONLY_ROWS = TRAINING_ROWS
   .filter((row) => row.level === undefined)
-  .map((row) => row.label)
-  .sort((a, b) => a.localeCompare(b));
+  .sort((a, b) => a.label.localeCompare(b.label));
+
+/** Credentials no carrier sponsors by level: only their own course earns them. */
+export const FREIGHT_FATE_COURSE_ONLY_TRAINING: readonly string[] = COURSE_ONLY_ROWS.map((row) => row.label);
+
+/** The same credentials as FREIGHT_FATE_COURSE_ONLY_TRAINING, by key, in the same order. */
+export const FREIGHT_FATE_COURSE_ONLY_TRAINING_KEYS: readonly string[] = COURSE_ONLY_ROWS.map((row) => row.key);
 
 /** Carriers an owner-operator start is leased on to (start options with no wage plan). */
 export const FREIGHT_FATE_OWNER_OPERATOR_START_CARRIERS: readonly string[] = [

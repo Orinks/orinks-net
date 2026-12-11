@@ -1,0 +1,58 @@
+{
+  "saltwake.tagline": {
+    "en": "A watersports roguelite where the sea remembers.",
+    "t": "Рогалик о водных видах спорта, где море помнит."
+  },
+  "saltwake.summary": {
+    "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
+    "t": "Saltwake — аудио-рогалик о водных видах спорта для незрячих и слабовидящих игроков для Windows, macOS и Linux. Вас выносит на берег в Greywater Quay без памяти и с привычкой не тонуть, и вы выходите в приливы: заплывы по открытой воде, полные гонок на лодках, слаломов на гидроцикле, фридайвинга, переходов через шторм, рыбалки и спасательных операций. Каждый заплыв углубляет историю размером с роман о затонувшем городке, пропавшем пароме и долге, который море ждёт с вас получить."
+  },
+  "saltwake.status": {
+    "en": "Stable releases and developer snapshots are available.",
+    "t": "Доступны стабильные версии и снапшоты для разработчиков."
+  },
+  "saltwake.feature.1": {
+    "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
+    "t": "Шесть водных состязаний, где вас ведут звуки, разнесённые по стереопанораме, у каждого есть озвученная пара: гонки, слалом, ныряние, переходы через шторм, рыбалка и спасательная буксировка."
+  },
+  "saltwake.feature.2": {
+    "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
+    "t": "Структура рогалика, в которой ни один заплыв не пропадает зря: ветвящиеся морские карты, бонусы на заплыв, четыре региона с боссами и обломки, которые сохраняют половину добычи, пока история сохраняет всё."
+  },
+  "saltwake.feature.3": {
+    "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
+    "t": "Детектив в трёх актах, рассказанный от заплыва к заплыву в более чем сотне сцен, с шестью персонажами, чьи истории растут вместе с вашей славой, делами и визитами."
+  },
+  "saltwake.feature.4": {
+    "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
+    "t": "Саундтрек из восемнадцати треков и все звуковые эффекты, синтезированные кодом, так что весь звук можно воспроизвести из исходников."
+  },
+  "saltwake.feature.5": {
+    "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
+    "t": "Постоянный прогресс: уровни славы, открывающие более глубокие воды, шесть судов, постоянное снаряжение и отметки сложности после победы."
+  },
+  "saltwake.feature.6": {
+    "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
+    "t": "Портативность изначально: сохранения лежат в папке самой игры. Распакуйте и играйте, без установщика."
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Репозиторий на GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Сообщить о проблеме"
+  },
+  "downloads.intro": {
+    "en": "Stable releases and developer snapshots for Saltwake.",
+    "t": "Стабильные версии и снапшоты для разработчиков Saltwake."
+  },
+  "downloads.body": {
+    "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
+    "t": "Берите стабильную версию для обычных приливов или выберите снапшот для разработчиков, если хотите получить новые возможности и исправления раньше, чем они попадут в стабильную версию. Версии для Windows и macOS портативные: распакуйте и играйте, установщик не нужен."
+  },
+  "downloads.linux": {
+    "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
+    "t": "В Linux выберите загрузку <b>Linux AppImage</b>. Она работает в любом современном дистрибутиве, включая Fedora, Ubuntu, Arch и openSUSE. Сделайте файл исполняемым и запустите его. Игра обновляет себя сама изнутри AppImage. Архив tar для Linux тоже остаётся, если вам удобнее папка, которую вы распаковываете сами."
+  }
+}

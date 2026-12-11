@@ -16,6 +16,7 @@ import {
   parseReport,
   PER_ADDRESS_PER_DAY,
   PER_DAY,
+  reportErrorEnglish,
   reportFromDraft,
   takesApp,
   type ProblemReport,
@@ -361,7 +362,14 @@ export function createSendHandler(deps: Deps) {
     }
     const parsed = parseFormSubmission(body);
     if (!parsed.ok) {
-      return Response.json({ error: parsed.error, ...(parsed.field ? { field: parsed.field } : {}) }, { status: parsed.status });
+      return Response.json(
+        {
+          error: parsed.error,
+          ...(parsed.field ? { field: parsed.field } : {}),
+          ...(parsed.code ? { code: parsed.code } : {}),
+        },
+        { status: parsed.status },
+      );
     }
     const env = mailEnv();
     if (!env) return refuse(503, "problem reports are not set up on this server");
@@ -369,7 +377,7 @@ export function createSendHandler(deps: Deps) {
       const domain = parsed.submission.reply_to.slice(parsed.submission.reply_to.lastIndexOf("@") + 1);
       if ((await deps.takesMail(domain)) === false) {
         return Response.json(
-          { error: "Email cannot be delivered to that address. Check it.", field: "reply_to" },
+          { error: reportErrorEnglish("replyTo.undeliverable"), field: "reply_to", code: "replyTo.undeliverable" },
           { status: 422 },
         );
       }

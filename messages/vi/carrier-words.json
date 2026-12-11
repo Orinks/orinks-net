@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "Khởi đầu thực tế tại đội xe đào tạo. Phụ cấp điểm dừng tốt hơn trên các chuyến ngắn, điều phối ưu tiên việc tập lái ngắn ngày với hạn giao hàng rộng rãi hơn một chút. Xe cộ và chi phí định kỳ vẫn do hãng lo. Lên cấp 4 với tín nhiệm điều phối đầy đủ, mục Tình trạng kinh doanh cho phép bạn chuyển sang hãng vận tải khác."
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "nhiều chuyến ngắn tập lái hơn, thời gian hẹn giao rộng rãi hơn"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "Lộ trình tài xế hãng cân bằng. Hãng sẽ cấp và bảo dưỡng xe đầu kéo, trả tiền dầu và sửa chữa định kỳ, cùng mức lương ổn định, không thiên hẳn về mảng nào."
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "điều phối cân bằng"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "Khởi đầu tài xế hãng thiên về số dặm. Lương sàn mỗi dặm cao hơn nhưng phụ cấp điểm dừng thấp hơn, nên có lợi khi chạy tuyến vùng đều đặn hơn là chạy chặng quá ngắn. Điều phối ưu tiên chở ngũ cốc và hàng rời trong vùng. Hãng vẫn cấp và bảo dưỡng xe đầu kéo."
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "nhiều tuyến trong vùng hơn, nhiều tuyến đường dài hơn"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "Khởi đầu tài xế hãng ăn theo hiệu suất. Chuyến giao đúng giờ trả công hậu hĩnh hơn nhưng mức sàn bảo đảm thấp hơn. Điều phối ưu tiên các tuyến đường dài và hàng giá trị cao. Hãng vẫn lo xe cộ, giấy phép vận tải, bảo hiểm, tiền dầu và sửa chữa."
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "nhiều tuyến đường dài hơn"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "hạng bổ sung CDL rơ-moóc đôi"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "chứng chỉ đào tạo chằng buộc hàng sàn phẳng"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "hạng bổ sung CDL hàng nguy hiểm"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "chứng chỉ đào tạo chở hàng siêu trường siêu trọng"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "chứng chỉ đào tạo chở hàng giá trị cao"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "chứng chỉ đào tạo LCV"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "khóa đào tạo lái xe số sàn"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "chứng chỉ đào tạo chở hàng lạnh"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "hạng bổ sung CDL xe bồn"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "thẻ ra vào cảng TWIC"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "đội xe tiêu chuẩn bãi"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "đội xe cao cấp"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "dàn xe tuyển chọn của bãi"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "đội xe nội vùng"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "đội xe đường dài"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "phụ tùng ô tô"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "vật liệu rời"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "thiết bị điện tử"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "vật tư nông nghiệp"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "ngũ cốc"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "hàng bưu kiện"
+  }
+}
