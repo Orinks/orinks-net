@@ -1,59 +1,39 @@
 {
-  "tagline": {
+  "saltwake.tagline": {
     "en": "A watersports roguelite where the sea remembers.",
     "t": "Ein Wassersport-Roguelite, in dem sich das Meer erinnert."
   },
-  "summary": {
+  "saltwake.summary": {
     "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
     "t": "Saltwake ist ein Audio-Wassersport-Roguelite für blinde und sehbehinderte Spieler, für Windows, macOS und Linux. Du wirst ohne Erinnerung und mit der Angewohnheit, nicht zu ertrinken, in Greywater Quay angespült und brichst zu Gezeiten auf: Fahrten übers offene Wasser voller Bootsrennen, Jetski-Slaloms, Freitauchgängen, Sturmüberfahrten, Angeln und Rettungen. Jede Fahrt vertieft eine Geschichte im Umfang eines Romans über eine versunkene Stadt, eine verschollene Fähre und die Schuld, die du beim Meer begleichen sollst."
   },
-  "status": {
+  "saltwake.status": {
     "en": "Stable releases and developer snapshots are available.",
     "t": "Stabile Versionen und Entwickler-Snapshots sind verfügbar."
   },
-  "features.1": {
+  "saltwake.feature.1": {
     "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
     "t": "Sechs Wassersport-Wettbewerbe, gesteuert von Klängen im Stereopanorama, jeweils mit gesprochenem Gegenstück: Rennen, Slalom, Tauchen, Sturmfahrten, Angeln und Abschleppen bei Rettungen."
   },
-  "features.2": {
+  "saltwake.feature.2": {
     "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
     "t": "Ein Roguelite-Aufbau, in dem keine Fahrt verschwendet ist: verzweigte Seekarten, Boni für jede Fahrt, vier Regionen mit Bossen und ein Wrack, das die Hälfte deiner Bergung sichert, während die Geschichte alles behält."
   },
-  "features.3": {
+  "saltwake.feature.3": {
     "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
     "t": "Ein Mysterium in drei Akten, erzählt über die Fahrten hinweg in mehr als hundert Szenen, mit sechs Figuren, deren Geschichten mit deinem Ansehen, deinen Taten und deinen Besuchen wachsen."
   },
-  "features.4": {
+  "saltwake.feature.4": {
     "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
     "t": "Ein Soundtrack mit achtzehn Stücken und jeder Soundeffekt aus Code synthetisiert, sodass sich der gesamte Ton aus dem Quellcode erzeugen lässt."
   },
-  "features.5": {
+  "saltwake.feature.5": {
     "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
     "t": "Dauerhafter Fortschritt: Ansehensstufen, die tieferes Wasser öffnen, sechs Boote, dauerhafte Ausrüstung und Schwierigkeitsmarken nach dem Sieg."
   },
-  "features.6": {
+  "saltwake.feature.6": {
     "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
     "t": "Von Grund auf portabel: Spielstände liegen im eigenen Ordner des Spiels. Entpacken und spielen, kein Installer."
-  },
-  "downloadsButton": {
-    "en": "Downloads",
-    "t": "Downloads"
-  },
-  "inEnglish": {
-    "en": "The game is in English.",
-    "t": "Das Spiel ist auf Englisch."
-  },
-  "highlights": {
-    "en": "Highlights",
-    "t": "Höhepunkte"
-  },
-  "statusTitle": {
-    "en": "Status",
-    "t": "Stand"
-  },
-  "links.title": {
-    "en": "Links",
-    "t": "Links"
   },
   "links.github": {
     "en": "GitHub repository",
@@ -62,10 +42,6 @@
   "links.issues": {
     "en": "Report an issue",
     "t": "Problem melden"
-  },
-  "downloads.title": {
-    "en": "Saltwake Downloads",
-    "t": "Downloads für Saltwake"
   },
   "downloads.intro": {
     "en": "Stable releases and developer snapshots for Saltwake.",
@@ -78,9 +54,5 @@
   "downloads.linux": {
     "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
     "t": "Wähle unter Linux den Download <b>Linux AppImage</b>. Er läuft auf jeder aktuellen Distribution, darunter Fedora, Ubuntu, Arch und openSUSE. Mach die Datei ausführbar und starte sie. Das Spiel aktualisiert sich selbst innerhalb des AppImage. Das Linux-Tar-Archiv gibt es weiterhin, wenn du lieber einen Ordner selbst entpackst."
-  },
-  "downloads.back": {
-    "en": "Back to Saltwake",
-    "t": "Zurück zu Saltwake"
   }
 }

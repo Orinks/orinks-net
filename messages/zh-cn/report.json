@@ -1,0 +1,106 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "报告问题"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "报告问题"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "报告 {app} 的问题"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "这个链接已过期，或者报告已经发出。要发送新的报告，请在游戏里再次选择“报告问题”，或者<contact>通过联系表单写信</contact>。"
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "版本 {version}。"
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "版本 {version}，上次运行时意外关闭。"
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "发生了什么"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "你做了什么？原本期望发生什么？"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "它关闭时你在做什么？"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "你的邮箱地址"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "只用于回复你。"
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "必填。"
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "随报告发送的日志"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "请说明发生了什么。"
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "请把描述缩短到 {limit} 个字符以内。现在是 {count} 个。"
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "请填写邮箱地址，这样回复才能送到你手里。"
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "请填写像 name@example.com 这样的邮箱地址。"
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "这个地址收不到邮件。请检查一下。"
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "请稍后再试。"
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "网络连接可能断了。请再试一次。"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "这份报告有 {count} 个问题"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "这份报告没能发出"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "发送报告"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "正在发送你的报告。"
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "你的报告已发出"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "如有回复，会发到 {address}。现在可以关闭这个标签页了。"
+  }
+}

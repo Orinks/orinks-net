@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { lang } = await params;
   if (!isTranslatedLocale(lang)) return {};
   return {
-    title: getTranslator(lang, "saltwake")("downloads.title"),
+    title: getTranslator(lang, "projects")("downloadsPage.title", { project: "Saltwake" }),
     alternates: languageAlternates("/saltwake/downloads"),
   };
 }

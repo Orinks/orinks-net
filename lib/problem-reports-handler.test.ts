@@ -265,19 +265,34 @@ describe("POST /api/problem-reports/<code>", () => {
     const d = withDraft({ takesMail: async (domain) => domain !== "nowhere.invalid" });
     const send = createSendHandler(d);
     expect(await (await send(submit({ description: " ", omit: [] }), code)).json()).toEqual({
+      code: "description.missing",
       error: "Say what happened.",
       field: "description",
     });
     expect(await (await send(submit({ description: "x", reply_to: "", omit: [] }), code)).json()).toEqual({
+      code: "replyTo.missing",
       error: "Enter your email address so a reply can reach you.",
       field: "reply_to",
     });
-    expect(await (await send(submit({ description: "x", reply_to: "nobody", omit: [] }), code)).json()).toMatchObject({
+    expect(await (await send(submit({ description: "x", reply_to: "nobody", omit: [] }), code)).json()).toEqual({
+      code: "replyTo.invalid",
+      error: "Enter an email address like name@example.com.",
       field: "reply_to",
     });
     const noMail = await send(submit({ description: "x", reply_to: "me@nowhere.invalid", omit: [] }), code);
     expect(noMail.status).toBe(422);
-    expect(await noMail.json()).toMatchObject({ field: "reply_to" });
+    expect(await noMail.json()).toEqual({
+      code: "replyTo.undeliverable",
+      error: "Email cannot be delivered to that address. Check it.",
+      field: "reply_to",
+    });
+    const long = await send(submit({ description: "é".repeat(20_001), reply_to: "me@example.com", omit: [] }), code);
+    expect(long.status).toBe(413);
+    expect(await long.json()).toEqual({
+      code: "description.long",
+      error: "Shorten what happened to 20,000 characters or fewer. It is 20,001 now.",
+      field: "description",
+    });
     expect((await send(new Request(`https://orinks.net/api/problem-reports/${code}`, { method: "POST", body: "{" }), code)).status).toBe(400);
     // Every refusal above left the draft for the next try.
     expect((await send(submit({ description: "x", reply_to: "me@example.com", omit: [] }), code)).status).toBe(202);

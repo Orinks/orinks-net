@@ -1,22 +1,278 @@
 {
+  "page.title": {
+    "en": "Projects",
+    "t": "Projeler"
+  },
+  "page.intro": {
+    "en": "Desktop apps for weather, file transfers, internet radio, clocks, and API documentation.",
+    "t": "Hava durumu, dosya aktarımı, internet radyosu, saat ve API belgeleri için masaüstü uygulamaları."
+  },
+  "page.downloads": {
+    "en": "Downloads and releases",
+    "t": "İndirmeler ve sürümler"
+  },
+  "landing.downloads": {
+    "en": "Downloads",
+    "t": "İndirmeler"
+  },
+  "landing.manual": {
+    "en": "User manual",
+    "t": "Kullanım kılavuzu"
+  },
+  "landing.highlights": {
+    "en": "Highlights",
+    "t": "Öne çıkanlar"
+  },
+  "landing.status": {
+    "en": "Status",
+    "t": "Durum"
+  },
+  "landing.links": {
+    "en": "Links",
+    "t": "Bağlantılar"
+  },
+  "landing.englishOnly": {
+    "en": "{project} is available in English only.",
+    "t": "{project} yalnızca İngilizce olarak sunuluyor."
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub deposu"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Sorun bildirin"
+  },
+  "links.orinksGithub": {
+    "en": "Orinks on GitHub",
+    "t": "GitHub’da Orinks"
+  },
+  "downloadsPage.title": {
+    "en": "{project} Downloads",
+    "t": "{project} indirmeleri"
+  },
+  "downloadsPage.back": {
+    "en": "Back to {project}",
+    "t": "{project} sayfasına dönün"
+  },
+  "downloadsPage.unavailable": {
+    "en": "Public downloads are not available for {project} yet. The project page will link current builds here when there is a release ready to share.",
+    "t": "{project} için henüz herkese açık bir indirme yok. Paylaşılmaya hazır bir sürüm olduğunda proje sayfası güncel sürümlerin bağlantılarını burada verecek."
+  },
   "accessiweather.tagline": {
     "en": "A free desktop weather app. For the casual check-in or the deep dive.",
     "t": "Ücretsiz bir masaüstü hava durumu uygulaması. Hızlı bir bakış için de, ayrıntılı inceleme için de."
+  },
+  "accessiweather.summary": {
+    "en": "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
+    "t": "AccessiWeather; tahminleri, uyarıları ve ayrıntılı hava verilerini Windows, macOS ve Linux için tek bir açık kaynaklı masaüstü uygulamasında toplar. Her şey birbirinden net biçimde ayrılmış bölümlerde durur, böylece ihtiyacınız olana doğrudan gidersiniz."
+  },
+  "accessiweather.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Kararlı sürümler ve gecelik sürümler sunuluyor."
+  },
+  "accessiweather.feature.1": {
+    "en": "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
+    "t": "Anlık hava durumu, günlük ve saatlik tahminler ve şiddetli hava uyarıları, yolunuza çıkmayan ayrı bölümlerde."
+  },
+  "accessiweather.feature.2": {
+    "en": "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
+    "t": "National Weather Service, Open-Meteo ve Pirate Weather ile ABD ve dünyanın geri kalanı; Otomatik mod bölgeniz için en iyi kaynakları birleştirir."
+  },
+  "accessiweather.feature.3": {
+    "en": "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
+    "t": "Hava durumu meraklıları için: hava kalitesi, UV indeksi, havacılık hava durumu, geçmiş hava verileri, deniz tahminleri, NOAA Weather Radio ve NWS metinlerinin tamamı için Forecaster Notes."
+  },
+  "accessiweather.feature.4": {
+    "en": "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
+    "t": "İsteğe bağlı yapay zekâ açıklamaları ve OpenRouter üzerinden Weather Assistant sohbeti; bir tahminin sade bir dille anlatılması gerektiğinde."
+  },
+  "accessiweather.feature.5": {
+    "en": "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+    "t": "İsteğe bağlı ses paketleriyle masaüstü bildirimleri, dakika dakika yağış akışı ve duruma uyum sağlayan yağmur uyarıları."
+  },
+  "accessiweather.downloads.intro": {
+    "en": "Stable releases and nightly builds for AccessiWeather.",
+    "t": "AccessiWeather için kararlı sürümler ve gecelik sürümler."
+  },
+  "accessiweather.downloads.choose": {
+    "en": "Use the stable release for the most dependable build, or choose a nightly when you want the newest fixes and are comfortable with development snapshots.",
+    "t": "En güvenilir sürümü istiyorsanız kararlı sürümü kullanın; en yeni düzeltmeleri istiyor ve geliştirme sürümlerinden çekinmiyorsanız bir gecelik sürüm seçin."
+  },
+  "accessiweather.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. AccessiWeather updates itself in place from inside the AppImage. It downloads the new version, verifies it, and restarts on its own.",
+    "t": "Linux’ta <strong>Linux AppImage</strong> indirmesini seçin. Fedora, Ubuntu, Arch ve openSUSE dahil her güncel dağıtımda çalışır. Dosyayı çalıştırılabilir yapın, sonra çalıştırın. AccessiWeather, AppImage’ın içinden kendini günceller: yeni sürümü indirir, doğrular ve kendiliğinden yeniden başlar."
+  },
+  "accessiweather.downloads.tarball": {
+    "en": "The Linux tarball remains available for Ubuntu and Debian systems. Tarball updates download and verify themselves, then tell you where the file was saved so you can install it.",
+    "t": "Linux tar.gz arşivi Ubuntu ve Debian sistemleri için sunulmaya devam ediyor. Bu arşivle güncellemeler kendini indirip doğrular, ardından kurabilmeniz için dosyanın nereye kaydedildiğini söyler."
   },
   "portkeydrop.tagline": {
     "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
     "t": "SFTP, FTP, FTPS ve WebDAV için bir masaüstü dosya aktarım istemcisi."
   },
+  "portkeydrop.summary": {
+    "en": "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
+    "t": "PortkeyDrop; SFTP, FTP, FTPS ve WebDAV için bir masaüstü istemcisidir. Sunucularınıza bağlanın, dosya taşıyın ve her aktarımı takip edin."
+  },
+  "portkeydrop.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Kararlı sürümler ve gecelik sürümler sunuluyor."
+  },
+  "portkeydrop.maintainerNote": {
+    "en": "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.",
+    "t": "PortkeyDrop’u Orinks başlattı; şimdi geliştirmesini GitHub’da yöneten Nick6489 sürdürüyor."
+  },
+  "portkeydrop.feature.1": {
+    "en": "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
+    "t": "SFTP, FTP, FTPS ve WebDAV için tek istemci; ayrı uygulamalar arasında gidip gelmeye gerek yok."
+  },
+  "portkeydrop.feature.2": {
+    "en": "Dual-pane layout for local and remote files.",
+    "t": "Yerel ve uzak dosyalar için iki bölmeli düzen."
+  },
+  "portkeydrop.feature.3": {
+    "en": "Quick Connect and Site Manager keep your saved servers a keystroke away.",
+    "t": "Quick Connect ve Site Manager sayesinde kayıtlı sunucularınız bir tuş uzağınızda."
+  },
+  "portkeydrop.feature.4": {
+    "en": "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
+    "t": "Bağlantı parolaları sisteminizin güvenli anahtarlığında saklanır, diske asla düz metin olarak yazılmaz."
+  },
+  "portkeydrop.feature.5": {
+    "en": "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+    "t": "Aktarım ilerlemesi, kuyruk ve hatalar sade, okunaklı durum metni olarak gösterilir; böylece işlerin ne durumda olduğunu her zaman bilirsiniz."
+  },
+  "portkeydrop.downloads.intro": {
+    "en": "Stable releases and nightly builds for PortkeyDrop.",
+    "t": "PortkeyDrop için kararlı sürümler ve gecelik sürümler."
+  },
+  "portkeydrop.downloads.choose": {
+    "en": "Use the stable release for regular file transfers, or choose a nightly build when you want the newest transfer and accessibility fixes.",
+    "t": "Günlük dosya aktarımları için kararlı sürümü kullanın; en yeni aktarım ve erişilebilirlik düzeltmelerini istiyorsanız bir gecelik sürüm seçin."
+  },
+  "portkeydrop.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The Linux tarball remains available for Ubuntu and Debian systems.",
+    "t": "Linux’ta <strong>Linux AppImage</strong> indirmesini seçin. Fedora, Ubuntu, Arch ve openSUSE dahil her güncel dağıtımda çalışır. Dosyayı çalıştırılabilir yapın, sonra çalıştırın. Linux tar.gz arşivi Ubuntu ve Debian sistemleri için sunulmaya devam ediyor."
+  },
   "station-scout.tagline": {
     "en": "Internet radio that remembers what you heard, when you want it to.",
     "t": "İstediğinizde dinlediklerinizi hatırlayan bir internet radyosu."
+  },
+  "station-scout.summary": {
+    "en": "Ever caught a song on an internet radio station and thought \"what was that?\" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.",
+    "t": "Hiç bir internet radyosunda bir şarkı duyup “Bu neydi?” dediniz mi? Shazam’ı açana kadar şarkı biter. Station Scout, her şarkıyı sizin yerinize kaydeden bir internet radyosu oynatıcısıdır. Radio Browser ile istasyon bulun, doğrudan bir URL yapıştırın ya da her zamanki istasyonlarınızı açın."
+  },
+  "station-scout.status": {
+    "en": "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0; Windows, macOS ve Linux için sunuluyor."
+  },
+  "station-scout.audience": {
+    "en": "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    "t": "Bir dinleme oturumunun kaydını tutmak istediğinizde takibi açın. Oturum bitince onu bilgisayarınıza kaydetmeyi ya da bir Spotify çalma listesine dönüştürmeyi seçin. Kaçırmak istemediğiniz programlar için istasyon ya da program başına zamanlayıcı kurun. Takip kendiliğinden başlar ve durur; böylece saate bakmadan sevdiğiniz internet DJ’inin setini yakalarsınız."
+  },
+  "station-scout.feature.1": {
+    "en": "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
+    "t": "Radio Browser üzerinden binlerce istasyona göz atın ya da doğrudan bir yayın URL’si yapıştırıp istediğinizi dinleyin."
+  },
+  "station-scout.feature.2": {
+    "en": "Tracking is off by default, turn it on whenever you want a listening session logged.",
+    "t": "Takip varsayılan olarak kapalıdır. Bir dinleme oturumunun kaydını tutmak istediğinizde açın."
+  },
+  "station-scout.feature.3": {
+    "en": "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
+    "t": "Takip edilen bir oturumun sonunda onu bilgisayarınıza kaydetmeyi ya da bir Spotify çalma listesine dönüştürmeyi seçin."
+  },
+  "station-scout.feature.4": {
+    "en": "Scrobbles to Last.fm in real time when you want it to.",
+    "t": "İsterseniz Last.fm’e gerçek zamanlı scrobble gönderir."
+  },
+  "station-scout.feature.5": {
+    "en": "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+    "t": "Takibi kendiliğinden başlatıp durduran istasyon ve program zamanlayıcıları; belirli bir DJ’in setini yakalamak için."
+  },
+  "station-scout.downloads.intro": {
+    "en": "Station Scout v1.0.0 builds for Windows, macOS, and Linux.",
+    "t": "Windows, macOS ve Linux için Station Scout v1.0.0."
+  },
+  "station-scout.downloads.choose": {
+    "en": "Download the Windows installer for the simplest setup, use the portable ZIP when you want a folder-based Windows build, or choose the macOS and Linux archives for those platforms.",
+    "t": "En kolay kurulum için Windows kurulum programını indirin, klasörde duran bir Windows sürümü istiyorsanız taşınabilir ZIP’i kullanın ya da macOS ve Linux için arşivleri seçin."
   },
   "accessiclock.tagline": {
     "en": "A planned Windows desktop clock.",
     "t": "Windows için planlanan bir masaüstü saati."
   },
+  "accessiclock.summary": {
+    "en": "AccessiClock is a planned Windows desktop clock that is in development.",
+    "t": "AccessiClock, geliştirilmekte olan bir Windows masaüstü saatidir."
+  },
+  "accessiclock.status": {
+    "en": "In development.",
+    "t": "Geliştiriliyor."
+  },
+  "accessiclock.audience": {
+    "en": "Planned for Windows desktop users.",
+    "t": "Windows masaüstü kullanıcıları için planlanıyor."
+  },
+  "accessiclock.feature.1": {
+    "en": "Downloads will be added after the first public build is ready.",
+    "t": "İlk herkese açık sürüm hazır olunca indirmeler eklenecek."
+  },
   "spectra.tagline": {
     "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
     "t": "Şartnameleri açmak ve istek göndermek için bir OpenAPI belge tarayıcısı ve REST istemcisi."
+  },
+  "spectra.summary": {
+    "en": "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
+    "t": "Bir dosyadan ya da URL’den OpenAPI 3 veya Swagger 2 belirtimi açın, uç noktalarına etikete göre göz atın ve klavyeden istek gönderin."
+  },
+  "spectra.status": {
+    "en": "Available for Windows as a portable ZIP.",
+    "t": "Windows için taşınabilir ZIP olarak sunuluyor."
+  },
+  "spectra.audience": {
+    "en": "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    "t": "OpenAPI açıklamalarını, uç noktaları ve istek ayrıntılarını yalnızca göze dayalı bir belge arayüzüyle uğraşmadan incelemesi gereken geliştiriciler için."
+  },
+  "spectra.feature.1": {
+    "en": "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
+    "t": "Başlıklar, listeler ve öngörülebilir klavye hareketi üzerine kurulu OpenAPI gezintisi."
+  },
+  "spectra.feature.2": {
+    "en": "REST request workflows that keep response details readable.",
+    "t": "Yanıt ayrıntılarını okunaklı tutan REST istekleri."
+  },
+  "spectra.feature.3": {
+    "en": "A base URL filled in from the spec's servers, so each request only needs its path.",
+    "t": "Temel URL belirtimdeki sunuculardan doldurulur, böylece her istek yalnızca kendi yolunu ister."
+  },
+  "spectra.downloads.body": {
+    "en": "Extract the ZIP and run Spectra.exe from the extracted folder. Nothing is installed.",
+    "t": "ZIP’i açın ve çıkarılan klasörden Spectra.exe’yi çalıştırın. Hiçbir şey kurulmaz."
+  },
+  "accessisky.intro": {
+    "en": "AccessiSky is no longer being actively maintained.",
+    "t": "AccessiSky artık etkin olarak bakımı yapılan bir proje değil."
+  },
+  "accessisky.archived": {
+    "en": "AccessiSky remains available as an archived project, but it is no longer a current Orinks project and should not be treated as maintained software.",
+    "t": "AccessiSky arşivlenmiş bir proje olarak duruyor, ancak artık Orinks’in güncel projelerinden biri değil ve bakımı yapılan bir yazılım olarak görülmemeli."
+  },
+  "accessisky.oldDownloads": {
+    "en": "Existing downloads and release notes remain on GitHub for people who still need the old v0.2.0 pre-release.",
+    "t": "Eski v0.2.0 ön sürümüne hâlâ ihtiyaç duyanlar için indirmeler ve sürüm notları GitHub’da duruyor."
+  },
+  "accessisky.repo": {
+    "en": "Archived GitHub repository",
+    "t": "Arşivlenmiş GitHub deposu"
+  },
+  "accessisky.release": {
+    "en": "AccessiSky v0.2.0 release",
+    "t": "AccessiSky v0.2.0 sürümü"
+  },
+  "accessisky.downloads.body": {
+    "en": "AccessiSky downloads are kept as archival links only. The project is no longer a current Orinks project and is not being actively maintained.",
+    "t": "AccessiSky indirmeleri yalnızca arşiv bağlantıları olarak tutuluyor. Proje artık Orinks’in güncel projelerinden biri değil ve etkin olarak bakımı yapılmıyor."
   }
 }

@@ -1,59 +1,39 @@
 {
-  "tagline": {
+  "saltwake.tagline": {
     "en": "A watersports roguelite where the sea remembers.",
     "t": "Denizin unutmadığı bir su sporları roguelite oyunu."
   },
-  "summary": {
+  "saltwake.summary": {
     "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
     "t": "Saltwake, görme engelli ve az gören oyuncular için Windows, macOS ve Linux’ta oynanan sesli bir su sporları roguelite oyunu. Greywater Quay kıyısına hafızanız olmadan ve bir türlü boğulmama huyunuzla vurursunuz, sonra gelgitlere açılırsınız: tekne yarışları, jet ski slalomları, serbest dalışlar, fırtına geçişleri, balık avı ve kurtarmalarla dolu açık deniz seferleri. Her sefer, batık bir kasaba, kaybolan bir feribot ve denizin ödemenizi beklediği borç hakkında roman büyüklüğünde bir hikâyeyi derinleştirir."
   },
-  "status": {
+  "saltwake.status": {
     "en": "Stable releases and developer snapshots are available.",
     "t": "Kararlı sürümler ve geliştirici anlık sürümleri mevcut."
   },
-  "features.1": {
+  "saltwake.feature.1": {
     "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
     "t": "Stereo konumlu ses işaretleriyle yönlendirilen, her biri sesli bir karşılığa sahip altı su sporu yarışması: yarış, slalom, dalış, fırtına seferleri, balık avı ve kurtarma çekmeleri."
   },
-  "features.2": {
+  "saltwake.feature.2": {
     "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
     "t": "Hiçbir seferin boşa gitmediği bir roguelite yapısı: dallanan deniz haritaları, sefere özel güçlendirmeler, boss’ları olan dört bölge ve hikâye her şeyi saklarken kurtardıklarınızın yarısını biriktiren bir enkaz."
   },
-  "features.3": {
+  "saltwake.feature.3": {
     "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
     "t": "Seferler boyunca yüzü aşkın sahnede anlatılan üç perdelik bir gizem; altı karakterin hikâyesi ününüz, yaptıklarınız ve ziyaretlerinizle birlikte büyür."
   },
-  "features.4": {
+  "saltwake.feature.4": {
     "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
     "t": "On sekiz parçalık bir film müziği ve koddan sentezlenen tüm ses efektleri; böylece seslerin tamamı kaynak koddan yeniden üretilebilir."
   },
-  "features.5": {
+  "saltwake.feature.5": {
     "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
     "t": "Kalıcı ilerleme: daha derin suları açan ün seviyeleri, altı tekne, kalıcı ekipman ve zafer sonrası zorluk işaretleri."
   },
-  "features.6": {
+  "saltwake.feature.6": {
     "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
     "t": "Baştan taşınabilir: kayıtlar oyunun kendi klasöründe durur. Çıkarın ve oynayın, kurulum gerekmez."
-  },
-  "downloadsButton": {
-    "en": "Downloads",
-    "t": "İndirmeler"
-  },
-  "inEnglish": {
-    "en": "The game is in English.",
-    "t": "Oyun İngilizcedir."
-  },
-  "highlights": {
-    "en": "Highlights",
-    "t": "Öne çıkanlar"
-  },
-  "statusTitle": {
-    "en": "Status",
-    "t": "Durum"
-  },
-  "links.title": {
-    "en": "Links",
-    "t": "Bağlantılar"
   },
   "links.github": {
     "en": "GitHub repository",
@@ -62,10 +42,6 @@
   "links.issues": {
     "en": "Report an issue",
     "t": "Sorun bildirin"
-  },
-  "downloads.title": {
-    "en": "Saltwake Downloads",
-    "t": "Saltwake indirmeleri"
   },
   "downloads.intro": {
     "en": "Stable releases and developer snapshots for Saltwake.",
@@ -78,9 +54,5 @@
   "downloads.linux": {
     "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
     "t": "Linux’ta <b>Linux AppImage</b> indirmesini seçin. Fedora, Ubuntu, Arch ve openSUSE dahil tüm güncel dağıtımlarda çalışır. Dosyayı çalıştırılabilir yapın, sonra çalıştırın. Oyun AppImage’ın içinden kendini günceller. Kendiniz çıkardığınız bir klasörü tercih ediyorsanız Linux tar arşivi de hâlâ mevcut."
-  },
-  "downloads.back": {
-    "en": "Back to Saltwake",
-    "t": "Saltwake sayfasına dön"
   }
 }
