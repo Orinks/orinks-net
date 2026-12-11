@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ListedStation } from "@/convex/freightFateStationRules";
+import { previewProblem, useStationText } from "./station-text";
 
 // The picker shown when a suggested address turns out to be a playlist of
 // several stations: one checkbox per station, as many as today's allowance
@@ -36,9 +37,10 @@ export function StationListPicker({
   picked: number[];
   stations: ListedStation[];
 }) {
+  const t = useStationText();
   const full = picked.length >= limit;
   const left = limit - picked.length;
-  const leftText = left === 0 ? "None left" : `${left} left`;
+  const leftText = left === 0 ? t("picker.noneLeft") : t.plural("picker.left", left);
   // Said only when a box changes the count: the heading already gave the start.
   const [announcement, setAnnouncement] = useState("");
   const preview = usePreview();
@@ -52,14 +54,14 @@ export function StationListPicker({
     const next = on ? picked.filter((value) => value !== index) : [...picked, index];
     onChange(next);
     const remaining = limit - next.length;
-    setAnnouncement(remaining === 0 ? "None left" : `${remaining} left`);
+    setAnnouncement(remaining === 0 ? t("picker.noneLeft") : t.plural("picker.left", remaining));
   }
 
   return (
     <fieldset aria-describedby={errorId} className="rounded-lg border border-line-strong p-5">
       <legend className="px-1">
         <h2 className="text-xl font-bold text-ink focus:outline-none focus:ring-4 focus:ring-sky-600" ref={headingRef} tabIndex={-1}>
-          Choose up to {limit} of {stations.length} stations
+          {t.plural("picker.heading", stations.length, { limit })}
         </h2>
       </legend>
       <p aria-hidden="true" className="mt-2 font-semibold text-ink">
@@ -73,11 +75,11 @@ export function StationListPicker({
           className="mt-4 rounded-md border border-line-strong px-4 py-2 font-semibold text-ink hover:bg-slate-100 focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2"
           onClick={() => {
             onChange(stations.map((_, index) => index));
-            setAnnouncement("None left");
+            setAnnouncement(t("picker.noneLeft"));
           }}
           type="button"
         >
-          Select all
+          {t("picker.selectAll")}
         </button>
       ) : null}
       <ul className="mt-4 space-y-3">
@@ -105,7 +107,7 @@ export function StationListPicker({
                 onClick={() => (playing ? preview.stop() : preview.play(index, station))}
                 type="button"
               >
-                {playing ? "Stop" : "Preview"}
+                {playing ? t("picker.stop") : t("picker.preview")}
                 <span className="sr-only"> {label}</span>
               </button>
             </li>
@@ -144,6 +146,7 @@ function isHls(address: string, format?: string) {
  * playlists and segments all coming through the same route.
  */
 export function usePreview() {
+  const t = useStationText();
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const hlsRef = useRef<{ destroy: () => void } | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -180,8 +183,9 @@ export function usePreview() {
       const problem = await fetch(piece, { method: "HEAD" })
         .then((response) => (response.ok ? null : response.headers.get("x-preview-problem")))
         .catch(() => null);
-      const why = problem ?? fallback;
-      setFailed(`${stationLabel(station)} didn't play${why ? `: ${why}` : ""}.`);
+      const why = problem ? previewProblem(t, problem) : fallback;
+      const name = stationLabel(station);
+      setFailed(why ? t("preview.failedWhy", { station: name, why }) : t("preview.failed", { station: name }));
     };
     audio.addEventListener("error", () => failure());
     audio.addEventListener("ended", () => {
@@ -191,7 +195,7 @@ export function usePreview() {
     timerRef.current = setTimeout(() => {
       if (audioRef.current === audio) stop();
     }, PREVIEW_MS);
-    silenceRef.current = setTimeout(() => failure("nothing came through"), SILENCE_MS);
+    silenceRef.current = setTimeout(() => failure(t("preview.silent")), SILENCE_MS);
     audio.addEventListener("playing", () => {
       if (audioRef.current !== audio) return;
       if (silenceRef.current) clearTimeout(silenceRef.current);
@@ -205,7 +209,7 @@ export function usePreview() {
     import("hls.js")
       .then(({ default: Hls }) => {
         if (audioRef.current !== audio) return;
-        if (!Hls.isSupported()) return failure("this browser can't play this kind of stream");
+        if (!Hls.isSupported()) return failure(t("preview.noHls"));
         // The route points every address in a playlist back through itself,
         // so only the first request needs sending there.
         const hls = new Hls({});
@@ -217,9 +221,11 @@ export function usePreview() {
           const piece = data.frag?.url ?? data.context?.url;
           failure(
             data.type === Hls.ErrorTypes.NETWORK_ERROR
-              ? `part of the stream would not load${code ? ` (error ${code})` : ""}`
+              ? code
+                ? t("preview.partFailedCode", { code })
+                : t("preview.partFailed")
               : data.type === Hls.ErrorTypes.MEDIA_ERROR
-                ? "the browser could not decode it"
+                ? t("preview.noDecode")
                 : undefined,
             piece,
           );

@@ -1,0 +1,206 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate taşıyıcı firmaları"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Freight Fate'te bir firma şoförünün çalışabileceği taşıyıcı firmalar: ücret planları, sevkiyat, ekipman ve eğitim."
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}: Freight Fate taşıyıcı firması"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate taşıyıcı firmaları"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "Freight Fate'te her firma şoförü, kariyerin başında seçilen bu taşıyıcı firmalardan biri için çalışır. Hepsi tırı sağlar ve işletme masraflarını öder. Farkları, ücret planının nasıl ağırlıklandırıldığı ve sevkiyatın size hangi işleri gönderdiğidir."
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "Firmaları karşılaştırın"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "Her firmanın ücret planı ve sevkiyatı"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "Taşıyıcı firma"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "Ücret payı"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "Mil başına taban"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "Durak ücreti"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "Zamanında teslim primi"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "Sevkiyat"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "Her yük, taban ücret ile ücret payından hangisi yüksekse onu öder. <pay>Firma şoförü ücreti nasıl işler</pay>."
+  },
+  "value.percent#one": {
+    "en": "{count} percent",
+    "t": "yüzde {count}"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "yüzde {count}"
+  },
+  "value.centsPerMile#one": {
+    "en": "{count} cent a mile",
+    "t": "mil başına {count} sent"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "mil başına {count} sent"
+  },
+  "value.dollarsPerMile#one": {
+    "en": "{count} dollar a mile",
+    "t": "mil başına {count} dolar"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "mil başına {count} dolar"
+  },
+  "value.stopPay#one": {
+    "en": "{count} dollar a load",
+    "t": "yük başına {count} dolar"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "yük başına {count} dolar"
+  },
+  "value.shareOfEachLoad#one": {
+    "en": "{count} percent of what each load pays",
+    "t": "her yükün ödemesinden yüzde {count}"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "her yükün ödemesinden yüzde {count}"
+  },
+  "value.shareOfTheLoad#one": {
+    "en": "{count} percent of what the load pays",
+    "t": "yükün ödemesinden yüzde {count}"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "yükün ödemesinden yüzde {count}"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "Freight Fate'teki tüm taşıyıcı firmaları karşılaştırın"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "Ücret planı"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}."
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "İş panosunda bu yükler öne çıkar: {freight}."
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "Bu firmada ana terminal menüsü {city} ile başlar; istediğiniz şehri seçebilirsiniz."
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "Firma şoförü ücreti nasıl işler"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "Her yük iki tutardan yüksek olanı öder: taban ücret, yani durak ücreti artı sürülen her mil için mil başına taban; ya da ücret payı, yani yükün kendisinin ödediğinin bir yüzdesi. Zamanında teslim ederseniz üstüne zamanında teslim primi eklenir."
+  },
+  "pay.reputation#one": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Sevkiyat güveni de para kazandırır. Başlangıç seviyenizin üstündeki bir itibar, yükün ücretinden yüzde {count} kadar fazlasını getirir; tamamını 100 itibarda alırsınız."
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Sevkiyat güveni de para kazandırır. Başlangıç seviyenizin üstündeki bir itibar, yükün ücretinden yüzde {count} kadar fazlasını getirir; tamamını 100 itibarda alırsınız."
+  },
+  "pay.reposition#one": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Sevkiyat sizi boş olarak başka bir şehre gönderdiğinde, bu konum değişikliği mil başına tabanınız üzerinden yüzde {count} öder. Kendi kararınızla dorsesiz yakın bir şehre gitmek hiçbir şey ödemez."
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Sevkiyat sizi boş olarak başka bir şehre gönderdiğinde, bu konum değişikliği mil başına tabanınız üzerinden yüzde {count} öder. Kendi kararınızla dorsesiz yakın bir şehre gitmek hiçbir şey ödemez."
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "Firmanın karşıladıkları"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "Firma çekiciyi, yakıtı, onarımları, dorseyi, taşıma yetkisini ve sigortayı sağlar. Hesap kesimleriniz maaşınız ve primlerinizdir."
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "Seviyeye göre ekipman"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "Çekiciyi siz seçmezsiniz. Firma, seviyenizin kazandığı filo kademesinden size bir çekici verir:"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "{level}. seviye ve üstü: {tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "Kötü bir sürüş sicili, bir ehliyet sorunu ya da borcunuz, düzelene kadar ekipmanınızı seviyenizin kademesinin altında tutabilir."
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "Firmanın ödediği eğitimler"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "Seviyeye ulaştığınızda firmanız bu kursların ücretini öder:"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "{level}. seviye: {credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "Bu kurslardan birini daha erken almak için ücretini kendiniz ödeyebilirsiniz."
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "Bunlar hiçbir zaman seviyeyle gelmez, yalnızca kendi kurslarıyla alınır: {credentials}."
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "Kendi tırının sahibi şoför olmak"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "{level}. seviyeden itibaren tırınızı satın alıp firmanıza bağlı, kendi tırının sahibi bir şoför olabilir ya da isterseniz firma şoförü olarak kalabilirsiniz. Kendi tırının sahibi şoför tıra sahiptir ve işletme masraflarını öder."
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "Bir kariyer ilk günden kendi tırının sahibi şoför olarak da başlayabilir; o zaman {carriers} firmasına bağlı olursunuz."
+  }
+}

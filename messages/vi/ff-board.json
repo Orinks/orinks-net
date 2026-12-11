@@ -1,0 +1,186 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "Tài xế đang chạy"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": ": "
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Hiện chưa thể cho biết ai đang chạy. Việc này không ảnh hưởng đến trò chơi hay hồ sơ tài xế của bạn. Hãy quay lại sau vài phút."
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "Danh bạ tài xế"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "Hiện không có tài xế nào đang chạy."
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "Danh sách này được kiểm tra lúc {time} giờ miền Đông. Hãy tải lại trang để kiểm tra lần nữa."
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "Vừa cập nhật."
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "Cập nhật {ago}."
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "Đã nghỉ ca."
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "Tài xế đang chạy"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} đang chạy."
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name} đã nghỉ ca."
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "Một tài xế"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}, hồ sơ tài xế"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}, hồ sơ tài xế {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "Đang chạy từ {origin} đến {destination}."
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "Đang chạy đến {destination}."
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "Đang chạy một tuyến."
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "Đang dừng trên đường từ {origin} đến {destination}."
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "Đang dừng trên đường đến {destination}."
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "Đang dừng trên một tuyến."
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "Chạy xe rỗng đến điểm nhận hàng."
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "Chạy xe rỗng đến điểm nhận hàng ở {place}."
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "Tạm dừng."
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "Đang ở trạm chính."
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "Đang nghỉ tại điểm dừng."
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "Đang bị cảnh sát dừng xe."
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "Đã chất hàng xong, sẵn sàng lên đường."
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "Đang chất hàng tại cửa kho."
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "Đang ở cơ sở nhận hàng."
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "Đang giao hàng."
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "Đang ở menu chính."
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "Đang chở {cargo}."
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "Đi nhận {cargo}."
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "Đã đi được {percent} quãng đường."
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "Xe đầu kéo: {truck}."
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "Hàng là {cargo}, giao đến {destination}."
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "Đang giao {cargo} đến {destination}."
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "Ở khu vực phục vụ {city}."
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "Đang nghe {station}."
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "Đang nghe {station}: {song}."
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "Đang chạy."
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "Chưa từng chạy ca nào."
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "Lần chạy gần nhất cách đây chưa đầy một giờ."
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "Lần chạy gần nhất: {ago}."
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} tài xế đang chạy."
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "Görevdeki şoförler"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": ": "
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Şu anda kimin görevde olduğunu gösteremiyoruz. Bu, oyununuzu ya da şoför profilinizi etkilemez. Birkaç dakika sonra tekrar bakın."
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "Şoför rehberi"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "Şu anda görevde şoför yok."
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "Bu liste Doğu saatiyle {time} itibarıyla kontrol edildi. Yeniden kontrol etmek için sayfayı yenileyin."
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "Az önce güncellendi."
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "{ago} güncellendi."
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "Görevi bitirdi."
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "Görevdeki şoförler"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} görevde."
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name} görevi bitirdi."
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "Bir şoför"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}, şoför profili"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}, şoför profili {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "Yolda. Kalkış: {origin}. Varış: {destination}."
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "Yolda. Varış: {destination}."
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "Bir rotada yolda."
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "Yolda duruyor. Kalkış: {origin}. Varış: {destination}."
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "Yolda duruyor. Varış: {destination}."
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "Bir rotada duruyor."
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "Yük almaya boş gidiyor."
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "Yük almaya boş gidiyor. Yükleme yeri: {place}."
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "Duraklatıldı."
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "Terminalde."
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "Mola yerinde dinleniyor."
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "Polis tarafından kenara çekildi."
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "Yüklendi, yola hazır."
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "Rampada yükleme."
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "Yükleme tesisinde."
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "Teslim ediliyor."
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "Ana menüde."
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "Yük: {cargo}."
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "Alınacak yük: {cargo}."
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "Yolun {percent} kadarı geride kaldı."
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "Çekici: {truck}."
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "Yük: {cargo}. Varış: {destination}."
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "Teslimat: {cargo}. Varış: {destination}."
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "{city} hizmet bölgesinde."
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "Dinlediği istasyon: {station}."
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "Dinlediği istasyon: {station}. Çalan: {song}."
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "Görevde."
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "Henüz görevde görülmedi."
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "En son bir saatten kısa süre önce görevdeydi."
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "En son {ago} görevdeydi."
+  },
+  "board.count#one": {
+    "en": "{count} driver is on duty.",
+    "t": "{count} şoför görevde."
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} şoför görevde."
+  }
+}

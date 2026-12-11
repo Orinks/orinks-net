@@ -1,0 +1,410 @@
+{
+  "meta.activateTitle": {
+    "en": "Activate Freight Fate",
+    "t": "Freight Fate'i etkinleştir"
+  },
+  "meta.setupTitle": {
+    "en": "Freight Fate Online Setup",
+    "t": "Freight Fate çevrim içi kurulum"
+  },
+  "activate.intro": {
+    "en": "Confirm the activation code Freight Fate is showing to connect this computer to your orinks.net account.",
+    "t": "Bu bilgisayarı orinks.net hesabınıza bağlamak için Freight Fate'in gösterdiği etkinleştirme kodunu onaylayın."
+  },
+  "setup.intro": {
+    "en": "Sign in with your orinks.net account to create a Freight Fate driver and get a posting token for the game.",
+    "t": "Bir Freight Fate şoförü oluşturmak ve oyun için bir paylaşım jetonu almak üzere orinks.net hesabınızla giriş yapın."
+  },
+  "unavailable.title": {
+    "en": "Online setup unavailable",
+    "t": "Çevrim içi kurulum kullanılamıyor"
+  },
+  "unavailable.body": {
+    "en": "Freight Fate online setup is unavailable here.",
+    "t": "Freight Fate çevrim içi kurulumu burada kullanılamıyor."
+  },
+  "account.loading": {
+    "en": "Loading your account…",
+    "t": "Hesabınız yükleniyor…"
+  },
+  "account.signInRequired": {
+    "en": "Sign in required.",
+    "t": "Giriş yapmanız gerekiyor."
+  },
+  "account.signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Devam etmek için giriş yapın"
+  },
+  "name.label": {
+    "en": "Driver name",
+    "t": "Şoför adı"
+  },
+  "name.hint": {
+    "en": "3 to 48 characters, including at least three letters. Names must follow the <rules>driver naming rules</rules>. Your driver name is public while Profile sharing is on.",
+    "t": "En az üçü harf olmak üzere 3 ile 48 karakter. Adlar <rules>şoför adı kurallarına</rules> uymalıdır. Profil paylaşımı açıkken şoför adınız herkese açıktır."
+  },
+  "name.length": {
+    "en": "Enter a driver name of 3 to 48 characters.",
+    "t": "3 ile 48 karakter arasında bir şoför adı girin."
+  },
+  "name.letters": {
+    "en": "Driver names must include at least three letters. Choose a different name.",
+    "t": "Şoför adında en az üç harf olmalıdır. Başka bir ad seçin."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
+    "t": "Bu ada izin verilmiyor. Başka bir ad seçin veya şoför adı kurallarına bakın."
+  },
+  "name.taken": {
+    "en": "That driver name is already taken. Choose a different name.",
+    "t": "Bu şoför adı zaten alınmış. Başka bir ad seçin."
+  },
+  "menuItem": {
+    "en": "Set up this computer with orinks.net",
+    "t": "Bu bilgisayarı orinks.net ile kur"
+  },
+  "activate.error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "t": "Bu kod tanınmadı veya süresi doldu. Kodlar on dakika geçerlidir. Yeni bir kod almak için Freight Fate'te kurulumu yeniden başlatın."
+  },
+  "activate.error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Önce giriş yapın, sonra kodunuzu yeniden girin."
+  },
+  "activate.error.noDriver": {
+    "en": "Set up your driver first, then come back here.",
+    "t": "Önce şoförünüzü kurun, sonra buraya geri gelin."
+  },
+  "activate.error.noDriverLink": {
+    "en": "Open the Freight Fate setup page",
+    "t": "Freight Fate kurulum sayfasını aç"
+  },
+  "activate.error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
+    "t": "Bağlanabilecek en fazla sayıda bilgisayara ulaştınız. Aynı bilgisayarı yeniden kurmak da bir yer daha kaplar. Artık oynamadığınız bilgisayarlardan çıkış yapın, sonra kodunuzu yeniden girin."
+  },
+  "activate.error.tooManyComputersLink": {
+    "en": "Your computers on the Freight Fate setup page",
+    "t": "Freight Fate kurulum sayfasındaki bilgisayarlarınız"
+  },
+  "activate.error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Çok fazla deneme yapıldı. Bir dakika bekleyip yeniden deneyin."
+  },
+  "activate.error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Bir sorun oluştu. Biraz sonra yeniden deneyin."
+  },
+  "activate.busyCreate": {
+    "en": "Setting up and connecting…",
+    "t": "Şoför oluşturuluyor ve bağlanıyor…"
+  },
+  "activate.busy": {
+    "en": "Connecting…",
+    "t": "Bağlanıyor…"
+  },
+  "activate.submitCreate": {
+    "en": "Create driver and connect this computer",
+    "t": "Şoför oluştur ve bu bilgisayarı bağla"
+  },
+  "activate.submit": {
+    "en": "Connect this computer",
+    "t": "Bu bilgisayarı bağla"
+  },
+  "activate.doneTitle": {
+    "en": "Computer connected",
+    "t": "Bilgisayar bağlandı"
+  },
+  "activate.doneBody": {
+    "en": "You can return to Freight Fate.",
+    "t": "Freight Fate'e dönebilirsiniz."
+  },
+  "activate.formTitleCreate": {
+    "en": "Create your driver and activate Freight Fate",
+    "t": "Şoförünüzü oluşturun ve Freight Fate'i etkinleştirin"
+  },
+  "activate.formTitle": {
+    "en": "Connect this computer",
+    "t": "Bu bilgisayarı bağlayın"
+  },
+  "activate.noDriverYet": {
+    "en": "This orinks.net account does not have a Freight Fate driver yet, so this page will also create one.",
+    "t": "Bu orinks.net hesabının henüz bir Freight Fate şoförü yok, bu yüzden bu sayfa bir şoför de oluşturacak."
+  },
+  "activate.enterCode": {
+    "en": "Enter the activation code Freight Fate is showing on this computer.",
+    "t": "Freight Fate'in bu bilgisayarda gösterdiği etkinleştirme kodunu girin."
+  },
+  "activate.receivedCode": {
+    "en": "We received a code from Freight Fate: {code}. Check it matches the one the game is showing.",
+    "t": "Freight Fate'ten bir kod aldık: {code}. Oyunun gösterdiği kodla aynı olduğunu kontrol edin."
+  },
+  "activate.codeLabel": {
+    "en": "Activation code",
+    "t": "Etkinleştirme kodu"
+  },
+  "activate.codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does not matter whether you use upper or lower case.",
+    "t": "Sekiz harf ve rakam, örneğin WKQR-3468. Tire isteğe bağlıdır, büyük veya küçük harf fark etmez."
+  },
+  "activate.computerLabel": {
+    "en": "Name this computer",
+    "t": "Bu bilgisayarın adı"
+  },
+  "activate.computerHint": {
+    "en": "Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it blank for “{defaultName}”.",
+    "t": "Yalnızca sizin için, bilgisayarlarınızı ayırt etmeniz için. Örneğin Masaüstü veya Dizüstü. Boş bırakırsanız adı “{defaultName}” olur."
+  },
+  "activate.defaultComputer": {
+    "en": "My computer",
+    "t": "Bilgisayarım"
+  },
+  "activate.checkingDriver": {
+    "en": "Checking your driver…",
+    "t": "Şoförünüz kontrol ediliyor…"
+  },
+  "activate.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — then enter the activation code Freight Fate is showing on this computer.",
+    "t": "Freight Fate şoförleri orinks.net hesaplarına bağlıdır. Giriş yapın veya bir hesap oluşturun, sonra Freight Fate'in bu bilgisayarda gösterdiği etkinleştirme kodunu girin."
+  },
+  "activate.regionLabel": {
+    "en": "Freight Fate activation",
+    "t": "Freight Fate etkinleştirme"
+  },
+  "setup.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to set up your driver identity, then connect Freight Fate to it from the game.",
+    "t": "Freight Fate şoförleri orinks.net hesaplarına bağlıdır. Şoför kimliğinizi kurmak için giriş yapın veya bir hesap oluşturun, sonra oyundan Freight Fate'i bu kimliğe bağlayın."
+  },
+  "setup.regionLabel": {
+    "en": "Freight Fate driver setup",
+    "t": "Freight Fate şoför kurulumu"
+  },
+  "setup.yourDriver": {
+    "en": "Your driver",
+    "t": "Şoförünüz"
+  },
+  "setup.setUpDriver": {
+    "en": "Set up your driver",
+    "t": "Şoförünüzü kurun"
+  },
+  "setup.loadingDriver": {
+    "en": "Loading your driver…",
+    "t": "Şoförünüz yükleniyor…"
+  },
+  "setup.signOutCanceled": {
+    "en": "Sign out of {computer} canceled.",
+    "t": "{computer} için çıkış iptal edildi."
+  },
+  "setup.driverReady": {
+    "en": "Driver settings ready.",
+    "t": "Şoför ayarları hazır."
+  },
+  "setup.saving": {
+    "en": "Saving changes.",
+    "t": "Değişiklikler kaydediliyor."
+  },
+  "setup.settingUp": {
+    "en": "Setting up your driver.",
+    "t": "Şoförünüz kuruluyor."
+  },
+  "setup.createdSharingOn": {
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Şoför hazır. Profil paylaşımı açık. Freight Fate'i bağlamak için oyunu açın, “{menuItem}” seçeneğini seçin ve verdiği kodu {host}/activate adresine girin."
+  },
+  "setup.createdSharingOff": {
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Şoför hazır. Profil paylaşımı kapalı. Freight Fate'i bağlamak için oyunu açın, “{menuItem}” seçeneğini seçin ve verdiği kodu {host}/activate adresine girin."
+  },
+  "setup.savedSharingOn": {
+    "en": "Changes saved. Profile sharing is on.",
+    "t": "Değişiklikler kaydedildi. Profil paylaşımı açık."
+  },
+  "setup.savedSharingOff": {
+    "en": "Changes saved. Profile sharing is off.",
+    "t": "Değişiklikler kaydedildi. Profil paylaşımı kapalı."
+  },
+  "setup.saveFailed": {
+    "en": "Save failed. Your changes were not applied. Please try again.",
+    "t": "Kaydedilemedi. Değişiklikleriniz uygulanmadı. Yeniden deneyin."
+  },
+  "setup.everyComputer": {
+    "en": "every computer",
+    "t": "tüm bilgisayarlar"
+  },
+  "setup.confirmRotateAll": {
+    "en": "Press again to confirm signing out every computer.",
+    "t": "Tüm bilgisayarlardan çıkışı onaylamak için yeniden basın."
+  },
+  "setup.rotatingAll": {
+    "en": "Signing out all computers.",
+    "t": "Tüm bilgisayarlardan çıkış yapılıyor."
+  },
+  "setup.rotatedAll": {
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Tamam. Tüm bilgisayarlardan çıkış yapıldı. Her birinin yeniden etkinleştirilmesi gerekiyor: Freight Fate'i açın, “{menuItem}” seçeneğini seçin ve verdiği kodu {host}/activate adresine girin."
+  },
+  "setup.rotateAllFailed": {
+    "en": "Signing out all computers failed. Nothing changed. Please try again.",
+    "t": "Tüm bilgisayarlardan çıkış yapılamadı. Hiçbir şey değişmedi. Yeniden deneyin."
+  },
+  "setup.originalToken": {
+    "en": "the original token",
+    "t": "ilk jeton"
+  },
+  "setup.confirmSignOut": {
+    "en": "Press again to confirm signing out {computer}.",
+    "t": "{computer} için çıkışı onaylamak üzere yeniden basın."
+  },
+  "setup.stillSigningOut": {
+    "en": "Still signing out another computer. Try again in a moment.",
+    "t": "Başka bir bilgisayardan hâlâ çıkış yapılıyor. Biraz sonra yeniden deneyin."
+  },
+  "setup.legacySignedOut": {
+    "en": "Original token signed out. Any computer still using it will need a new token.",
+    "t": "İlk jetondan çıkış yapıldı. Onu hâlâ kullanan her bilgisayarın yeni bir jetona ihtiyacı olacak."
+  },
+  "setup.computerSignedOut": {
+    "en": "{computer} signed out. That computer will need a new token to post again.",
+    "t": "{computer} için çıkış yapıldı. Bu bilgisayarın yeniden paylaşım yapabilmesi için yeni bir jetona ihtiyacı olacak."
+  },
+  "setup.signOutFailed": {
+    "en": "Signing out {computer} failed. Nothing changed. Please try again.",
+    "t": "{computer} için çıkış yapılamadı. Hiçbir şey değişmedi. Yeniden deneyin."
+  },
+  "setup.legacyLabel": {
+    "en": "Original token (from before this computer list)",
+    "t": "İlk jeton (bu bilgisayar listesinden önceki)"
+  },
+  "setup.computersTitle": {
+    "en": "Your computers",
+    "t": "Bilgisayarlarınız"
+  },
+  "setup.computersIntro": {
+    "en": "Each computer you play on gets its own token. Connecting a new one never signs out the others, so your desktop keeps working when you set up a laptop.",
+    "t": "Oynadığınız her bilgisayar kendi jetonunu alır. Yeni bir bilgisayar bağlamak diğerlerinden asla çıkış yaptırmaz, yani bir dizüstü kurduğunuzda masaüstü bilgisayarınız çalışmaya devam eder."
+  },
+  "setup.loadingComputers": {
+    "en": "Loading your computers…",
+    "t": "Bilgisayarlarınız yükleniyor…"
+  },
+  "setup.noComputers": {
+    "en": "No computers are connected yet.",
+    "t": "Henüz bağlı bilgisayar yok."
+  },
+  "setup.added": {
+    "en": "Added {date}.",
+    "t": "{date} tarihinde eklendi."
+  },
+  "setup.legacyNote": {
+    "en": "Still works anywhere it was pasted; sign it out once every computer has its own token.",
+    "t": "Yapıştırıldığı her yerde hâlâ çalışır. Her bilgisayarın kendi jetonu olunca bundan çıkış yapın."
+  },
+  "setup.lastPlayed": {
+    "en": "Last played {date}.",
+    "t": "Son oynama: {date}."
+  },
+  "setup.notUsed": {
+    "en": "Not used yet.",
+    "t": "Henüz kullanılmadı."
+  },
+  "setup.signingOutLabel": {
+    "en": "Signing out {computer}",
+    "t": "{computer} için çıkış yapılıyor"
+  },
+  "setup.confirmSignOutLabel": {
+    "en": "Confirm sign out of {computer}",
+    "t": "{computer} için çıkışı onayla"
+  },
+  "setup.signOutLabel": {
+    "en": "Sign out {computer}",
+    "t": "{computer} için çıkış yap"
+  },
+  "setup.signingOut": {
+    "en": "Signing out…",
+    "t": "Çıkış yapılıyor…"
+  },
+  "setup.confirmSignOutButton": {
+    "en": "Confirm sign out",
+    "t": "Çıkışı onayla"
+  },
+  "setup.signOutButton": {
+    "en": "Sign out",
+    "t": "Çıkış yap"
+  },
+  "setup.addComputer": {
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Bilgisayar eklemek için Freight Fate'i açın, “{menuItem}” seçeneğini seçin ve verdiği kodu {host}/activate adresine girin."
+  },
+  "setup.rotateHelp": {
+    "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
+    "t": "Bir jeton sızmış olabilirse her şeyden aynı anda çıkış yapın: hiçbir bilgisayar artık paylaşım yapamaz ve bu bilgisayar dahil her birinin yeniden etkinleştirilmesi gerekir."
+  },
+  "setup.rotateConfirmButton": {
+    "en": "Confirm: sign out all computers",
+    "t": "Onayla: tüm bilgisayarlardan çıkış yap"
+  },
+  "setup.rotateButton": {
+    "en": "Sign out all computers",
+    "t": "Tüm bilgisayarlardan çıkış yap"
+  },
+  "setup.renameNotice": {
+    "en": "A moderator reset your driver name because it broke the driver naming rules. Choose a new name below and save your changes.",
+    "t": "Şoför adınız şoför adı kurallarını çiğnediği için bir moderatör tarafından sıfırlandı. Aşağıda yeni bir ad seçin ve değişikliklerinizi kaydedin."
+  },
+  "setup.editIntro": {
+    "en": "Update your driver name or profile sharing. Tokens for each of your computers are managed below.",
+    "t": "Şoför adınızı veya profil paylaşımını değiştirin. Her bilgisayarınızın jetonları aşağıda yönetilir."
+  },
+  "setup.createIntro": {
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Şoför kimliğinizi oluşturun. Sonra Freight Fate'i buna bağlamak için oyunu açın, “{menuItem}” seçeneğini seçin ve verdiği kodu {host}/activate adresine girin."
+  },
+  "setup.required": {
+    "en": "Fields marked with * are required.",
+    "t": "* ile işaretli alanlar zorunludur."
+  },
+  "setup.sharingLegend": {
+    "en": "Profile sharing",
+    "t": "Profil paylaşımı"
+  },
+  "setup.sharingLabel": {
+    "en": "Profile sharing",
+    "t": "Profil paylaşımı"
+  },
+  "setup.sharingHelp": {
+    "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
+    "t": "Şoför profilinizi, görev durumunuzu, yol günlüğü yazılarınızı ve başarımlarınızı orinks.net'te gösterir. Kariyer istatistikleri kabul edilmiş bir bulut yedeğinden gelir. Kapatırsanız bunlar herkese açık sayfalardan kaldırılır."
+  },
+  "setup.sharingDetailsLink": {
+    "en": "Profile sharing and Cloud Backup details",
+    "t": "Profil paylaşımı ve bulut yedeği ayrıntıları"
+  },
+  "setup.savingButton": {
+    "en": "Saving…",
+    "t": "Kaydediliyor…"
+  },
+  "setup.settingUpButton": {
+    "en": "Setting up…",
+    "t": "Kuruluyor…"
+  },
+  "setup.saveButton": {
+    "en": "Save changes",
+    "t": "Değişiklikleri kaydet"
+  },
+  "setup.setUpButton": {
+    "en": "Set up driver",
+    "t": "Şoförü kur"
+  },
+  "setup.sharingOff": {
+    "en": "Profile sharing is off.",
+    "t": "Profil paylaşımı kapalı."
+  },
+  "setup.viewUnlisted": {
+    "en": "View your shared-by-link driver profile",
+    "t": "Bağlantıyla paylaşılan şoför profilinizi görün"
+  },
+  "setup.viewPublic": {
+    "en": "View your public driver profile",
+    "t": "Herkese açık şoför profilinizi görün"
+  }
+}

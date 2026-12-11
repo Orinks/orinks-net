@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { PageHeader } from "@/components/PageHeader";
-import { FreightFateUpdates, parseUpdatesCursor } from "@/components/FreightFateUpdates";
+import { UpdatesPage } from "@/components/FreightFateDriverPages";
+import { parseUpdatesCursor } from "@/components/FreightFateUpdates";
+import { languageAlternates } from "@/lib/i18n/pages";
+import { getTranslator } from "@/lib/i18n/messages";
 
-export const metadata: Metadata = { title: "Freight Fate Updates" };
+export const metadata: Metadata = {
+  title: getTranslator("en", "ff-drivers")("updates.metaTitle"),
+  alternates: languageAlternates("/freight-fate/updates"),
+};
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ before?: string }> }) {
-  const cursor = parseUpdatesCursor((await searchParams).before);
-  return (
-    <div className="space-y-8">
-      <PageHeader title="Freight Fate Updates" />
-      <FreightFateUpdates cursor={cursor} limit={20} />
-    </div>
-  );
+  return <UpdatesPage cursor={parseUpdatesCursor((await searchParams).before)} />;
 }

@@ -1,0 +1,438 @@
+{
+  "directory.metaTitle": {
+    "en": "Freight Fate Driver Directory",
+    "t": "Freight Fate 司机名录"
+  },
+  "directory.title": {
+    "en": "Driver directory",
+    "t": "司机名录"
+  },
+  "directory.intro": {
+    "en": "Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty.",
+    "t": "所有公开主页的 Freight Fate 司机，无论此刻是否在岗，以及每人最近一次在岗的时间。"
+  },
+  "directory.unreachable": {
+    "en": "We can't show the driver directory right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "现在无法显示司机名录。这不影响你的游戏，也不影响你的司机主页。过几分钟再来看看。"
+  },
+  "directory.notAvailable": {
+    "en": "The driver directory is not available on this site.",
+    "t": "本站没有司机名录。"
+  },
+  "directory.empty": {
+    "en": "No drivers have a public profile yet.",
+    "t": "还没有司机公开主页。"
+  },
+  "directory.noneOnDuty": {
+    "en": "None are on duty right now.",
+    "t": "现在没有人在岗。"
+  },
+  "directory.listLabel": {
+    "en": "Driver directory",
+    "t": "司机名录"
+  },
+  "updates.metaTitle": {
+    "en": "Freight Fate Updates",
+    "t": "Freight Fate 动态"
+  },
+  "updates.title": {
+    "en": "Freight Fate Updates",
+    "t": "Freight Fate 动态"
+  },
+  "updates.heading": {
+    "en": "Freight Fate updates",
+    "t": "Freight Fate 动态"
+  },
+  "updates.compactHeading": {
+    "en": "Driver updates",
+    "t": "司机动态"
+  },
+  "updates.show": {
+    "en": "Show recent updates",
+    "t": "显示最近动态"
+  },
+  "updates.unavailable": {
+    "en": "Freight Fate updates are temporarily unavailable.",
+    "t": "Freight Fate 动态暂时无法显示。"
+  },
+  "updates.none": {
+    "en": "No Freight Fate updates yet.",
+    "t": "还没有 Freight Fate 动态。"
+  },
+  "updates.paginationLabel": {
+    "en": "Updates pagination",
+    "t": "动态分页"
+  },
+  "updates.backNewest": {
+    "en": "Back to newest updates",
+    "t": "回到最新动态"
+  },
+  "updates.older": {
+    "en": "Older updates",
+    "t": "更早的动态"
+  },
+  "updates.viewAll": {
+    "en": "View all Freight Fate updates",
+    "t": "查看全部 Freight Fate 动态"
+  },
+  "updates.itemHeading": {
+    "en": "<driver>{name}</driver>: {event}",
+    "t": "<driver>{name}</driver>：{event}"
+  },
+  "event.delivery_completed": {
+    "en": "Delivery completed",
+    "t": "完成送货"
+  },
+  "event.achievement_earned": {
+    "en": "Achievement earned",
+    "t": "获得成就"
+  },
+  "event.career_milestone": {
+    "en": "Career milestone",
+    "t": "职业里程碑"
+  },
+  "profile.metaTitle": {
+    "en": "{name} - Freight Fate Driver",
+    "t": "{name} - Freight Fate 司机"
+  },
+  "profile.metaAchievements": {
+    "en": "Achievements for {name}",
+    "t": "{name} 的成就"
+  },
+  "profile.metaPlaces": {
+    "en": "Places visited by {name}",
+    "t": "{name} 去过的地方"
+  },
+  "profile.metaJournal": {
+    "en": "Road Journal for {name}",
+    "t": "{name} 的行车日志"
+  },
+  "profile.unavailable": {
+    "en": "Freight Fate Profile Unavailable",
+    "t": "Freight Fate 主页无法查看"
+  },
+  "profile.navLabel": {
+    "en": "Freight Fate profile sections",
+    "t": "Freight Fate 主页栏目"
+  },
+  "profile.nav.overview": {
+    "en": "Profile overview",
+    "t": "主页概览"
+  },
+  "profile.nav.roadJournal": {
+    "en": "Road journal",
+    "t": "行车日志"
+  },
+  "profile.nav.achievements": {
+    "en": "Achievements",
+    "t": "成就"
+  },
+  "profile.nav.places": {
+    "en": "Places visited",
+    "t": "去过的地方"
+  },
+  "profile.sharingOn": {
+    "en": "Profile sharing is on.",
+    "t": "主页分享已开启。"
+  },
+  "profile.careerHeading": {
+    "en": "Current career",
+    "t": "当前职业"
+  },
+  "profile.careerName": {
+    "en": "Career name",
+    "t": "职业存档名"
+  },
+  "profile.careerStatus": {
+    "en": "Career status",
+    "t": "职业状态"
+  },
+  "profile.careerEnded": {
+    "en": "Ended. The CDL is disqualified for life; this is the last career on record.",
+    "t": "已结束。CDL 被终身吊销；这是最后一份职业记录。"
+  },
+  "profile.employment": {
+    "en": "Employment",
+    "t": "雇佣方式"
+  },
+  "profile.employment.company_driver": {
+    "en": "Company driver",
+    "t": "公司司机"
+  },
+  "profile.employment.leased_owner_operator": {
+    "en": "Leased-on owner-operator",
+    "t": "挂靠承运商的车主司机"
+  },
+  "profile.employment.independent_authority": {
+    "en": "Own authority",
+    "t": "自有运营资质"
+  },
+  "profile.employment.owner_operator": {
+    "en": "Owner-operator",
+    "t": "车主司机"
+  },
+  "profile.employment.companyFor": {
+    "en": "Company driver for {carrier}",
+    "t": "{carrier} 的公司司机"
+  },
+  "profile.employment.leasedWith": {
+    "en": "Leased-on owner-operator with {carrier}",
+    "t": "挂靠 {carrier} 的车主司机"
+  },
+  "profile.carrier": {
+    "en": "Carrier",
+    "t": "承运商"
+  },
+  "profile.driverLevel": {
+    "en": "Driver level",
+    "t": "司机等级"
+  },
+  "profile.careerTitle": {
+    "en": "Career title",
+    "t": "职业头衔"
+  },
+  "profile.levelDriver": {
+    "en": "Level {level} driver",
+    "t": "{level} 级司机"
+  },
+  "profile.tractor": {
+    "en": "Tractor",
+    "t": "牵引车"
+  },
+  "profile.tractorAssigned": {
+    "en": "{truck} (carrier-assigned)",
+    "t": "{truck}（承运商配发）"
+  },
+  "profile.tractorOwned": {
+    "en": "{truck} (owned)",
+    "t": "{truck}（自有）"
+  },
+  "profile.fleetTier": {
+    "en": "Carrier fleet tier",
+    "t": "承运商车队等级"
+  },
+  "profile.noCareer": {
+    "en": "No current career has been shared yet.",
+    "t": "还没有分享当前职业。"
+  },
+  "profile.statusOnDuty": {
+    "en": "<label>Status:</label> On duty. <line>{presence}</line> Updated <time>{when}</time>.",
+    "t": "<label>状态：</label>在岗。<line>{presence}</line>更新于 <time>{when}</time>。"
+  },
+  "profile.statusOffDuty": {
+    "en": "<label>Status:</label> Off duty.",
+    "t": "<label>状态：</label>下班。"
+  },
+  "profile.resumeHeading": {
+    "en": "Current career resume",
+    "t": "当前职业履历"
+  },
+  "profile.noResume": {
+    "en": "No current career resume has been shared yet.",
+    "t": "还没有分享当前职业履历。"
+  },
+  "profile.deliveries": {
+    "en": "Lifetime deliveries",
+    "t": "累计送货次数"
+  },
+  "profile.miles": {
+    "en": "Lifetime miles",
+    "t": "累计里程（英里）"
+  },
+  "profile.onTime": {
+    "en": "On-time percentage",
+    "t": "准时送达率"
+  },
+  "profile.damageFree": {
+    "en": "Damage-free percentage",
+    "t": "无损送达率"
+  },
+  "profile.safetyRecord": {
+    "en": "Safety record",
+    "t": "安全记录"
+  },
+  "profile.statesVisited": {
+    "en": "States visited",
+    "t": "去过的州"
+  },
+  "profile.citiesVisited": {
+    "en": "Cities visited",
+    "t": "去过的城市"
+  },
+  "profile.longestHaul": {
+    "en": "Longest haul",
+    "t": "最长单程"
+  },
+  "profile.earnings": {
+    "en": "Lifetime career earnings",
+    "t": "职业累计收入"
+  },
+  "profile.netWorth": {
+    "en": "Net worth",
+    "t": "净资产"
+  },
+  "profile.reputation": {
+    "en": "Reputation",
+    "t": "声誉"
+  },
+  "profile.reputationValue": {
+    "en": "{value} out of 100",
+    "t": "{value}（满分 100）"
+  },
+  "profile.endorsements": {
+    "en": "Endorsements",
+    "t": "驾照签注"
+  },
+  "profile.noneYet": {
+    "en": "None yet",
+    "t": "暂无"
+  },
+  "profile.listSeparator": {
+    "en": ", ",
+    "t": "、"
+  },
+  "profile.achievementsHeading": {
+    "en": "Achievements",
+    "t": "成就"
+  },
+  "profile.category": {
+    "en": "<label>Category:</label> <value>{category}</value>",
+    "t": "<label>类别：</label><value>{category}</value>"
+  },
+  "profile.earned": {
+    "en": "Earned <time>{when}</time>.",
+    "t": "获得于 <time>{when}</time>。"
+  },
+  "profile.unlocked": {
+    "en": "Unlocked.",
+    "t": "已解锁。"
+  },
+  "profile.unlockedEarned": {
+    "en": "Unlocked. Earned <time>{when}</time>.",
+    "t": "已解锁。获得于 <time>{when}</time>。"
+  },
+  "profile.viewAllAchievements": {
+    "en": "<link>View all achievements</link>.",
+    "t": "<link>查看全部成就</link>。"
+  },
+  "profile.noAchievements": {
+    "en": "No achievements yet.",
+    "t": "还没有成就。"
+  },
+  "profile.achievementsPagination": {
+    "en": "Achievements pagination",
+    "t": "成就分页"
+  },
+  "profile.achievementsBack": {
+    "en": "Back to newest achievements",
+    "t": "回到最新成就"
+  },
+  "profile.achievementsOlder": {
+    "en": "Older achievements",
+    "t": "更早的成就"
+  },
+  "profile.journalHeading": {
+    "en": "Road journal",
+    "t": "行车日志"
+  },
+  "profile.viewJournal": {
+    "en": "<link>View the full road journal</link>.",
+    "t": "<link>查看完整行车日志</link>。"
+  },
+  "profile.noJournal": {
+    "en": "No road-journal entries yet.",
+    "t": "行车日志还没有记录。"
+  },
+  "profile.newestFirst": {
+    "en": "Newest entries first.",
+    "t": "最新的记录在前。"
+  },
+  "profile.journalPagination": {
+    "en": "Road journal pagination",
+    "t": "行车日志分页"
+  },
+  "profile.journalBack": {
+    "en": "Back to newest road-journal entries",
+    "t": "回到最新的行车日志记录"
+  },
+  "profile.journalOlder": {
+    "en": "Older road-journal entries",
+    "t": "更早的行车日志记录"
+  },
+  "profile.placesHeading": {
+    "en": "Places visited",
+    "t": "去过的地方"
+  },
+  "profile.placesLater": {
+    "en": "The list appears the next time this career is backed up.",
+    "t": "下次备份这份职业存档时会显示列表。"
+  },
+  "profile.noDeliveries": {
+    "en": "No deliveries yet.",
+    "t": "还没有送货记录。"
+  },
+  "profile.viewAllUpdates": {
+    "en": "<link>View all Freight Fate updates</link>.",
+    "t": "<link>查看全部 Freight Fate 动态</link>。"
+  },
+  "directory.profiles#other": {
+    "en": "{count} drivers have a public profile.",
+    "t": "{count} 名司机公开了主页。"
+  },
+  "directory.profilesMore#other": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "超过 {count} 名司机公开了主页。这里列出最近在岗的 {count} 名。"
+  },
+  "directory.onDuty#other": {
+    "en": "{count} are on duty right now.",
+    "t": "现在有 {count} 人在岗。"
+  },
+  "profile.longestHaulMiles#other": {
+    "en": "{count} miles",
+    "t": "{count} 英里"
+  },
+  "profile.dollars#other": {
+    "en": "{count} dollars",
+    "t": "{count} 美元"
+  },
+  "safety.citations#other": {
+    "en": "{count} citations",
+    "t": "罚单 {count} 张"
+  },
+  "safety.serious#other": {
+    "en": "{count} serious violations",
+    "t": "严重违规 {count} 次"
+  },
+  "safety.major#other": {
+    "en": "{count} major offenses",
+    "t": "重大违法 {count} 次"
+  },
+  "safety.outOfService#other": {
+    "en": "{count} out-of-service orders",
+    "t": "停驶令 {count} 次"
+  },
+  "safety.crashes#other": {
+    "en": "{count} crashes",
+    "t": "事故 {count} 起"
+  },
+  "safety.cargoClaims#other": {
+    "en": "{count} cargo claims",
+    "t": "货损索赔 {count} 次"
+  },
+  "safety.equipmentDamage#other": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "可避免的设备损坏 {count} 次"
+  },
+  "safety.terminations#other": {
+    "en": "{count} carrier terminations",
+    "t": "被承运商解约 {count} 次"
+  },
+  "safety.repossessions#other": {
+    "en": "{count} repossessions",
+    "t": "资产被收回 {count} 次"
+  },
+  "profile.achievementCount#other": {
+    "en": "{count} achievements.",
+    "t": "共 {count} 项成就。"
+  }
+}

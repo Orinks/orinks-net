@@ -1,5 +1,7 @@
 "use client";
 
+import type { Locale } from "@/lib/i18n/locales";
+
 // Cloudflare Turnstile, the human check on the forms anyone can send without
 // signing in.
 
@@ -56,3 +58,21 @@ export function loadTurnstileScript(): Promise<void> {
     document.head.appendChild(script);
   });
 }
+
+/**
+ * Turnstile's code for each translated language. English is left out on
+ * purpose: the English pages have always let Turnstile follow the browser.
+ */
+export const TURNSTILE_LANGUAGE: Partial<Record<Locale, string>> = {
+  es: "es-es",
+  fr: "fr-fr",
+  de: "de-de",
+  "pt-br": "pt-br",
+  it: "it-it",
+  ru: "ru-ru",
+  pl: "pl-pl",
+  "zh-cn": "zh-cn",
+  ja: "ja-jp",
+  tr: "tr-tr",
+  vi: "vi-vn",
+};

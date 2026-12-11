@@ -110,5 +110,11 @@ addresses have no prefix and do not change.
   stale line, a lost placeholder or tag, or a missing plural form.
 - Game words follow the game's glossaries (`lang/glossary/` in the
   freight-fate repository) and the game's form of address.
+- The driver pages name achievements, cargo and trucks with the game's own
+  translations, in `messages/*/ff-game-words.json`. Run
+  `node scripts/ff-game-words.mjs <freight-fate checkout>/lang` by hand
+  whenever the profile exports in `data/` or the game's `.po` files change;
+  it lists the words the game has not translated, which need a hand
+  translation.
 - Text that stays English inside a translated page, such as release notes or
   weather lines, is marked `lang="en"`.

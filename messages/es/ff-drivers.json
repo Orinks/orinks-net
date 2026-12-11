@@ -1,0 +1,558 @@
+{
+  "directory.metaTitle": {
+    "en": "Freight Fate Driver Directory",
+    "t": "Directorio de conductores de Freight Fate"
+  },
+  "directory.title": {
+    "en": "Driver directory",
+    "t": "Directorio de conductores"
+  },
+  "directory.intro": {
+    "en": "Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty.",
+    "t": "Todos los conductores de Freight Fate con perfil público, estén en servicio ahora o no, y cuándo estuvo cada uno en servicio por última vez."
+  },
+  "directory.unreachable": {
+    "en": "We can't show the driver directory right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Ahora no podemos mostrar el directorio de conductores. Esto no afecta a tu partida ni a tu perfil de conductor. Vuelve a mirar en unos minutos."
+  },
+  "directory.notAvailable": {
+    "en": "The driver directory is not available on this site.",
+    "t": "El directorio de conductores no está disponible en este sitio."
+  },
+  "directory.empty": {
+    "en": "No drivers have a public profile yet.",
+    "t": "Todavía ningún conductor tiene perfil público."
+  },
+  "directory.noneOnDuty": {
+    "en": "None are on duty right now.",
+    "t": "Ahora ninguno está en servicio."
+  },
+  "directory.listLabel": {
+    "en": "Driver directory",
+    "t": "Directorio de conductores"
+  },
+  "updates.metaTitle": {
+    "en": "Freight Fate Updates",
+    "t": "Novedades de Freight Fate"
+  },
+  "updates.title": {
+    "en": "Freight Fate Updates",
+    "t": "Novedades de Freight Fate"
+  },
+  "updates.heading": {
+    "en": "Freight Fate updates",
+    "t": "Novedades de Freight Fate"
+  },
+  "updates.compactHeading": {
+    "en": "Driver updates",
+    "t": "Novedades de los conductores"
+  },
+  "updates.show": {
+    "en": "Show recent updates",
+    "t": "Mostrar novedades recientes"
+  },
+  "updates.unavailable": {
+    "en": "Freight Fate updates are temporarily unavailable.",
+    "t": "Las novedades de Freight Fate no están disponibles por ahora."
+  },
+  "updates.none": {
+    "en": "No Freight Fate updates yet.",
+    "t": "Todavía no hay novedades de Freight Fate."
+  },
+  "updates.paginationLabel": {
+    "en": "Updates pagination",
+    "t": "Páginas de novedades"
+  },
+  "updates.backNewest": {
+    "en": "Back to newest updates",
+    "t": "Volver a las novedades más recientes"
+  },
+  "updates.older": {
+    "en": "Older updates",
+    "t": "Novedades anteriores"
+  },
+  "updates.viewAll": {
+    "en": "View all Freight Fate updates",
+    "t": "Ver todas las novedades de Freight Fate"
+  },
+  "updates.itemHeading": {
+    "en": "<driver>{name}</driver>: {event}",
+    "t": "<driver>{name}</driver>: {event}"
+  },
+  "event.delivery_completed": {
+    "en": "Delivery completed",
+    "t": "Entrega completada"
+  },
+  "event.achievement_earned": {
+    "en": "Achievement earned",
+    "t": "Logro conseguido"
+  },
+  "event.career_milestone": {
+    "en": "Career milestone",
+    "t": "Hito de carrera"
+  },
+  "profile.metaTitle": {
+    "en": "{name} - Freight Fate Driver",
+    "t": "{name} - Conductor de Freight Fate"
+  },
+  "profile.metaAchievements": {
+    "en": "Achievements for {name}",
+    "t": "Logros de {name}"
+  },
+  "profile.metaPlaces": {
+    "en": "Places visited by {name}",
+    "t": "Lugares visitados por {name}"
+  },
+  "profile.metaJournal": {
+    "en": "Road Journal for {name}",
+    "t": "Diario de ruta de {name}"
+  },
+  "profile.unavailable": {
+    "en": "Freight Fate Profile Unavailable",
+    "t": "Perfil de Freight Fate no disponible"
+  },
+  "profile.navLabel": {
+    "en": "Freight Fate profile sections",
+    "t": "Secciones del perfil de Freight Fate"
+  },
+  "profile.nav.overview": {
+    "en": "Profile overview",
+    "t": "Resumen del perfil"
+  },
+  "profile.nav.roadJournal": {
+    "en": "Road journal",
+    "t": "Diario de ruta"
+  },
+  "profile.nav.achievements": {
+    "en": "Achievements",
+    "t": "Logros"
+  },
+  "profile.nav.places": {
+    "en": "Places visited",
+    "t": "Lugares visitados"
+  },
+  "profile.sharingOn": {
+    "en": "Profile sharing is on.",
+    "t": "Compartir el perfil está activado."
+  },
+  "profile.careerHeading": {
+    "en": "Current career",
+    "t": "Carrera actual"
+  },
+  "profile.careerName": {
+    "en": "Career name",
+    "t": "Nombre de la carrera"
+  },
+  "profile.careerStatus": {
+    "en": "Career status",
+    "t": "Estado de la carrera"
+  },
+  "profile.careerEnded": {
+    "en": "Ended. The CDL is disqualified for life; this is the last career on record.",
+    "t": "Terminada. La licencia CDL queda inhabilitada de por vida; esta es la última carrera registrada."
+  },
+  "profile.employment": {
+    "en": "Employment",
+    "t": "Empleo"
+  },
+  "profile.employment.company_driver": {
+    "en": "Company driver",
+    "t": "Conductor de empresa"
+  },
+  "profile.employment.leased_owner_operator": {
+    "en": "Leased-on owner-operator",
+    "t": "Conductor propietario bajo contrato"
+  },
+  "profile.employment.independent_authority": {
+    "en": "Own authority",
+    "t": "Autorización propia"
+  },
+  "profile.employment.owner_operator": {
+    "en": "Owner-operator",
+    "t": "Conductor propietario"
+  },
+  "profile.employment.companyFor": {
+    "en": "Company driver for {carrier}",
+    "t": "Conductor de empresa para {carrier}"
+  },
+  "profile.employment.leasedWith": {
+    "en": "Leased-on owner-operator with {carrier}",
+    "t": "Conductor propietario bajo contrato con {carrier}"
+  },
+  "profile.carrier": {
+    "en": "Carrier",
+    "t": "Empresa de transporte"
+  },
+  "profile.driverLevel": {
+    "en": "Driver level",
+    "t": "Nivel de conductor"
+  },
+  "profile.careerTitle": {
+    "en": "Career title",
+    "t": "Título de carrera"
+  },
+  "profile.levelDriver": {
+    "en": "Level {level} driver",
+    "t": "Conductor de nivel {level}"
+  },
+  "profile.tractor": {
+    "en": "Tractor",
+    "t": "Tractor"
+  },
+  "profile.tractorAssigned": {
+    "en": "{truck} (carrier-assigned)",
+    "t": "{truck} (asignado por la empresa)"
+  },
+  "profile.tractorOwned": {
+    "en": "{truck} (owned)",
+    "t": "{truck} (propio)"
+  },
+  "profile.fleetTier": {
+    "en": "Carrier fleet tier",
+    "t": "Nivel de flota de la empresa"
+  },
+  "profile.noCareer": {
+    "en": "No current career has been shared yet.",
+    "t": "Todavía no se ha compartido ninguna carrera actual."
+  },
+  "profile.statusOnDuty": {
+    "en": "<label>Status:</label> On duty. <line>{presence}</line> Updated <time>{when}</time>.",
+    "t": "<label>Estado:</label> En servicio. <line>{presence}</line> Actualizado el <time>{when}</time>."
+  },
+  "profile.statusOffDuty": {
+    "en": "<label>Status:</label> Off duty.",
+    "t": "<label>Estado:</label> Fuera de servicio."
+  },
+  "profile.resumeHeading": {
+    "en": "Current career resume",
+    "t": "Historial de la carrera actual"
+  },
+  "profile.noResume": {
+    "en": "No current career resume has been shared yet.",
+    "t": "Todavía no se ha compartido ningún historial de la carrera actual."
+  },
+  "profile.deliveries": {
+    "en": "Lifetime deliveries",
+    "t": "Entregas en total"
+  },
+  "profile.miles": {
+    "en": "Lifetime miles",
+    "t": "Millas en total"
+  },
+  "profile.onTime": {
+    "en": "On-time percentage",
+    "t": "Porcentaje de entregas a tiempo"
+  },
+  "profile.damageFree": {
+    "en": "Damage-free percentage",
+    "t": "Porcentaje de entregas sin daños"
+  },
+  "profile.safetyRecord": {
+    "en": "Safety record",
+    "t": "Historial de seguridad"
+  },
+  "profile.statesVisited": {
+    "en": "States visited",
+    "t": "Estados visitados"
+  },
+  "profile.citiesVisited": {
+    "en": "Cities visited",
+    "t": "Ciudades visitadas"
+  },
+  "profile.longestHaul": {
+    "en": "Longest haul",
+    "t": "Viaje más largo"
+  },
+  "profile.earnings": {
+    "en": "Lifetime career earnings",
+    "t": "Ganancias de la carrera"
+  },
+  "profile.netWorth": {
+    "en": "Net worth",
+    "t": "Patrimonio neto"
+  },
+  "profile.reputation": {
+    "en": "Reputation",
+    "t": "Reputación"
+  },
+  "profile.reputationValue": {
+    "en": "{value} out of 100",
+    "t": "{value} de 100"
+  },
+  "profile.endorsements": {
+    "en": "Endorsements",
+    "t": "Habilitaciones"
+  },
+  "profile.noneYet": {
+    "en": "None yet",
+    "t": "Ninguna todavía"
+  },
+  "profile.listSeparator": {
+    "en": ", ",
+    "t": ", "
+  },
+  "profile.achievementsHeading": {
+    "en": "Achievements",
+    "t": "Logros"
+  },
+  "profile.category": {
+    "en": "<label>Category:</label> <value>{category}</value>",
+    "t": "<label>Categoría:</label> <value>{category}</value>"
+  },
+  "profile.earned": {
+    "en": "Earned <time>{when}</time>.",
+    "t": "Conseguido el <time>{when}</time>."
+  },
+  "profile.unlocked": {
+    "en": "Unlocked.",
+    "t": "Desbloqueado."
+  },
+  "profile.unlockedEarned": {
+    "en": "Unlocked. Earned <time>{when}</time>.",
+    "t": "Desbloqueado. Conseguido el <time>{when}</time>."
+  },
+  "profile.viewAllAchievements": {
+    "en": "<link>View all achievements</link>.",
+    "t": "<link>Ver todos los logros</link>."
+  },
+  "profile.noAchievements": {
+    "en": "No achievements yet.",
+    "t": "Todavía no hay logros."
+  },
+  "profile.achievementsPagination": {
+    "en": "Achievements pagination",
+    "t": "Páginas de logros"
+  },
+  "profile.achievementsBack": {
+    "en": "Back to newest achievements",
+    "t": "Volver a los logros más recientes"
+  },
+  "profile.achievementsOlder": {
+    "en": "Older achievements",
+    "t": "Logros anteriores"
+  },
+  "profile.journalHeading": {
+    "en": "Road journal",
+    "t": "Diario de ruta"
+  },
+  "profile.viewJournal": {
+    "en": "<link>View the full road journal</link>.",
+    "t": "<link>Ver el diario de ruta completo</link>."
+  },
+  "profile.noJournal": {
+    "en": "No road-journal entries yet.",
+    "t": "Todavía no hay entradas en el diario de ruta."
+  },
+  "profile.newestFirst": {
+    "en": "Newest entries first.",
+    "t": "Primero las entradas más recientes."
+  },
+  "profile.journalPagination": {
+    "en": "Road journal pagination",
+    "t": "Páginas del diario de ruta"
+  },
+  "profile.journalBack": {
+    "en": "Back to newest road-journal entries",
+    "t": "Volver a las entradas más recientes"
+  },
+  "profile.journalOlder": {
+    "en": "Older road-journal entries",
+    "t": "Entradas anteriores del diario de ruta"
+  },
+  "profile.placesHeading": {
+    "en": "Places visited",
+    "t": "Lugares visitados"
+  },
+  "profile.placesLater": {
+    "en": "The list appears the next time this career is backed up.",
+    "t": "La lista aparecerá la próxima vez que se haga una copia de seguridad de esta carrera."
+  },
+  "profile.noDeliveries": {
+    "en": "No deliveries yet.",
+    "t": "Todavía no hay entregas."
+  },
+  "profile.viewAllUpdates": {
+    "en": "<link>View all Freight Fate updates</link>.",
+    "t": "<link>Ver todas las novedades de Freight Fate</link>."
+  },
+  "directory.profiles#one": {
+    "en": "{count} driver has a public profile.",
+    "t": "{count} conductor tiene perfil público."
+  },
+  "directory.profiles#many": {
+    "en": "{count} drivers have a public profile.",
+    "t": "{count} conductores tienen perfil público."
+  },
+  "directory.profiles#other": {
+    "en": "{count} drivers have a public profile.",
+    "t": "{count} conductores tienen perfil público."
+  },
+  "directory.profilesMore#one": {
+    "en": "More than {count} driver has a public profile. This is the one most recently on duty.",
+    "t": "Más de {count} conductor tiene perfil público. Este es el que estuvo en servicio más recientemente."
+  },
+  "directory.profilesMore#many": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Más de {count} conductores tienen perfil público. Estos son los {count} que estuvieron en servicio más recientemente."
+  },
+  "directory.profilesMore#other": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Más de {count} conductores tienen perfil público. Estos son los {count} que estuvieron en servicio más recientemente."
+  },
+  "directory.onDuty#one": {
+    "en": "{count} is on duty right now.",
+    "t": "{count} está en servicio ahora."
+  },
+  "directory.onDuty#many": {
+    "en": "{count} are on duty right now.",
+    "t": "{count} están en servicio ahora."
+  },
+  "directory.onDuty#other": {
+    "en": "{count} are on duty right now.",
+    "t": "{count} están en servicio ahora."
+  },
+  "profile.longestHaulMiles#one": {
+    "en": "{count} mile",
+    "t": "{count} milla"
+  },
+  "profile.longestHaulMiles#many": {
+    "en": "{count} miles",
+    "t": "{count} millas"
+  },
+  "profile.longestHaulMiles#other": {
+    "en": "{count} miles",
+    "t": "{count} millas"
+  },
+  "profile.dollars#one": {
+    "en": "{count} dollar",
+    "t": "{count} dólar"
+  },
+  "profile.dollars#many": {
+    "en": "{count} dollars",
+    "t": "{count} dólares"
+  },
+  "profile.dollars#other": {
+    "en": "{count} dollars",
+    "t": "{count} dólares"
+  },
+  "safety.citations#one": {
+    "en": "{count} citation",
+    "t": "{count} multa"
+  },
+  "safety.citations#many": {
+    "en": "{count} citations",
+    "t": "{count} multas"
+  },
+  "safety.citations#other": {
+    "en": "{count} citations",
+    "t": "{count} multas"
+  },
+  "safety.serious#one": {
+    "en": "{count} serious violation",
+    "t": "{count} infracción grave"
+  },
+  "safety.serious#many": {
+    "en": "{count} serious violations",
+    "t": "{count} infracciones graves"
+  },
+  "safety.serious#other": {
+    "en": "{count} serious violations",
+    "t": "{count} infracciones graves"
+  },
+  "safety.major#one": {
+    "en": "{count} major offense",
+    "t": "{count} delito de tráfico"
+  },
+  "safety.major#many": {
+    "en": "{count} major offenses",
+    "t": "{count} delitos de tráfico"
+  },
+  "safety.major#other": {
+    "en": "{count} major offenses",
+    "t": "{count} delitos de tráfico"
+  },
+  "safety.outOfService#one": {
+    "en": "{count} out-of-service order",
+    "t": "{count} orden de fuera de servicio"
+  },
+  "safety.outOfService#many": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} órdenes de fuera de servicio"
+  },
+  "safety.outOfService#other": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} órdenes de fuera de servicio"
+  },
+  "safety.crashes#one": {
+    "en": "{count} crash",
+    "t": "{count} accidente"
+  },
+  "safety.crashes#many": {
+    "en": "{count} crashes",
+    "t": "{count} accidentes"
+  },
+  "safety.crashes#other": {
+    "en": "{count} crashes",
+    "t": "{count} accidentes"
+  },
+  "safety.cargoClaims#one": {
+    "en": "{count} cargo claim",
+    "t": "{count} reclamación por la carga"
+  },
+  "safety.cargoClaims#many": {
+    "en": "{count} cargo claims",
+    "t": "{count} reclamaciones por la carga"
+  },
+  "safety.cargoClaims#other": {
+    "en": "{count} cargo claims",
+    "t": "{count} reclamaciones por la carga"
+  },
+  "safety.equipmentDamage#one": {
+    "en": "{count} preventable equipment damage incident",
+    "t": "{count} daño evitable al equipo"
+  },
+  "safety.equipmentDamage#many": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} daños evitables al equipo"
+  },
+  "safety.equipmentDamage#other": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} daños evitables al equipo"
+  },
+  "safety.terminations#one": {
+    "en": "{count} carrier termination",
+    "t": "{count} despido de una empresa de transporte"
+  },
+  "safety.terminations#many": {
+    "en": "{count} carrier terminations",
+    "t": "{count} despidos de empresas de transporte"
+  },
+  "safety.terminations#other": {
+    "en": "{count} carrier terminations",
+    "t": "{count} despidos de empresas de transporte"
+  },
+  "safety.repossessions#one": {
+    "en": "{count} repossession",
+    "t": "{count} embargo"
+  },
+  "safety.repossessions#many": {
+    "en": "{count} repossessions",
+    "t": "{count} embargos"
+  },
+  "safety.repossessions#other": {
+    "en": "{count} repossessions",
+    "t": "{count} embargos"
+  },
+  "profile.achievementCount#one": {
+    "en": "{count} achievement.",
+    "t": "{count} logro."
+  },
+  "profile.achievementCount#many": {
+    "en": "{count} achievements.",
+    "t": "{count} logros."
+  },
+  "profile.achievementCount#other": {
+    "en": "{count} achievements.",
+    "t": "{count} logros."
+  }
+}

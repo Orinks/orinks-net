@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { DriverProfileView, parseJournalCursor, safeProfile } from "../profile-view";
+import { DriverProfileView, parseJournalCursor, profileMetadata } from "../profile-view";
 
 type Props = { params: Promise<{ driverId: string }>; searchParams: Promise<{ before?: string }> };
 
 export async function generateMetadata({ params }: Pick<Props, "params">): Promise<Metadata> {
-  const profile = await safeProfile((await params).driverId);
-  return profile ? { title: `Road Journal for ${profile.driver.displayName}` } : { title: "Freight Fate Profile Unavailable" };
+  return profileMetadata((await params).driverId, "road-journal");
 }
 
 export default async function Page({ params, searchParams }: Props) {

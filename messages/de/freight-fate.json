@@ -66,17 +66,5 @@
   "links.paper": {
     "en": "{paper}, the weekly driver newspaper",
     "t": "{paper}, die wöchentliche Zeitung der Fahrer"
-  },
-  "live.title": {
-    "en": "Drivers",
-    "t": "Fahrer"
-  },
-  "live.drivers": {
-    "en": "Driver directory",
-    "t": "Fahrerverzeichnis"
-  },
-  "live.updates": {
-    "en": "Freight Fate updates",
-    "t": "Neuigkeiten aus Freight Fate"
   }
 }

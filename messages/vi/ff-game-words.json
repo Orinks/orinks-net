@@ -1,0 +1,2334 @@
+{
+  "achievement.abilene_arrival": {
+    "en": "Abilene",
+    "t": "Abilene"
+  },
+  "achievement.abilene_arrival.description": {
+    "en": "A load delivered in Abilene.",
+    "t": "Giao một lô hàng tại Abilene."
+  },
+  "achievement.air_ready": {
+    "en": "Under Pressure",
+    "t": "Đủ áp suất hơi"
+  },
+  "achievement.air_ready.description": {
+    "en": "You built full air before releasing the parking brake.",
+    "t": "Bạn đã bơm đầy hơi trước khi nhả phanh đỗ."
+  },
+  "achievement.alaska_delivery": {
+    "en": "North to Alaska",
+    "t": "North to Alaska"
+  },
+  "achievement.alaska_delivery.description": {
+    "en": "A load delivered in Alaska.",
+    "t": "Giao một lô hàng tại Alaska."
+  },
+  "achievement.alaska_highway_whole": {
+    "en": "The Long and Winding Road",
+    "t": "The Long and Winding Road"
+  },
+  "achievement.alaska_highway_whole.description": {
+    "en": "Every leg of the Alaska Highway, Dawson Creek to Delta Junction, driven in one career.",
+    "t": "Chạy hết mọi chặng của Alaska Highway, từ Dawson Creek tới Delta Junction, trong cùng một sự nghiệp."
+  },
+  "achievement.alberta_delivery": {
+    "en": "Alberta Bound",
+    "t": "Alberta Bound"
+  },
+  "achievement.alberta_delivery.description": {
+    "en": "A load delivered in Alberta.",
+    "t": "Giao một lô hàng tại Alberta."
+  },
+  "achievement.all_regions": {
+    "en": "Been Everywhere",
+    "t": "Đi khắp mọi nơi rồi"
+  },
+  "achievement.all_regions.description": {
+    "en": "You have hauled in every region on the map.",
+    "t": "Bạn đã chở hàng qua mọi vùng trên bản đồ."
+  },
+  "achievement.all_terrain_route": {
+    "en": "Roller Coaster",
+    "t": "Tàu lượn siêu tốc"
+  },
+  "achievement.all_terrain_route.description": {
+    "en": "Flats, hills and a real mountain grade on one route.",
+    "t": "Đủ cả đường bằng, đồi dốc lẫn con đèo núi thứ thiệt trên một tuyến."
+  },
+  "achievement.all_upgrades": {
+    "en": "Fully Loaded",
+    "t": "Trang bị tận răng"
+  },
+  "achievement.all_upgrades.description": {
+    "en": "Every upgrade in the catalog, installed.",
+    "t": "Đã lắp đặt mọi nâng cấp trong danh mục."
+  },
+  "achievement.amarillo_arrival": {
+    "en": "Amarillo by Morning",
+    "t": "Tới Amarillo lúc sáng sớm"
+  },
+  "achievement.amarillo_arrival.description": {
+    "en": "A load delivered in Amarillo in the morning.",
+    "t": "Giao một lô hàng tại Amarillo vào buổi sáng."
+  },
+  "achievement.anchorage_delivery": {
+    "en": "Anchorage",
+    "t": "Anchorage"
+  },
+  "achievement.anchorage_delivery.description": {
+    "en": "A load delivered in Anchorage.",
+    "t": "Giao một lô hàng tại Anchorage."
+  },
+  "achievement.appalachia_delivery": {
+    "en": "Back to the Holler",
+    "t": "Trở lại khe núi"
+  },
+  "achievement.appalachia_delivery.description": {
+    "en": "A load delivered in Appalachia, on roads that bend like fiddle tunes.",
+    "t": "Giao một lô hàng tại Appalachia, trên những con đường uốn lượn như điệu đàn vĩ cầm."
+  },
+  "achievement.appreciation_week": {
+    "en": "Somebody Said Thank You",
+    "t": "Có người nói lời cảm ơn"
+  },
+  "achievement.appreciation_week.description": {
+    "en": "A load delivered during Truck Driver Appreciation Week.",
+    "t": "Một lô hàng được giao trong Tuần lễ Tri ân Tài xế Xe tải."
+  },
+  "achievement.april_first": {
+    "en": "Nobody's Fool",
+    "t": "Chẳng dễ bị lừa đâu"
+  },
+  "achievement.april_first.description": {
+    "en": "A delivery on April 1. The load was real.",
+    "t": "Giao hàng vào ngày 1 tháng 4. Lô hàng là thật đấy."
+  },
+  "achievement.authority_active": {
+    "en": "Under Your Own Numbers",
+    "t": "Chạy dưới mã số riêng"
+  },
+  "achievement.authority_active.description": {
+    "en": "Your own authority is active. Your freight, your rates and your risk.",
+    "t": "Giấy phép vận tải riêng đã có hiệu lực. Hàng của bạn, cước của bạn và rủi ro cũng do bạn chịu."
+  },
+  "achievement.bakersfield_arrival": {
+    "en": "Streets of Bakersfield",
+    "t": "Những con phố Bakersfield"
+  },
+  "achievement.bakersfield_arrival.description": {
+    "en": "A load delivered in Bakersfield.",
+    "t": "Giao một lô hàng tại Bakersfield."
+  },
+  "achievement.baton_rouge_arrival": {
+    "en": "Baton Rouge with a Paycheck",
+    "t": "Vào Baton Rouge lĩnh lương"
+  },
+  "achievement.baton_rouge_arrival.description": {
+    "en": "A load delivered in Baton Rouge.",
+    "t": "Giao một lô hàng tại Baton Rouge."
+  },
+  "achievement.big_payday": {
+    "en": "Big Boss Pay",
+    "t": "Thù lao cỡ ông trùm"
+  },
+  "achievement.big_payday.description": {
+    "en": "One load that paid over 4,000 dollars.",
+    "t": "Một lô hàng trả công hơn 4.000 đô la."
+  },
+  "achievement.birmingham_morning": {
+    "en": "Birmingham, 8:30 AM",
+    "t": "Birmingham, 8:30 sáng"
+  },
+  "achievement.birmingham_morning.description": {
+    "en": "A load into Birmingham in the morning, before the coffee kicked in.",
+    "t": "Chở một lô hàng vào Birmingham buổi sáng, trước khi cà phê kịp ngấm."
+  },
+  "achievement.bobtail_done": {
+    "en": "Forty Acres to Turn Around",
+    "t": "Bốn mươi mẫu đất để quay đầu"
+  },
+  "achievement.bobtail_done.description": {
+    "en": "A bobtail move, with no trailer. Turning around takes a lot less room.",
+    "t": "Một chuyến chạy đầu kéo không rơ-moóc. Không kéo theo moóc thì quay đầu tốn ít chỗ hơn hẳn."
+  },
+  "achievement.both_coasts_canada": {
+    "en": "Northwest Passage",
+    "t": "Northwest Passage"
+  },
+  "achievement.both_coasts_canada.description": {
+    "en": "Loads delivered in British Columbia and in Atlantic Canada.",
+    "t": "Giao hàng tại British Columbia và tại vùng Atlantic Canada."
+  },
+  "achievement.brake_smoke": {
+    "en": "Smoke, Smoke, Smoke",
+    "t": "Khói bốc nghi ngút"
+  },
+  "achievement.brake_smoke.description": {
+    "en": "You overheated the brakes until they faded. Next hill, pick a lower gear.",
+    "t": "Bạn rà phanh quá nhiệt tới mức mất phanh. Con dốc sau nhớ về số thấp hơn."
+  },
+  "achievement.break_taken": {
+    "en": "Coffee Break, Driver",
+    "t": "Nghỉ tay làm ly cà phê, tài ơi"
+  },
+  "achievement.break_taken.description": {
+    "en": "Your first 30-minute break, taken.",
+    "t": "Đã hoàn thành giờ nghỉ 30 phút đầu tiên."
+  },
+  "achievement.canada_delivery": {
+    "en": "Across the Border",
+    "t": "Across the Border"
+  },
+  "achievement.canada_delivery.description": {
+    "en": "A load delivered in Canada.",
+    "t": "Giao một lô hàng tại Canada."
+  },
+  "achievement.carrier_first_week": {
+    "en": "Workin' for a Livin'",
+    "t": "Workin' for a Livin'"
+  },
+  "achievement.carrier_first_week.description": {
+    "en": "Five loads for one carrier, the first and last a week or more apart.",
+    "t": "Năm lô hàng cho cùng một hãng vận tải, lô đầu và lô cuối cách nhau từ một tuần trở lên."
+  },
+  "achievement.carrier_rehired": {
+    "en": "Get Back",
+    "t": "Get Back"
+  },
+  "achievement.carrier_rehired.description": {
+    "en": "A carrier let you go, and another one hired you.",
+    "t": "Một hãng vận tải cho bạn nghỉ việc, và một hãng khác nhận bạn vào làm."
+  },
+  "achievement.carrier_step_up": {
+    "en": "Takin' Care of Business",
+    "t": "Takin' Care of Business"
+  },
+  "achievement.carrier_step_up.description": {
+    "en": "You moved up from the training fleet to another carrier.",
+    "t": "Bạn chuyển từ đội xe đào tạo sang một hãng vận tải khác."
+  },
+  "achievement.cattle_load": {
+    "en": "Rawhide",
+    "t": "Rawhide"
+  },
+  "achievement.cattle_load.description": {
+    "en": "A cattle load delivered inside the 28-hour limit with every animal standing.",
+    "t": "Giao một lô hàng bò đúng trong giới hạn 28 giờ, con nào cũng còn đứng vững."
+  },
+  "achievement.cattle_ten": {
+    "en": "Cattle Call",
+    "t": "Cattle Call"
+  },
+  "achievement.cattle_ten.description": {
+    "en": "Ten cattle loads delivered.",
+    "t": "Đã giao mười lô hàng bò."
+  },
+  "achievement.chattanooga_arrival": {
+    "en": "Chattanooga Choo Choo",
+    "t": "Chuyến tàu Chattanooga"
+  },
+  "achievement.chattanooga_arrival.description": {
+    "en": "A load delivered in Chattanooga.",
+    "t": "Giao một lô hàng tại Chattanooga."
+  },
+  "achievement.christmas_delivery": {
+    "en": "Hard Candy Christmas",
+    "t": "Giáng sinh ngậm ngùi"
+  },
+  "achievement.christmas_delivery.description": {
+    "en": "A load delivered on Christmas Day.",
+    "t": "Giao một lô hàng đúng ngày Giáng sinh."
+  },
+  "achievement.clean_delivery": {
+    "en": "Pretty as a Billboard",
+    "t": "Đẹp như hình quảng cáo"
+  },
+  "achievement.clean_delivery.description": {
+    "en": "A delivery with almost no new damage. The truck is still pretty enough for a billboard.",
+    "t": "Giao hàng xong hầu như không thêm hư hại mới nào. Chiếc xe vẫn đẹp đủ để lên biển quảng cáo."
+  },
+  "achievement.coast_to_coast": {
+    "en": "Fantastic Voyage",
+    "t": "Chuyến đi kỳ thú"
+  },
+  "achievement.coast_to_coast.description": {
+    "en": "One run across most of the continent.",
+    "t": "Một chuyến chạy băng ngang gần trọn lục địa."
+  },
+  "achievement.coffee_regular": {
+    "en": "Forty Cups of Coffee",
+    "t": "Bốn mươi ly cà phê"
+  },
+  "achievement.coffee_regular.description": {
+    "en": "Twenty-five 30-minute breaks taken.",
+    "t": "Đã nghỉ đủ hai mươi lăm lần giờ nghỉ 30 phút."
+  },
+  "achievement.construction_zone": {
+    "en": "Forty Miles of Bad Road",
+    "t": "Bốn mươi dặm đường xấu"
+  },
+  "achievement.construction_zone.description": {
+    "en": "You drove into a work zone.",
+    "t": "Bạn đã chạy vào khu vực thi công."
+  },
+  "achievement.dakota_delivery": {
+    "en": "Black Hills of Dakota",
+    "t": "Vùng đồi đen Dakota"
+  },
+  "achievement.dakota_delivery.description": {
+    "en": "A load delivered in the Dakotas.",
+    "t": "Giao một lô hàng tại vùng Dakota."
+  },
+  "achievement.dalton_winter": {
+    "en": "Cold as Ice",
+    "t": "Cold as Ice"
+  },
+  "achievement.dalton_winter.description": {
+    "en": "A load taken up the Dalton Highway in winter.",
+    "t": "Kéo một lô hàng lên Dalton Highway vào mùa đông."
+  },
+  "achievement.dawn_run": {
+    "en": "Here Comes the Sun",
+    "t": "Ánh bình minh ló rạng"
+  },
+  "achievement.dawn_run.description": {
+    "en": "You pulled out before first light.",
+    "t": "Bạn đã đánh xe xuất phát trước khi trời rạng sáng."
+  },
+  "achievement.deadhorse_delivery": {
+    "en": "Top of the World",
+    "t": "Top of the World"
+  },
+  "achievement.deadhorse_delivery.description": {
+    "en": "A load delivered in Deadhorse, at the end of the Dalton Highway.",
+    "t": "Giao một lô hàng tại Deadhorse, điểm cuối của Dalton Highway."
+  },
+  "achievement.deadline_squeaker": {
+    "en": "Coming In Hot",
+    "t": "Cập bến sát giờ"
+  },
+  "achievement.deadline_squeaker.description": {
+    "en": "Delivered on time with almost nothing to spare.",
+    "t": "Giao hàng đúng hạn sát nút từng phút."
+  },
+  "achievement.deep_repair": {
+    "en": "Up from Rock Bottom",
+    "t": "Gượng dậy từ đáy sâu"
+  },
+  "achievement.deep_repair.description": {
+    "en": "You repaired the truck from 75 percent damage or worse.",
+    "t": "Bạn đã sửa lại chiếc xe từ mức hư hỏng 75 phần trăm trở lên."
+  },
+  "achievement.desert_summer": {
+    "en": "Cool Water",
+    "t": "Dòng nước mát lành"
+  },
+  "achievement.desert_summer.description": {
+    "en": "A summer delivery in the desert Southwest, where the door handle bites.",
+    "t": "Chuyến giao hàng mùa hè ở vùng sa mạc Tây Nam, nơi tay nắm cửa nóng rẫy bỏng tay."
+  },
+  "achievement.detention_paid": {
+    "en": "Sitting at the Dock",
+    "t": "Nằm chờ tại cửa kho"
+  },
+  "achievement.detention_paid.description": {
+    "en": "As an owner-operator, a shipper held you past free time, and you were paid detention.",
+    "t": "Với tư cách tài xế chủ xe, bạn bị chủ hàng giữ quá thời gian chờ miễn phí và được trả tiền chờ bốc dỡ."
+  },
+  "achievement.detroit_run": {
+    "en": "Detroit Rock City",
+    "t": "Thành phố Rock Detroit"
+  },
+  "achievement.detroit_run.description": {
+    "en": "A load hauled out of Detroit.",
+    "t": "Kéo một lô hàng rời Detroit."
+  },
+  "achievement.doubles_load": {
+    "en": "Double Trouble",
+    "t": "Rắc rối nhân đôi"
+  },
+  "achievement.doubles_load.description": {
+    "en": "Your first set of doubles, delivered whole.",
+    "t": "Chuyến rơ-moóc đôi đầu tiên, giao xong nguyên vẹn."
+  },
+  "achievement.dropped_the_bad_one": {
+    "en": "Move It On Over",
+    "t": "Dịch sang một bên"
+  },
+  "achievement.dropped_the_bad_one.description": {
+    "en": "You hauled a written-up trailer to the receiver and left it in their yard.",
+    "t": "Bạn đã kéo một chiếc rơ-moóc có biên bản lỗi tới nơi nhận hàng và bỏ lại trong bãi của họ."
+  },
+  "achievement.eastbound_delivery": {
+    "en": "East Bound and Down",
+    "t": "Thẳng tiến hướng đông"
+  },
+  "achievement.eastbound_delivery.description": {
+    "en": "A load hauled east and delivered.",
+    "t": "Một lô hàng kéo về hướng đông và đã giao xong."
+  },
+  "achievement.eighty_eight_mph": {
+    "en": "Where We're Going, We Need Roads",
+    "t": "Nơi ta tới vẫn cần mặt đường"
+  },
+  "achievement.eighty_eight_mph.description": {
+    "en": "88 miles per hour in a loaded truck. No time travel, only a lapse in judgment.",
+    "t": "88 dặm/giờ trên chiếc xe tải chở đầy hàng. Chẳng có du hành thời gian đâu, chỉ là một phút bốc đồng."
+  },
+  "achievement.el_paso_arrival": {
+    "en": "El Paso City",
+    "t": "Thành phố El Paso"
+  },
+  "achievement.el_paso_arrival.description": {
+    "en": "A load delivered in El Paso. The old ballads end in heartbreak. Yours ended with a signature.",
+    "t": "Giao một lô hàng tại El Paso. Những bản ballad xưa kết thúc bằng nỗi sầu. Chuyến của bạn kết thúc bằng một chữ ký nhận hàng."
+  },
+  "achievement.every_fleet_tier": {
+    "en": "Step by Step",
+    "t": "Từng bước một"
+  },
+  "achievement.every_fleet_tier.description": {
+    "en": "You have driven every tier of the fleet, from the trainer truck to first pick.",
+    "t": "Bạn đã lái qua mọi phân khúc xe trong đội xe, từ xe tập lái tới chiếc đầu bảng."
+  },
+  "achievement.every_province": {
+    "en": "This Land Is Your Land",
+    "t": "This Land Is Your Land"
+  },
+  "achievement.every_province.description": {
+    "en": "A load delivered in every province on the map.",
+    "t": "Giao một lô hàng ở mọi tỉnh trên bản đồ."
+  },
+  "achievement.fairbanks_spring": {
+    "en": "When It's Springtime in Alaska",
+    "t": "When It's Springtime in Alaska"
+  },
+  "achievement.fairbanks_spring.description": {
+    "en": "A load delivered in Fairbanks in spring.",
+    "t": "Giao một lô hàng tại Fairbanks vào mùa xuân."
+  },
+  "achievement.farm_load": {
+    "en": "On the Ranch",
+    "t": "Trên nông trại"
+  },
+  "achievement.farm_load.description": {
+    "en": "A load of farm freight, delivered.",
+    "t": "Giao xong một lô hàng nông trại."
+  },
+  "achievement.fifteen_states": {
+    "en": "Fifteen State Lines",
+    "t": "Mười lăm ranh giới bang"
+  },
+  "achievement.fifteen_states.description": {
+    "en": "Deliveries in 15 states.",
+    "t": "Giao hàng tại 15 bang."
+  },
+  "achievement.fifty_deliveries": {
+    "en": "Big Wheels Rolling",
+    "t": "Bánh lớn lăn đều"
+  },
+  "achievement.fifty_deliveries.description": {
+    "en": "Fifty deliveries. The board knows your handle.",
+    "t": "Năm mươi chuyến giao hàng. Bảng đơn hàng đã quen biệt danh của bạn."
+  },
+  "achievement.fifty_five_mph": {
+    "en": "Can't Drive 55",
+    "t": "Không thể chạy 55"
+  },
+  "achievement.fifty_five_mph.description": {
+    "en": "This is not Trucker, and it is not the mid-90s, whatever Jim Kitchen told you. Now hit 88.",
+    "t": "Đây không phải game Trucker, cũng chẳng phải giữa thập niên 90, mặc kệ Jim Kitchen có nói gì với bạn. Giờ hãy đạp lên 88 đi."
+  },
+  "achievement.fifty_thousand_miles": {
+    "en": "Prisoner of the Highway",
+    "t": "Tù nhân của xa lộ"
+  },
+  "achievement.fifty_thousand_miles.description": {
+    "en": "Fifty thousand miles driven. The road will not let you go.",
+    "t": "Năm mươi nghìn dặm đường đã chạy. Con đường chẳng chịu buông tha bạn đâu."
+  },
+  "achievement.first_customs": {
+    "en": "Borderline",
+    "t": "Borderline"
+  },
+  "achievement.first_customs.description": {
+    "en": "You cleared customs for the first time.",
+    "t": "Lần đầu tiên bạn thông quan hải quan."
+  },
+  "achievement.first_day": {
+    "en": "First Day",
+    "t": "Ngày đầu cầm lái"
+  },
+  "achievement.first_day.description": {
+    "en": "Your first load, picked up and sealed. Day one is under way.",
+    "t": "Lô hàng đầu tiên đã bốc lên xe và kẹp chì. Ngày đầu tiên chính thức bắt đầu."
+  },
+  "achievement.first_delivery": {
+    "en": "Truck Driving Man",
+    "t": "Tay lái xe tải thứ thiệt"
+  },
+  "achievement.first_delivery_drop": {
+    "en": "Release Me",
+    "t": "Thả tự do"
+  },
+  "achievement.first_delivery_drop.description": {
+    "en": "Your first drop at the receiver. You left the loaded trailer and hooked an empty.",
+    "t": "Lần hạ moóc đầu tiên tại nơi nhận hàng. Bạn để lại rơ-moóc có hàng và móc moóc rỗng."
+  },
+  "achievement.first_delivery.description": {
+    "en": "Your first load, delivered and signed for.",
+    "t": "Lô hàng đầu tiên đã giao tận nơi và có chữ ký nhận."
+  },
+  "achievement.first_dispatch": {
+    "en": "Breaker, Breaker",
+    "t": "A lô, xin lên kênh"
+  },
+  "achievement.first_dispatch.description": {
+    "en": "Your first load off the dispatch board. You have a load number and somewhere to be.",
+    "t": "Lô hàng đầu tiên nhận từ bảng đơn hàng. Bạn đã có mã lô hàng và đích đến phía trước."
+  },
+  "achievement.first_drop_hook": {
+    "en": "Drop It and Hook It",
+    "t": "Cắt moóc rồi móc moóc mới"
+  },
+  "achievement.first_drop_hook.description": {
+    "en": "Your first drop and hook. You were rolling before a dock could find you a door.",
+    "t": "Lần cắt moóc đổi moóc đầu tiên. Bạn đã lăn bánh đi trước cả khi bến hàng kịp xếp cửa cho bạn."
+  },
+  "achievement.first_late": {
+    "en": "Running Behind",
+    "t": "Chậm lịch giao hàng"
+  },
+  "achievement.first_late.description": {
+    "en": "Your first late delivery. The bonus is gone.",
+    "t": "Lần giao hàng trễ đầu tiên. Tiền thưởng thế là bay mất."
+  },
+  "achievement.first_on_time": {
+    "en": "Six Days, Right on Time",
+    "t": "Sáu ngày chạy, đúng giờ hẹn"
+  },
+  "achievement.first_on_time.description": {
+    "en": "A delivery before the deadline.",
+    "t": "Giao một chuyến hàng trước hạn giao hàng."
+  },
+  "achievement.first_pickup": {
+    "en": "Roll On",
+    "t": "Lăn bánh lên đường"
+  },
+  "achievement.first_pickup.description": {
+    "en": "Your first load is on the trailer and sealed.",
+    "t": "Lô hàng đầu tiên đã lên rơ-moóc và kẹp chì xong xuôi."
+  },
+  "achievement.first_rest_stop": {
+    "en": "Truck Stop Sweetheart",
+    "t": "Người thương ở trạm dừng"
+  },
+  "achievement.first_rest_stop.description": {
+    "en": "Your first rest stop. The vending machine was glad of the company.",
+    "t": "Lần ghé trạm nghỉ đầu tiên. Cái máy bán hàng tự động chắc mừng vì có bạn bầu bạn."
+  },
+  "achievement.first_ticket": {
+    "en": "Yeah, Officer, That Was Me",
+    "t": "Vâng, thưa cảnh sát, là tôi đấy"
+  },
+  "achievement.first_ticket.description": {
+    "en": "Your first speeding ticket.",
+    "t": "Biên bản phạt quá tốc độ đầu tiên của bạn."
+  },
+  "achievement.first_upgrade": {
+    "en": "Souped Up",
+    "t": "Độ xe bốc máy"
+  },
+  "achievement.first_upgrade.description": {
+    "en": "Your first truck upgrade.",
+    "t": "Lần nâng cấp xe đầu kéo đầu tiên."
+  },
+  "achievement.five_deliveries": {
+    "en": "On the Road Again",
+    "t": "Lại lên đường thôi"
+  },
+  "achievement.five_deliveries.description": {
+    "en": "Five deliveries. You already can't wait for the next one.",
+    "t": "Năm chuyến giao hàng. Bạn đã nóng lòng chờ chuyến tiếp theo rồi."
+  },
+  "achievement.five_hundred_deliveries": {
+    "en": "The World Through a Windshield",
+    "t": "Thế giới qua kính chắn gió"
+  },
+  "achievement.five_hundred_deliveries.description": {
+    "en": "Five hundred deliveries.",
+    "t": "Năm trăm chuyến giao hàng."
+  },
+  "achievement.five_hundred_mile_run": {
+    "en": "And Five Hundred More",
+    "t": "Và năm trăm dặm nữa"
+  },
+  "achievement.five_hundred_mile_run.description": {
+    "en": "One dispatch over a thousand miles.",
+    "t": "Một chuyến điều phối dài hơn một nghìn dặm."
+  },
+  "achievement.five_tractors": {
+    "en": "Whatever the Yard Has Free",
+    "t": "Bãi còn xe nào chạy xe nấy"
+  },
+  "achievement.five_tractors.description": {
+    "en": "You have driven five different tractors.",
+    "t": "Bạn đã cầm lái năm chiếc xe đầu kéo khác nhau."
+  },
+  "achievement.fleet_flagship": {
+    "en": "First Pick of the Yard",
+    "t": "Ưu tiên chọn xe đầu tiên trong bãi"
+  },
+  "achievement.fleet_flagship.description": {
+    "en": "You were given the fleet flagship, with the big sleeper.",
+    "t": "Bạn được giao chiếc xe đầu bảng của đội xe, với khoang ngủ cỡ lớn."
+  },
+  "achievement.fleet_upgrade": {
+    "en": "Newer Iron",
+    "t": "Chiến mã đời mới"
+  },
+  "achievement.fleet_upgrade.description": {
+    "en": "Dispatch gave you a newer tractor.",
+    "t": "Điều phối đã giao cho bạn chiếc xe đầu kéo đời mới hơn."
+  },
+  "achievement.fort_worth_arrival": {
+    "en": "Fort Worth Crossed Your Mind",
+    "t": "Chợt nhớ tới Fort Worth"
+  },
+  "achievement.fort_worth_arrival.description": {
+    "en": "A load delivered in Fort Worth.",
+    "t": "Giao một lô hàng tại Fort Worth."
+  },
+  "achievement.four_seasons": {
+    "en": "All Four Seasons",
+    "t": "Đủ cả bốn mùa"
+  },
+  "achievement.four_seasons.description": {
+    "en": "Deliveries in all four seasons.",
+    "t": "Giao hàng đủ cả bốn mùa."
+  },
+  "achievement.friday_thirteenth": {
+    "en": "Superstition",
+    "t": "Chuyện kiêng kỵ"
+  },
+  "achievement.friday_thirteenth.description": {
+    "en": "A delivery on Friday the 13th with almost no damage.",
+    "t": "Một chuyến giao hàng vào thứ Sáu ngày 13 mà hầu như không hư hại gì."
+  },
+  "achievement.fuel_fumes": {
+    "en": "Running on Empty",
+    "t": "Chạy bằng bình dầu cạn"
+  },
+  "achievement.fuel_fumes.description": {
+    "en": "You reached the dock with almost no fuel left.",
+    "t": "Bạn tới được bến giao hàng khi bình dầu gần như cạn sạch."
+  },
+  "achievement.garage_repair": {
+    "en": "Handy Man",
+    "t": "Tay thợ lành nghề"
+  },
+  "achievement.garage_repair.description": {
+    "en": "A repair done at a garage. The truck earns its keep again.",
+    "t": "Sửa xong xe tại xưởng. Chiếc xe tải lại tiếp tục kiếm cơm."
+  },
+  "achievement.georgia_arrival": {
+    "en": "Midnight Freight to Georgia",
+    "t": "Chuyến hàng nửa đêm về Georgia"
+  },
+  "achievement.georgia_arrival.description": {
+    "en": "Freight into Georgia at night. No first-class ticket, only a sleeper and a thermos.",
+    "t": "Chở hàng vào Georgia lúc đêm xuống. Chẳng có vé hạng nhất, chỉ có khoang ngủ và bình giữ nhiệt."
+  },
+  "achievement.grueling_clean": {
+    "en": "No Easy Run",
+    "t": "Chẳng có chuyến nào dễ"
+  },
+  "achievement.grueling_clean.description": {
+    "en": "Over 1,200 miles, on time and with almost no damage.",
+    "t": "Hơn 1.200 dặm, đúng hạn và hầu như không hư hại."
+  },
+  "achievement.gulf_coast_by_two": {
+    "en": "Gulf Coast by Two",
+    "t": "Tới Bờ Vịnh trước hai giờ"
+  },
+  "achievement.gulf_coast_by_two.description": {
+    "en": "A load delivered in Gulfport, Mississippi, before two in the afternoon.",
+    "t": "Giao một lô hàng tại Gulfport, Mississippi, trước hai giờ chiều."
+  },
+  "achievement.half_million_earned": {
+    "en": "Money, Money, Money",
+    "t": "Tiền, tiền và tiền"
+  },
+  "achievement.half_million_earned.description": {
+    "en": "Half a million dollars earned over your career.",
+    "t": "Kiếm được nửa triệu đô la trong suốt sự nghiệp."
+  },
+  "achievement.half_million_miles": {
+    "en": "Miles and Miles",
+    "t": "Dặm nối dặm"
+  },
+  "achievement.half_million_miles.description": {
+    "en": "Half a million miles driven.",
+    "t": "Nửa triệu dặm đường đã chạy."
+  },
+  "achievement.hazard_avoided": {
+    "en": "Diesel Smoke, Dangerous Road",
+    "t": "Khói dầu diesel, đường đầy hiểm nguy"
+  },
+  "achievement.hazard_avoided.description": {
+    "en": "You got clear of a road hazard.",
+    "t": "Bạn đã vượt qua an toàn một chướng ngại vật trên đường."
+  },
+  "achievement.hazmat_load": {
+    "en": "Handle with Care",
+    "t": "Nhẹ tay cẩn trọng"
+  },
+  "achievement.hazmat_load.description": {
+    "en": "Your first placarded load, delivered with no incidents.",
+    "t": "Chuyến hàng gắn biển báo nguy hiểm đầu tiên, giao xong không sự cố."
+  },
+  "achievement.heavy_haul_load": {
+    "en": "Big John",
+    "t": "Gã khổng lồ Big John"
+  },
+  "achievement.heavy_haul_load.description": {
+    "en": "Your first heavy-haul load, delivered.",
+    "t": "Đã giao xong chuyến hàng siêu trọng đầu tiên."
+  },
+  "achievement.heavy_hauler": {
+    "en": "Big Wheel Cannonball",
+    "t": "Chiến mã bánh lớn"
+  },
+  "achievement.heavy_hauler.description": {
+    "en": "You bought the heavy hauler. The hills are nervous, and so is the fuel bill.",
+    "t": "Bạn đã tậu chiếc đầu kéo hạng nặng. Những con dốc bắt đầu dè chừng, còn hóa đơn tiền dầu cũng phát hoảng."
+  },
+  "achievement.high_value_load": {
+    "en": "Diamonds in the Dry Van",
+    "t": "Kim cương trong rơ-moóc thùng kín"
+  },
+  "achievement.high_value_load.description": {
+    "en": "Your first high-value load, delivered with the seals intact.",
+    "t": "Chuyến hàng giá trị cao đầu tiên, giao xong với niêm phong còn nguyên vẹn."
+  },
+  "achievement.home_return": {
+    "en": "Homeward Bound",
+    "t": "Đường về quê cũ"
+  },
+  "achievement.home_return.description": {
+    "en": "With 10 deliveries behind you, you brought a load home.",
+    "t": "Sau lưng đã có 10 chuyến giao hàng, bạn kéo một lô hàng trở về quê nhà."
+  },
+  "achievement.hooked_a_bad_one": {
+    "en": "You Get What You Get",
+    "t": "Gặp sao chịu vậy"
+  },
+  "achievement.hooked_a_bad_one.description": {
+    "en": "You hooked a yard trailer and found a defect on the walk-around.",
+    "t": "Bạn móc một chiếc rơ-moóc trong bãi rồi đi kiểm tra vòng quanh mới phát hiện lỗi."
+  },
+  "achievement.houston_arrival": {
+    "en": "One Day Closer to Houston",
+    "t": "Gần Houston thêm một ngày"
+  },
+  "achievement.houston_arrival.description": {
+    "en": "A load delivered in Houston.",
+    "t": "Giao một lô hàng tại Houston."
+  },
+  "achievement.hundred_deliveries": {
+    "en": "Keep On Rolling",
+    "t": "Cứ thế lăn bánh mãi"
+  },
+  "achievement.hundred_deliveries.description": {
+    "en": "A hundred deliveries.",
+    "t": "Một trăm chuyến giao hàng."
+  },
+  "achievement.hundred_fifty_cities": {
+    "en": "Around the World",
+    "t": "Vòng quanh thế giới"
+  },
+  "achievement.hundred_fifty_cities.description": {
+    "en": "Deliveries in 150 cities.",
+    "t": "Giao hàng tại 150 thành phố."
+  },
+  "achievement.hundred_grand": {
+    "en": "Money",
+    "t": "Tiền bạc"
+  },
+  "achievement.hundred_grand.description": {
+    "en": "100,000 dollars banked.",
+    "t": "Tích lũy được 100.000 đô la vào tài khoản."
+  },
+  "achievement.hundred_k_miles": {
+    "en": "Leave Me on the Interstate",
+    "t": "Gửi thân lại với xa lộ"
+  },
+  "achievement.hundred_k_miles.description": {
+    "en": "A hundred thousand miles driven.",
+    "t": "Một trăm nghìn dặm đường đã chạy."
+  },
+  "achievement.inspection": {
+    "en": "Smokey at the Scale",
+    "t": "Cảnh sát ở trạm cân"
+  },
+  "achievement.inspection.description": {
+    "en": "An inspection passed, with your paperwork and axle weights in order.",
+    "t": "Vượt qua một lượt kiểm tra an toàn lưu động với giấy tờ đầy đủ và tải trọng trục xe đạt chuẩn."
+  },
+  "achievement.jackson_arrival": {
+    "en": "Going to Jackson",
+    "t": "Thẳng tiến Jackson"
+  },
+  "achievement.jackson_arrival.description": {
+    "en": "A load delivered in Jackson. Tennessee or Mississippi, either counts.",
+    "t": "Giao một lô hàng tại Jackson. Tennessee hay Mississippi đều được tính."
+  },
+  "achievement.jake_only_descent": {
+    "en": "Black Bear Road",
+    "t": "Đường đèo Black Bear"
+  },
+  "achievement.jake_only_descent.description": {
+    "en": "Two miles of downgrade without touching the service brake.",
+    "t": "Hai dặm đổ dốc mà không chạm tới phanh chính."
+  },
+  "achievement.jam_and_cones": {
+    "en": "You Ain't Going Nowhere",
+    "t": "Chẳng nhích nổi bước nào"
+  },
+  "achievement.jam_and_cones.description": {
+    "en": "A work zone and a traffic jam on one trip.",
+    "t": "Vừa gặp khu vực thi công vừa dính tắc đường trong một chuyến."
+  },
+  "achievement.jersey_delivery": {
+    "en": "Jersey Giant",
+    "t": "Người khổng lồ vùng Jersey"
+  },
+  "achievement.jersey_delivery.description": {
+    "en": "A load delivered in New Jersey, jughandles and all.",
+    "t": "Giao một lô hàng tại New Jersey, vượt đủ mọi khúc rẽ kiểu quai bình."
+  },
+  "achievement.kansas_city_arrival": {
+    "en": "Kansas City",
+    "t": "Kansas City"
+  },
+  "achievement.kansas_city_arrival.description": {
+    "en": "A load delivered in Kansas City.",
+    "t": "Giao một lô hàng tại Kansas City."
+  },
+  "achievement.kentucky_delivery": {
+    "en": "Kentucky Blue",
+    "t": "Cỏ xanh Kentucky"
+  },
+  "achievement.kentucky_delivery.description": {
+    "en": "A load delivered in Kentucky. The grass is blue and the money is green.",
+    "t": "Giao một lô hàng tại Kentucky. Cỏ ở đây xanh thẫm, còn tiền công thì xanh mướt."
+  },
+  "achievement.laredo_arrival": {
+    "en": "Streets of Laredo",
+    "t": "Những con phố Laredo"
+  },
+  "achievement.laredo_arrival.description": {
+    "en": "A load delivered in Laredo, on the border.",
+    "t": "Giao một lô hàng tại Laredo, ngay sát biên giới."
+  },
+  "achievement.laredo_transfer": {
+    "en": "South of the Border",
+    "t": "South of the Border"
+  },
+  "achievement.laredo_transfer.description": {
+    "en": "A trailer handed off at a Laredo transfer yard.",
+    "t": "Bàn giao một rơ-moóc tại bãi trung chuyển ở Laredo."
+  },
+  "achievement.lcv_load": {
+    "en": "Long Train Running",
+    "t": "Đoàn xe dài lăn bánh"
+  },
+  "achievement.lcv_load.description": {
+    "en": "Your first turnpike doubles run. Two long trailers, and every lane change planned half a mile out.",
+    "t": "Chuyến chạy rơ-moóc đôi cao tốc đầu tiên. Hai moóc dài thườn thượt, mọi cú chuyển làn đều phải tính trước cả nửa dặm."
+  },
+  "achievement.level_fifteen": {
+    "en": "Halfway There",
+    "t": "Đi được nửa chặng đường"
+  },
+  "achievement.level_fifteen.description": {
+    "en": "Career level 15, halfway up the ladder.",
+    "t": "Cấp bậc sự nghiệp 15, nửa chặng đường."
+  },
+  "achievement.level_five": {
+    "en": "Son of a Gun",
+    "t": "Tay lái cừ khôi"
+  },
+  "achievement.level_five.description": {
+    "en": "Career level 5. Dispatch has stopped double-checking you.",
+    "t": "Cấp bậc sự nghiệp 5. Điều phối đã thôi kiểm tra lại bạn từng bước."
+  },
+  "achievement.level_forty": {
+    "en": "End of the Line",
+    "t": "Cuối con đường"
+  },
+  "achievement.level_forty.description": {
+    "en": "Career level 40, the top.",
+    "t": "Cấp bậc sự nghiệp 40, cấp cao nhất."
+  },
+  "achievement.level_ten": {
+    "en": "Forty Hour Week",
+    "t": "Tuần làm việc bốn mươi giờ"
+  },
+  "achievement.level_ten.description": {
+    "en": "Career level 10, senior driver.",
+    "t": "Cấp bậc sự nghiệp 10, tài xế kỳ cựu."
+  },
+  "achievement.level_thirty": {
+    "en": "King of the Road",
+    "t": "Ông vua đường trường"
+  },
+  "achievement.level_thirty_five": {
+    "en": "Further On Up the Road",
+    "t": "Còn xa hơn nữa trên đường"
+  },
+  "achievement.level_thirty_five.description": {
+    "en": "Career level 35.",
+    "t": "Cấp bậc sự nghiệp 35."
+  },
+  "achievement.level_thirty.description": {
+    "en": "Career level 30, the top.",
+    "t": "Cấp bậc sự nghiệp 30, đỉnh cao."
+  },
+  "achievement.level_three": {
+    "en": "Turn the Page",
+    "t": "Lật sang trang mới"
+  },
+  "achievement.level_three.description": {
+    "en": "Career level 3. Another town, and this one pays better.",
+    "t": "Cấp bậc sự nghiệp 3. Lại một thị trấn khác, và chỗ này trả công hậu hơn."
+  },
+  "achievement.level_twenty_five": {
+    "en": "Your Own Numbers",
+    "t": "Mã số của riêng mình"
+  },
+  "achievement.level_twenty_five.description": {
+    "en": "Career level 25. You qualify for your own operating authority.",
+    "t": "Cấp bậc sự nghiệp 25. Bạn đã đủ điều kiện xin giấy phép vận tải riêng."
+  },
+  "achievement.long_day_run": {
+    "en": "A Hard Day's Night",
+    "t": "Một ngày đêm vất vả"
+  },
+  "achievement.long_day_run.description": {
+    "en": "One dispatch that took more than a day on the trip clock.",
+    "t": "Một lệnh điều phối kéo dài hơn một ngày trên đồng hồ hành trình."
+  },
+  "achievement.long_haul": {
+    "en": "Life Is a Highway",
+    "t": "Cuộc đời là một xa lộ"
+  },
+  "achievement.long_haul.description": {
+    "en": "One loaded haul of more than 900 miles.",
+    "t": "Một chuyến chở hàng dài hơn 900 dặm."
+  },
+  "achievement.low_visibility": {
+    "en": "Foggy Mountain Haul",
+    "t": "Xuyên mù vượt núi"
+  },
+  "achievement.low_visibility.description": {
+    "en": "You drove through thick fog or a thunderstorm.",
+    "t": "Bạn đã lái xe xuyên qua sương mù dày hoặc cơn giông bão."
+  },
+  "achievement.lubbock_arrival": {
+    "en": "Lubbock in the Rearview",
+    "t": "Lubbock lùi lại trong gương chiếu hậu"
+  },
+  "achievement.lubbock_arrival.description": {
+    "en": "You left Lubbock with a load.",
+    "t": "Bạn đã rời Lubbock cùng một lô hàng."
+  },
+  "achievement.manual_driver": {
+    "en": "Gear Shifting",
+    "t": "Tay côn cần số"
+  },
+  "achievement.manual_driver.description": {
+    "en": "You drove a run with the manual transmission.",
+    "t": "Bạn đã chạy một chuyến bằng hộp số sàn."
+  },
+  "achievement.max_gross_load": {
+    "en": "Roll On, Big Mama",
+    "t": "Lăn bánh nào, cỗ máy hạng nặng"
+  },
+  "achievement.max_gross_load.description": {
+    "en": "A load near the legal weight limit, and the scale passed it.",
+    "t": "Một lô hàng sát giới hạn tải trọng cho phép, và trạm cân vẫn cho qua."
+  },
+  "achievement.max_level": {
+    "en": "Highwayman",
+    "t": "Hảo hán xa lộ"
+  },
+  "achievement.max_level.description": {
+    "en": "Career level 20.",
+    "t": "Cấp bậc sự nghiệp 20."
+  },
+  "achievement.memphis_arrival": {
+    "en": "Memphis, Tennessee",
+    "t": "Memphis, Tennessee"
+  },
+  "achievement.memphis_arrival.description": {
+    "en": "A load delivered in Memphis.",
+    "t": "Giao một lô hàng tại Memphis."
+  },
+  "achievement.meridian_classmate": {
+    "en": "Back in the Saddle",
+    "t": "Trở lại sau tay lái"
+  },
+  "achievement.meridian_classmate.description": {
+    "en": "Lou turned up as your co-driver, back from Meridian Freight Lines with a story nobody quite believes.",
+    "t": "Lou xuất hiện làm tài xế phụ cho bạn, trở về từ Meridian Freight Lines cùng câu chuyện chẳng ai tin nổi."
+  },
+  "achievement.midnight_delivery": {
+    "en": "After Midnight",
+    "t": "Quá nửa đêm"
+  },
+  "achievement.midnight_delivery.description": {
+    "en": "A load delivered between midnight and 4 in the morning.",
+    "t": "Giao một lô hàng vào khoảng từ nửa đêm đến 4 giờ sáng."
+  },
+  "achievement.million_miles": {
+    "en": "A Million Miles Away",
+    "t": "Xa cả triệu dặm"
+  },
+  "achievement.million_miles.description": {
+    "en": "A million miles driven.",
+    "t": "Một triệu dặm đường đã chạy."
+  },
+  "achievement.montana_delivery": {
+    "en": "Wild Montana Skies",
+    "t": "Bầu trời hoang dã Montana"
+  },
+  "achievement.montana_delivery.description": {
+    "en": "A load delivered in Montana, where the radio runs out before the sky does.",
+    "t": "Giao một lô hàng ở Montana, nơi sóng đài thì hết mà bầu trời vẫn còn dài."
+  },
+  "achievement.month_on_road": {
+    "en": "Thirty Days",
+    "t": "Ba mươi ngày trên đường"
+  },
+  "achievement.month_on_road.description": {
+    "en": "A full month on the career clock.",
+    "t": "Trọn một tháng trên đồng hồ sự nghiệp."
+  },
+  "achievement.mountain_clean": {
+    "en": "Wolf Creek Pass",
+    "t": "Đèo Wolf Creek Pass"
+  },
+  "achievement.mountain_clean.description": {
+    "en": "A mountain grade, and the freight came down with almost no damage.",
+    "t": "Vượt một con dốc núi, và hàng hóa xuống đèo hầu như không hư hại."
+  },
+  "achievement.multi_leg_haul": {
+    "en": "Movin' On",
+    "t": "Tiếp tục tiến bước"
+  },
+  "achievement.multi_leg_haul.description": {
+    "en": "One dispatch, four or more corridors, run end to end.",
+    "t": "Một lệnh điều phối, bốn chặng đường trở lên, chạy thông suốt từ đầu tới cuối."
+  },
+  "achievement.multi_state": {
+    "en": "Hard Traveling",
+    "t": "Dặm đường gian nan"
+  },
+  "achievement.multi_state.description": {
+    "en": "Three states on one route.",
+    "t": "Đi qua ba bang trên cùng một tuyến."
+  },
+  "achievement.muskogee_arrival": {
+    "en": "Proud in Muskogee",
+    "t": "Tự hào ở Muskogee"
+  },
+  "achievement.muskogee_arrival.description": {
+    "en": "A load delivered in Muskogee, Oklahoma.",
+    "t": "Giao một lô hàng tại Muskogee, Oklahoma."
+  },
+  "achievement.nashville_delivery": {
+    "en": "Ten Year Town",
+    "t": "Thị trấn mười năm chờ đợi"
+  },
+  "achievement.nashville_delivery.description": {
+    "en": "A load delivered in Nashville. Songwriters wait years here, and your freight got in on the first try.",
+    "t": "Giao một lô hàng tại Nashville. Nhạc sĩ ở đây phải chờ nhiều năm, còn hàng của bạn vào bến ngay lần thử đầu tiên."
+  },
+  "achievement.never_fought_the_law": {
+    "en": "Never Fought the Law",
+    "t": "Chưa từng đối đầu với luật pháp"
+  },
+  "achievement.never_fought_the_law.description": {
+    "en": "Fifty deliveries without a ticket.",
+    "t": "Năm mươi chuyến giao hàng không dính một biên bản phạt nào."
+  },
+  "achievement.new_england_delivery": {
+    "en": "Haynesville Woods",
+    "t": "Rừng Haynesville"
+  },
+  "achievement.new_england_delivery.description": {
+    "en": "A load delivered in northern New England, frost heaves and all.",
+    "t": "Giao một lô hàng tại miền bắc New England, vượt cả mặt đường phồng băng."
+  },
+  "achievement.new_orleans_arrival": {
+    "en": "City of New Orleans",
+    "t": "Thành phố New Orleans"
+  },
+  "achievement.new_orleans_arrival.description": {
+    "en": "A load delivered in New Orleans.",
+    "t": "Giao một lô hàng tại New Orleans."
+  },
+  "achievement.new_year_run": {
+    "en": "Working Through the Countdown",
+    "t": "Chạy xuyên khoảnh khắc đếm ngược"
+  },
+  "achievement.new_year_run.description": {
+    "en": "A delivery in the first hours of New Year's Day. They counted down, and you counted mile markers.",
+    "t": "Một chuyến giao hàng trong những giờ đầu tiên của ngày đầu năm mới. Người ta đếm ngược chào năm mới, còn bạn đếm từng cột mốc dặm đường."
+  },
+  "achievement.night_shift_regular": {
+    "en": "Night Moves",
+    "t": "Chuyến đêm"
+  },
+  "achievement.night_shift_regular.description": {
+    "en": "Ten loads delivered between midnight and 4 in the morning.",
+    "t": "Mười lô hàng được giao trong khoảng từ nửa đêm tới 4 giờ sáng."
+  },
+  "achievement.no_toll_long": {
+    "en": "Free Ride",
+    "t": "Chuyến đi miễn phí"
+  },
+  "achievement.no_toll_long.description": {
+    "en": "Over 300 loaded miles without a toll.",
+    "t": "Hơn 300 dặm chở hàng không mất đồng phí cầu đường nào."
+  },
+  "achievement.norcal_giants": {
+    "en": "Among the Redwoods",
+    "t": "Giữa rừng tùng bách khổng lồ"
+  },
+  "achievement.norcal_giants.description": {
+    "en": "A load delivered in far Northern California, where the redwoods make a trailer look small.",
+    "t": "Giao một lô hàng ở tít miền bắc California, nơi rừng tùng bách khổng lồ khiến chiếc rơ-moóc trông nhỏ bé hẳn đi."
+  },
+  "achievement.nova_scotia_out": {
+    "en": "Farewell to Nova Scotia",
+    "t": "Farewell to Nova Scotia"
+  },
+  "achievement.nova_scotia_out.description": {
+    "en": "A load hauled out of Nova Scotia.",
+    "t": "Kéo một lô hàng ra khỏi Nova Scotia."
+  },
+  "achievement.one_for_the_road": {
+    "en": "One for the Road",
+    "t": "Thêm một chặng đường"
+  },
+  "achievement.one_for_the_road.description": {
+    "en": "Delivered on time after midnight, low on fuel, on a slick road.",
+    "t": "Giao đúng hẹn sau nửa đêm, bình dầu sắp cạn, trên mặt đường trơn trượt."
+  },
+  "achievement.owner_operator_buyin": {
+    "en": "Your Name on the Title",
+    "t": "Tên bạn trên giấy đăng ký xe"
+  },
+  "achievement.owner_operator_buyin.description": {
+    "en": "You bought in as a leased-on owner-operator.",
+    "t": "Bạn đã mua xe và gia nhập làm chủ xe hợp đồng cho hãng."
+  },
+  "achievement.perfect_streak": {
+    "en": "When You're Hot",
+    "t": "Khi vận đỏ đang lên"
+  },
+  "achievement.perfect_streak.description": {
+    "en": "Five deliveries in a row on time, with almost no damage and no tickets.",
+    "t": "Năm chuyến giao hàng liên tiếp đúng hạn, hầu như không hư hại và không biên bản phạt."
+  },
+  "achievement.phoenix_arrival": {
+    "en": "By the Time You Got to Phoenix",
+    "t": "Khi bạn tới được Phoenix"
+  },
+  "achievement.phoenix_arrival.description": {
+    "en": "A load delivered in Phoenix. The desert never did cool off.",
+    "t": "Giao một lô hàng tại Phoenix. Sa mạc chưa bao giờ chịu dịu mát."
+  },
+  "achievement.pnw_delivery": {
+    "en": "Western White Pines",
+    "t": "Rừng thông trắng miền Tây"
+  },
+  "achievement.pnw_delivery.description": {
+    "en": "A load delivered in the Pacific Northwest, where the rain keeps its own schedule.",
+    "t": "Giao một lô hàng tại vùng Tây Bắc Thái Bình Dương, nơi cơn mưa tự chạy theo lịch riêng của nó."
+  },
+  "achievement.port_load": {
+    "en": "Harbor Lights",
+    "t": "Ánh đèn bến cảng"
+  },
+  "achievement.port_load.description": {
+    "en": "Your first container hauled out of a port.",
+    "t": "Chuyến kéo container đầu tiên rời cảng."
+  },
+  "achievement.predictive_crest": {
+    "en": "No Mountain High Enough",
+    "t": "Chẳng ngọn núi nào đủ cao"
+  },
+  "achievement.predictive_crest.description": {
+    "en": "Predictive cruise built up speed ahead of a steep climb.",
+    "t": "Ga tự động dự báo đã chủ động tăng đà trước khi lên dốc cao."
+  },
+  "achievement.quarter_million_bank": {
+    "en": "Breaking the Bank",
+    "t": "Phá két ngân hàng"
+  },
+  "achievement.quarter_million_bank.description": {
+    "en": "250,000 dollars banked.",
+    "t": "Tích lũy được 250.000 đô la vào tài khoản."
+  },
+  "achievement.quarter_million_miles": {
+    "en": "Endless Highway",
+    "t": "Xa lộ bất tận"
+  },
+  "achievement.quarter_million_miles.description": {
+    "en": "Two hundred fifty thousand miles driven.",
+    "t": "Hai trăm năm mươi nghìn dặm đường đã chạy."
+  },
+  "achievement.quebec_winter": {
+    "en": "Mon Pays",
+    "t": "Mon Pays"
+  },
+  "achievement.quebec_winter.description": {
+    "en": "A load delivered in the province of Quebec in winter.",
+    "t": "Giao một lô hàng tại tỉnh Quebec vào mùa đông."
+  },
+  "achievement.radio_dial_wanderer": {
+    "en": "Worked the Whole Dial",
+    "t": "Quét sạch cả dải tần số"
+  },
+  "achievement.radio_dial_wanderer.description": {
+    "en": "You have tuned in 25 different stations.",
+    "t": "Bạn đã dò nghe 25 đài phát thanh khác nhau."
+  },
+  "achievement.radio_faded_out": {
+    "en": "Somewhere in the Static",
+    "t": "Đâu đó giữa tiếng nhiễu sóng"
+  },
+  "achievement.radio_faded_out.description": {
+    "en": "You listened to a station until it faded out of range.",
+    "t": "Bạn nghe một đài phát thanh cho tới khi sóng yếu dần rồi mất hẳn."
+  },
+  "achievement.radio_fringe_catch": {
+    "en": "Mexican Radio",
+    "t": "Đài phát thanh Mexico"
+  },
+  "achievement.radio_fringe_catch.description": {
+    "en": "You caught a station far outside its normal range.",
+    "t": "Bạn bắt được một đài phát thanh ở rất xa ngoài tầm phủ sóng bình thường."
+  },
+  "achievement.radio_three_states": {
+    "en": "Radar Love",
+    "t": "Tình yêu trên sóng radar"
+  },
+  "achievement.radio_three_states.description": {
+    "en": "One station stayed with you across three states.",
+    "t": "Một đài phát thanh đồng hành cùng bạn qua suốt ba bang."
+  },
+  "achievement.rain_driver": {
+    "en": "Who'll Stop the Rain",
+    "t": "Ai ngăn được cơn mưa"
+  },
+  "achievement.rain_driver.description": {
+    "en": "You drove through rain.",
+    "t": "Bạn đã lái xe xuyên mưa."
+  },
+  "achievement.reefer_load": {
+    "en": "Cold, Cold Freight",
+    "t": "Hàng lạnh buốt giá"
+  },
+  "achievement.reefer_load.description": {
+    "en": "Your first reefer load, delivered with the temperature steady.",
+    "t": "Chuyến hàng rơ-moóc lạnh đầu tiên, giao xong với nhiệt độ giữ ổn định."
+  },
+  "achievement.refused_the_trailer": {
+    "en": "Take This Trailer and Shove It",
+    "t": "Giữ lấy cái moóc này mà dùng"
+  },
+  "achievement.refused_the_trailer.description": {
+    "en": "You found a defect on a trailer and refused it.",
+    "t": "Bạn phát hiện lỗi trên rơ-moóc và từ chối kéo."
+  },
+  "achievement.rep_ninety": {
+    "en": "Strutting Your Stuff",
+    "t": "Hiên ngang ra dáng"
+  },
+  "achievement.rep_ninety.description": {
+    "en": "Reputation 90 or better.",
+    "t": "Uy tín từ 90 trở lên."
+  },
+  "achievement.restart_34": {
+    "en": "Sunday Morning Coming Down",
+    "t": "Sunday Morning Coming Down"
+  },
+  "achievement.restart_34.description": {
+    "en": "You took a 34-hour restart.",
+    "t": "Bạn đã hoàn thành đợt nghỉ làm mới 34 giờ."
+  },
+  "achievement.restart_at_home": {
+    "en": "Take Me Home, Country Roads",
+    "t": "Take Me Home, Country Roads"
+  },
+  "achievement.restart_at_home.description": {
+    "en": "You took a restart at your home terminal.",
+    "t": "Bạn đã nghỉ làm mới chu kỳ tại trạm chính."
+  },
+  "achievement.return_trip": {
+    "en": "Right Back Where You Started",
+    "t": "Quay đúng về chốn khởi đầu"
+  },
+  "achievement.return_trip.description": {
+    "en": "Your next load went straight back to the city you came from.",
+    "t": "Lô hàng kế tiếp của bạn quay thẳng về thành phố bạn vừa xuất phát."
+  },
+  "achievement.roadside_fix": {
+    "en": "Breakdown",
+    "t": "Nằm đường sửa xe"
+  },
+  "achievement.roadside_fix.description": {
+    "en": "You broke down, waited for roadside help, and finished the run.",
+    "t": "Xe hỏng giữa đường, bạn chờ thợ sửa lưu động tới xử lý rồi vẫn hoàn thành chuyến chạy."
+  },
+  "achievement.route_refuel": {
+    "en": "Keep On Truckin'",
+    "t": "Cứ thế mà chạy tiếp"
+  },
+  "achievement.route_refuel.description": {
+    "en": "Your first fill-up, at a terminal or on the road.",
+    "t": "Lần đổ dầu đầu tiên, tại trạm chính hoặc dọc đường."
+  },
+  "achievement.route66_run": {
+    "en": "Kicks on 66",
+    "t": "Hứng khởi trên Route 66"
+  },
+  "achievement.route66_run.description": {
+    "en": "A haul between two old Route 66 towns.",
+    "t": "Một chuyến hàng nối hai thị trấn cổ dọc Route 66."
+  },
+  "achievement.sacramento_arrival": {
+    "en": "Past Folsom, Rolling Free",
+    "t": "Qua Folsom, tự do lăn bánh"
+  },
+  "achievement.sacramento_arrival.description": {
+    "en": "A load delivered in Sacramento. You passed Folsom and kept rolling.",
+    "t": "Giao một lô hàng tại Sacramento. Bạn chạy qua Folsom và cứ thế lăn bánh tiếp."
+  },
+  "achievement.saginaw_arrival": {
+    "en": "Saginaw, Michigan",
+    "t": "Saginaw, Michigan"
+  },
+  "achievement.saginaw_arrival.description": {
+    "en": "A load delivered in Saginaw.",
+    "t": "Giao một lô hàng tại Saginaw."
+  },
+  "achievement.san_antonio_arrival": {
+    "en": "San Antonio Rose",
+    "t": "Hoa hồng San Antonio"
+  },
+  "achievement.san_antonio_arrival.description": {
+    "en": "A load delivered in San Antonio.",
+    "t": "Giao một lô hàng tại San Antonio."
+  },
+  "achievement.saskatoon_delivery": {
+    "en": "Runnin' Back to Saskatoon",
+    "t": "Runnin' Back to Saskatoon"
+  },
+  "achievement.saskatoon_delivery.description": {
+    "en": "A load delivered in Saskatoon.",
+    "t": "Giao một lô hàng tại Saskatoon."
+  },
+  "achievement.scale_regular": {
+    "en": "The Weight, Five Times",
+    "t": "Năm lần lên bàn cân"
+  },
+  "achievement.scale_regular.description": {
+    "en": "Five inspections passed over your career.",
+    "t": "Vượt qua năm lần kiểm tra an toàn lưu động trong sự nghiệp."
+  },
+  "achievement.second_ticket": {
+    "en": "Should've Known Better",
+    "t": "Đáng lẽ phải biết đường mà tránh"
+  },
+  "achievement.second_ticket.description": {
+    "en": "Two speeding tickets in one run.",
+    "t": "Hai biên bản phạt quá tốc độ trong một chuyến chạy."
+  },
+  "achievement.securement_load": {
+    "en": "Chained and Checked",
+    "t": "Chằng xích và kiểm tra"
+  },
+  "achievement.securement_load.description": {
+    "en": "Your first flatbed load, delivered with every chain still tight.",
+    "t": "Chuyến rơ-moóc sàn phẳng đầu tiên, giao xong với mọi sợi xích chằng vẫn căng đét."
+  },
+  "achievement.self_paid_course": {
+    "en": "Working Man's Ph.D.",
+    "t": "Bằng tiến sĩ của người lao động"
+  },
+  "achievement.self_paid_course.description": {
+    "en": "You paid for an endorsement course yourself.",
+    "t": "Bạn đã tự bỏ tiền túi học khóa cấp hạng bổ sung CDL."
+  },
+  "achievement.seventy_five_cities": {
+    "en": "Still Moving",
+    "t": "Vẫn đang lăn bánh"
+  },
+  "achievement.seventy_five_cities.description": {
+    "en": "Deliveries in 75 cities.",
+    "t": "Giao hàng tại 75 thành phố."
+  },
+  "achievement.sixteen_tons": {
+    "en": "Sixteen Tons",
+    "t": "Mười sáu tấn"
+  },
+  "achievement.sixteen_tons.description": {
+    "en": "Sixteen tons in one load. Dispatch is already asking for more.",
+    "t": "Mười sáu tấn trong một lô hàng. Điều phối đã giục thêm chuyến nữa rồi."
+  },
+  "achievement.sixty_nine_mph": {
+    "en": "Summer of Sixty-Nine",
+    "t": "Mùa hè năm Sáu Chín"
+  },
+  "achievement.sixty_nine_mph.description": {
+    "en": "Exactly 69 miles per hour for a full mile. You know what you did.",
+    "t": "Giữ đúng 69 dặm/giờ trọn một dặm. Tự bạn biết mình làm gì mà."
+  },
+  "achievement.sleep_before_exhaustion": {
+    "en": "Mama Warned You",
+    "t": "Lời mẹ đã dặn"
+  },
+  "achievement.sleep_before_exhaustion.description": {
+    "en": "You went to bed before fatigue took the wheel.",
+    "t": "Bạn đi ngủ trước khi cơn buồn ngủ cướp mất tay lái."
+  },
+  "achievement.slept_on_route": {
+    "en": "Five-by-Two",
+    "t": "Khoang ngủ nhỏ gọn"
+  },
+  "achievement.slept_on_route.description": {
+    "en": "Ten hours in the sleeper, and you're good for another eleven.",
+    "t": "Mười tiếng trong khoang ngủ, và bạn lại sẵn sàng cho mười một tiếng nữa."
+  },
+  "achievement.southbound_run": {
+    "en": "Southbound",
+    "t": "Xuôi về phương Nam"
+  },
+  "achievement.southbound_run.description": {
+    "en": "A delivery that ran a long way south.",
+    "t": "Một chuyến giao hàng chạy một quãng dài về phương nam."
+  },
+  "achievement.speed_limit_saint": {
+    "en": "Nothing for the Highway Patrol",
+    "t": "Cảnh sát tuần tra chẳng bắt được lỗi gì"
+  },
+  "achievement.speed_limit_saint.description": {
+    "en": "A whole run without a speeding ticket.",
+    "t": "Trọn một chuyến chạy không dính biên bản phạt quá tốc độ."
+  },
+  "achievement.spotless_long": {
+    "en": "Clean Getaway",
+    "t": "Chuyến đi không tì vết"
+  },
+  "achievement.spotless_long.description": {
+    "en": "Over 300 miles, on time, with almost no damage and no tickets.",
+    "t": "Hơn 300 dặm, đúng hạn, hầu như không hư hại và không biên bản phạt."
+  },
+  "achievement.spring_weight_load": {
+    "en": "Travelin' Light",
+    "t": "Travelin' Light"
+  },
+  "achievement.spring_weight_load.description": {
+    "en": "A load delivered under Alaska's spring weight limits.",
+    "t": "Giao một lô hàng trong lúc Alaska áp dụng giới hạn tải trọng mùa xuân."
+  },
+  "achievement.state_crossing": {
+    "en": "Promised Land",
+    "t": "Miền đất hứa"
+  },
+  "achievement.state_crossing.description": {
+    "en": "Your first state line with freight aboard.",
+    "t": "Lần đầu vượt ranh giới bang khi trên xe đang có hàng."
+  },
+  "achievement.storm_driving": {
+    "en": "Riders on the Storm",
+    "t": "Lao xe trong cơn giông"
+  },
+  "achievement.storm_driving.description": {
+    "en": "You drove through a thunderstorm.",
+    "t": "Bạn đã lái xe xuyên qua một cơn giông bão."
+  },
+  "achievement.sudbury_saturday": {
+    "en": "Sudbury Saturday Night",
+    "t": "Sudbury Saturday Night"
+  },
+  "achievement.sudbury_saturday.description": {
+    "en": "A load delivered in Sudbury on a Saturday, between 6 PM and midnight.",
+    "t": "Giao một lô hàng tại Sudbury vào tối thứ Bảy, trong khoảng từ 6 giờ tối đến nửa đêm."
+  },
+  "achievement.superior_november": {
+    "en": "The Wreck of the Edmund Fitzgerald",
+    "t": "The Wreck of the Edmund Fitzgerald"
+  },
+  "achievement.superior_november.description": {
+    "en": "Highway 17 along Lake Superior, from Sault Ste. Marie to Thunder Bay, driven in November.",
+    "t": "Chạy hết Highway 17 dọc Lake Superior, từ Sault Ste. Marie tới Thunder Bay, vào tháng Mười Một."
+  },
+  "achievement.tank_load": {
+    "en": "Nitro Express",
+    "t": "Chuyến hàng tốc hành Nitro"
+  },
+  "achievement.tank_load.description": {
+    "en": "Your first tanker load, delivered. The surge pushed back the whole way.",
+    "t": "Giao xong chuyến rơ-moóc bồn đầu tiên. Sóng chất lỏng suốt đường dồn xô ngược lại."
+  },
+  "achievement.ten_deliveries": {
+    "en": "What a Long, Strange Haul",
+    "t": "Chuyến hàng dài đầy chuyện lạ"
+  },
+  "achievement.ten_deliveries.description": {
+    "en": "Ten deliveries. The stories are starting to pile up.",
+    "t": "Mười chuyến giao hàng. Chuyện nghề bắt đầu chất đầy rồi đấy."
+  },
+  "achievement.ten_four_day": {
+    "en": "Ten-Four Day",
+    "t": "Ngày Ten-Four"
+  },
+  "achievement.ten_four_day.description": {
+    "en": "A load settled on October 4, ten-four day.",
+    "t": "Một lô hàng được quyết toán vào ngày 4 tháng 10, ngày ten-four."
+  },
+  "achievement.ten_thousand_miles": {
+    "en": "Long White Line",
+    "t": "Vạch trắng dài bất tận"
+  },
+  "achievement.ten_thousand_miles.description": {
+    "en": "Ten thousand miles driven.",
+    "t": "Mười nghìn dặm đường đã chạy."
+  },
+  "achievement.texas_triangle": {
+    "en": "All Your Loads Live in Texas",
+    "t": "Mọi chuyến hàng đều ở Texas"
+  },
+  "achievement.texas_triangle.description": {
+    "en": "A load picked up and delivered inside the Texas Triangle.",
+    "t": "Một lô hàng nhận và giao trọn vẹn bên trong vùng Texas Triangle."
+  },
+  "achievement.thirty_states": {
+    "en": "Thirty States and Counting",
+    "t": "Ba mươi bang và vẫn chưa dừng"
+  },
+  "achievement.thirty_states.description": {
+    "en": "Deliveries in 30 states.",
+    "t": "Giao hàng tại 30 bang."
+  },
+  "achievement.thousand_miles": {
+    "en": "White Line Fever",
+    "t": "Cơn mê vạch kẻ đường"
+  },
+  "achievement.thousand_miles.description": {
+    "en": "A thousand miles driven. You have caught it now.",
+    "t": "Một nghìn dặm đường đã chạy. Giờ thì bạn đã nhiễm cơn mê đường dài rồi."
+  },
+  "achievement.three_hundred_deliveries": {
+    "en": "Roll Truck Roll",
+    "t": "Lăn bánh đi xe ơi"
+  },
+  "achievement.three_hundred_deliveries.description": {
+    "en": "Three hundred deliveries.",
+    "t": "Ba trăm chuyến giao hàng."
+  },
+  "achievement.three_regions": {
+    "en": "Wherever You May Roam",
+    "t": "Dù bạn rong ruổi phương nào"
+  },
+  "achievement.three_regions.description": {
+    "en": "You have worked in three freight regions.",
+    "t": "Bạn đã chạy hàng ở ba vùng vận tải khác nhau."
+  },
+  "achievement.three_trucks": {
+    "en": "A Yard of Your Own",
+    "t": "Bãi xe của riêng mình"
+  },
+  "achievement.three_trucks.description": {
+    "en": "You own three tractors. The insurance folder calls it a fleet.",
+    "t": "Bạn sở hữu ba chiếc xe đầu kéo. Tập hồ sơ bảo hiểm gọi đó là cả một đội xe."
+  },
+  "achievement.thrifty_run": {
+    "en": "Driving Your Life Away",
+    "t": "Lái xe qua từng tháng ngày"
+  },
+  "achievement.thrifty_run.description": {
+    "en": "A whole run at better than 8 miles per gallon.",
+    "t": "Trọn một chuyến chạy đạt mức tiết kiệm hơn 8 dặm mỗi gallon."
+  },
+  "achievement.toll_paid": {
+    "en": "A Dime at a Time",
+    "t": "Từng đồng xu qua trạm"
+  },
+  "achievement.toll_paid.description": {
+    "en": "Your first toll, paid.",
+    "t": "Đã trả khoản phí cầu đường đầu tiên."
+  },
+  "achievement.top_reputation": {
+    "en": "Respect",
+    "t": "Sự nể trọng"
+  },
+  "achievement.top_reputation.description": {
+    "en": "Your reputation reached the top. The channel knows your handle, and dispatch takes your word.",
+    "t": "Uy tín của bạn đã chạm đỉnh. Cả kênh bộ đàm đều biết biệt danh của bạn, còn điều phối thì tin lời bạn nói."
+  },
+  "achievement.traffic_slowing": {
+    "en": "Traffic Jam",
+    "t": "Kẹt xe nối đuôi"
+  },
+  "achievement.traffic_slowing.description": {
+    "en": "You ran into heavy traffic.",
+    "t": "Bạn đã chạy vào đoạn xe cộ xung quanh ùn tắc."
+  },
+  "achievement.trainer_ride_along": {
+    "en": "Teacher in the Sleeper",
+    "t": "Thầy giáo ở khoang ngủ"
+  },
+  "achievement.trainer_ride_along.description": {
+    "en": "Ray, who ran your training class, rode one load with you to see how you turned out.",
+    "t": "Ray, người từng đứng lớp đào tạo của bạn, đi cùng một chuyến hàng để xem tay nghề bạn giờ ra sao."
+  },
+  "achievement.true_north_run": {
+    "en": "True North",
+    "t": "Thẳng hướng Bắc"
+  },
+  "achievement.true_north_run.description": {
+    "en": "A delivery that ran a long way north.",
+    "t": "Một chuyến giao hàng chạy một quãng dài về phương bắc."
+  },
+  "achievement.tulsa_arrival": {
+    "en": "Tulsa Time",
+    "t": "Chuẩn giờ Tulsa"
+  },
+  "achievement.tulsa_arrival.description": {
+    "en": "A load delivered in Tulsa on time.",
+    "t": "Giao một lô hàng tại Tulsa đúng hạn."
+  },
+  "achievement.twenty_five_cities": {
+    "en": "Travelin' Man",
+    "t": "Kẻ lữ hành"
+  },
+  "achievement.twenty_five_cities.description": {
+    "en": "Deliveries in 25 cities.",
+    "t": "Giao hàng tại 25 thành phố."
+  },
+  "achievement.twenty_five_deliveries": {
+    "en": "A Little Farther Down the Line",
+    "t": "Xa thêm một đoạn đường nữa"
+  },
+  "achievement.twenty_five_deliveries.description": {
+    "en": "Twenty-five deliveries.",
+    "t": "Hai mươi lăm chuyến giao hàng."
+  },
+  "achievement.twenty_five_grand": {
+    "en": "One Load at a Time",
+    "t": "Tích góp từng chuyến một"
+  },
+  "achievement.twenty_five_grand.description": {
+    "en": "25,000 dollars banked, one load at a time.",
+    "t": "Tích góp được 25.000 đô la vào tài khoản, từng chuyến hàng một."
+  },
+  "achievement.two_hundred_deliveries": {
+    "en": "The Long Game",
+    "t": "Cuộc chơi đường dài"
+  },
+  "achievement.two_hundred_deliveries.description": {
+    "en": "Two hundred deliveries.",
+    "t": "Hai trăm chuyến giao hàng."
+  },
+  "achievement.vegas_arrival": {
+    "en": "Viva Las Vegas",
+    "t": "Las Vegas bất diệt"
+  },
+  "achievement.vegas_arrival.description": {
+    "en": "A load delivered in Las Vegas. You gambled only on the merge.",
+    "t": "Giao một lô hàng tại Las Vegas. Bạn chỉ đánh cược đúng mỗi cú nhập làn."
+  },
+  "achievement.virginia_line": {
+    "en": "Russell County Line",
+    "t": "Ranh giới hạt Russell"
+  },
+  "achievement.virginia_line.description": {
+    "en": "A load delivered in Virginia.",
+    "t": "Giao một lô hàng tại Virginia."
+  },
+  "achievement.waco_survivor": {
+    "en": "Made It to Waco",
+    "t": "Tới được Waco rồi"
+  },
+  "achievement.waco_survivor.description": {
+    "en": "A load delivered in Waco with almost no damage.",
+    "t": "Giao một lô hàng tại Waco hầu như không hư hại."
+  },
+  "achievement.weather_collector": {
+    "en": "Storms Never Last",
+    "t": "Cơn bão nào rồi cũng tan"
+  },
+  "achievement.weather_collector.description": {
+    "en": "You have driven in every kind of weather.",
+    "t": "Bạn đã lái xe qua đủ mọi kiểu thời tiết."
+  },
+  "achievement.westbound_delivery": {
+    "en": "West Bound and Down",
+    "t": "Thẳng tiến hướng tây"
+  },
+  "achievement.westbound_delivery.description": {
+    "en": "A load hauled west and delivered.",
+    "t": "Một lô hàng kéo về hướng tây và đã giao xong."
+  },
+  "achievement.whittier_tunnel": {
+    "en": "Tunnel of Love",
+    "t": "Tunnel of Love"
+  },
+  "achievement.whittier_tunnel.description": {
+    "en": "You drove the tunnel to Whittier.",
+    "t": "Bạn đã chạy qua đường hầm tới Whittier."
+  },
+  "achievement.wichita_arrival": {
+    "en": "Wichita, On the Line",
+    "t": "Wichita, trên đường dây"
+  },
+  "achievement.wichita_arrival.description": {
+    "en": "A load delivered in Wichita. A lineman waved.",
+    "t": "Giao một lô hàng tại Wichita. Một người thợ đường dây đã vẫy tay chào."
+  },
+  "achievement.winslow_arrival": {
+    "en": "A Corner in Winslow",
+    "t": "Góc phố ở Winslow"
+  },
+  "achievement.winslow_arrival.description": {
+    "en": "A load delivered in Winslow, Arizona.",
+    "t": "Giao một lô hàng tại Winslow, Arizona."
+  },
+  "achievement.winter_delivery": {
+    "en": "Made It Through December",
+    "t": "Vượt qua tháng Chạp giá rét"
+  },
+  "achievement.winter_delivery.description": {
+    "en": "A load delivered in January or February.",
+    "t": "Giao một lô hàng vào tháng Một hoặc tháng Hai."
+  },
+  "achievement.winter_or_wind": {
+    "en": "Four Strong Winds",
+    "t": "Bốn phương gió lớn"
+  },
+  "achievement.winter_or_wind.description": {
+    "en": "You drove through snow, ice or a strong wind.",
+    "t": "Bạn đã lái xe qua tuyết, băng giá hoặc gió mạnh."
+  },
+  "achievement.wyoming_delivery": {
+    "en": "Land of the Buffalo",
+    "t": "Miền đất của bò rừng"
+  },
+  "achievement.wyoming_delivery.description": {
+    "en": "A load delivered in Wyoming. Wind, antelope and no traffic.",
+    "t": "Giao một lô hàng tại Wyoming. Gió lộng, linh dương và chẳng có xe cộ xung quanh."
+  },
+  "cargo.automotive": {
+    "en": "automotive parts",
+    "t": "phụ tùng ô tô"
+  },
+  "cargo.bulk": {
+    "en": "bulk materials",
+    "t": "vật liệu rời"
+  },
+  "cargo.chemicals": {
+    "en": "packaged industrial chemicals",
+    "t": "hóa chất công nghiệp đóng gói"
+  },
+  "cargo.chilled_food": {
+    "en": "chilled food",
+    "t": "thực phẩm lạnh"
+  },
+  "cargo.chilled_goods": {
+    "en": "chilled goods",
+    "t": "hàng lạnh"
+  },
+  "cargo.construction": {
+    "en": "construction materials",
+    "t": "vật liệu xây dựng"
+  },
+  "cargo.container": {
+    "en": "shipping containers",
+    "t": "thùng công-ten-nơ"
+  },
+  "cargo.electronics": {
+    "en": "electronics",
+    "t": "thiết bị điện tử"
+  },
+  "cargo.farm_inputs": {
+    "en": "farm inputs",
+    "t": "vật tư nông nghiệp"
+  },
+  "cargo.food": {
+    "en": "fresh food",
+    "t": "thực phẩm tươi sống"
+  },
+  "cargo.fuel_bulk": {
+    "en": "bulk fuel",
+    "t": "nhiên liệu rời"
+  },
+  "cargo.general": {
+    "en": "general freight",
+    "t": "hàng hóa thông thường"
+  },
+  "cargo.grain": {
+    "en": "grain",
+    "t": "ngũ cốc"
+  },
+  "cargo.hazardous": {
+    "en": "placarded hazardous materials",
+    "t": "hàng nguy hiểm có biển cảnh báo"
+  },
+  "cargo.liquid_food": {
+    "en": "liquid food products",
+    "t": "thực phẩm lỏng"
+  },
+  "cargo.livestock": {
+    "en": "live cattle",
+    "t": "bò sống"
+  },
+  "cargo.lumber_paper": {
+    "en": "lumber and paper products",
+    "t": "gỗ và sản phẩm giấy"
+  },
+  "cargo.machinery": {
+    "en": "heavy machinery",
+    "t": "máy móc hạng nặng"
+  },
+  "cargo.parcel": {
+    "en": "parcel freight",
+    "t": "hàng bưu kiện"
+  },
+  "cargo.parcel_doubles": {
+    "en": "twin-trailer parcel freight",
+    "t": "hàng bưu kiện rơ-moóc đôi"
+  },
+  "cargo.port_container": {
+    "en": "port containers",
+    "t": "thùng công-ten-nơ cảng"
+  },
+  "cargo.refrigerated": {
+    "en": "refrigerated goods",
+    "t": "hàng đông lạnh"
+  },
+  "cargo.retail": {
+    "en": "retail goods",
+    "t": "hàng bán lẻ"
+  },
+  "cargo.steel": {
+    "en": "steel products",
+    "t": "sản phẩm thép"
+  },
+  "cargo.turnpike_doubles": {
+    "en": "turnpike doubles freight",
+    "t": "hàng rơ-moóc đôi trên đường thu phí"
+  },
+  "category.career": {
+    "en": "Career and Rank",
+    "t": "Sự nghiệp và cấp bậc"
+  },
+  "category.hidden": {
+    "en": "Deep Cuts",
+    "t": "Góc khuất nghề tài"
+  },
+  "category.places": {
+    "en": "Places on the Map",
+    "t": "Những vùng đất đã qua"
+  },
+  "category.radio_songs": {
+    "en": "The Dial and Song Towns",
+    "t": "Sóng đài và phố nhạc"
+  },
+  "category.road": {
+    "en": "Out on the Road",
+    "t": "Ngoài xa lộ"
+  },
+  "category.weather_seasons": {
+    "en": "Weather and the Calendar",
+    "t": "Thời tiết và bốn mùa"
+  },
+  "category.working_day": {
+    "en": "The Working Day",
+    "t": "Một ngày cầm lái"
+  },
+  "endorsement.doubles_triples": {
+    "en": "doubles",
+    "t": "rơ-moóc đôi"
+  },
+  "endorsement.flatbed_securement": {
+    "en": "flatbed securement",
+    "t": "chằng buộc hàng sàn phẳng"
+  },
+  "endorsement.hazmat": {
+    "en": "hazmat",
+    "t": "hàng nguy hiểm"
+  },
+  "endorsement.heavy_haul": {
+    "en": "heavy-haul",
+    "t": "hàng siêu trường siêu trọng"
+  },
+  "endorsement.high_value": {
+    "en": "high-value",
+    "t": "hàng giá trị cao"
+  },
+  "endorsement.lcv": {
+    "en": "LCV",
+    "t": "LCV"
+  },
+  "endorsement.livestock_handling": {
+    "en": "livestock handling",
+    "t": "vận chuyển gia súc"
+  },
+  "endorsement.manual_transmission": {
+    "en": "manual transmission",
+    "t": "số sàn"
+  },
+  "endorsement.refrigerated": {
+    "en": "refrigerated",
+    "t": "đông lạnh"
+  },
+  "endorsement.tank": {
+    "en": "tank vehicle",
+    "t": "xe bồn"
+  },
+  "endorsement.twic": {
+    "en": "TWIC port card",
+    "t": "thẻ ra vào cảng TWIC"
+  },
+  "fleet.first-pick-of-the-yard": {
+    "en": "first pick of the yard",
+    "t": "dàn xe tuyển chọn của bãi"
+  },
+  "fleet.long-haul-fleet": {
+    "en": "long-haul fleet",
+    "t": "đội xe đường dài"
+  },
+  "fleet.premium-fleet": {
+    "en": "premium fleet",
+    "t": "đội xe cao cấp"
+  },
+  "fleet.regional-fleet": {
+    "en": "regional fleet",
+    "t": "đội xe nội vùng"
+  },
+  "fleet.yard-standard": {
+    "en": "yard standard",
+    "t": "đội xe tiêu chuẩn bãi"
+  },
+  "title.authority-prep-candidate": {
+    "en": "Authority Prep Candidate",
+    "t": "Ứng viên chuẩn bị giấy phép vận tải riêng"
+  },
+  "title.authority-ready-operator": {
+    "en": "Authority-Ready Operator",
+    "t": "Chủ xe sẵn sàng lên giấy phép riêng"
+  },
+  "title.business-prep-driver": {
+    "en": "Business Prep Driver",
+    "t": "Tài xế chuẩn bị ra riêng"
+  },
+  "title.carrier-elite-driver": {
+    "en": "Carrier Elite Driver",
+    "t": "Tài xế tinh nhuệ của hãng"
+  },
+  "title.carrier-lifetime-driver": {
+    "en": "Carrier Lifetime Driver",
+    "t": "Tài xế trọn đời của hãng"
+  },
+  "title.carrier-mentor-driver": {
+    "en": "Carrier Mentor Driver",
+    "t": "Tài xế hướng dẫn của hãng"
+  },
+  "title.carrier-of-choice": {
+    "en": "Carrier of Choice",
+    "t": "Nhà vận tải được chọn mặt"
+  },
+  "title.company-career-veteran": {
+    "en": "Company Career Veteran",
+    "t": "Lão tướng sự nghiệp tài xế hãng"
+  },
+  "title.company-fleet-captain": {
+    "en": "Company Fleet Captain",
+    "t": "Tài xế nòng cốt đội xe hãng"
+  },
+  "title.contract-carrier": {
+    "en": "Contract Carrier",
+    "t": "Nhà vận tải hợp đồng"
+  },
+  "title.contract-freight-builder": {
+    "en": "Contract Freight Builder",
+    "t": "Chủ xe xây dựng hàng hợp đồng"
+  },
+  "title.core-carrier": {
+    "en": "Core Carrier",
+    "t": "Nhà vận tải chủ lực"
+  },
+  "title.dedicated-carrier": {
+    "en": "Dedicated Carrier",
+    "t": "Nhà vận tải chuyên tuyến"
+  },
+  "title.dedicated-company-driver": {
+    "en": "Dedicated Company Driver",
+    "t": "Tài xế hãng gắn bó"
+  },
+  "title.direct-freight-prep": {
+    "en": "Direct Freight Prep",
+    "t": "Chuẩn bị nhận hàng trực tiếp"
+  },
+  "title.distinguished-fleet-driver": {
+    "en": "Distinguished Fleet Driver",
+    "t": "Tài xế xuất sắc của đội xe"
+  },
+  "title.driver-council-chair": {
+    "en": "Driver Council Chair",
+    "t": "Chủ tịch hội đồng tài xế"
+  },
+  "title.driver-council-member": {
+    "en": "Driver Council Member",
+    "t": "Thành viên hội đồng tài xế"
+  },
+  "title.driver-trainer": {
+    "en": "Driver Trainer",
+    "t": "Huấn luyện viên tài xế"
+  },
+  "title.elite-specialized-company-driver": {
+    "en": "Elite Specialized Company Driver",
+    "t": "Tài xế hãng hàng chuyên dụng tinh nhuệ"
+  },
+  "title.established-owner-operator": {
+    "en": "Established Owner-Operator",
+    "t": "Tài xế chủ xe vững tay"
+  },
+  "title.experienced-company-driver": {
+    "en": "Experienced Company Driver",
+    "t": "Tài xế hãng có kinh nghiệm"
+  },
+  "title.fleet-senior-driver": {
+    "en": "Fleet Senior Driver",
+    "t": "Tài xế kỳ cựu đội xe"
+  },
+  "title.freight-fate-carrier-owner": {
+    "en": "Freight Fate Carrier Owner",
+    "t": "Chủ xe vận tải Freight Fate"
+  },
+  "title.freight-fate-company-driver": {
+    "en": "Freight Fate Company Driver",
+    "t": "Tài xế hãng Freight Fate"
+  },
+  "title.freight-fate-independent": {
+    "en": "Freight Fate Independent",
+    "t": "Chủ xe độc lập Freight Fate"
+  },
+  "title.freight-fate-road-captain": {
+    "en": "Freight Fate Road Captain",
+    "t": "Đội trưởng đường dài Freight Fate"
+  },
+  "title.heavy-freight-driver": {
+    "en": "Heavy Freight Driver",
+    "t": "Tài xế chở hàng nặng"
+  },
+  "title.high-value-company-driver": {
+    "en": "High-Value Company Driver",
+    "t": "Tài xế hãng chở hàng giá trị cao"
+  },
+  "title.independent-authority-operator": {
+    "en": "Independent Authority Operator",
+    "t": "Chủ xe có giấy phép vận tải riêng"
+  },
+  "title.lead-company-driver": {
+    "en": "Lead Company Driver",
+    "t": "Tài xế hãng chủ lực"
+  },
+  "title.lead-driver-trainer": {
+    "en": "Lead Driver Trainer",
+    "t": "Trưởng nhóm huấn luyện tài xế"
+  },
+  "title.lead-fleet-driver": {
+    "en": "Lead Fleet Driver",
+    "t": "Tài xế đầu tàu đội xe"
+  },
+  "title.leased-on-applicant": {
+    "en": "Leased-On Applicant",
+    "t": "Ứng viên chủ xe hợp đồng cho hãng"
+  },
+  "title.leased-on-owner-operator": {
+    "en": "Leased-On Owner-Operator",
+    "t": "Chủ xe hợp đồng cho hãng"
+  },
+  "title.long-haul-company-driver": {
+    "en": "Long-Haul Company Driver",
+    "t": "Tài xế hãng chạy đường dài"
+  },
+  "title.master-carrier-owner": {
+    "en": "Master Carrier Owner",
+    "t": "Chủ xe vận tải bậc thầy"
+  },
+  "title.master-company-driver": {
+    "en": "Master Company Driver",
+    "t": "Tài xế hãng bậc thầy"
+  },
+  "title.new-hire-company-driver": {
+    "en": "New Hire Company Driver",
+    "t": "Tài xế hãng mới tuyển"
+  },
+  "title.owner-operator-candidate": {
+    "en": "Owner-Operator Candidate",
+    "t": "Ứng viên tài xế chủ xe"
+  },
+  "title.owner-operator-mentor": {
+    "en": "Owner-Operator Mentor",
+    "t": "Cố vấn tài xế chủ xe"
+  },
+  "title.preferred-carrier": {
+    "en": "Preferred Carrier",
+    "t": "Nhà vận tải ưu tiên"
+  },
+  "title.premium-company-lane-driver": {
+    "en": "Premium Company Lane Driver",
+    "t": "Tài xế hãng tuyến cao cấp"
+  },
+  "title.premium-lane-driver": {
+    "en": "Premium Lane Driver",
+    "t": "Tài xế tuyến hàng cao cấp"
+  },
+  "title.premium-lane-operator": {
+    "en": "Premium Lane Operator",
+    "t": "Chủ xe tuyến hàng cao cấp"
+  },
+  "title.regional-company-driver": {
+    "en": "Regional Company Driver",
+    "t": "Tài xế hãng chạy nội vùng"
+  },
+  "title.regional-regular": {
+    "en": "Regional Regular",
+    "t": "Tài xế nội vùng quen tuyến"
+  },
+  "title.road-team-captain": {
+    "en": "Road Team Captain",
+    "t": "Đội trưởng đội đại diện"
+  },
+  "title.road-team-driver": {
+    "en": "Road Team Driver",
+    "t": "Tài xế đội đại diện"
+  },
+  "title.road-test-examiner": {
+    "en": "Road Test Examiner",
+    "t": "Giám khảo sát hạch lái xe"
+  },
+  "title.safety-committee-driver": {
+    "en": "Safety Committee Driver",
+    "t": "Tài xế trong ban an toàn"
+  },
+  "title.senior-carrier-owner": {
+    "en": "Senior Carrier Owner",
+    "t": "Chủ xe vận tải lâu năm"
+  },
+  "title.senior-fleet-mentor": {
+    "en": "Senior Fleet Mentor",
+    "t": "Cố vấn kỳ cựu đội xe"
+  },
+  "title.senior-fleet-regular": {
+    "en": "Senior Fleet Regular",
+    "t": "Tài xế kỳ cựu quen tuyến"
+  },
+  "title.senior-road-team-captain": {
+    "en": "Senior Road Team Captain",
+    "t": "Đội trưởng kỳ cựu đội đại diện"
+  },
+  "title.settled-owner-operator": {
+    "en": "Settled Owner-Operator",
+    "t": "Tài xế chủ xe ổn định"
+  },
+  "title.solo-company-driver": {
+    "en": "Solo Company Driver",
+    "t": "Tài xế hãng chạy đơn"
+  },
+  "title.specialized-company-driver": {
+    "en": "Specialized Company Driver",
+    "t": "Tài xế hãng hàng chuyên dụng"
+  },
+  "title.specialized-trailer-operator": {
+    "en": "Specialized Trailer Operator",
+    "t": "Chủ xe rơ-moóc chuyên dụng"
+  },
+  "title.top-seniority-company-driver": {
+    "en": "Top-Seniority Company Driver",
+    "t": "Tài xế hãng thâm niên hàng đầu"
+  },
+  "title.tractor-buy-in-candidate": {
+    "en": "Tractor Buy-In Candidate",
+    "t": "Ứng viên mua đứt xe đầu kéo"
+  },
+  "title.trailer-strategy-owner": {
+    "en": "Trailer Strategy Owner",
+    "t": "Chủ xe hoạch định rơ-moóc"
+  },
+  "title.veteran-carrier-owner": {
+    "en": "Veteran Carrier Owner",
+    "t": "Chủ xe vận tải kỳ cựu"
+  },
+  "title.veteran-company-hauler": {
+    "en": "Veteran Company Hauler",
+    "t": "Tài xế hãng đường dài lão luyện"
+  },
+  "title.veteran-independent-operator": {
+    "en": "Veteran Independent Operator",
+    "t": "Chủ xe độc lập kỳ cựu"
+  },
+  "title.yard-trainee": {
+    "en": "Yard Trainee",
+    "t": "Tài xế tập sự tại bãi"
+  },
+  "truck.aero_cruiser": {
+    "en": "aero cruiser",
+    "t": "xe đầu kéo khí động học tiết kiệm dầu"
+  },
+  "truck.big_bunk_conventional": {
+    "en": "big bunk conventional",
+    "t": "xe mũi dài buồng ngủ lớn"
+  },
+  "truck.cabover_revival": {
+    "en": "cabover revival",
+    "t": "xe đầu kéo đầu bằng hiện đại"
+  },
+  "truck.centurion_longhood": {
+    "en": "centurion longhood",
+    "t": "xe mũi dài đầu bảng"
+  },
+  "truck.chrome_shop_special": {
+    "en": "chrome shop special",
+    "t": "xe độ crôm cho tài xế kỳ cựu"
+  },
+  "truck.city_shuttle": {
+    "en": "city shuttle",
+    "t": "xe đầu kéo chạy phố"
+  },
+  "truck.continental_expedition": {
+    "en": "continental expedition",
+    "t": "xe đầu kéo xuyên lục địa"
+  },
+  "truck.deep_sleeper_custom": {
+    "en": "deep sleeper custom",
+    "t": "xe buồng ngủ siêu rộng đặt riêng"
+  },
+  "truck.dock_hopper": {
+    "en": "dock hopper",
+    "t": "xe đầu kéo chạy bến"
+  },
+  "truck.dry_lightning": {
+    "en": "dry lightning",
+    "t": "xe khí động học đường sa mạc"
+  },
+  "truck.farm_road_workhorse": {
+    "en": "farm road workhorse",
+    "t": "xe đầu kéo đường nông trường"
+  },
+  "truck.granite_grade_king": {
+    "en": "granite grade king",
+    "t": "xe đầu kéo vua leo dốc"
+  },
+  "truck.hand_me_down_sleeper": {
+    "en": "hand-me-down sleeper",
+    "t": "xe buồng ngủ đời cũ"
+  },
+  "truck.heavy_hauler": {
+    "en": "heavy hauler",
+    "t": "xe đầu kéo tải nặng"
+  },
+  "truck.highline_sleeper": {
+    "en": "highline sleeper",
+    "t": "xe buồng ngủ nóc cao"
+  },
+  "truck.interstate_condo": {
+    "en": "interstate condo",
+    "t": "xe buồng ngủ cao cấp liên bang"
+  },
+  "truck.long_run_midroof": {
+    "en": "long run mid-roof",
+    "t": "xe buồng ngủ nóc vừa đường dài"
+  },
+  "truck.midnight_flyer": {
+    "en": "midnight flyer",
+    "t": "xe đầu bảng chạy đêm"
+  },
+  "truck.midroof_runner": {
+    "en": "mid-roof runner",
+    "t": "xe buồng ngủ nóc vừa"
+  },
+  "truck.mountain_spec_hauler": {
+    "en": "mountain spec hauler",
+    "t": "xe đầu kéo chuyên đèo dốc"
+  },
+  "truck.night_flag_aero": {
+    "en": "night flag aero",
+    "t": "xe khí động học đầu bảng đường tây"
+  },
+  "truck.old_longnose": {
+    "en": "old longnose",
+    "t": "xe đầu kéo mũi dài cổ điển"
+  },
+  "truck.owner_spec_showpiece": {
+    "en": "owner spec showpiece",
+    "t": "xe đầu bảng đặt chuẩn chủ xe"
+  },
+  "truck.plain_jane_conventional": {
+    "en": "plain jane conventional",
+    "t": "xe đầu kéo mũi dài bản cơ bản"
+  },
+  "truck.presidential_sleeper": {
+    "en": "presidential sleeper",
+    "t": "xe buồng ngủ hạng tổng thống"
+  },
+  "truck.ridgeline_sleeper": {
+    "en": "ridgeline sleeper",
+    "t": "xe buồng ngủ đường đồi núi"
+  },
+  "truck.rig": {
+    "en": "standard rig",
+    "t": "xe đầu kéo tiêu chuẩn"
+  },
+  "truck.short_haul_stubnose": {
+    "en": "short-haul stubnose",
+    "t": "xe đầu kéo mũi ngắn chở nặng"
+  },
+  "truck.silver_aero": {
+    "en": "silver aero",
+    "t": "xe khí động học bạc cao cấp"
+  },
+  "truck.steel_hauler": {
+    "en": "steel hauler",
+    "t": "xe đầu kéo chở thép"
+  },
+  "truck.summit_flagship": {
+    "en": "summit flagship",
+    "t": "xe buồng ngủ đầu bảng"
+  },
+  "truck.sunset_day_cab": {
+    "en": "sunset day cab",
+    "t": "xe cabin ngắn chạy tuyến vùng"
+  },
+  "truck.trainer_day_cab": {
+    "en": "trainer day cab",
+    "t": "xe đầu kéo cabin ngắn tập lái"
+  },
+  "truck.wide_glide_tourer": {
+    "en": "wide glide tourer",
+    "t": "xe đầu kéo cabin rộng đường trường"
+  },
+  "truck.yard_mule": {
+    "en": "yard mule",
+    "t": "xe đầu kéo dồn bãi"
+  }
+}

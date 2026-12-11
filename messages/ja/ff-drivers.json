@@ -1,0 +1,438 @@
+{
+  "directory.metaTitle": {
+    "en": "Freight Fate Driver Directory",
+    "t": "Freight Fate ドライバー名簿"
+  },
+  "directory.title": {
+    "en": "Driver directory",
+    "t": "ドライバー名簿"
+  },
+  "directory.intro": {
+    "en": "Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty.",
+    "t": "プロフィールを公開している Freight Fate のドライバー全員と、いま勤務中かどうか、それぞれが最後に勤務した時期です。"
+  },
+  "directory.unreachable": {
+    "en": "We can't show the driver directory right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "いまはドライバー名簿を表示できません。ゲームとドライバープロフィールには影響ありません。数分後にもう一度ご覧ください。"
+  },
+  "directory.notAvailable": {
+    "en": "The driver directory is not available on this site.",
+    "t": "このサイトではドライバー名簿を利用できません。"
+  },
+  "directory.empty": {
+    "en": "No drivers have a public profile yet.",
+    "t": "プロフィールを公開しているドライバーはまだいません。"
+  },
+  "directory.noneOnDuty": {
+    "en": "None are on duty right now.",
+    "t": "いま勤務中の人はいません。"
+  },
+  "directory.listLabel": {
+    "en": "Driver directory",
+    "t": "ドライバー名簿"
+  },
+  "updates.metaTitle": {
+    "en": "Freight Fate Updates",
+    "t": "Freight Fate の最新情報"
+  },
+  "updates.title": {
+    "en": "Freight Fate Updates",
+    "t": "Freight Fate の最新情報"
+  },
+  "updates.heading": {
+    "en": "Freight Fate updates",
+    "t": "Freight Fate の最新情報"
+  },
+  "updates.compactHeading": {
+    "en": "Driver updates",
+    "t": "ドライバーの最新情報"
+  },
+  "updates.show": {
+    "en": "Show recent updates",
+    "t": "最近の情報を表示"
+  },
+  "updates.unavailable": {
+    "en": "Freight Fate updates are temporarily unavailable.",
+    "t": "Freight Fate の最新情報は一時的に表示できません。"
+  },
+  "updates.none": {
+    "en": "No Freight Fate updates yet.",
+    "t": "Freight Fate の最新情報はまだありません。"
+  },
+  "updates.paginationLabel": {
+    "en": "Updates pagination",
+    "t": "最新情報のページ"
+  },
+  "updates.backNewest": {
+    "en": "Back to newest updates",
+    "t": "いちばん新しい情報に戻る"
+  },
+  "updates.older": {
+    "en": "Older updates",
+    "t": "以前の情報"
+  },
+  "updates.viewAll": {
+    "en": "View all Freight Fate updates",
+    "t": "Freight Fate の最新情報をすべて見る"
+  },
+  "updates.itemHeading": {
+    "en": "<driver>{name}</driver>: {event}",
+    "t": "<driver>{name}</driver>：{event}"
+  },
+  "event.delivery_completed": {
+    "en": "Delivery completed",
+    "t": "配達完了"
+  },
+  "event.achievement_earned": {
+    "en": "Achievement earned",
+    "t": "実績獲得"
+  },
+  "event.career_milestone": {
+    "en": "Career milestone",
+    "t": "キャリアの節目"
+  },
+  "profile.metaTitle": {
+    "en": "{name} - Freight Fate Driver",
+    "t": "{name} - Freight Fate のドライバー"
+  },
+  "profile.metaAchievements": {
+    "en": "Achievements for {name}",
+    "t": "{name} の実績"
+  },
+  "profile.metaPlaces": {
+    "en": "Places visited by {name}",
+    "t": "{name} が訪れた場所"
+  },
+  "profile.metaJournal": {
+    "en": "Road Journal for {name}",
+    "t": "{name} の運行日誌"
+  },
+  "profile.unavailable": {
+    "en": "Freight Fate Profile Unavailable",
+    "t": "Freight Fate のプロフィールは表示できません"
+  },
+  "profile.navLabel": {
+    "en": "Freight Fate profile sections",
+    "t": "Freight Fate プロフィールの項目"
+  },
+  "profile.nav.overview": {
+    "en": "Profile overview",
+    "t": "プロフィールの概要"
+  },
+  "profile.nav.roadJournal": {
+    "en": "Road journal",
+    "t": "運行日誌"
+  },
+  "profile.nav.achievements": {
+    "en": "Achievements",
+    "t": "実績"
+  },
+  "profile.nav.places": {
+    "en": "Places visited",
+    "t": "訪れた場所"
+  },
+  "profile.sharingOn": {
+    "en": "Profile sharing is on.",
+    "t": "プロフィールの共有はオンです。"
+  },
+  "profile.careerHeading": {
+    "en": "Current career",
+    "t": "現在のキャリア"
+  },
+  "profile.careerName": {
+    "en": "Career name",
+    "t": "キャリア名"
+  },
+  "profile.careerStatus": {
+    "en": "Career status",
+    "t": "キャリアの状態"
+  },
+  "profile.careerEnded": {
+    "en": "Ended. The CDL is disqualified for life; this is the last career on record.",
+    "t": "終了しました。CDL は永久に失格となり、これが最後に記録されたキャリアです。"
+  },
+  "profile.employment": {
+    "en": "Employment",
+    "t": "雇用形態"
+  },
+  "profile.employment.company_driver": {
+    "en": "Company driver",
+    "t": "社員ドライバー"
+  },
+  "profile.employment.leased_owner_operator": {
+    "en": "Leased-on owner-operator",
+    "t": "運送会社と業務委託のオーナードライバー"
+  },
+  "profile.employment.independent_authority": {
+    "en": "Own authority",
+    "t": "独自の運送許可"
+  },
+  "profile.employment.owner_operator": {
+    "en": "Owner-operator",
+    "t": "オーナードライバー"
+  },
+  "profile.employment.companyFor": {
+    "en": "Company driver for {carrier}",
+    "t": "{carrier} の社員ドライバー"
+  },
+  "profile.employment.leasedWith": {
+    "en": "Leased-on owner-operator with {carrier}",
+    "t": "{carrier} と業務委託のオーナードライバー"
+  },
+  "profile.carrier": {
+    "en": "Carrier",
+    "t": "運送会社"
+  },
+  "profile.driverLevel": {
+    "en": "Driver level",
+    "t": "ドライバーレベル"
+  },
+  "profile.careerTitle": {
+    "en": "Career title",
+    "t": "キャリアの肩書き"
+  },
+  "profile.levelDriver": {
+    "en": "Level {level} driver",
+    "t": "レベル {level} のドライバー"
+  },
+  "profile.tractor": {
+    "en": "Tractor",
+    "t": "トラクター"
+  },
+  "profile.tractorAssigned": {
+    "en": "{truck} (carrier-assigned)",
+    "t": "{truck}（運送会社の割り当て）"
+  },
+  "profile.tractorOwned": {
+    "en": "{truck} (owned)",
+    "t": "{truck}（自己所有）"
+  },
+  "profile.fleetTier": {
+    "en": "Carrier fleet tier",
+    "t": "運送会社の保有車両ランク"
+  },
+  "profile.noCareer": {
+    "en": "No current career has been shared yet.",
+    "t": "現在のキャリアはまだ共有されていません。"
+  },
+  "profile.statusOnDuty": {
+    "en": "<label>Status:</label> On duty. <line>{presence}</line> Updated <time>{when}</time>.",
+    "t": "<label>状態：</label>勤務中です。<line>{presence}</line><time>{when}</time> に更新。"
+  },
+  "profile.statusOffDuty": {
+    "en": "<label>Status:</label> Off duty.",
+    "t": "<label>状態：</label>勤務外です。"
+  },
+  "profile.resumeHeading": {
+    "en": "Current career resume",
+    "t": "現在のキャリアの経歴"
+  },
+  "profile.noResume": {
+    "en": "No current career resume has been shared yet.",
+    "t": "現在のキャリアの経歴はまだ共有されていません。"
+  },
+  "profile.deliveries": {
+    "en": "Lifetime deliveries",
+    "t": "通算配達数"
+  },
+  "profile.miles": {
+    "en": "Lifetime miles",
+    "t": "通算走行マイル"
+  },
+  "profile.onTime": {
+    "en": "On-time percentage",
+    "t": "定刻配達率"
+  },
+  "profile.damageFree": {
+    "en": "Damage-free percentage",
+    "t": "無損傷配達率"
+  },
+  "profile.safetyRecord": {
+    "en": "Safety record",
+    "t": "安全記録"
+  },
+  "profile.statesVisited": {
+    "en": "States visited",
+    "t": "訪れた州"
+  },
+  "profile.citiesVisited": {
+    "en": "Cities visited",
+    "t": "訪れた都市"
+  },
+  "profile.longestHaul": {
+    "en": "Longest haul",
+    "t": "最長の運行"
+  },
+  "profile.earnings": {
+    "en": "Lifetime career earnings",
+    "t": "キャリアの通算収入"
+  },
+  "profile.netWorth": {
+    "en": "Net worth",
+    "t": "純資産"
+  },
+  "profile.reputation": {
+    "en": "Reputation",
+    "t": "評判"
+  },
+  "profile.reputationValue": {
+    "en": "{value} out of 100",
+    "t": "100 点中 {value} 点"
+  },
+  "profile.endorsements": {
+    "en": "Endorsements",
+    "t": "免許付記"
+  },
+  "profile.noneYet": {
+    "en": "None yet",
+    "t": "まだありません"
+  },
+  "profile.listSeparator": {
+    "en": ", ",
+    "t": "、"
+  },
+  "profile.achievementsHeading": {
+    "en": "Achievements",
+    "t": "実績"
+  },
+  "profile.category": {
+    "en": "<label>Category:</label> <value>{category}</value>",
+    "t": "<label>カテゴリー：</label><value>{category}</value>"
+  },
+  "profile.earned": {
+    "en": "Earned <time>{when}</time>.",
+    "t": "<time>{when}</time> に獲得。"
+  },
+  "profile.unlocked": {
+    "en": "Unlocked.",
+    "t": "解除済み。"
+  },
+  "profile.unlockedEarned": {
+    "en": "Unlocked. Earned <time>{when}</time>.",
+    "t": "解除済み。<time>{when}</time> に獲得。"
+  },
+  "profile.viewAllAchievements": {
+    "en": "<link>View all achievements</link>.",
+    "t": "<link>すべての実績を見る</link>。"
+  },
+  "profile.noAchievements": {
+    "en": "No achievements yet.",
+    "t": "実績はまだありません。"
+  },
+  "profile.achievementsPagination": {
+    "en": "Achievements pagination",
+    "t": "実績のページ"
+  },
+  "profile.achievementsBack": {
+    "en": "Back to newest achievements",
+    "t": "いちばん新しい実績に戻る"
+  },
+  "profile.achievementsOlder": {
+    "en": "Older achievements",
+    "t": "以前の実績"
+  },
+  "profile.journalHeading": {
+    "en": "Road journal",
+    "t": "運行日誌"
+  },
+  "profile.viewJournal": {
+    "en": "<link>View the full road journal</link>.",
+    "t": "<link>運行日誌をすべて見る</link>。"
+  },
+  "profile.noJournal": {
+    "en": "No road-journal entries yet.",
+    "t": "運行日誌の記録はまだありません。"
+  },
+  "profile.newestFirst": {
+    "en": "Newest entries first.",
+    "t": "新しい記録から順に並んでいます。"
+  },
+  "profile.journalPagination": {
+    "en": "Road journal pagination",
+    "t": "運行日誌のページ"
+  },
+  "profile.journalBack": {
+    "en": "Back to newest road-journal entries",
+    "t": "いちばん新しい運行日誌に戻る"
+  },
+  "profile.journalOlder": {
+    "en": "Older road-journal entries",
+    "t": "以前の運行日誌"
+  },
+  "profile.placesHeading": {
+    "en": "Places visited",
+    "t": "訪れた場所"
+  },
+  "profile.placesLater": {
+    "en": "The list appears the next time this career is backed up.",
+    "t": "このキャリアを次にバックアップしたときに一覧が表示されます。"
+  },
+  "profile.noDeliveries": {
+    "en": "No deliveries yet.",
+    "t": "配達はまだありません。"
+  },
+  "profile.viewAllUpdates": {
+    "en": "<link>View all Freight Fate updates</link>.",
+    "t": "<link>Freight Fate の最新情報をすべて見る</link>。"
+  },
+  "directory.profiles#other": {
+    "en": "{count} drivers have a public profile.",
+    "t": "{count} 人のドライバーがプロフィールを公開しています。"
+  },
+  "directory.profilesMore#other": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "{count} 人を超えるドライバーがプロフィールを公開しています。ここには最近勤務した {count} 人を載せています。"
+  },
+  "directory.onDuty#other": {
+    "en": "{count} are on duty right now.",
+    "t": "いま {count} 人が勤務中です。"
+  },
+  "profile.longestHaulMiles#other": {
+    "en": "{count} miles",
+    "t": "{count} マイル"
+  },
+  "profile.dollars#other": {
+    "en": "{count} dollars",
+    "t": "{count} ドル"
+  },
+  "safety.citations#other": {
+    "en": "{count} citations",
+    "t": "違反切符 {count} 件"
+  },
+  "safety.serious#other": {
+    "en": "{count} serious violations",
+    "t": "重大違反 {count} 件"
+  },
+  "safety.major#other": {
+    "en": "{count} major offenses",
+    "t": "一発取消違反 {count} 件"
+  },
+  "safety.outOfService#other": {
+    "en": "{count} out-of-service orders",
+    "t": "走行禁止命令 {count} 件"
+  },
+  "safety.crashes#other": {
+    "en": "{count} crashes",
+    "t": "事故 {count} 件"
+  },
+  "safety.cargoClaims#other": {
+    "en": "{count} cargo claims",
+    "t": "貨物の損害請求 {count} 件"
+  },
+  "safety.equipmentDamage#other": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "防げた車両の損傷 {count} 件"
+  },
+  "safety.terminations#other": {
+    "en": "{count} carrier terminations",
+    "t": "運送会社からの契約解除 {count} 件"
+  },
+  "safety.repossessions#other": {
+    "en": "{count} repossessions",
+    "t": "差し押さえ {count} 件"
+  },
+  "profile.achievementCount#other": {
+    "en": "{count} achievements.",
+    "t": "実績 {count} 件。"
+  }
+}

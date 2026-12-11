@@ -1,0 +1,174 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate の運送会社"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Freight Fate で社員ドライバーが働ける運送会社の一覧です。給与プラン、配車、装備、研修を紹介します。"
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}：Freight Fate の運送会社"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate の運送会社"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "Freight Fate の社員ドライバーは、キャリアの開始時に選ぶこれらの運送会社のどれかで働きます。どの会社もトラックを用意し、運行費用を払います。違うのは給与プランの重み付けと、配車係が回してくる仕事です。"
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "運送会社を比べる"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "運送会社ごとの給与プランと配車"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "運送会社"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "取り分"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "1マイルあたりの最低給"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "停車手当"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "期限内ボーナス"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "配車"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "各積荷では、最低給と取り分のうち高いほうが支払われます。<pay>社員ドライバーの給与のしくみ</pay>。"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "{count}パーセント"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "1マイルあたり{count}セント"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "1マイルあたり{count}ドル"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "積荷1件につき{count}ドル"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "各積荷の運賃の{count}パーセント"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "その積荷の運賃の{count}パーセント"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "Freight Fate のすべての運送会社を比べる"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "給与プラン"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}。"
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "配車ボードではこの貨物が多めです：{freight}。"
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "この運送会社では本拠地メニューが{city}から始まります。どの都市でも選べます。"
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "社員ドライバーの給与のしくみ"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "各積荷では、2つの金額のうち高いほうが支払われます。1つは最低給で、停車手当に、走った距離1マイルごとの最低給を足したものです。もう1つは取り分で、その積荷自体の運賃の一定割合です。期限内に届けると、さらに期限内ボーナスが付きます。"
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "配車係の信頼もお金になります。評判が開始時より高いと、積荷の運賃の最大{count}パーセントが上乗せされ、評判100で満額になります。"
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "配車係に空車で別の都市へ回されたとき、その回送には1マイルあたりの最低給の{count}パーセントが支払われます。自分の判断でトレーラーなしで近くの都市へ行っても何も支払われません。"
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "運送会社が負担するもの"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "運送会社がトラクター、燃料、修理、トレーラー、運送許可、保険を用意します。精算で受け取るのは給料とボーナスです。"
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "レベルに応じた装備"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "トラクターは自分では選べません。運送会社が、レベルで届いた保有車両の区分から1台を割り当てます。"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "レベル{level}以上：{tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "運転記録が悪い、免許に問題がある、借金がある、といった場合は、解消するまで装備がレベル相当の区分より下に抑えられることがあります。"
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "運送会社負担の研修"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "そのレベルに達すると、運送会社がこれらの講習の費用を払います。"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "レベル{level}：{credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "どれか1つを自分で払って、早めに取ることもできます。"
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "次のものはレベルでは付かず、それぞれの講習でしか取れません：{credentials}。"
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "オーナードライバーになる"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "レベル{level}から、トラックを買ってオーナードライバーになり、今の運送会社と業務委託で働けます。社員ドライバーのまま続けることもできます。オーナードライバーはトラックを所有し、運行費用を自分で払います。"
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "初日からオーナードライバーとしてキャリアを始めることもでき、その場合は{carriers}と業務委託になります。"
+  }
+}

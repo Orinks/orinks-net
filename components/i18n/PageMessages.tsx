@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useMemo, type ReactNode } from "react";
-import { formatMessage, formatRich, type MessageValues, type TagRenderers } from "@/lib/i18n/format";
+import { formatMessage, formatRich, pluralKey, type MessageValues, type TagRenderers } from "@/lib/i18n/format";
 import type { Locale } from "@/lib/i18n/locales";
 
 /**
@@ -42,6 +42,8 @@ export type PageTranslator<K extends string> = {
   (key: K, values?: MessageValues): string;
   /** A sentence with tags, such as a link inside it. */
   rich(key: K, tags: TagRenderers, values?: MessageValues): ReactNode;
+  /** The plural form of `key#…` for `count`; `{count}` is filled in, formatted. */
+  plural(key: K extends `${infer Base}#other` ? Base : never, count: number, values?: MessageValues): string;
   locale: Locale;
   lang: string;
 };
@@ -59,6 +61,8 @@ export function usePageT<E extends Record<string, string>>(
       keyof E & string
     >;
     t.rich = (key, tags, values) => formatRich(text(key), tags, values, lang);
+    t.plural = (key, count, values) =>
+      formatMessage(messages[pluralKey(key, count, lang)] ?? text(`${key}#other`), { count, ...values }, lang);
     t.locale = context?.locale ?? "en";
     t.lang = lang;
     return t;

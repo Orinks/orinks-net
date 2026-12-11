@@ -1,0 +1,118 @@
+{
+  "carrier.great_lakes_training.description": {
+    "en": "A practical training-fleet start. Stop pay is better on short loads, and dispatch leans toward shorter training work with a little more deadline room. Equipment and routine costs stay carrier-paid. At level 4 with full dispatch trust, Business status lets you move to another carrier.",
+    "t": "一个务实的培训车队起步。短途货物的停靠点报酬更高，调度偏向较短的培训任务，截止时间也宽裕一些。设备和日常费用仍由承运商支付。到4级且调度信任度为完全时，可以在经营状况里换到另一家承运商。"
+  },
+  "carrier.great_lakes_training.dispatch": {
+    "en": "more short training loads, more appointment slack",
+    "t": "更多短途培训货物，更宽裕的预约时间"
+  },
+  "carrier.northstar.description": {
+    "en": "A balanced company-driver path. The carrier assigns and maintains the tractor, pays fuel and routine repairs, and pays steady wages with no specialty.",
+    "t": "一条均衡的公司司机路线。承运商分配并保养牵引车，支付燃油和日常维修，发放稳定的工资，没有专长方向。"
+  },
+  "carrier.northstar.dispatch": {
+    "en": "balanced dispatch",
+    "t": "均衡调度"
+  },
+  "carrier.prairie_link.description": {
+    "en": "A mile-focused company start. The per-mile wage floor is higher, but stop pay is lower, so it favors steady regional mileage over very short hops. Dispatch leans toward same-region grain and bulk work. The carrier still assigns and maintains the tractor.",
+    "t": "一个看重里程的公司起步。每英里工资保底更高，但停靠点报酬更低，所以更适合稳定的区域里程，而不是很短的往返。调度偏向同区域的粮食和散货任务。承运商仍然分配并保养牵引车。"
+  },
+  "carrier.prairie_link.dispatch": {
+    "en": "more same-region lanes, more longer lanes",
+    "t": "更多同区域线路，更多较长线路"
+  },
+  "carrier.summit_value.description": {
+    "en": "A performance-sensitive company start. Good on-time runs pay better, but the guaranteed floor is smaller. Dispatch leans toward longer and higher-value lanes. The carrier still supplies equipment, authority, insurance, fuel, and repairs.",
+    "t": "一个看表现的公司起步。准时的行程报酬更好，但保底较低。调度偏向更长、价值更高的线路。承运商仍然提供设备、运营资质、保险、燃油和维修。"
+  },
+  "carrier.summit_value.dispatch": {
+    "en": "more longer lanes",
+    "t": "更多较长线路"
+  },
+  "credential.doubles_triples": {
+    "en": "doubles endorsement",
+    "t": "双挂车驾照签注"
+  },
+  "credential.flatbed_securement": {
+    "en": "flatbed securement certificate",
+    "t": "平板绑扎培训证书"
+  },
+  "credential.hazmat": {
+    "en": "hazmat endorsement",
+    "t": "危险品驾照签注"
+  },
+  "credential.heavy_haul": {
+    "en": "heavy-haul certificate",
+    "t": "重型运输培训证书"
+  },
+  "credential.high_value": {
+    "en": "high-value certificate",
+    "t": "高价值培训证书"
+  },
+  "credential.lcv": {
+    "en": "LCV",
+    "t": "LCV培训证书"
+  },
+  "credential.manual_transmission": {
+    "en": "manual transmission training",
+    "t": "手动变速箱培训"
+  },
+  "credential.refrigerated": {
+    "en": "refrigerated certificate",
+    "t": "冷藏培训证书"
+  },
+  "credential.tank": {
+    "en": "tank vehicle endorsement",
+    "t": "罐式车辆驾照签注"
+  },
+  "credential.twic": {
+    "en": "TWIC port card",
+    "t": "TWIC港口卡"
+  },
+  "fleet.1": {
+    "en": "yard standard",
+    "t": "场站标准"
+  },
+  "fleet.13": {
+    "en": "premium fleet",
+    "t": "优质车队"
+  },
+  "fleet.17": {
+    "en": "first pick of the yard",
+    "t": "车场任你先挑"
+  },
+  "fleet.4": {
+    "en": "regional fleet",
+    "t": "区域车队"
+  },
+  "fleet.9": {
+    "en": "long-haul fleet",
+    "t": "长途车队"
+  },
+  "freight.automotive-parts": {
+    "en": "automotive parts",
+    "t": "汽车零部件"
+  },
+  "freight.bulk-materials": {
+    "en": "bulk materials",
+    "t": "散装物料"
+  },
+  "freight.electronics": {
+    "en": "electronics",
+    "t": "电子产品"
+  },
+  "freight.farm-inputs": {
+    "en": "farm inputs",
+    "t": "农资"
+  },
+  "freight.grain": {
+    "en": "grain",
+    "t": "谷物"
+  },
+  "freight.parcel-freight": {
+    "en": "parcel freight",
+    "t": "包裹货物"
+  }
+}

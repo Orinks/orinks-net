@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { FreightFateIntro, FreightFateLiveLinks, FreightFatePitch } from "@/components/FreightFateLanding";
+import { FreightFateDriversBoard } from "@/components/FreightFateDriversBoard";
+import { FreightFateIntro, FreightFatePitch } from "@/components/FreightFateLanding";
+import { FreightFateUpdates } from "@/components/FreightFateUpdates";
 import { paperLink } from "@/lib/freight-fate-paper-page";
 import { languageAlternates } from "@/lib/i18n/pages";
 import { pageLocale } from "@/lib/i18n/route";
@@ -12,8 +14,7 @@ export const metadata: Metadata = {
   alternates: languageAlternates("/freight-fate"),
 };
 
-// Same window as the English page. The live drivers board and the updates
-// list are English-only for now; this page links to them instead.
+// Same window as the English page; see the note there.
 export const revalidate = 60;
 
 export default async function Page({ params }: PageProps) {
@@ -23,7 +24,8 @@ export default async function Page({ params }: PageProps) {
   return (
     <>
       <FreightFateIntro locale={locale} project={project} />
-      <FreightFateLiveLinks locale={locale} />
+      <FreightFateDriversBoard locale={locale} />
+      <FreightFateUpdates compact limit={5} locale={locale} />
       <FreightFatePitch locale={locale} paperLink={paper} project={project} />
     </>
   );

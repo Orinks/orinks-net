@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DriverProfileView, safeProfile } from "./profile-view";
+import { DriverProfileView, profileMetadata } from "./profile-view";
 
 type DriverPageProps = {
   params: Promise<{ driverId: string }>;
@@ -7,10 +7,7 @@ type DriverPageProps = {
 };
 
 export async function generateMetadata({ params }: Pick<DriverPageProps, "params">): Promise<Metadata> {
-  const profile = await safeProfile((await params).driverId);
-  return profile
-    ? { title: `${profile.driver.displayName} - Freight Fate Driver` }
-    : { title: "Freight Fate Profile Unavailable" };
+  return profileMetadata((await params).driverId, "overview");
 }
 
 export default async function FreightFateDriverPage({ params, searchParams }: DriverPageProps) {

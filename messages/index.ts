@@ -10,6 +10,16 @@ import enProjects from "./en/projects.json";
 import enFreightFate from "./en/freight-fate.json";
 import enDownloads from "./en/downloads.json";
 import enClerk from "./en/clerk.json";
+import enFfDrivers from "./en/ff-drivers.json";
+import enFfBoard from "./en/ff-board.json";
+import enFfGameWords from "./en/ff-game-words.json";
+import enOnline from "./en/online.json";
+import enOnlineTerms from "./en/online-terms.json";
+import enConnect from "./en/connect.json";
+import enAccount from "./en/account.json";
+import enCarriers from "./en/carriers.json";
+import enCarrierWords from "./en/carrier-words.json";
+import enStations from "./en/stations.json";
 import enContact from "./en/contact.json";
 import enReport from "./en/report.json";
 import enSitePages from "./en/site-pages.json";
@@ -21,6 +31,16 @@ import esProjects from "./es/projects.json";
 import esFreightFate from "./es/freight-fate.json";
 import esDownloads from "./es/downloads.json";
 import esClerk from "./es/clerk.json";
+import esFfDrivers from "./es/ff-drivers.json";
+import esFfBoard from "./es/ff-board.json";
+import esFfGameWords from "./es/ff-game-words.json";
+import esOnline from "./es/online.json";
+import esOnlineTerms from "./es/online-terms.json";
+import esConnect from "./es/connect.json";
+import esAccount from "./es/account.json";
+import esCarriers from "./es/carriers.json";
+import esCarrierWords from "./es/carrier-words.json";
+import esStations from "./es/stations.json";
 import esContact from "./es/contact.json";
 import esReport from "./es/report.json";
 import esSitePages from "./es/site-pages.json";
@@ -31,6 +51,16 @@ import frProjects from "./fr/projects.json";
 import frFreightFate from "./fr/freight-fate.json";
 import frDownloads from "./fr/downloads.json";
 import frClerk from "./fr/clerk.json";
+import frFfDrivers from "./fr/ff-drivers.json";
+import frFfBoard from "./fr/ff-board.json";
+import frFfGameWords from "./fr/ff-game-words.json";
+import frOnline from "./fr/online.json";
+import frOnlineTerms from "./fr/online-terms.json";
+import frConnect from "./fr/connect.json";
+import frAccount from "./fr/account.json";
+import frCarriers from "./fr/carriers.json";
+import frCarrierWords from "./fr/carrier-words.json";
+import frStations from "./fr/stations.json";
 import frContact from "./fr/contact.json";
 import frReport from "./fr/report.json";
 import frSitePages from "./fr/site-pages.json";
@@ -41,6 +71,16 @@ import deProjects from "./de/projects.json";
 import deFreightFate from "./de/freight-fate.json";
 import deDownloads from "./de/downloads.json";
 import deClerk from "./de/clerk.json";
+import deFfDrivers from "./de/ff-drivers.json";
+import deFfBoard from "./de/ff-board.json";
+import deFfGameWords from "./de/ff-game-words.json";
+import deOnline from "./de/online.json";
+import deOnlineTerms from "./de/online-terms.json";
+import deConnect from "./de/connect.json";
+import deAccount from "./de/account.json";
+import deCarriers from "./de/carriers.json";
+import deCarrierWords from "./de/carrier-words.json";
+import deStations from "./de/stations.json";
 import deContact from "./de/contact.json";
 import deReport from "./de/report.json";
 import deSitePages from "./de/site-pages.json";
@@ -51,6 +91,16 @@ import ptBrProjects from "./pt-br/projects.json";
 import ptBrFreightFate from "./pt-br/freight-fate.json";
 import ptBrDownloads from "./pt-br/downloads.json";
 import ptBrClerk from "./pt-br/clerk.json";
+import ptBrFfDrivers from "./pt-br/ff-drivers.json";
+import ptBrFfBoard from "./pt-br/ff-board.json";
+import ptBrFfGameWords from "./pt-br/ff-game-words.json";
+import ptBrOnline from "./pt-br/online.json";
+import ptBrOnlineTerms from "./pt-br/online-terms.json";
+import ptBrConnect from "./pt-br/connect.json";
+import ptBrAccount from "./pt-br/account.json";
+import ptBrCarriers from "./pt-br/carriers.json";
+import ptBrCarrierWords from "./pt-br/carrier-words.json";
+import ptBrStations from "./pt-br/stations.json";
 import ptBrContact from "./pt-br/contact.json";
 import ptBrReport from "./pt-br/report.json";
 import ptBrSitePages from "./pt-br/site-pages.json";
@@ -61,6 +111,16 @@ import itProjects from "./it/projects.json";
 import itFreightFate from "./it/freight-fate.json";
 import itDownloads from "./it/downloads.json";
 import itClerk from "./it/clerk.json";
+import itFfDrivers from "./it/ff-drivers.json";
+import itFfBoard from "./it/ff-board.json";
+import itFfGameWords from "./it/ff-game-words.json";
+import itOnline from "./it/online.json";
+import itOnlineTerms from "./it/online-terms.json";
+import itConnect from "./it/connect.json";
+import itAccount from "./it/account.json";
+import itCarriers from "./it/carriers.json";
+import itCarrierWords from "./it/carrier-words.json";
+import itStations from "./it/stations.json";
 import itContact from "./it/contact.json";
 import itReport from "./it/report.json";
 import itSitePages from "./it/site-pages.json";
@@ -71,6 +131,16 @@ import ruProjects from "./ru/projects.json";
 import ruFreightFate from "./ru/freight-fate.json";
 import ruDownloads from "./ru/downloads.json";
 import ruClerk from "./ru/clerk.json";
+import ruFfDrivers from "./ru/ff-drivers.json";
+import ruFfBoard from "./ru/ff-board.json";
+import ruFfGameWords from "./ru/ff-game-words.json";
+import ruOnline from "./ru/online.json";
+import ruOnlineTerms from "./ru/online-terms.json";
+import ruConnect from "./ru/connect.json";
+import ruAccount from "./ru/account.json";
+import ruCarriers from "./ru/carriers.json";
+import ruCarrierWords from "./ru/carrier-words.json";
+import ruStations from "./ru/stations.json";
 import ruContact from "./ru/contact.json";
 import ruReport from "./ru/report.json";
 import ruSitePages from "./ru/site-pages.json";
@@ -81,6 +151,16 @@ import plProjects from "./pl/projects.json";
 import plFreightFate from "./pl/freight-fate.json";
 import plDownloads from "./pl/downloads.json";
 import plClerk from "./pl/clerk.json";
+import plFfDrivers from "./pl/ff-drivers.json";
+import plFfBoard from "./pl/ff-board.json";
+import plFfGameWords from "./pl/ff-game-words.json";
+import plOnline from "./pl/online.json";
+import plOnlineTerms from "./pl/online-terms.json";
+import plConnect from "./pl/connect.json";
+import plAccount from "./pl/account.json";
+import plCarriers from "./pl/carriers.json";
+import plCarrierWords from "./pl/carrier-words.json";
+import plStations from "./pl/stations.json";
 import plContact from "./pl/contact.json";
 import plReport from "./pl/report.json";
 import plSitePages from "./pl/site-pages.json";
@@ -91,6 +171,16 @@ import zhCnProjects from "./zh-cn/projects.json";
 import zhCnFreightFate from "./zh-cn/freight-fate.json";
 import zhCnDownloads from "./zh-cn/downloads.json";
 import zhCnClerk from "./zh-cn/clerk.json";
+import zhCnFfDrivers from "./zh-cn/ff-drivers.json";
+import zhCnFfBoard from "./zh-cn/ff-board.json";
+import zhCnFfGameWords from "./zh-cn/ff-game-words.json";
+import zhCnOnline from "./zh-cn/online.json";
+import zhCnOnlineTerms from "./zh-cn/online-terms.json";
+import zhCnConnect from "./zh-cn/connect.json";
+import zhCnAccount from "./zh-cn/account.json";
+import zhCnCarriers from "./zh-cn/carriers.json";
+import zhCnCarrierWords from "./zh-cn/carrier-words.json";
+import zhCnStations from "./zh-cn/stations.json";
 import zhCnContact from "./zh-cn/contact.json";
 import zhCnReport from "./zh-cn/report.json";
 import zhCnSitePages from "./zh-cn/site-pages.json";
@@ -101,6 +191,16 @@ import jaProjects from "./ja/projects.json";
 import jaFreightFate from "./ja/freight-fate.json";
 import jaDownloads from "./ja/downloads.json";
 import jaClerk from "./ja/clerk.json";
+import jaFfDrivers from "./ja/ff-drivers.json";
+import jaFfBoard from "./ja/ff-board.json";
+import jaFfGameWords from "./ja/ff-game-words.json";
+import jaOnline from "./ja/online.json";
+import jaOnlineTerms from "./ja/online-terms.json";
+import jaConnect from "./ja/connect.json";
+import jaAccount from "./ja/account.json";
+import jaCarriers from "./ja/carriers.json";
+import jaCarrierWords from "./ja/carrier-words.json";
+import jaStations from "./ja/stations.json";
 import jaContact from "./ja/contact.json";
 import jaReport from "./ja/report.json";
 import jaSitePages from "./ja/site-pages.json";
@@ -111,6 +211,16 @@ import trProjects from "./tr/projects.json";
 import trFreightFate from "./tr/freight-fate.json";
 import trDownloads from "./tr/downloads.json";
 import trClerk from "./tr/clerk.json";
+import trFfDrivers from "./tr/ff-drivers.json";
+import trFfBoard from "./tr/ff-board.json";
+import trFfGameWords from "./tr/ff-game-words.json";
+import trOnline from "./tr/online.json";
+import trOnlineTerms from "./tr/online-terms.json";
+import trConnect from "./tr/connect.json";
+import trAccount from "./tr/account.json";
+import trCarriers from "./tr/carriers.json";
+import trCarrierWords from "./tr/carrier-words.json";
+import trStations from "./tr/stations.json";
 import trContact from "./tr/contact.json";
 import trReport from "./tr/report.json";
 import trSitePages from "./tr/site-pages.json";
@@ -121,6 +231,16 @@ import viProjects from "./vi/projects.json";
 import viFreightFate from "./vi/freight-fate.json";
 import viDownloads from "./vi/downloads.json";
 import viClerk from "./vi/clerk.json";
+import viFfDrivers from "./vi/ff-drivers.json";
+import viFfBoard from "./vi/ff-board.json";
+import viFfGameWords from "./vi/ff-game-words.json";
+import viOnline from "./vi/online.json";
+import viOnlineTerms from "./vi/online-terms.json";
+import viConnect from "./vi/connect.json";
+import viAccount from "./vi/account.json";
+import viCarriers from "./vi/carriers.json";
+import viCarrierWords from "./vi/carrier-words.json";
+import viStations from "./vi/stations.json";
 import viContact from "./vi/contact.json";
 import viReport from "./vi/report.json";
 import viSitePages from "./vi/site-pages.json";
@@ -224,6 +344,16 @@ export const english = {
   "freight-fate": enFreightFate,
   "downloads": enDownloads,
   "clerk": enClerk,
+  "ff-drivers": enFfDrivers,
+  "ff-board": enFfBoard,
+  "ff-game-words": enFfGameWords,
+  "online": enOnline,
+  "online-terms": enOnlineTerms,
+  "connect": enConnect,
+  "account": enAccount,
+  "carriers": enCarriers,
+  "carrier-words": enCarrierWords,
+  "stations": enStations,
   "games": enGames,
   "dispatch": enDispatch,
   "saltwake": enSaltwake,
@@ -250,6 +380,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": esFreightFate,
     "downloads": esDownloads,
     "clerk": esClerk,
+    "ff-drivers": esFfDrivers,
+    "ff-board": esFfBoard,
+    "ff-game-words": esFfGameWords,
+    "online": esOnline,
+    "online-terms": esOnlineTerms,
+    "connect": esConnect,
+    "account": esAccount,
+    "carriers": esCarriers,
+    "carrier-words": esCarrierWords,
+    "stations": esStations,
     "games": esGames,
     "dispatch": esDispatch,
     "saltwake": esSaltwake,
@@ -269,6 +409,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": frFreightFate,
     "downloads": frDownloads,
     "clerk": frClerk,
+    "ff-drivers": frFfDrivers,
+    "ff-board": frFfBoard,
+    "ff-game-words": frFfGameWords,
+    "online": frOnline,
+    "online-terms": frOnlineTerms,
+    "connect": frConnect,
+    "account": frAccount,
+    "carriers": frCarriers,
+    "carrier-words": frCarrierWords,
+    "stations": frStations,
     "games": frGames,
     "dispatch": frDispatch,
     "saltwake": frSaltwake,
@@ -288,6 +438,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": deFreightFate,
     "downloads": deDownloads,
     "clerk": deClerk,
+    "ff-drivers": deFfDrivers,
+    "ff-board": deFfBoard,
+    "ff-game-words": deFfGameWords,
+    "online": deOnline,
+    "online-terms": deOnlineTerms,
+    "connect": deConnect,
+    "account": deAccount,
+    "carriers": deCarriers,
+    "carrier-words": deCarrierWords,
+    "stations": deStations,
     "games": deGames,
     "dispatch": deDispatch,
     "saltwake": deSaltwake,
@@ -307,6 +467,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ptBrFreightFate,
     "downloads": ptBrDownloads,
     "clerk": ptBrClerk,
+    "ff-drivers": ptBrFfDrivers,
+    "ff-board": ptBrFfBoard,
+    "ff-game-words": ptBrFfGameWords,
+    "online": ptBrOnline,
+    "online-terms": ptBrOnlineTerms,
+    "connect": ptBrConnect,
+    "account": ptBrAccount,
+    "carriers": ptBrCarriers,
+    "carrier-words": ptBrCarrierWords,
+    "stations": ptBrStations,
     "games": ptBrGames,
     "dispatch": ptBrDispatch,
     "saltwake": ptBrSaltwake,
@@ -326,6 +496,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": itFreightFate,
     "downloads": itDownloads,
     "clerk": itClerk,
+    "ff-drivers": itFfDrivers,
+    "ff-board": itFfBoard,
+    "ff-game-words": itFfGameWords,
+    "online": itOnline,
+    "online-terms": itOnlineTerms,
+    "connect": itConnect,
+    "account": itAccount,
+    "carriers": itCarriers,
+    "carrier-words": itCarrierWords,
+    "stations": itStations,
     "games": itGames,
     "dispatch": itDispatch,
     "saltwake": itSaltwake,
@@ -345,6 +525,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ruFreightFate,
     "downloads": ruDownloads,
     "clerk": ruClerk,
+    "ff-drivers": ruFfDrivers,
+    "ff-board": ruFfBoard,
+    "ff-game-words": ruFfGameWords,
+    "online": ruOnline,
+    "online-terms": ruOnlineTerms,
+    "connect": ruConnect,
+    "account": ruAccount,
+    "carriers": ruCarriers,
+    "carrier-words": ruCarrierWords,
+    "stations": ruStations,
     "games": ruGames,
     "dispatch": ruDispatch,
     "saltwake": ruSaltwake,
@@ -364,6 +554,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": plFreightFate,
     "downloads": plDownloads,
     "clerk": plClerk,
+    "ff-drivers": plFfDrivers,
+    "ff-board": plFfBoard,
+    "ff-game-words": plFfGameWords,
+    "online": plOnline,
+    "online-terms": plOnlineTerms,
+    "connect": plConnect,
+    "account": plAccount,
+    "carriers": plCarriers,
+    "carrier-words": plCarrierWords,
+    "stations": plStations,
     "games": plGames,
     "dispatch": plDispatch,
     "saltwake": plSaltwake,
@@ -383,6 +583,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": zhCnFreightFate,
     "downloads": zhCnDownloads,
     "clerk": zhCnClerk,
+    "ff-drivers": zhCnFfDrivers,
+    "ff-board": zhCnFfBoard,
+    "ff-game-words": zhCnFfGameWords,
+    "online": zhCnOnline,
+    "online-terms": zhCnOnlineTerms,
+    "connect": zhCnConnect,
+    "account": zhCnAccount,
+    "carriers": zhCnCarriers,
+    "carrier-words": zhCnCarrierWords,
+    "stations": zhCnStations,
     "games": zhCnGames,
     "dispatch": zhCnDispatch,
     "saltwake": zhCnSaltwake,
@@ -402,6 +612,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": jaFreightFate,
     "downloads": jaDownloads,
     "clerk": jaClerk,
+    "ff-drivers": jaFfDrivers,
+    "ff-board": jaFfBoard,
+    "ff-game-words": jaFfGameWords,
+    "online": jaOnline,
+    "online-terms": jaOnlineTerms,
+    "connect": jaConnect,
+    "account": jaAccount,
+    "carriers": jaCarriers,
+    "carrier-words": jaCarrierWords,
+    "stations": jaStations,
     "games": jaGames,
     "dispatch": jaDispatch,
     "saltwake": jaSaltwake,
@@ -421,6 +641,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": trFreightFate,
     "downloads": trDownloads,
     "clerk": trClerk,
+    "ff-drivers": trFfDrivers,
+    "ff-board": trFfBoard,
+    "ff-game-words": trFfGameWords,
+    "online": trOnline,
+    "online-terms": trOnlineTerms,
+    "connect": trConnect,
+    "account": trAccount,
+    "carriers": trCarriers,
+    "carrier-words": trCarrierWords,
+    "stations": trStations,
     "games": trGames,
     "dispatch": trDispatch,
     "saltwake": trSaltwake,
@@ -440,6 +670,16 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": viFreightFate,
     "downloads": viDownloads,
     "clerk": viClerk,
+    "ff-drivers": viFfDrivers,
+    "ff-board": viFfBoard,
+    "ff-game-words": viFfGameWords,
+    "online": viOnline,
+    "online-terms": viOnlineTerms,
+    "connect": viConnect,
+    "account": viAccount,
+    "carriers": viCarriers,
+    "carrier-words": viCarrierWords,
+    "stations": viStations,
     "games": viGames,
     "dispatch": viDispatch,
     "saltwake": viSaltwake,

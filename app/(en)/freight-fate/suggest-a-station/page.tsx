@@ -1,27 +1,12 @@
-import { PageHeader } from "@/components/PageHeader";
-import { FreightFateOnlineProviders } from "../online/providers";
-import { StationSuggestionClient } from "./station-suggestion-client";
+import { FreightFateSuggestAStation } from "@/components/pages/FreightFateSuggestAStation";
+import { getTranslator } from "@/lib/i18n/messages";
+import { languageAlternates } from "@/lib/i18n/pages";
 
 export const metadata = {
-  title: "Suggest a Radio Station for Freight Fate",
+  title: getTranslator("en", "stations")("meta.title"),
+  alternates: languageAlternates("/freight-fate/suggest-a-station"),
 };
 
 export default function SuggestAStationPage() {
-  const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-
-  return (
-    <>
-      <PageHeader
-        title="Suggest a Radio Station"
-        intro="Send a station to the Freight Fate team for review."
-      />
-      {/* Not wrapped in <Section>: its prose styles would fight the form's own
-          spacing, the same call the contact page makes. */}
-      <section className="py-8">
-        <FreightFateOnlineProviders>
-          <StationSuggestionClient siteKey={siteKey} />
-        </FreightFateOnlineProviders>
-      </section>
-    </>
-  );
+  return <FreightFateSuggestAStation />;
 }

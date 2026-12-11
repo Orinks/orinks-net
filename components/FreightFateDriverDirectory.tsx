@@ -1,10 +1,16 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
+import { presenceLine } from "@/lib/freight-fate-drivers-i18n";
 import { getFreightFateDriverDirectorySnapshot } from "@/lib/freight-fate-online";
 import {
   lastOnDutyPhrase,
   normalizeFreightFateDisplayName,
   type FreightFateDirectoryDriver,
 } from "@/lib/freight-fate-presence";
+import { sentenceJoiner } from "@/lib/freight-fate-presence-text";
+import { langTag, type Locale } from "@/lib/i18n/locales";
+import { getTranslator, type Translator } from "@/lib/i18n/messages";
+import { localeHref } from "@/lib/i18n/pages";
 
 /** Every driver with a public profile, on duty or not.
  *
@@ -19,22 +25,19 @@ import {
  * is a property of the deployment and says nothing; unreachable keeps the
  * heading and explains; reachable with nobody listed has its own wording.
  */
-export async function FreightFateDriverDirectory() {
+export async function FreightFateDriverDirectory({ locale = "en" }: { locale?: Locale } = {}) {
+  const t = getTranslator(locale, "ff-drivers");
+  const b = getTranslator(locale, "ff-board");
   let directory = null;
 
   try {
     directory = await getFreightFateDriverDirectorySnapshot();
   } catch {
-    return (
-      <p>
-        We can&apos;t show the driver directory right now. This doesn&apos;t affect your game or your
-        driver profile. Check back in a few minutes.
-      </p>
-    );
+    return <p>{t("directory.unreachable")}</p>;
   }
 
   if (!directory) {
-    return <p>The driver directory is not available on this site.</p>;
+    return <p>{t("directory.notAvailable")}</p>;
   }
 
   const rows = directory.drivers.map((driver) => ({
@@ -43,7 +46,7 @@ export async function FreightFateDriverDirectory() {
   }));
 
   if (rows.length === 0) {
-    return <p>No drivers have a public profile yet.</p>;
+    return <p>{t("directory.empty")}</p>;
   }
 
   const onDuty = rows.filter((driver) => driver.onDuty).length;
@@ -51,25 +54,25 @@ export async function FreightFateDriverDirectory() {
 
   return (
     <>
-      <p>{countPhrase(rows.length, onDuty, directory.complete !== false)}</p>
-      <ul aria-label="Driver directory">
+      <p>{countPhrase(t, rows.length, onDuty, directory.complete !== false)}</p>
+      <ul aria-label={t("directory.listLabel")}>
         {rows.map((driver) => (
           <li key={driver.driverId}>
             <Link
-              href={`/freight-fate/drivers/${driver.driverId}`}
+              href={localeHref(locale, `/freight-fate/drivers/${driver.driverId}`).href}
               // Heard out of context in a list of links, a bare name gives no
               // clue it leads anywhere; the visible text stays a leading
               // substring so saying what is on screen still works. Two rows
               // that sound the same carry the tail of the driver's own id.
               aria-label={
                 (shared.get(driver.displayName.toLocaleLowerCase("en-US")) ?? 0) > 1
-                  ? `${driver.displayName}, driver profile ${driver.driverId.slice(-4)}`
-                  : `${driver.displayName}, driver profile`
+                  ? b("board.profileLabelWithId", { name: driver.displayName, id: driver.driverId.slice(-4) })
+                  : b("board.profileLabel", { name: driver.displayName })
               }
             >
               {driver.displayName}
             </Link>
-            {`: ${statusLine(driver, directory.asOf)}`}
+            {locale === "en" ? `: ${statusLine(driver, directory.asOf)}` : translatedStatus(b, driver, directory.asOf)}
           </li>
         ))}
       </ul>
@@ -77,14 +80,32 @@ export async function FreightFateDriverDirectory() {
   );
 }
 
-function countPhrase(total: number, onDuty: number, complete: boolean) {
+function countPhrase(t: Translator<"ff-drivers">, total: number, onDuty: number, complete: boolean) {
   const profiles = complete
-    ? `${total} ${total === 1 ? "driver has" : "drivers have"} a public profile.`
-    : `More than ${total} drivers have a public profile. These are the ${total} most recently on duty.`;
-  if (onDuty === 0) {
-    return `${profiles} None are on duty right now.`;
+    ? t.plural("directory.profiles", total)
+    : t.plural("directory.profilesMore", total);
+  const duty = onDuty === 0 ? t("directory.noneOnDuty") : t.plural("directory.onDuty", onDuty);
+  return `${profiles}${sentenceJoiner(t.lang)}${duty}`;
+}
+
+/** `statusLine` on a translated page: the game's line rebuilt in the page's
+ * language, or kept as sent and marked English when it cannot be. */
+function translatedStatus(t: Translator<"ff-board">, driver: FreightFateDirectoryDriver, asOf: number): ReactNode {
+  const join = sentenceJoiner(t.lang);
+  const after = t("board.afterName");
+  if (!driver.onDuty) {
+    return `${after}${lastOnDutyPhrase(driver.lastOnDutyAt, asOf, {
+      lang: langTag(t.locale),
+      notSeen: t("presence.notSeen"),
+      underHour: t("presence.lastUnderHour"),
+      ago: t("presence.lastAgo"),
+    })}`;
   }
-  return `${profiles} ${onDuty} ${onDuty === 1 ? "is" : "are"} on duty right now.`;
+  const activity = (driver.activity ?? "").trim();
+  if (!activity) return `${after}${t("presence.onDuty")}`;
+  const line = presenceLine(t.locale, activity, "");
+  if (line !== null) return `${after}${t("presence.onDuty")}${join}${line}`;
+  return <>{`${after}${t("presence.onDuty")}${join}`}<span lang="en">{sentence(activity)}</span></>;
 }
 
 /** What a row says after the name: on duty and doing what, or when they

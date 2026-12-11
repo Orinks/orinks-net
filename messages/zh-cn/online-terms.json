@@ -1,0 +1,114 @@
+{
+  "governing": {
+    "en": "This is a translation. If it differs from the <english>English version</english>, the English version applies.",
+    "t": "这是译文。如果与<english>英文版</english>不一致，以英文版为准。"
+  },
+  "privacy.metaTitle": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate 在线功能"
+  },
+  "privacy.title": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate 在线功能"
+  },
+  "privacy.sharingTitle": {
+    "en": "Profile sharing",
+    "t": "主页分享"
+  },
+  "privacy.sharing1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "在 orinks.net 上公开你的司机名字、当前经过验证的职业和履历、整个账号的成就、值班状态和行车日志文章。orinks.net 上的每周司机报纸可以点名报道你的职业，包括你完成的送货的货物类型和城市、你在防滑链法规下运送的货物，以及记入你驾驶记录的内容：罚单、严重违规、重大违法、停驶令、事故、货物索赔、被承运商解雇，以及卡车被贷款方收回。关闭主页分享后，这些内容都会从公开页面上移除，包括报纸的往期内容。已经收到的数据可能仍会保存，如果你再次开启分享，它们可能会重新出现。"
+  },
+  "privacy.sharing2": {
+    "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
+    "t": "你在游戏里真正做的事决定当前职业。接受任务、开始行程、完成送货，或者更换装备或经营状况，都会让那个职业成为当前职业。浏览、打开或加载一个职业不会切换它。"
+  },
+  "privacy.sharing3": {
+    "en": "Current cash, available credit, precise location, the cargo and destination of a load you are still hauling, customer, cargo value, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "以下内容保持私密：当前现金、可用信用额度、精确位置、你还在运送的任务的货物和目的地、客户、货物价值、疲劳、驾驶工时的确切状态，以及你在调度那里的信誉。"
+  },
+  "privacy.sharingBefore1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "在 orinks.net 上公开你的司机名字、当前经过验证的职业和履历、整个账号的成就、值班状态和行车日志文章。关闭主页分享后，这些内容会从公开页面上移除。已经收到的数据可能仍会保存，如果你再次开启分享，它们可能会重新出现。"
+  },
+  "privacy.sharingBefore3": {
+    "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "以下内容保持私密：当前现金、可用信用额度、精确位置、具体货物、客户、货物价值、目的地、疲劳、驾驶工时的确切状态，以及你在调度那里的信誉。"
+  },
+  "privacy.backupTitle": {
+    "en": "Cloud Backup",
+    "t": "云备份"
+  },
+  "privacy.backup1": {
+    "en": "Cloud Backup remains private and is separate from Profile sharing. It automatically keeps up to ten careers for restore, removing the oldest inactive cloud career when space is needed.",
+    "t": "云备份保持私密，与主页分享相互独立。它会自动保存最多十个职业以便恢复，空间不够时会移除最久没有使用的云端职业。"
+  },
+  "privacy.backup2": {
+    "en": "Cloud retention only changes the backups stored online. It never deletes a career stored on your computer, including when you restore an older cloud backup.",
+    "t": "这个上限只影响保存在线上的备份。它绝不会删除保存在你电脑上的职业，即使你恢复了较旧的云备份也一样。"
+  },
+  "privacy.deleteTitle": {
+    "en": "Deleting your orinks.net account",
+    "t": "删除你的 orinks.net 账号"
+  },
+  "privacy.delete1": {
+    "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
+    "t": "你的司机、云备份、行车日志和成就会从网站上移除。保存在你电脑上的职业不受影响。"
+  },
+  "privacy.back": {
+    "en": "<setup>Back to Freight Fate online setup</setup>.",
+    "t": "<setup>返回 Freight Fate 在线设置</setup>。"
+  },
+  "rules.metaTitle": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate 在线规则"
+  },
+  "rules.title": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate 在线规则"
+  },
+  "rules.namingTitle": {
+    "en": "Naming rules",
+    "t": "命名规则"
+  },
+  "rules.rule1": {
+    "en": "No slurs or hate speech.",
+    "t": "不得使用侮辱性称呼或仇恨言论。"
+  },
+  "rules.rule2": {
+    "en": "No names of hate figures, and no hate symbols or their number codes.",
+    "t": "不得使用仇恨人物的名字，也不得使用仇恨符号或其数字代码。"
+  },
+  "rules.rule3": {
+    "en": "No profanity or sexual content.",
+    "t": "不得使用脏话或色情内容。"
+  },
+  "rules.rule4": {
+    "en": "No impersonating real people, other players, or Freight Fate staff. A famous name on its own is fine, but a driver can't claim to be that person or use the name to mislead anyone.",
+    "t": "不得冒充真实人物、其他玩家或 Freight Fate 工作人员。单纯使用名人的名字没问题，但司机不能声称自己就是那个人，也不能用这个名字误导任何人。"
+  },
+  "rules.rule5": {
+    "en": "No harassment or targeting of other players.",
+    "t": "不得骚扰或针对其他玩家。"
+  },
+  "rules.rule6": {
+    "en": "Names must include at least three letters.",
+    "t": "名字至少要包含三个字母或文字。"
+  },
+  "rules.meaning": {
+    "en": "The rules cover the plain meaning of a name, not just its exact spelling — swapping in numbers or symbols to sneak a banned word past the filter still breaks the rules.",
+    "t": "规则针对名字的明显含义，而不只是确切拼写：用数字或符号替换字母来让禁用词绕过过滤，同样违反规则。"
+  },
+  "rules.breakTitle": {
+    "en": "What happens if a name breaks the rules",
+    "t": "名字违反规则会怎样"
+  },
+  "rules.break1": {
+    "en": "Names are screened when you save them, so a name that breaks these rules is rejected on the spot and never appears publicly. We may also rename or disable any driver whose name we consider abusive, at our discretion and without notice. If a moderator resets your name, the setup page will ask you to choose a new one before your driver appears publicly again.",
+    "t": "名字在保存时就会接受检查，所以违反这些规则的名字会被当场拒绝，绝不会公开显示。对于我们认为有冒犯性的司机名字，我们也可以自行决定将其改名或停用，且不另行通知。如果管理员重置了你的名字，设置页面会要求你先选一个新名字，你的司机才会再次公开显示。"
+  },
+  "rules.report": {
+    "en": "To report a name, including one that impersonates you or someone else, use the <contact>contact page</contact>. A reported name may be changed or removed.",
+    "t": "要举报某个名字，包括冒充你或其他人的名字，请使用<contact>联系页面</contact>。被举报的名字可能会被修改或移除。"
+  }
+}

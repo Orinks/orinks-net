@@ -1,0 +1,186 @@
+{
+  "board.heading": {
+    "en": "Drivers on duty",
+    "t": "在岗司机"
+  },
+  "board.afterName": {
+    "en": ": ",
+    "t": "："
+  },
+  "board.unreachable": {
+    "en": "We can't show who's on duty right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "现在无法显示谁在岗。这不影响你的游戏，也不影响你的司机主页。过几分钟再来看看。"
+  },
+  "board.directoryLink": {
+    "en": "Driver directory",
+    "t": "司机名录"
+  },
+  "board.none": {
+    "en": "No drivers are on duty right now.",
+    "t": "现在没有司机在岗。"
+  },
+  "board.checked": {
+    "en": "This list was checked at {time} Eastern. Refresh the page to check again.",
+    "t": "此列表查询于美国东部时间 {time}。刷新页面可再次查询。"
+  },
+  "board.updatedJustNow": {
+    "en": "Updated just now.",
+    "t": "刚刚更新。"
+  },
+  "board.updated": {
+    "en": "Updated {ago}.",
+    "t": "{ago}更新。"
+  },
+  "board.wentOffDuty": {
+    "en": "Went off duty.",
+    "t": "已下班。"
+  },
+  "board.listLabel": {
+    "en": "Drivers on duty",
+    "t": "在岗司机"
+  },
+  "board.arrived": {
+    "en": "{name} is on duty.",
+    "t": "{name} 已在岗。"
+  },
+  "board.departed": {
+    "en": "{name} went off duty.",
+    "t": "{name} 已下班。"
+  },
+  "board.someDriver": {
+    "en": "A driver",
+    "t": "一位司机"
+  },
+  "board.profileLabel": {
+    "en": "{name}, driver profile",
+    "t": "{name}，司机主页"
+  },
+  "board.profileLabelWithId": {
+    "en": "{name}, driver profile {id}",
+    "t": "{name}，司机主页 {id}"
+  },
+  "presence.drivingFromTo": {
+    "en": "Driving from {origin} to {destination}.",
+    "t": "正从 {origin} 开往 {destination}。"
+  },
+  "presence.drivingTo": {
+    "en": "Driving to {destination}.",
+    "t": "正开往 {destination}。"
+  },
+  "presence.drivingRoute": {
+    "en": "Driving a route.",
+    "t": "正在路线上行驶。"
+  },
+  "presence.stoppedFromTo": {
+    "en": "Stopped on the way from {origin} to {destination}.",
+    "t": "在从 {origin} 到 {destination} 的路上停车。"
+  },
+  "presence.stoppedTo": {
+    "en": "Stopped on the way to {destination}.",
+    "t": "在开往 {destination} 的路上停车。"
+  },
+  "presence.stoppedRoute": {
+    "en": "Stopped on a route.",
+    "t": "在路线上停车。"
+  },
+  "presence.emptyToPickup": {
+    "en": "Driving empty to a pickup.",
+    "t": "空车前往提货点。"
+  },
+  "presence.emptyToPickupIn": {
+    "en": "Driving empty to a pickup in {place}.",
+    "t": "空车前往 {place} 的提货点。"
+  },
+  "presence.paused": {
+    "en": "Paused.",
+    "t": "已暂停。"
+  },
+  "presence.terminal": {
+    "en": "At the terminal.",
+    "t": "在场站。"
+  },
+  "presence.resting": {
+    "en": "Resting at a stop.",
+    "t": "在停靠点休息。"
+  },
+  "presence.pulledOver": {
+    "en": "Pulled over.",
+    "t": "被拦停。"
+  },
+  "presence.loaded": {
+    "en": "Loaded and ready to roll.",
+    "t": "已装好货，准备出发。"
+  },
+  "presence.loading": {
+    "en": "Loading at the dock.",
+    "t": "正在装卸口装货。"
+  },
+  "presence.atPickup": {
+    "en": "At a pickup facility.",
+    "t": "在提货厂区。"
+  },
+  "presence.delivering": {
+    "en": "Delivering.",
+    "t": "正在送货。"
+  },
+  "presence.mainMenu": {
+    "en": "In the main menu.",
+    "t": "在主菜单。"
+  },
+  "presence.hauling": {
+    "en": "Hauling {cargo}.",
+    "t": "运送{cargo}。"
+  },
+  "presence.pickingUp": {
+    "en": "Picking up {cargo}.",
+    "t": "去提{cargo}。"
+  },
+  "presence.progress": {
+    "en": "{percent} of the way there.",
+    "t": "已走完 {percent} 路程。"
+  },
+  "presence.tractor": {
+    "en": "Tractor: {truck}.",
+    "t": "牵引车：{truck}。"
+  },
+  "presence.loadFor": {
+    "en": "The load is {cargo} for {destination}.",
+    "t": "货物是{cargo}，运往 {destination}。"
+  },
+  "presence.deliveringTo": {
+    "en": "Delivering {cargo} to {destination}.",
+    "t": "正把{cargo}送到 {destination}。"
+  },
+  "presence.serviceArea": {
+    "en": "In the {city} service area.",
+    "t": "在{city}服务区。"
+  },
+  "presence.radio": {
+    "en": "Listening to {station}.",
+    "t": "正在收听 {station}。"
+  },
+  "presence.radioSong": {
+    "en": "Listening to {station}: {song}.",
+    "t": "正在收听 {station}：{song}。"
+  },
+  "presence.onDuty": {
+    "en": "On duty.",
+    "t": "在岗。"
+  },
+  "presence.notSeen": {
+    "en": "Not seen on duty yet.",
+    "t": "还没有上岗记录。"
+  },
+  "presence.lastUnderHour": {
+    "en": "Last on duty less than an hour ago.",
+    "t": "不到一小时前在岗。"
+  },
+  "presence.lastAgo": {
+    "en": "Last on duty {ago}.",
+    "t": "最近一次在岗：{ago}。"
+  },
+  "board.count#other": {
+    "en": "{count} drivers are on duty.",
+    "t": "{count} 名司机在岗。"
+  }
+}

@@ -15,7 +15,7 @@ import {
   validateContactSubmission,
 } from "@/lib/contact";
 import { usePageT } from "@/components/i18n/PageMessages";
-import { loadTurnstileScript } from "@/components/turnstile";
+import { TURNSTILE_LANGUAGE, loadTurnstileScript } from "@/components/turnstile";
 import { pluralKey } from "@/lib/i18n/format";
 import type { Locale } from "@/lib/i18n/locales";
 import { localeHref } from "@/lib/i18n/pages";
@@ -43,30 +43,12 @@ const SERVER_CODES: readonly ContactServerCode[] = [
 
 const EMPTY_VALUES: ContactValues = { name: "", email: "", subject: "", message: "" };
 
-/**
- * Turnstile's code for each translated language. English is left out on
- * purpose: the English page has always let Turnstile follow the browser.
- */
-const CAPTCHA_LANGUAGE: Partial<Record<Locale, string>> = {
-  es: "es-es",
-  fr: "fr-fr",
-  de: "de-de",
-  "pt-br": "pt-br",
-  it: "it-it",
-  ru: "ru-ru",
-  pl: "pl-pl",
-  "zh-cn": "zh-cn",
-  ja: "ja-jp",
-  tr: "tr-tr",
-  vi: "vi-vn",
-};
-
 export function ContactForm({ siteKey }: { siteKey: string }) {
   const t = usePageT("contact", englishContact);
   // Keys built from a field name or a code; the message files hold them all.
   const m = t as unknown as ContactSay;
   const lang = t.lang;
-  const captchaLanguage = CAPTCHA_LANGUAGE[t.locale];
+  const captchaLanguage = TURNSTILE_LANGUAGE[t.locale];
   const [values, setValues] = useState<ContactValues>(EMPTY_VALUES);
   const [errors, setErrors] = useState<ContactErrorCodes>({});
   const [formError, setFormError] = useState<FormError>(null);

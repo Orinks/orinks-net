@@ -48,25 +48,6 @@ export function FreightFateIntro({ project, locale = "en" }: FreightFateLandingP
  * English page: links to the English drivers list and updates page, until
  * those are translated.
  */
-export function FreightFateLiveLinks({ locale }: { locale: Locale }) {
-  const t = getTranslator(locale, "freight-fate");
-  const links = [
-    linkTo(locale, "/freight-fate/drivers", t("live.drivers")),
-    linkTo(locale, "/freight-fate/updates", t("live.updates")),
-  ];
-  return (
-    <Section title={t("live.title")}>
-      <ul>
-        {links.map((link) => (
-          <li key={link.href}>
-            <a href={link.href}>{link.label}</a>
-          </li>
-        ))}
-      </ul>
-    </Section>
-  );
-}
-
 /** The features, then the community and source links to close the page. */
 export function FreightFatePitch({ project, paperLink, locale = "en" }: FreightFatePitchProps) {
   const t = getTranslator(locale, "freight-fate");

@@ -1,0 +1,410 @@
+{
+  "meta.activateTitle": {
+    "en": "Activate Freight Fate",
+    "t": "Kích hoạt Freight Fate"
+  },
+  "meta.setupTitle": {
+    "en": "Freight Fate Online Setup",
+    "t": "Thiết lập trực tuyến Freight Fate"
+  },
+  "activate.intro": {
+    "en": "Confirm the activation code Freight Fate is showing to connect this computer to your orinks.net account.",
+    "t": "Xác nhận mã kích hoạt mà Freight Fate hiển thị để liên kết máy tính này với tài khoản orinks.net của bạn."
+  },
+  "setup.intro": {
+    "en": "Sign in with your orinks.net account to create a Freight Fate driver and get a posting token for the game.",
+    "t": "Đăng nhập bằng tài khoản orinks.net để tạo tài xế Freight Fate và nhận token chia sẻ cho trò chơi."
+  },
+  "unavailable.title": {
+    "en": "Online setup unavailable",
+    "t": "Không dùng được thiết lập trực tuyến"
+  },
+  "unavailable.body": {
+    "en": "Freight Fate online setup is unavailable here.",
+    "t": "Thiết lập trực tuyến Freight Fate hiện không dùng được ở đây."
+  },
+  "account.loading": {
+    "en": "Loading your account…",
+    "t": "Đang tải tài khoản của bạn…"
+  },
+  "account.signInRequired": {
+    "en": "Sign in required.",
+    "t": "Bạn cần đăng nhập."
+  },
+  "account.signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Đăng nhập để tiếp tục"
+  },
+  "name.label": {
+    "en": "Driver name",
+    "t": "Tên tài xế"
+  },
+  "name.hint": {
+    "en": "3 to 48 characters, including at least three letters. Names must follow the <rules>driver naming rules</rules>. Your driver name is public while Profile sharing is on.",
+    "t": "Từ 3 đến 48 ký tự, trong đó ít nhất ba chữ cái. Tên phải tuân theo <rules>quy tắc đặt tên tài xế</rules>. Tên tài xế của bạn sẽ công khai khi Chia sẻ hồ sơ đang bật."
+  },
+  "name.length": {
+    "en": "Enter a driver name of 3 to 48 characters.",
+    "t": "Nhập tên tài xế dài từ 3 đến 48 ký tự."
+  },
+  "name.letters": {
+    "en": "Driver names must include at least three letters. Choose a different name.",
+    "t": "Tên tài xế cần có ít nhất ba chữ cái. Hãy chọn tên khác."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
+    "t": "Tên này không được phép. Hãy chọn tên khác hoặc xem quy tắc đặt tên tài xế."
+  },
+  "name.taken": {
+    "en": "That driver name is already taken. Choose a different name.",
+    "t": "Tên tài xế này đã có người dùng. Hãy chọn tên khác."
+  },
+  "menuItem": {
+    "en": "Set up this computer with orinks.net",
+    "t": "Thiết lập máy tính này với orinks.net"
+  },
+  "activate.error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "t": "Mã này không được nhận ra hoặc đã hết hạn. Mã có hiệu lực trong mười phút. Hãy bắt đầu thiết lập lại trong Freight Fate để nhận mã mới."
+  },
+  "activate.error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Hãy đăng nhập trước, rồi nhập lại mã."
+  },
+  "activate.error.noDriver": {
+    "en": "Set up your driver first, then come back here.",
+    "t": "Hãy thiết lập tài xế trước, rồi quay lại đây."
+  },
+  "activate.error.noDriverLink": {
+    "en": "Open the Freight Fate setup page",
+    "t": "Mở trang thiết lập Freight Fate"
+  },
+  "activate.error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
+    "t": "Bạn đã đạt số máy tính tối đa có thể liên kết. Thiết lập lại cùng một máy tính cũng chiếm thêm một chỗ. Hãy đăng xuất những máy tính bạn không còn chơi, rồi nhập lại mã."
+  },
+  "activate.error.tooManyComputersLink": {
+    "en": "Your computers on the Freight Fate setup page",
+    "t": "Các máy tính của bạn trên trang thiết lập Freight Fate"
+  },
+  "activate.error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Quá nhiều lần thử. Hãy đợi một phút rồi thử lại."
+  },
+  "activate.error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Đã xảy ra lỗi. Hãy thử lại sau giây lát."
+  },
+  "activate.busyCreate": {
+    "en": "Setting up and connecting…",
+    "t": "Đang tạo tài xế và liên kết…"
+  },
+  "activate.busy": {
+    "en": "Connecting…",
+    "t": "Đang liên kết…"
+  },
+  "activate.submitCreate": {
+    "en": "Create driver and connect this computer",
+    "t": "Tạo tài xế và liên kết máy tính này"
+  },
+  "activate.submit": {
+    "en": "Connect this computer",
+    "t": "Liên kết máy tính này"
+  },
+  "activate.doneTitle": {
+    "en": "Computer connected",
+    "t": "Đã liên kết máy tính"
+  },
+  "activate.doneBody": {
+    "en": "You can return to Freight Fate.",
+    "t": "Bạn có thể quay lại Freight Fate."
+  },
+  "activate.formTitleCreate": {
+    "en": "Create your driver and activate Freight Fate",
+    "t": "Tạo tài xế và kích hoạt Freight Fate"
+  },
+  "activate.formTitle": {
+    "en": "Connect this computer",
+    "t": "Liên kết máy tính này"
+  },
+  "activate.noDriverYet": {
+    "en": "This orinks.net account does not have a Freight Fate driver yet, so this page will also create one.",
+    "t": "Tài khoản orinks.net này chưa có tài xế Freight Fate, nên trang này cũng sẽ tạo một tài xế."
+  },
+  "activate.enterCode": {
+    "en": "Enter the activation code Freight Fate is showing on this computer.",
+    "t": "Nhập mã kích hoạt mà Freight Fate hiển thị trên máy tính này."
+  },
+  "activate.receivedCode": {
+    "en": "We received a code from Freight Fate: {code}. Check it matches the one the game is showing.",
+    "t": "Chúng tôi đã nhận mã từ Freight Fate: {code}. Hãy kiểm tra xem mã có khớp với mã trong trò chơi không."
+  },
+  "activate.codeLabel": {
+    "en": "Activation code",
+    "t": "Mã kích hoạt"
+  },
+  "activate.codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does not matter whether you use upper or lower case.",
+    "t": "Tám chữ cái và chữ số, ví dụ WKQR-3468. Dấu gạch ngang không bắt buộc, chữ hoa hay chữ thường đều được."
+  },
+  "activate.computerLabel": {
+    "en": "Name this computer",
+    "t": "Tên máy tính này"
+  },
+  "activate.computerHint": {
+    "en": "Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it blank for “{defaultName}”.",
+    "t": "Chỉ bạn thấy, để phân biệt các máy tính của mình. Ví dụ Máy bàn hoặc Laptop. Nếu để trống, tên sẽ là “{defaultName}”."
+  },
+  "activate.defaultComputer": {
+    "en": "My computer",
+    "t": "Máy tính của tôi"
+  },
+  "activate.checkingDriver": {
+    "en": "Checking your driver…",
+    "t": "Đang kiểm tra tài xế của bạn…"
+  },
+  "activate.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — then enter the activation code Freight Fate is showing on this computer.",
+    "t": "Tài xế Freight Fate gắn với tài khoản orinks.net. Hãy đăng nhập hoặc tạo tài khoản, rồi nhập mã kích hoạt mà Freight Fate hiển thị trên máy tính này."
+  },
+  "activate.regionLabel": {
+    "en": "Freight Fate activation",
+    "t": "Kích hoạt Freight Fate"
+  },
+  "setup.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to set up your driver identity, then connect Freight Fate to it from the game.",
+    "t": "Tài xế Freight Fate gắn với tài khoản orinks.net. Hãy đăng nhập hoặc tạo tài khoản để thiết lập danh tính tài xế, rồi liên kết Freight Fate với danh tính đó từ trong trò chơi."
+  },
+  "setup.regionLabel": {
+    "en": "Freight Fate driver setup",
+    "t": "Thiết lập tài xế Freight Fate"
+  },
+  "setup.yourDriver": {
+    "en": "Your driver",
+    "t": "Tài xế của bạn"
+  },
+  "setup.setUpDriver": {
+    "en": "Set up your driver",
+    "t": "Thiết lập tài xế"
+  },
+  "setup.loadingDriver": {
+    "en": "Loading your driver…",
+    "t": "Đang tải tài xế của bạn…"
+  },
+  "setup.signOutCanceled": {
+    "en": "Sign out of {computer} canceled.",
+    "t": "Đã hủy đăng xuất {computer}."
+  },
+  "setup.driverReady": {
+    "en": "Driver settings ready.",
+    "t": "Cài đặt tài xế đã sẵn sàng."
+  },
+  "setup.saving": {
+    "en": "Saving changes.",
+    "t": "Đang lưu thay đổi."
+  },
+  "setup.settingUp": {
+    "en": "Setting up your driver.",
+    "t": "Đang thiết lập tài xế của bạn."
+  },
+  "setup.createdSharingOn": {
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang bật. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+  },
+  "setup.createdSharingOff": {
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang tắt. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+  },
+  "setup.savedSharingOn": {
+    "en": "Changes saved. Profile sharing is on.",
+    "t": "Đã lưu thay đổi. Chia sẻ hồ sơ đang bật."
+  },
+  "setup.savedSharingOff": {
+    "en": "Changes saved. Profile sharing is off.",
+    "t": "Đã lưu thay đổi. Chia sẻ hồ sơ đang tắt."
+  },
+  "setup.saveFailed": {
+    "en": "Save failed. Your changes were not applied. Please try again.",
+    "t": "Không lưu được. Thay đổi của bạn chưa được áp dụng. Hãy thử lại."
+  },
+  "setup.everyComputer": {
+    "en": "every computer",
+    "t": "mọi máy tính"
+  },
+  "setup.confirmRotateAll": {
+    "en": "Press again to confirm signing out every computer.",
+    "t": "Nhấn lần nữa để xác nhận đăng xuất mọi máy tính."
+  },
+  "setup.rotatingAll": {
+    "en": "Signing out all computers.",
+    "t": "Đang đăng xuất mọi máy tính."
+  },
+  "setup.rotatedAll": {
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Xong. Đã đăng xuất mọi máy tính. Mỗi máy cần được kích hoạt lại: mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+  },
+  "setup.rotateAllFailed": {
+    "en": "Signing out all computers failed. Nothing changed. Please try again.",
+    "t": "Không đăng xuất được mọi máy tính. Không có gì thay đổi. Hãy thử lại."
+  },
+  "setup.originalToken": {
+    "en": "the original token",
+    "t": "token ban đầu"
+  },
+  "setup.confirmSignOut": {
+    "en": "Press again to confirm signing out {computer}.",
+    "t": "Nhấn lần nữa để xác nhận đăng xuất {computer}."
+  },
+  "setup.stillSigningOut": {
+    "en": "Still signing out another computer. Try again in a moment.",
+    "t": "Vẫn đang đăng xuất một máy tính khác. Hãy thử lại sau giây lát."
+  },
+  "setup.legacySignedOut": {
+    "en": "Original token signed out. Any computer still using it will need a new token.",
+    "t": "Đã đăng xuất token ban đầu. Mọi máy tính còn dùng nó sẽ cần token mới."
+  },
+  "setup.computerSignedOut": {
+    "en": "{computer} signed out. That computer will need a new token to post again.",
+    "t": "Đã đăng xuất {computer}. Máy tính đó sẽ cần token mới để chia sẻ lại."
+  },
+  "setup.signOutFailed": {
+    "en": "Signing out {computer} failed. Nothing changed. Please try again.",
+    "t": "Không đăng xuất được {computer}. Không có gì thay đổi. Hãy thử lại."
+  },
+  "setup.legacyLabel": {
+    "en": "Original token (from before this computer list)",
+    "t": "Token ban đầu (có trước danh sách máy tính này)"
+  },
+  "setup.computersTitle": {
+    "en": "Your computers",
+    "t": "Máy tính của bạn"
+  },
+  "setup.computersIntro": {
+    "en": "Each computer you play on gets its own token. Connecting a new one never signs out the others, so your desktop keeps working when you set up a laptop.",
+    "t": "Mỗi máy tính bạn chơi có token riêng. Liên kết máy tính mới không bao giờ đăng xuất các máy khác, nên máy bàn vẫn hoạt động khi bạn thiết lập laptop."
+  },
+  "setup.loadingComputers": {
+    "en": "Loading your computers…",
+    "t": "Đang tải các máy tính của bạn…"
+  },
+  "setup.noComputers": {
+    "en": "No computers are connected yet.",
+    "t": "Chưa có máy tính nào được liên kết."
+  },
+  "setup.added": {
+    "en": "Added {date}.",
+    "t": "Thêm vào {date}."
+  },
+  "setup.legacyNote": {
+    "en": "Still works anywhere it was pasted; sign it out once every computer has its own token.",
+    "t": "Vẫn hoạt động ở mọi nơi bạn đã dán nó. Hãy đăng xuất nó khi mỗi máy tính đã có token riêng."
+  },
+  "setup.lastPlayed": {
+    "en": "Last played {date}.",
+    "t": "Chơi lần cuối {date}."
+  },
+  "setup.notUsed": {
+    "en": "Not used yet.",
+    "t": "Chưa dùng."
+  },
+  "setup.signingOutLabel": {
+    "en": "Signing out {computer}",
+    "t": "Đang đăng xuất {computer}"
+  },
+  "setup.confirmSignOutLabel": {
+    "en": "Confirm sign out of {computer}",
+    "t": "Xác nhận đăng xuất {computer}"
+  },
+  "setup.signOutLabel": {
+    "en": "Sign out {computer}",
+    "t": "Đăng xuất {computer}"
+  },
+  "setup.signingOut": {
+    "en": "Signing out…",
+    "t": "Đang đăng xuất…"
+  },
+  "setup.confirmSignOutButton": {
+    "en": "Confirm sign out",
+    "t": "Xác nhận đăng xuất"
+  },
+  "setup.signOutButton": {
+    "en": "Sign out",
+    "t": "Đăng xuất"
+  },
+  "setup.addComputer": {
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Để thêm máy tính, hãy mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+  },
+  "setup.rotateHelp": {
+    "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
+    "t": "Nếu một token có thể đã bị lộ, hãy đăng xuất mọi thứ cùng lúc: không máy tính nào chia sẻ được nữa, và mỗi máy, kể cả máy này, cần được kích hoạt lại."
+  },
+  "setup.rotateConfirmButton": {
+    "en": "Confirm: sign out all computers",
+    "t": "Xác nhận: đăng xuất mọi máy tính"
+  },
+  "setup.rotateButton": {
+    "en": "Sign out all computers",
+    "t": "Đăng xuất mọi máy tính"
+  },
+  "setup.renameNotice": {
+    "en": "A moderator reset your driver name because it broke the driver naming rules. Choose a new name below and save your changes.",
+    "t": "Tên tài xế của bạn đã bị người kiểm duyệt đặt lại vì vi phạm quy tắc đặt tên tài xế. Hãy chọn tên mới bên dưới và lưu thay đổi."
+  },
+  "setup.editIntro": {
+    "en": "Update your driver name or profile sharing. Tokens for each of your computers are managed below.",
+    "t": "Đổi tên tài xế hoặc Chia sẻ hồ sơ. Token của từng máy tính được quản lý bên dưới."
+  },
+  "setup.createIntro": {
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Tạo danh tính tài xế. Sau đó, để liên kết Freight Fate với nó, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+  },
+  "setup.required": {
+    "en": "Fields marked with * are required.",
+    "t": "Các trường đánh dấu * là bắt buộc."
+  },
+  "setup.sharingLegend": {
+    "en": "Profile sharing",
+    "t": "Chia sẻ hồ sơ"
+  },
+  "setup.sharingLabel": {
+    "en": "Profile sharing",
+    "t": "Chia sẻ hồ sơ"
+  },
+  "setup.sharingHelp": {
+    "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
+    "t": "Hiển thị hồ sơ tài xế, trạng thái làm việc, các bài nhật ký hành trình và thành tích của bạn trên orinks.net. Số liệu sự nghiệp lấy từ một bản sao lưu đám mây đã được chấp nhận. Nếu tắt, những thứ này sẽ bị gỡ khỏi các trang công khai."
+  },
+  "setup.sharingDetailsLink": {
+    "en": "Profile sharing and Cloud Backup details",
+    "t": "Chi tiết về Chia sẻ hồ sơ và Sao lưu đám mây"
+  },
+  "setup.savingButton": {
+    "en": "Saving…",
+    "t": "Đang lưu…"
+  },
+  "setup.settingUpButton": {
+    "en": "Setting up…",
+    "t": "Đang thiết lập…"
+  },
+  "setup.saveButton": {
+    "en": "Save changes",
+    "t": "Lưu thay đổi"
+  },
+  "setup.setUpButton": {
+    "en": "Set up driver",
+    "t": "Thiết lập tài xế"
+  },
+  "setup.sharingOff": {
+    "en": "Profile sharing is off.",
+    "t": "Chia sẻ hồ sơ đang tắt."
+  },
+  "setup.viewUnlisted": {
+    "en": "View your shared-by-link driver profile",
+    "t": "Xem hồ sơ tài xế được chia sẻ qua liên kết của bạn"
+  },
+  "setup.viewPublic": {
+    "en": "View your public driver profile",
+    "t": "Xem hồ sơ tài xế công khai của bạn"
+  }
+}
