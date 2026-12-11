@@ -105,7 +105,7 @@
   },
   "profile.metaJournal": {
     "en": "Road Journal for {name}",
-    "t": "Fahrtenbuch von {name}"
+    "t": "Straßentagebuch von {name}"
   },
   "profile.unavailable": {
     "en": "Freight Fate Profile Unavailable",
@@ -121,7 +121,7 @@
   },
   "profile.nav.roadJournal": {
     "en": "Road journal",
-    "t": "Fahrtenbuch"
+    "t": "Straßentagebuch"
   },
   "profile.nav.achievements": {
     "en": "Achievements",
@@ -333,15 +333,15 @@
   },
   "profile.journalHeading": {
     "en": "Road journal",
-    "t": "Fahrtenbuch"
+    "t": "Straßentagebuch"
   },
   "profile.viewJournal": {
     "en": "<link>View the full road journal</link>.",
-    "t": "<link>Das ganze Fahrtenbuch ansehen</link>."
+    "t": "<link>Das ganze Straßentagebuch ansehen</link>."
   },
   "profile.noJournal": {
     "en": "No road-journal entries yet.",
-    "t": "Noch keine Einträge im Fahrtenbuch."
+    "t": "Noch keine Einträge im Straßentagebuch."
   },
   "profile.newestFirst": {
     "en": "Newest entries first.",
@@ -349,15 +349,15 @@
   },
   "profile.journalPagination": {
     "en": "Road journal pagination",
-    "t": "Seiten des Fahrtenbuchs"
+    "t": "Seiten des Straßentagebuchs"
   },
   "profile.journalBack": {
     "en": "Back to newest road-journal entries",
-    "t": "Zurück zu den neuesten Einträgen im Fahrtenbuch"
+    "t": "Zurück zu den neuesten Einträgen im Straßentagebuch"
   },
   "profile.journalOlder": {
     "en": "Older road-journal entries",
-    "t": "Ältere Einträge im Fahrtenbuch"
+    "t": "Ältere Einträge im Straßentagebuch"
   },
   "profile.placesHeading": {
     "en": "Places visited",

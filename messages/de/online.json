@@ -373,7 +373,7 @@
   },
   "setup.sharingHelp": {
     "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
-    "t": "Zeigt dein Fahrerprofil, deinen Dienststatus, deine Fahrtenbuch-Einträge und deine Erfolge auf orinks.net. Karrierestatistiken stammen aus einer angenommenen Cloud-Sicherung. Wenn du sie ausschaltest, verschwindet all das von den öffentlichen Seiten."
+    "t": "Zeigt dein Fahrerprofil, deinen Dienststatus, deine Einträge im Straßentagebuch und deine Erfolge auf orinks.net. Karrierestatistiken stammen aus einer angenommenen Cloud-Sicherung. Wenn du sie ausschaltest, verschwindet all das von den öffentlichen Seiten."
   },
   "setup.sharingDetails": {
     "en": "<link>Profile sharing and Cloud Backup details</link>.",

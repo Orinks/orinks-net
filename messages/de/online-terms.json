@@ -17,7 +17,7 @@
   },
   "privacy.sharing1": {
     "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
-    "t": "Veröffentlicht auf orinks.net deinen Fahrernamen, deine aktuelle geprüfte Karriere und deinen Lebenslauf, die Erfolge deines ganzen Kontos, deinen Dienststatus und deine Fahrtenbuch-Einträge. Die wöchentliche Fahrerzeitung auf orinks.net kann mit Namen über deine Karriere schreiben, auch über die Art der Ladung und die Städte deiner abgeschlossenen Lieferungen, Ladungen, die du unter Schneekettenpflicht gefahren bist, und was in deine Fahrerakte kommt: Strafzettel, schwere Verstöße, Straftaten, Stilllegungsanordnungen, Unfälle, Ladungsschäden, eine Kündigung durch eine Spedition und ein vom Kreditgeber eingezogener Lkw. Wenn du die Profilfreigabe ausschaltest, verschwindet all das von den öffentlichen Seiten, auch aus früheren Ausgaben der Zeitung. Bereits empfangene Daten können gespeichert bleiben und wieder erscheinen, wenn du die Freigabe erneut einschaltest."
+    "t": "Veröffentlicht auf orinks.net deinen Fahrernamen, deine aktuelle geprüfte Karriere und deinen Lebenslauf, die Erfolge deines ganzen Kontos, deinen Dienststatus und deine Einträge im Straßentagebuch. Die wöchentliche Fahrerzeitung auf orinks.net kann mit Namen über deine Karriere schreiben, auch über die Art der Ladung und die Städte deiner abgeschlossenen Lieferungen, Ladungen, die du unter Schneekettenpflicht gefahren bist, und was in deine Fahrerakte kommt: Strafzettel, schwere Verstöße, Straftaten, Stilllegungsanordnungen, Unfälle, Ladungsschäden, eine Kündigung durch eine Spedition und ein vom Kreditgeber eingezogener Lkw. Wenn du die Profilfreigabe ausschaltest, verschwindet all das von den öffentlichen Seiten, auch aus früheren Ausgaben der Zeitung. Bereits empfangene Daten können gespeichert bleiben und wieder erscheinen, wenn du die Freigabe erneut einschaltest."
   },
   "privacy.sharing2": {
     "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
@@ -29,7 +29,7 @@
   },
   "privacy.sharingBefore1": {
     "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
-    "t": "Veröffentlicht auf orinks.net deinen Fahrernamen, deine aktuelle geprüfte Karriere und deinen Lebenslauf, die Erfolge deines ganzen Kontos, deinen Dienststatus und deine Fahrtenbuch-Einträge. Wenn du die Profilfreigabe ausschaltest, verschwinden sie von den öffentlichen Seiten. Bereits empfangene Daten können gespeichert bleiben und wieder erscheinen, wenn du die Freigabe erneut einschaltest."
+    "t": "Veröffentlicht auf orinks.net deinen Fahrernamen, deine aktuelle geprüfte Karriere und deinen Lebenslauf, die Erfolge deines ganzen Kontos, deinen Dienststatus und deine Einträge im Straßentagebuch. Wenn du die Profilfreigabe ausschaltest, verschwinden sie von den öffentlichen Seiten. Bereits empfangene Daten können gespeichert bleiben und wieder erscheinen, wenn du die Freigabe erneut einschaltest."
   },
   "privacy.sharingBefore3": {
     "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
@@ -53,7 +53,7 @@
   },
   "privacy.delete1": {
     "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
-    "t": "Dein Fahrer, deine Cloud-Sicherungen, dein Fahrtenbuch und deine Erfolge werden von der Website entfernt. Karrieren auf deinem Computer bleiben unberührt."
+    "t": "Dein Fahrer, deine Cloud-Sicherungen, dein Straßentagebuch und deine Erfolge werden von der Website entfernt. Karrieren auf deinem Computer bleiben unberührt."
   },
   "privacy.back": {
     "en": "<setup>Back to Freight Fate online setup</setup>.",
