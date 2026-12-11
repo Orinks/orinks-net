@@ -159,6 +159,24 @@ describe("resetErrorText", () => {
     expect(resetErrorText({ code: "something_new" }, t)).toBeNull();
     expect(resetErrorText(null, t)).toBeNull();
   });
+
+  test("reads the code inside Clerk's response error, the shape a failed call hands back", () => {
+    const failed = (code: string, message = "English") => ({
+      code: "api_response_error",
+      message,
+      errors: [{ code, message, longMessage: message }],
+    });
+    expect(resetErrorText(failed("verification_expired"), t)).toBe("forgot.error.codeExpired");
+    expect(resetErrorText(failed("too_many_requests"), t)).toBe("forgot.error.tooManyRequests");
+    expect(resetErrorText(failed("form_password_length_too_short", "Passwords must be 8 characters or more."), t)).toBe(
+      'forgot.error.passwordShort{"min":8}',
+    );
+    expect(resetErrorText(failed("something_new"), t)).toBeNull();
+    expect(resetErrorText({ code: "api_response_error", errors: [] }, t)).toBeNull();
+    expect(clerkMessage(failed("form_code_incorrect"), { form_code_incorrect: "Código incorrecto." }, "No se pudo.")).toBe(
+      "Código incorrecto.",
+    );
+  });
 });
 
 describe("ForgotPasswordForm", () => {
@@ -295,7 +313,11 @@ describe("ForgotPasswordForm", () => {
     );
     const ru = getMessages("ru", "account");
     signIn.resetPasswordEmailCode.verifyCode.mockResolvedValue({
-      error: { code: "form_code_incorrect", message: "Incorrect code", longMessage: "Incorrect code" },
+      error: {
+        code: "api_response_error",
+        message: "Incorrect code",
+        errors: [{ code: "form_code_incorrect", message: "Incorrect code", longMessage: "Incorrect code" }],
+      },
     });
     fill(ru["forgot.emailLabel"], "pat@example.com");
     fireEvent.click(screen.getByRole("button", { name: ru["forgot.sendCode"] }));

@@ -8,7 +8,22 @@ import { redirectUrlFrom, signInHref } from "@/lib/account-hrefs";
 import { useReturnPath } from "@/lib/use-return-path";
 import english from "@/messages/en/account.json";
 
-type ClerkError = { code?: string; message?: string; longMessage?: string | null };
+type ClerkError = {
+  code?: string;
+  message?: string;
+  longMessage?: string | null;
+  errors?: ClerkError[];
+};
+
+/**
+ * The error that names what went wrong. A failed call hands back Clerk's
+ * response error: its own code is always "api_response_error", and the code
+ * that says why ("form_code_incorrect", "verification_expired") is on the
+ * first entry of its `errors`. A field error carries its code itself.
+ */
+function namedError(error: ClerkError): ClerkError {
+  return error.code === "api_response_error" && error.errors?.[0] ? error.errors[0] : error;
+}
 
 /**
  * The words of an error from Clerk's API. Clerk writes them in English. On a
@@ -26,7 +41,8 @@ export function clerkMessage(
     return "";
   }
   if (translated) {
-    const text = error.code ? translated[error.code] : undefined;
+    const code = namedError(error).code;
+    const text = code ? translated[code] : undefined;
     // Clerk's templates such as {{length}} need values the error does not
     // carry; the plain fallback says less but says it in the right language.
     return text && !text.includes("{{") ? text : fallback;
@@ -62,14 +78,15 @@ export function resetErrorText(
   error: ClerkError | null | undefined,
   t: (key: AccountKey, values?: Record<string, string | number>) => string,
 ): string | null {
-  if (!error?.code) {
+  const named = error ? namedError(error) : null;
+  if (!named?.code) {
     return null;
   }
-  if (error.code === "form_password_length_too_short") {
-    const min = /\b(\d+)\b/.exec(error.longMessage || error.message || "")?.[1];
+  if (named.code === "form_password_length_too_short") {
+    const min = /\b(\d+)\b/.exec(named.longMessage || named.message || "")?.[1];
     return min ? t("forgot.error.passwordShort", { min: Number(min) }) : t("forgot.error.passwordShortPlain");
   }
-  const key = RESET_ERRORS[error.code];
+  const key = RESET_ERRORS[named.code];
   return key ? t(key) : null;
 }
 
