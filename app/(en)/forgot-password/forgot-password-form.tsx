@@ -3,39 +3,33 @@
 import { useSignIn } from "@clerk/nextjs";
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { usePageT } from "@/components/i18n/PageMessages";
 import { redirectUrlFrom, signInHref } from "@/lib/account-hrefs";
 import { useReturnPath } from "@/lib/use-return-path";
+import english from "@/messages/en/account.json";
 
-export const FORGOT_PASSWORD_COPY = {
-  title: "Forgot password",
-  emailLabel: "Email",
-  sendCode: "Send code",
-  sending: "Sending…",
-  signIn: "Sign in",
-  sentCode: (email: string) => `We sent a code to ${email}`,
-  codeLabel: "Code",
-  passwordLabel: "New password",
-  confirmLabel: "Confirm new password",
-  setPassword: "Set password",
-  settingPassword: "Setting password…",
-  resendCode: "Resend code",
-  resent: "We sent another code.",
-  successTitle: "Password updated",
-  successBody: "You are signed in.",
-  continue: "Continue",
-  enterEmail: "Enter your email.",
-  enterCode: "Enter the code we sent.",
-  enterPassword: "Enter a new password.",
-  mismatch: "Passwords do not match.",
-  secondFactorTitle: "Enter a verification code",
-  verify: "Verify",
-  verifying: "Verifying…",
-  couldNotReset: "Could not reset the password.",
-} as const;
+type ClerkError = { code?: string; message?: string; longMessage?: string | null };
 
-export function clerkMessage(error: { message?: string; longMessage?: string | null } | null | undefined): string {
+/**
+ * The words of an error from Clerk's API. Clerk writes them in English. On a
+ * translated page, `translated` is Clerk's own translation of its errors,
+ * by error code (the `unstable__errors` of the page's Clerk localization):
+ * a code it covers is shown in the page's language, and any other error is
+ * shown as `fallback`, in the page's language, rather than in English.
+ */
+export function clerkMessage(
+  error: ClerkError | null | undefined,
+  translated?: Record<string, string>,
+  fallback = "",
+): string {
   if (!error) {
     return "";
+  }
+  if (translated) {
+    const text = error.code ? translated[error.code] : undefined;
+    // Clerk's templates such as {{length}} need values the error does not
+    // carry; the plain fallback says less but says it in the right language.
+    return text && !text.includes("{{") ? text : fallback;
   }
   return (error.longMessage || error.message || "").trim();
 }
@@ -71,10 +65,46 @@ function secondFactorStrategy(factors: { strategy: string }[] | undefined): Seco
   return null;
 }
 
-export function ForgotPasswordForm() {
+export function ForgotPasswordForm({
+  clerkErrors,
+  home = "/",
+}: {
+  /** Clerk's translated errors, by code, on a translated page. */
+  clerkErrors?: Record<string, string>;
+  /** The home page in the page's language, where a reset with nowhere to return goes. */
+  home?: string;
+}) {
+  const t = usePageT("account", english);
+  const COPY = {
+    title: t("forgot.title"),
+    emailLabel: t("forgot.emailLabel"),
+    sendCode: t("forgot.sendCode"),
+    sending: t("forgot.sending"),
+    signIn: t("forgot.signIn"),
+    sentCode: (email: string) => t("forgot.sentCode", { email }),
+    codeLabel: t("forgot.codeLabel"),
+    passwordLabel: t("forgot.passwordLabel"),
+    confirmLabel: t("forgot.confirmLabel"),
+    setPassword: t("forgot.setPassword"),
+    settingPassword: t("forgot.settingPassword"),
+    resendCode: t("forgot.resendCode"),
+    resent: t("forgot.resent"),
+    successTitle: t("forgot.successTitle"),
+    successBody: t("forgot.successBody"),
+    continue: t("forgot.continue"),
+    enterEmail: t("forgot.enterEmail"),
+    enterCode: t("forgot.enterCode"),
+    enterPassword: t("forgot.enterPassword"),
+    mismatch: t("forgot.mismatch"),
+    secondFactorTitle: t("forgot.secondFactorTitle"),
+    verify: t("forgot.verify"),
+    verifying: t("forgot.verifying"),
+    couldNotReset: t("forgot.couldNotReset"),
+  };
+  const clerkText = (error: ClerkError | null | undefined) => clerkMessage(error, clerkErrors, COPY.couldNotReset);
   const { signIn, errors, fetchStatus } = useSignIn();
   const returnPath = useReturnPath();
-  const afterReset = redirectUrlFrom(returnPath);
+  const afterReset = redirectUrlFrom(returnPath, home);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const skipInitialFocus = useRef(true);
   const ids = {
@@ -125,17 +155,17 @@ export function ForgotPasswordForm() {
   }
 
   function clerkField(name: "identifier" | "code" | "password"): string {
-    return clerkMessage(errors.fields[name]);
+    return clerkText(errors.fields[name]);
   }
 
   async function sendResetCode(identifier: string): Promise<string | null> {
     const created = await signIn.create({ identifier });
     if (created.error) {
-      return clerkMessage(created.error) || clerkField("identifier") || FORGOT_PASSWORD_COPY.couldNotReset;
+      return clerkText(created.error) || clerkField("identifier") || COPY.couldNotReset;
     }
     const sent = await signIn.resetPasswordEmailCode.sendCode();
     if (sent.error) {
-      return clerkMessage(sent.error) || FORGOT_PASSWORD_COPY.couldNotReset;
+      return clerkText(sent.error) || COPY.couldNotReset;
     }
     return null;
   }
@@ -144,7 +174,7 @@ export function ForgotPasswordForm() {
     event.preventDefault();
     const identifier = email.trim();
     if (!identifier) {
-      showError("", { email: FORGOT_PASSWORD_COPY.enterEmail });
+      showError("", { email: COPY.enterEmail });
       return;
     }
     setFormError("");
@@ -165,7 +195,7 @@ export function ForgotPasswordForm() {
       showError(error);
       return;
     }
-    setStatusMessage(FORGOT_PASSWORD_COPY.resent);
+    setStatusMessage(COPY.resent);
     setErrorKey((key) => key + 1);
   }
 
@@ -175,17 +205,17 @@ export function ForgotPasswordForm() {
       if (strategy === "email_code") {
         const sent = await signIn.mfa.sendEmailCode();
         if (sent.error) {
-          showError(clerkMessage(sent.error) || FORGOT_PASSWORD_COPY.couldNotReset);
+          showError(clerkText(sent.error) || COPY.couldNotReset);
           return false;
         }
       } else if (strategy === "phone_code") {
         const sent = await signIn.mfa.sendPhoneCode();
         if (sent.error) {
-          showError(clerkMessage(sent.error) || FORGOT_PASSWORD_COPY.couldNotReset);
+          showError(clerkText(sent.error) || COPY.couldNotReset);
           return false;
         }
       } else if (!strategy) {
-        showError(FORGOT_PASSWORD_COPY.couldNotReset);
+        showError(COPY.couldNotReset);
         return false;
       }
       setFormError("");
@@ -195,12 +225,12 @@ export function ForgotPasswordForm() {
       return false;
     }
     if (signIn.status !== "complete") {
-      showError(FORGOT_PASSWORD_COPY.couldNotReset);
+      showError(COPY.couldNotReset);
       return false;
     }
     const done = await signIn.finalize();
     if (done.error) {
-      showError(clerkMessage(done.error) || FORGOT_PASSWORD_COPY.couldNotReset);
+      showError(clerkText(done.error) || COPY.couldNotReset);
       return false;
     }
     setFormError("");
@@ -213,13 +243,13 @@ export function ForgotPasswordForm() {
     event.preventDefault();
     const fields: typeof fieldErrors = {};
     if (!code.trim()) {
-      fields.code = FORGOT_PASSWORD_COPY.enterCode;
+      fields.code = COPY.enterCode;
     }
     if (!password) {
-      fields.password = FORGOT_PASSWORD_COPY.enterPassword;
+      fields.password = COPY.enterPassword;
     }
     if (password && confirm !== password) {
-      fields.confirm = FORGOT_PASSWORD_COPY.mismatch;
+      fields.confirm = COPY.mismatch;
     }
     if (Object.keys(fields).length > 0) {
       showError("", fields);
@@ -230,7 +260,7 @@ export function ForgotPasswordForm() {
     setStatusMessage("");
     const verified = await signIn.resetPasswordEmailCode.verifyCode({ code: code.trim() });
     if (verified.error) {
-      showError(clerkMessage(verified.error) || clerkField("code") || FORGOT_PASSWORD_COPY.couldNotReset, {
+      showError(clerkText(verified.error) || clerkField("code") || COPY.couldNotReset, {
         ...(clerkField("code") ? { code: clerkField("code") } : {}),
       });
       return;
@@ -240,7 +270,7 @@ export function ForgotPasswordForm() {
       signOutOfOtherSessions: true,
     });
     if (submitted.error) {
-      showError(clerkMessage(submitted.error) || clerkField("password") || FORGOT_PASSWORD_COPY.couldNotReset, {
+      showError(clerkText(submitted.error) || clerkField("password") || COPY.couldNotReset, {
         ...(clerkField("password") ? { password: clerkField("password") } : {}),
       });
       return;
@@ -251,7 +281,7 @@ export function ForgotPasswordForm() {
   async function onVerifySecondFactor(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!mfaCode.trim()) {
-      showError("", { mfa: FORGOT_PASSWORD_COPY.enterCode });
+      showError("", { mfa: COPY.enterCode });
       return;
     }
     setFormError("");
@@ -268,11 +298,11 @@ export function ForgotPasswordForm() {
     } else if (strategy === "backup_code") {
       result = await signIn.mfa.verifyBackupCode(params);
     } else {
-      showError(FORGOT_PASSWORD_COPY.couldNotReset);
+      showError(COPY.couldNotReset);
       return;
     }
     if (result.error) {
-      showError(clerkMessage(result.error) || clerkField("code") || FORGOT_PASSWORD_COPY.couldNotReset);
+      showError(clerkText(result.error) || clerkField("code") || COPY.couldNotReset);
       return;
     }
     await finishSignIn();
@@ -280,12 +310,12 @@ export function ForgotPasswordForm() {
 
   const heading =
     step === "reset"
-      ? FORGOT_PASSWORD_COPY.sentCode(email)
+      ? COPY.sentCode(email)
       : step === "secondFactor"
-        ? FORGOT_PASSWORD_COPY.secondFactorTitle
+        ? COPY.secondFactorTitle
         : step === "success"
-          ? FORGOT_PASSWORD_COPY.successTitle
-          : FORGOT_PASSWORD_COPY.title;
+          ? COPY.successTitle
+          : COPY.title;
 
   const identifierError = fieldErrors.email || clerkField("identifier");
   const codeError = fieldErrors.code;
@@ -320,7 +350,7 @@ export function ForgotPasswordForm() {
               error={identifierError}
               errorId={ids.emailError}
               id={ids.email}
-              label={FORGOT_PASSWORD_COPY.emailLabel}
+              label={COPY.emailLabel}
               name="email"
               onChange={setEmail}
               type="email"
@@ -328,7 +358,7 @@ export function ForgotPasswordForm() {
             />
             <div className="flex flex-wrap gap-3">
               <button className={primaryButton} disabled={busy} type="submit">
-                {busy ? FORGOT_PASSWORD_COPY.sending : FORGOT_PASSWORD_COPY.sendCode}
+                {busy ? COPY.sending : COPY.sendCode}
               </button>
             </div>
           </form>
@@ -341,7 +371,7 @@ export function ForgotPasswordForm() {
               error={codeError}
               errorId={ids.codeError}
               id={ids.code}
-              label={FORGOT_PASSWORD_COPY.codeLabel}
+              label={COPY.codeLabel}
               name="code"
               onChange={setCode}
               value={code}
@@ -351,7 +381,7 @@ export function ForgotPasswordForm() {
               error={passwordError}
               errorId={ids.passwordError}
               id={ids.password}
-              label={FORGOT_PASSWORD_COPY.passwordLabel}
+              label={COPY.passwordLabel}
               name="password"
               onChange={setPassword}
               type="password"
@@ -362,7 +392,7 @@ export function ForgotPasswordForm() {
               error={confirmError}
               errorId={ids.confirmError}
               id={ids.confirm}
-              label={FORGOT_PASSWORD_COPY.confirmLabel}
+              label={COPY.confirmLabel}
               name="confirm"
               onChange={setConfirm}
               type="password"
@@ -370,10 +400,10 @@ export function ForgotPasswordForm() {
             />
             <div className="flex flex-wrap gap-3">
               <button className={primaryButton} disabled={busy} type="submit">
-                {busy ? FORGOT_PASSWORD_COPY.settingPassword : FORGOT_PASSWORD_COPY.setPassword}
+                {busy ? COPY.settingPassword : COPY.setPassword}
               </button>
               <button className={secondaryButton} disabled={busy} onClick={onResend} type="button">
-                {FORGOT_PASSWORD_COPY.resendCode}
+                {COPY.resendCode}
               </button>
             </div>
           </form>
@@ -386,14 +416,14 @@ export function ForgotPasswordForm() {
               error={mfaError}
               errorId={ids.mfaError}
               id={ids.mfa}
-              label={FORGOT_PASSWORD_COPY.codeLabel}
+              label={COPY.codeLabel}
               name="mfa-code"
               onChange={setMfaCode}
               value={mfaCode}
             />
             <div className="flex flex-wrap gap-3">
               <button className={primaryButton} disabled={busy} type="submit">
-                {busy ? FORGOT_PASSWORD_COPY.verifying : FORGOT_PASSWORD_COPY.verify}
+                {busy ? COPY.verifying : COPY.verify}
               </button>
             </div>
           </form>
@@ -401,17 +431,17 @@ export function ForgotPasswordForm() {
 
         {step === "success" ? (
           <div className="max-w-md space-y-6">
-            <p className="text-slate-700">{FORGOT_PASSWORD_COPY.successBody}</p>
+            <p className="text-slate-700">{COPY.successBody}</p>
             <p>
               <Link className={primaryButton} href={afterReset}>
-                {FORGOT_PASSWORD_COPY.continue}
+                {COPY.continue}
               </Link>
             </p>
           </div>
         ) : (
           <p className="mt-8">
             <Link className={secondaryButton} href={signInHref(returnPath)}>
-              {FORGOT_PASSWORD_COPY.signIn}
+              {COPY.signIn}
             </Link>
           </p>
         )}

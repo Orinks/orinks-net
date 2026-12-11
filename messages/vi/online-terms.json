@@ -1,0 +1,114 @@
+{
+  "governing": {
+    "en": "This is a translation. If it differs from the <english>English version</english>, the English version applies.",
+    "t": "Đây là bản dịch. Nếu khác với <english>bản tiếng Anh</english>, bản tiếng Anh được áp dụng."
+  },
+  "privacy.metaTitle": {
+    "en": "Freight Fate Online Features",
+    "t": "Tính năng trực tuyến của Freight Fate"
+  },
+  "privacy.title": {
+    "en": "Freight Fate Online Features",
+    "t": "Tính năng trực tuyến của Freight Fate"
+  },
+  "privacy.sharingTitle": {
+    "en": "Profile sharing",
+    "t": "Chia sẻ hồ sơ"
+  },
+  "privacy.sharing1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Công bố tên tài xế, sự nghiệp hiện tại đã xác minh và lý lịch, thành tích của cả tài khoản, trạng thái làm việc và các bài nhật ký hành trình của bạn trên orinks.net. Tờ báo tài xế hằng tuần trên orinks.net có thể viết về sự nghiệp của bạn và nêu tên bạn. Điều đó bao gồm loại hàng và thành phố của các chuyến giao đã hoàn thành, những chuyến bạn chở khi bắt buộc dùng xích chống trượt, và những gì có trong hồ sơ lái xe: vé phạt, vi phạm nghiêm trọng, trọng tội, lệnh cấm lái, tai nạn, yêu cầu bồi thường hư hỏng hàng hóa, bị một hãng vận tải cho nghỉ việc, và xe đầu kéo bị bên cho vay thu hồi. Nếu bạn tắt Chia sẻ hồ sơ, tất cả những thứ đó sẽ bị gỡ khỏi các trang công khai, kể cả các số báo cũ. Dữ liệu đã được lấy trước đó có thể vẫn còn và có thể xuất hiện lại nếu bạn bật chia sẻ lại."
+  },
+  "privacy.sharing2": {
+    "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
+    "t": "Sự nghiệp hiện tại được quyết định bởi những gì bạn thật sự làm trong trò chơi. Nhận một đơn hàng, bắt đầu một chuyến lái, hoàn thành một chuyến giao, hoặc thay đổi thiết bị hay tình trạng kinh doanh sẽ biến sự nghiệp đó thành sự nghiệp hiện tại. Chỉ xem qua, mở hay tải một sự nghiệp thì không thay đổi điều đó."
+  },
+  "privacy.sharing3": {
+    "en": "Current cash, available credit, precise location, the cargo and destination of a load you are still hauling, customer, cargo value, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Những thứ sau được giữ riêng tư: tiền hiện có, hạn mức tín dụng còn lại, vị trí chính xác, hàng và điểm đến của đơn hàng bạn vẫn đang chở, khách hàng, giá trị hàng, mức mệt mỏi, trạng thái chính xác của giờ làm việc và nghỉ ngơi, và uy tín của bạn với điều phối."
+  },
+  "privacy.sharingBefore1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Công bố tên tài xế, sự nghiệp hiện tại đã xác minh và lý lịch, thành tích của cả tài khoản, trạng thái làm việc và các bài nhật ký hành trình của bạn trên orinks.net. Nếu bạn tắt Chia sẻ hồ sơ, những thứ đó sẽ bị gỡ khỏi các trang công khai. Dữ liệu đã được lấy trước đó có thể vẫn còn và có thể xuất hiện lại nếu bạn bật chia sẻ lại."
+  },
+  "privacy.sharingBefore3": {
+    "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Những thứ sau được giữ riêng tư: tiền hiện có, hạn mức tín dụng còn lại, vị trí chính xác, hàng hóa cụ thể, khách hàng, giá trị hàng, điểm đến, mức mệt mỏi, trạng thái chính xác của giờ làm việc và nghỉ ngơi, và uy tín của bạn với điều phối."
+  },
+  "privacy.backupTitle": {
+    "en": "Cloud Backup",
+    "t": "Sao lưu đám mây"
+  },
+  "privacy.backup1": {
+    "en": "Cloud Backup remains private and is separate from Profile sharing. It automatically keeps up to ten careers for restore, removing the oldest inactive cloud career when space is needed.",
+    "t": "Sao lưu đám mây là riêng tư và tách biệt với Chia sẻ hồ sơ. Nó tự động lưu tối đa mười sự nghiệp để khôi phục. Khi cần chỗ, nó gỡ sự nghiệp trên đám mây lâu nhất không được dùng."
+  },
+  "privacy.backup2": {
+    "en": "Cloud retention only changes the backups stored online. It never deletes a career stored on your computer, including when you restore an older cloud backup.",
+    "t": "Giới hạn này chỉ ảnh hưởng đến các bản sao lưu lưu trực tuyến. Nó không bao giờ xóa một sự nghiệp đã lưu trên máy tính của bạn, kể cả khi bạn khôi phục một bản sao lưu đám mây cũ hơn."
+  },
+  "privacy.deleteTitle": {
+    "en": "Deleting your orinks.net account",
+    "t": "Xóa tài khoản orinks.net"
+  },
+  "privacy.delete1": {
+    "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
+    "t": "Tài xế, các bản sao lưu đám mây, nhật ký hành trình và thành tích của bạn sẽ bị gỡ khỏi trang web. Các sự nghiệp đã lưu trên máy tính của bạn vẫn giữ nguyên."
+  },
+  "privacy.back": {
+    "en": "<setup>Back to Freight Fate online setup</setup>.",
+    "t": "<setup>Quay lại thiết lập trực tuyến Freight Fate</setup>."
+  },
+  "rules.metaTitle": {
+    "en": "Freight Fate Online Rules",
+    "t": "Quy tắc trực tuyến của Freight Fate"
+  },
+  "rules.title": {
+    "en": "Freight Fate Online Rules",
+    "t": "Quy tắc trực tuyến của Freight Fate"
+  },
+  "rules.namingTitle": {
+    "en": "Naming rules",
+    "t": "Quy tắc đặt tên"
+  },
+  "rules.rule1": {
+    "en": "No slurs or hate speech.",
+    "t": "Không dùng từ miệt thị hay ngôn từ thù ghét."
+  },
+  "rules.rule2": {
+    "en": "No names of hate figures, and no hate symbols or their number codes.",
+    "t": "Không dùng tên của những nhân vật nổi tiếng vì thù ghét, biểu tượng thù ghét hay các mã số của chúng."
+  },
+  "rules.rule3": {
+    "en": "No profanity or sexual content.",
+    "t": "Không dùng từ tục tĩu hay nội dung tình dục."
+  },
+  "rules.rule4": {
+    "en": "No impersonating real people, other players, or Freight Fate staff. A famous name on its own is fine, but a driver can't claim to be that person or use the name to mislead anyone.",
+    "t": "Không mạo danh người thật, người chơi khác hay đội ngũ Freight Fate. Bản thân một cái tên nổi tiếng không có vấn đề gì, nhưng tài xế không được tự nhận là người đó hay dùng tên để đánh lừa bất kỳ ai."
+  },
+  "rules.rule5": {
+    "en": "No harassment or targeting of other players.",
+    "t": "Không quấy rối hay công kích người chơi khác."
+  },
+  "rules.rule6": {
+    "en": "Names must include at least three letters.",
+    "t": "Tên phải có ít nhất ba chữ cái."
+  },
+  "rules.meaning": {
+    "en": "The rules cover the plain meaning of a name, not just its exact spelling — swapping in numbers or symbols to sneak a banned word past the filter still breaks the rules.",
+    "t": "Quy tắc áp dụng cho ý nghĩa rõ ràng của tên, không chỉ cách viết chính xác: thay chữ cái bằng số hoặc ký hiệu để lách bộ lọc với một từ bị cấm vẫn là vi phạm."
+  },
+  "rules.breakTitle": {
+    "en": "What happens if a name breaks the rules",
+    "t": "Khi tên vi phạm quy tắc"
+  },
+  "rules.break1": {
+    "en": "Names are screened when you save them, so a name that breaks these rules is rejected on the spot and never appears publicly. We may also rename or disable any driver whose name we consider abusive, at our discretion and without notice. If a moderator resets your name, the setup page will ask you to choose a new one before your driver appears publicly again.",
+    "t": "Tên được kiểm tra khi lưu, nên tên vi phạm các quy tắc này sẽ bị từ chối ngay và không bao giờ hiển thị công khai. Chúng tôi cũng có thể đổi tên hoặc vô hiệu hóa bất kỳ tài xế nào có tên mà chúng tôi cho là lạm dụng, theo quyết định của mình và không cần báo trước. Nếu người kiểm duyệt đặt lại tên của bạn, trang thiết lập sẽ yêu cầu bạn chọn tên mới trước khi tài xế của bạn hiển thị công khai trở lại."
+  },
+  "rules.report": {
+    "en": "To report a name, including one that impersonates you or someone else, use the <contact>contact page</contact>. A reported name may be changed or removed.",
+    "t": "Để báo cáo một cái tên, kể cả tên mạo danh bạn hay người khác, hãy dùng <contact>trang liên hệ</contact>. Tên bị báo cáo có thể bị đổi hoặc gỡ bỏ."
+  }
+}

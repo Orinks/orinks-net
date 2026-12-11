@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ClientMessagesProvider } from "@/components/i18n/ClientMessages";
 import { RouteFocusManager } from "@/components/RouteFocusManager";
-import { SIGN_IN_PATH, SIGN_UP_PATH } from "@/lib/account-hrefs";
+import { SIGN_IN_PATH, SIGN_UP_PATH, accountPath } from "@/lib/account-hrefs";
 import { clerkLocalizationFor } from "@/lib/clerk-localization";
 import { langTag, type Locale } from "@/lib/i18n/locales";
 import { getMessages, getTranslator } from "@/lib/i18n/messages";
@@ -20,7 +20,11 @@ export function SiteShell({ children, locale }: { children: ReactNode; locale: L
   const lang = langTag(locale);
 
   return (
-    <ClerkProvider localization={clerkLocalizationFor(locale)} signInUrl={SIGN_IN_PATH} signUpUrl={SIGN_UP_PATH}>
+    <ClerkProvider
+      localization={clerkLocalizationFor(locale)}
+      signInUrl={accountPath(locale, SIGN_IN_PATH)}
+      signUpUrl={accountPath(locale, SIGN_UP_PATH)}
+    >
       <html lang={lang}>
         <body className="font-sans">
           <ClientMessagesProvider lang={lang} locale={locale} messages={getMessages(locale, "client")}>

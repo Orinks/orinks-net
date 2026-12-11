@@ -1,0 +1,114 @@
+{
+  "governing": {
+    "en": "This is a translation. If it differs from the <english>English version</english>, the English version applies.",
+    "t": "これは翻訳です。<english>英語版</english>と内容が異なる場合は、英語版が優先されます。"
+  },
+  "privacy.metaTitle": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate のオンライン機能"
+  },
+  "privacy.title": {
+    "en": "Freight Fate Online Features",
+    "t": "Freight Fate のオンライン機能"
+  },
+  "privacy.sharingTitle": {
+    "en": "Profile sharing",
+    "t": "プロフィールの共有"
+  },
+  "privacy.sharing1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "ドライバー名、確認済みの現在のキャリアと経歴、アカウント全体の実績、勤務状況、道の日誌の投稿を orinks.net に公開します。orinks.net の週刊ドライバー新聞は、名前を出してキャリアについて書くことがあります。内容には、完了した配送の積荷の種類と都市、チェーン規制の下で運んだ積荷、運転記録に載る事柄が含まれます。違反切符、重大違反、一発取消違反、走行禁止命令、事故、積荷の損害請求、運送会社からの解雇、貸し手によるトラックの差し押さえです。プロフィールの共有をオフにすると、新聞の過去の号も含めて、これらはすべて公開ページから消えます。すでに受け取ったデータは保存されたまま残ることがあり、共有をもう一度オンにすると再び表示されることがあります。"
+  },
+  "privacy.sharing2": {
+    "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
+    "t": "現在のキャリアは、ゲームで実際にしたことで決まります。依頼を受ける、運転を始める、配送を完了する、装備や事業状況を変える、のいずれかをすると、そのキャリアが現在のキャリアになります。キャリアを眺める、開く、読み込むだけでは切り替わりません。"
+  },
+  "privacy.sharing3": {
+    "en": "Current cash, available credit, precise location, the cargo and destination of a load you are still hauling, customer, cargo value, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "次の情報は非公開のままです。今の所持金、利用できる与信枠、正確な位置、まだ運んでいる依頼の積荷と目的地、荷主、積荷の価値、疲労、運転時間規制の正確な状況、配車係からの評価です。"
+  },
+  "privacy.sharingBefore1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "ドライバー名、確認済みの現在のキャリアと経歴、アカウント全体の実績、勤務状況、道の日誌の投稿を orinks.net に公開します。プロフィールの共有をオフにすると、これらは公開ページから消えます。すでに受け取ったデータは保存されたまま残ることがあり、共有をもう一度オンにすると再び表示されることがあります。"
+  },
+  "privacy.sharingBefore3": {
+    "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "次の情報は非公開のままです。今の所持金、利用できる与信枠、正確な位置、正確な積荷、荷主、積荷の価値、目的地、疲労、運転時間規制の正確な状況、配車係からの評価です。"
+  },
+  "privacy.backupTitle": {
+    "en": "Cloud Backup",
+    "t": "クラウドバックアップ"
+  },
+  "privacy.backup1": {
+    "en": "Cloud Backup remains private and is separate from Profile sharing. It automatically keeps up to ten careers for restore, removing the oldest inactive cloud career when space is needed.",
+    "t": "クラウドバックアップは非公開で、プロフィールの共有とは別のものです。復元用に最大 10 件のキャリアを自動で保管し、容量が足りなくなると、いちばん長く使われていないクラウドのキャリアを削除します。"
+  },
+  "privacy.backup2": {
+    "en": "Cloud retention only changes the backups stored online. It never deletes a career stored on your computer, including when you restore an older cloud backup.",
+    "t": "この上限が影響するのはオンラインに保存されたバックアップだけです。古いクラウドバックアップを復元したときも含めて、コンピューターに保存されたキャリアが削除されることはありません。"
+  },
+  "privacy.deleteTitle": {
+    "en": "Deleting your orinks.net account",
+    "t": "orinks.net アカウントの削除"
+  },
+  "privacy.delete1": {
+    "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
+    "t": "ドライバー、クラウドバックアップ、道の日誌、実績はサイトから削除されます。コンピューターに保存されたキャリアはそのまま残ります。"
+  },
+  "privacy.back": {
+    "en": "<setup>Back to Freight Fate online setup</setup>.",
+    "t": "<setup>Freight Fate オンライン設定に戻る</setup>。"
+  },
+  "rules.metaTitle": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate オンラインのルール"
+  },
+  "rules.title": {
+    "en": "Freight Fate Online Rules",
+    "t": "Freight Fate オンラインのルール"
+  },
+  "rules.namingTitle": {
+    "en": "Naming rules",
+    "t": "名前のルール"
+  },
+  "rules.rule1": {
+    "en": "No slurs or hate speech.",
+    "t": "侮蔑語やヘイトスピーチは禁止です。"
+  },
+  "rules.rule2": {
+    "en": "No names of hate figures, and no hate symbols or their number codes.",
+    "t": "憎悪を象徴する人物の名前、ヘイトシンボルやその数字コードは禁止です。"
+  },
+  "rules.rule3": {
+    "en": "No profanity or sexual content.",
+    "t": "下品な言葉や性的な内容は禁止です。"
+  },
+  "rules.rule4": {
+    "en": "No impersonating real people, other players, or Freight Fate staff. A famous name on its own is fine, but a driver can't claim to be that person or use the name to mislead anyone.",
+    "t": "実在の人物、ほかのプレイヤー、Freight Fate のスタッフになりすますことは禁止です。有名人の名前そのものは問題ありませんが、その人本人だと名乗ったり、その名前で誰かを欺いたりしてはいけません。"
+  },
+  "rules.rule5": {
+    "en": "No harassment or targeting of other players.",
+    "t": "ほかのプレイヤーへの嫌がらせや攻撃は禁止です。"
+  },
+  "rules.rule6": {
+    "en": "Names must include at least three letters.",
+    "t": "名前には文字を 3 つ以上含めてください。"
+  },
+  "rules.meaning": {
+    "en": "The rules cover the plain meaning of a name, not just its exact spelling — swapping in numbers or symbols to sneak a banned word past the filter still breaks the rules.",
+    "t": "ルールは名前の正確なつづりだけでなく、その名前が明らかに意味する内容にも適用されます。禁止されている言葉の文字を数字や記号に置き換えてフィルターをすり抜けようとすることも、ルール違反です。"
+  },
+  "rules.breakTitle": {
+    "en": "What happens if a name breaks the rules",
+    "t": "名前がルールに違反した場合"
+  },
+  "rules.break1": {
+    "en": "Names are screened when you save them, so a name that breaks these rules is rejected on the spot and never appears publicly. We may also rename or disable any driver whose name we consider abusive, at our discretion and without notice. If a moderator resets your name, the setup page will ask you to choose a new one before your driver appears publicly again.",
+    "t": "名前は保存するときにチェックされるので、ルールに違反する名前はその場で拒否され、公開されることはありません。また、不適切だと判断した名前のドライバーは、当方の判断で予告なく名前を変更したり、無効にしたりすることがあります。モデレーターが名前をリセットした場合は、ドライバーが再び公開される前に、設定ページで新しい名前を選ぶよう求められます。"
+  },
+  "rules.report": {
+    "en": "To report a name, including one that impersonates you or someone else, use the <contact>contact page</contact>. A reported name may be changed or removed.",
+    "t": "名前を報告するには、自分やほかの人になりすました名前も含めて、<contact>お問い合わせページ</contact>を使ってください。報告された名前は変更または削除されることがあります。"
+  }
+}

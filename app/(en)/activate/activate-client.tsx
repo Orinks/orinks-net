@@ -5,18 +5,18 @@ import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { AccountControls } from "@/components/AccountControls";
+import { usePageT } from "@/components/i18n/PageMessages";
 import { Section } from "@/components/Section";
 import { api } from "@/convex/_generated/api";
 import {
-  NAME_HINT_PREFIX,
-  NAME_HINT_SUFFIX,
   NAME_RULES_HREF,
-  NAME_RULES_LINK_TEXT,
   TAKEN_ERROR,
   nameRejectionForReason,
   validateDriverName,
   type NameError,
 } from "@/lib/freight-fate-driver-name";
+import { localeHref } from "@/lib/i18n/pages";
+import english from "@/messages/en/online.json";
 
 type ClaimFailureCode =
   | "not_signed_in"
@@ -60,11 +60,11 @@ type ClaimFn = (input: {
 // someone who is trying to finish setting up a game.
 const SETUP_HREF = "/freight-fate/online/setup";
 
-const MESSAGES: Partial<Record<ClaimFailureCode, { text: string; linkText?: string }>> = {
-  unknown_code: {
-    text: "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
-  },
-  not_signed_in: { text: "Sign in first, then enter your code again." },
+// The text of each is in messages/en/online.json, under these keys.
+type MessageKey = keyof typeof english;
+const MESSAGES: Partial<Record<ClaimFailureCode, { text: MessageKey; linkText?: MessageKey }>> = {
+  unknown_code: { text: "activate.error.unknownCode" },
+  not_signed_in: { text: "activate.error.notSignedIn" },
   // Kept as a defensive fallback, not as a case this page routinely
   // produces: ActivateGate resolves driver state before rendering anything,
   // so an account with no driver always gets the three-field shape and
@@ -72,10 +72,7 @@ const MESSAGES: Partial<Record<ClaimFailureCode, { text: string; linkText?: stri
   // arrived. It survives a stale answer in a long-open tab (the driver
   // disappeared after the gate resolved), and in that state the advice below
   // is still the recovery that works.
-  no_driver: {
-    text: "Set up your driver first, then come back here.",
-    linkText: "Open the Freight Fate setup page",
-  },
+  no_driver: { text: "activate.error.noDriver", linkText: "activate.error.noDriverLink" },
   // "Sign out" is what the setup page's buttons say; they have never said
   // "Remove", so the old wording sent people looking for a control that is
   // not on the page. The middle clause is here because the usual way to
@@ -84,10 +81,10 @@ const MESSAGES: Partial<Record<ClaimFailureCode, { text: string; linkText?: stri
   // over. Kept short deliberately -- an assertive alert that focus then
   // lands on is spoken about twice.
   too_many_computers: {
-    text: "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
-    linkText: "Your computers on the Freight Fate setup page",
+    text: "activate.error.tooManyComputers",
+    linkText: "activate.error.tooManyComputersLink",
   },
-  rate_limited: { text: "Too many attempts. Wait a minute, then try again." },
+  rate_limited: { text: "activate.error.rateLimited" },
 };
 
 const focusRing =
@@ -111,6 +108,8 @@ export default function ActivateClient({
   needsDriver?: boolean;
   prefillName?: string;
 }) {
+  const t = usePageT("online", english);
+  const nameMessage = (rejection: NameError) => t(`name.${rejection.kind}` as const);
   const codeId = useId();
   const labelFieldId = useId();
   const errorId = useId();
@@ -158,7 +157,7 @@ export default function ActivateClient({
   function showNameError(rejection: NameError) {
     setNameError(rejection);
     if (document.activeElement === nameRef.current) {
-      setError({ text: rejection.message });
+      setError({ text: nameMessage(rejection) });
     } else {
       requestAnimationFrame(() => nameRef.current?.focus());
     }
@@ -194,7 +193,9 @@ export default function ActivateClient({
     try {
       const result = await claim({
         userCode: code,
-        label: label.trim() || undefined,
+        // Blank means the default name. The server's is English, so a
+        // translated page sends the one its hint promises.
+        label: label.trim() || (t.locale === "en" ? undefined : t("activate.defaultComputer")),
         ...(needsDriver ? { displayName: trimmedName } : {}),
       });
       if (result.ok) {
@@ -209,10 +210,8 @@ export default function ActivateClient({
         showNameError(nameRejectionForReason(result.reason));
         return;
       }
-      const message = MESSAGES[result.code] ?? {
-        text: "Something went wrong. Try again in a moment.",
-      };
-      setError(message);
+      const keys = MESSAGES[result.code] ?? { text: "activate.error.generic" };
+      setError({ text: t(keys.text), linkText: keys.linkText ? t(keys.linkText) : undefined });
       if (result.code === "unknown_code") {
         // A field problem: mark it invalid and move the reader there.
         setInvalidCode(true);
@@ -235,10 +234,8 @@ export default function ActivateClient({
   const describedBy = [errorId, showHint ? hintId : null].filter(Boolean).join(" ");
   const nameDescribedBy =
     [nameError ? nameErrorId : null, nameHintId].filter(Boolean).join(" ") || undefined;
-  const busyLabel = needsDriver ? "Setting up and connecting…" : "Connecting…";
-  const idleLabel = needsDriver
-    ? "Create driver and connect this computer"
-    : "Connect this computer";
+  const busyLabel = needsDriver ? t("activate.busyCreate") : t("activate.busy");
+  const idleLabel = needsDriver ? t("activate.submitCreate") : t("activate.submit");
 
   return (
     <>
@@ -261,7 +258,7 @@ export default function ActivateClient({
         {error?.linkText ? (
           <>
             {" "}
-            <Link className={`underline ${focusRing}`} href={SETUP_HREF}>
+            <Link className={`underline ${focusRing}`} href={localeHref(t.locale, SETUP_HREF).href}>
               {error.linkText}
             </Link>
           </>
@@ -281,10 +278,10 @@ export default function ActivateClient({
       {done ? (
         <div className="max-w-xl space-y-3 rounded border border-line bg-white p-5" role="status">
           <h2 className={`text-2xl font-bold text-ink ${focusRing}`} ref={successHeadingRef} tabIndex={-1}>
-            Computer connected
+            {t("activate.doneTitle")}
           </h2>
           <p className="text-slate-800">
-            You can return to Freight Fate.
+            {t("activate.doneBody")}
           </p>
         </div>
       ) : (
@@ -299,28 +296,26 @@ export default function ActivateClient({
               it in a screen reader's heading list, the duplicate-heading
               defect fixed earlier in this page's history. */}
           <h2 className="text-2xl font-bold text-ink">
-            {needsDriver ? "Create your driver and activate Freight Fate" : "Connect this computer"}
+            {needsDriver ? t("activate.formTitleCreate") : t("activate.formTitle")}
           </h2>
           {needsDriver ? (
             <p className="text-slate-800">
-              This orinks.net account does not have a Freight Fate driver yet, so this page will
-              also create one.
+              {t("activate.noDriverYet")}
             </p>
           ) : null}
           <p className="text-slate-800">
-            Enter the activation code Freight Fate is showing on this computer.
+            {t("activate.enterCode")}
           </p>
 
           {initialCode ? (
             <p className="text-slate-800">
-              We received a code from Freight Fate: {initialCode}. Check it matches the one the game
-              is showing.
+              {t("activate.receivedCode", { code: initialCode })}
             </p>
           ) : null}
 
           <div className="space-y-2">
             <label className="block font-semibold text-ink" htmlFor={codeId}>
-              Activation code
+              {t("activate.codeLabel")}
             </label>
             {/* One plain text input -- never a segmented per-character
                 OTP-style control, a known screen-reader and keyboard hazard.
@@ -354,8 +349,7 @@ export default function ActivateClient({
                 type; see showHint. */}
             {showHint ? (
               <p className="text-sm text-slate-600" id={hintId}>
-                Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does
-                not matter whether you use upper or lower case.
+                {t("activate.codeHint")}
               </p>
             ) : null}
           </div>
@@ -363,7 +357,7 @@ export default function ActivateClient({
           {needsDriver ? (
             <div className="space-y-2">
               <label className="block font-semibold text-ink" htmlFor={nameFieldId}>
-                Driver name{" "}
+                {t("name.label")}{" "}
                 <span aria-hidden="true" className="text-red-700">
                   *
                 </span>
@@ -390,26 +384,27 @@ export default function ActivateClient({
               {nameError ? (
                 <p className="text-sm text-red-700" id={nameErrorId}>
                   <span aria-hidden="true">⚠ </span>
-                  {nameError.message}
+                  {nameMessage(nameError)}
                 </p>
               ) : null}
               <p className="text-sm text-slate-600" id={nameHintId}>
-                {NAME_HINT_PREFIX}{" "}
-                <Link className={focusRing} href={NAME_RULES_HREF}>
-                  {NAME_RULES_LINK_TEXT}
-                </Link>
-                {NAME_HINT_SUFFIX}
+                {t.rich("name.hint", {
+                  rules: (chunks) => (
+                    <Link className={focusRing} href={localeHref(t.locale, NAME_RULES_HREF).href}>
+                      {chunks}
+                    </Link>
+                  ),
+                })}
               </p>
             </div>
           ) : null}
 
           <div className="space-y-2">
             <label className="block font-semibold text-ink" htmlFor={labelFieldId}>
-              Name this computer
+              {t("activate.computerLabel")}
             </label>
             <p className="text-sm text-slate-600" id={`${labelFieldId}-hint`}>
-              Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it
-              blank for “My computer”.
+              {t("activate.computerHint", { defaultName: t("activate.defaultComputer") })}
             </p>
             <input
               aria-describedby={`${labelFieldId}-hint`}
@@ -442,6 +437,7 @@ export default function ActivateClient({
 // `claim` that calls the real Convex mutation. The mutation reads the
 // server's clock itself; the browser's is never sent.
 export function ActivateGate({ initialCode }: { initialCode: string }) {
+  const t = usePageT("online", english);
   const { isLoaded, isSignedIn, user } = useUser();
   // Clerk knowing the user is signed in is not the same as Convex having
   // been handed a token: ConvexProviderWithClerk only calls setAuth once
@@ -472,11 +468,11 @@ export function ActivateGate({ initialCode }: { initialCode: string }) {
   const regionRef = useRef<HTMLDivElement>(null);
   const previousSignedIn = useRef(isSignedIn);
   const accountStatus = !isLoaded
-    ? "Loading your account…"
+    ? t("account.loading")
     : !isSignedIn
-      ? "Sign in required."
+      ? t("account.signInRequired")
       : !driverResolved
-        ? "Checking your driver…"
+        ? t("activate.checkingDriver")
         : "";
 
   useEffect(() => {
@@ -504,26 +500,25 @@ export function ActivateGate({ initialCode }: { initialCode: string }) {
       {!isLoaded ? (
         <>
           {statusDiv}
-          <Section title="Activate Freight Fate">
-            <p>Loading your account…</p>
+          <Section title={t("meta.activateTitle")}>
+            <p>{t("account.loading")}</p>
           </Section>
         </>
       ) : !isSignedIn ? (
         <>
           {statusDiv}
-          <Section title="Sign in to continue">
+          <Section title={t("account.signInTitle")}>
             <p>
-              Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account
-              — then enter the activation code Freight Fate is showing on this computer.
+              {t("activate.signInBody")}
             </p>
             <AccountControls />
           </Section>
         </>
       ) : (
-        <div aria-label="Freight Fate activation" ref={regionRef} role="region" tabIndex={-1}>
+        <div aria-label={t("activate.regionLabel")} ref={regionRef} role="region" tabIndex={-1}>
           {statusDiv}
           {!driverResolved ? (
-            <p className="text-slate-800">Checking your driver…</p>
+            <p className="text-slate-800">{t("activate.checkingDriver")}</p>
           ) : (
             <ActivateClient
               claim={claim}

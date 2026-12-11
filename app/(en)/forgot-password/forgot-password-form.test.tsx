@@ -46,7 +46,33 @@ vi.mock("@/lib/use-return-path", () => ({
   useReturnPath: () => returnPath.current,
 }));
 
-import { FORGOT_PASSWORD_COPY, ForgotPasswordForm, clerkMessage } from "./forgot-password-form";
+import english from "@/messages/en/account.json";
+import { ForgotPasswordForm, clerkMessage } from "./forgot-password-form";
+
+// The page's English, from its message file.
+const FORGOT_PASSWORD_COPY = {
+  title: english["forgot.title"],
+  emailLabel: english["forgot.emailLabel"],
+  sendCode: english["forgot.sendCode"],
+  sentCode: (email: string) => english["forgot.sentCode"].replace("{email}", email),
+  codeLabel: english["forgot.codeLabel"],
+  passwordLabel: english["forgot.passwordLabel"],
+  confirmLabel: english["forgot.confirmLabel"],
+  setPassword: english["forgot.setPassword"],
+  resendCode: english["forgot.resendCode"],
+  resent: english["forgot.resent"],
+  successTitle: english["forgot.successTitle"],
+  successBody: english["forgot.successBody"],
+  signIn: english["forgot.signIn"],
+  continue: english["forgot.continue"],
+  enterEmail: english["forgot.enterEmail"],
+  enterCode: english["forgot.enterCode"],
+  enterPassword: english["forgot.enterPassword"],
+  mismatch: english["forgot.mismatch"],
+  secondFactorTitle: english["forgot.secondFactorTitle"],
+  verify: english["forgot.verify"],
+  couldNotReset: english["forgot.couldNotReset"],
+};
 
 afterEach(() => {
   cleanup();
@@ -102,6 +128,17 @@ describe("clerkMessage", () => {
     expect(clerkMessage(null)).toBe("");
     expect(clerkMessage({ message: "Short." })).toBe("Short.");
     expect(clerkMessage({ message: "Short.", longMessage: "Longer explanation." })).toBe("Longer explanation.");
+  });
+
+  test("on a translated page, uses Clerk's translation of the error code, never the English", () => {
+    const translated = { form_code_incorrect: "Código incorrecto.", form_password_length_too_short: "Mínimo {{length}}." };
+    expect(clerkMessage({ code: "form_code_incorrect", message: "Incorrect code" }, translated, "No se pudo.")).toBe(
+      "Código incorrecto.",
+    );
+    expect(clerkMessage({ code: "form_password_length_too_short", message: "Too short" }, translated, "No se pudo.")).toBe(
+      "No se pudo.",
+    );
+    expect(clerkMessage({ code: "something_new", message: "English" }, translated, "No se pudo.")).toBe("No se pudo.");
   });
 });
 

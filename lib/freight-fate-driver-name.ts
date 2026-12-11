@@ -8,12 +8,10 @@
 export const NAME_RULES_HREF = "/freight-fate/online/rules";
 export const NAME_RULES_LINK_TEXT = "driver naming rules";
 
-// The field hint, split around the embedded rules link so a caller can wrap
-// the middle in an actual <Link>. Concatenated with no separator: the prefix
-// ends mid-sentence right before the link text, and the suffix picks up with
-// the closing period.
-export const NAME_HINT_PREFIX = "3 to 48 characters, including at least three letters. Names must follow the";
-export const NAME_HINT_SUFFIX = ". Your driver name is public while Profile sharing is on.";
+// The field hint and the rejection messages the pages show are in
+// messages/en/online.json (`name.hint`, and `name.<kind>` for each kind
+// below), so they read in the page's language. The `message` strings here
+// are the same English.
 
 // kind picks the inline rendering: "blocked" is meant to read alongside a
 // link to the rules; every kind renders message verbatim.

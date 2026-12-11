@@ -1,13 +1,8 @@
-import { PageHeader } from "@/components/PageHeader";
-import { DeleteAccountClient } from "./delete-account-client";
+import { DeleteAccountPage } from "@/components/pages/AccountPages";
+import { languageAlternates } from "@/lib/i18n/pages";
 
-export const metadata = { title: "Delete your account" };
+export const metadata = { title: "Delete your account", alternates: languageAlternates("/account/delete") };
 
-export default function DeleteAccountPage() {
-  return (
-    <div className="space-y-8">
-      <PageHeader title="Delete your account" />
-      <DeleteAccountClient />
-    </div>
-  );
+export default function Page() {
+  return <DeleteAccountPage />;
 }

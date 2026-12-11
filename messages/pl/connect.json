@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "Połącz grę"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "Połącz grę"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "Wpisz kod, który podaje twoja gra, żeby połączyć ją z kontem orinks.net."
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "Łączenie gier jest niedostępne"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "Spróbuj ponownie później."
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "Nie rozpoznaliśmy tego kodu albo już wygasł. Kod jest ważny dziesięć minut. Zacznij łączenie w grze od nowa, żeby usłyszeć nowy kod."
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Najpierw się zaloguj, a potem wpisz kod jeszcze raz."
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "Wybierz nazwę gracza, a potem wpisz kod jeszcze raz."
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Za dużo prób. Poczekaj minutę i spróbuj ponownie."
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Coś poszło nie tak. Spróbuj ponownie za chwilę."
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "Wpisz nazwę gracza o długości od 3 do 48 znaków."
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "Nazwa gracza musi mieć co najmniej trzy litery."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "Ta nazwa jest niedozwolona. Wybierz inną."
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "Ta nazwa gracza jest już zajęta. Wybierz inną."
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "Łączenie…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "Utwórz gracza i połącz"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "Połącz"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "Połączono: {game}"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "Gra połączona"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "Możesz wrócić do gry {game}."
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "Możesz wrócić do gry."
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "Wybierz nazwę gracza"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "Sprawdź kod"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "Wpisz kod"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "Twoja gra wysłała kod {code}."
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "Kod"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "Osiem liter i cyfr, na przykład WKQR-3468. Myślnik jest opcjonalny, a wielkość liter nie ma znaczenia."
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "Nazwa gracza"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "Od 3 do 48 znaków, w tym co najmniej trzy litery. Gry mogą ją pokazywać innym graczom."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Wczytywanie konta…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "Musisz się zalogować."
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "Sprawdzanie konta…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Zaloguj się, żeby kontynuować"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "Połączenie gry"
+  }
+}

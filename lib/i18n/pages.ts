@@ -13,6 +13,15 @@ export const TRANSLATED_PAGES = [
   "/",
   "/freight-fate",
   "/freight-fate/downloads",
+  "/activate",
+  "/freight-fate/online/setup",
+  "/freight-fate/online/privacy",
+  "/freight-fate/online/rules",
+  "/games/connect",
+  "/account/delete",
+  "/sign-in",
+  "/sign-up",
+  "/forgot-password",
 ] as const;
 
 /** An English address that exists in every language. */

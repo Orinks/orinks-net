@@ -1,0 +1,410 @@
+{
+  "meta.activateTitle": {
+    "en": "Activate Freight Fate",
+    "t": "Activer Freight Fate"
+  },
+  "meta.setupTitle": {
+    "en": "Freight Fate Online Setup",
+    "t": "Configuration en ligne de Freight Fate"
+  },
+  "activate.intro": {
+    "en": "Confirm the activation code Freight Fate is showing to connect this computer to your orinks.net account.",
+    "t": "Confirmez le code d’activation affiché par Freight Fate pour connecter cet ordinateur à votre compte orinks.net."
+  },
+  "setup.intro": {
+    "en": "Sign in with your orinks.net account to create a Freight Fate driver and get a posting token for the game.",
+    "t": "Connectez-vous avec votre compte orinks.net pour créer un chauffeur Freight Fate et obtenir un jeton de publication pour le jeu."
+  },
+  "unavailable.title": {
+    "en": "Online setup unavailable",
+    "t": "Configuration en ligne indisponible"
+  },
+  "unavailable.body": {
+    "en": "Freight Fate online setup is unavailable here.",
+    "t": "La configuration en ligne de Freight Fate n’est pas disponible ici."
+  },
+  "account.loading": {
+    "en": "Loading your account…",
+    "t": "Chargement de votre compte…"
+  },
+  "account.signInRequired": {
+    "en": "Sign in required.",
+    "t": "Connexion requise."
+  },
+  "account.signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Connectez-vous pour continuer"
+  },
+  "name.label": {
+    "en": "Driver name",
+    "t": "Nom du chauffeur"
+  },
+  "name.hint": {
+    "en": "3 to 48 characters, including at least three letters. Names must follow the <rules>driver naming rules</rules>. Your driver name is public while Profile sharing is on.",
+    "t": "De 3 à 48 caractères, dont au moins trois lettres. Le nom doit respecter les <rules>règles de nom de chauffeur</rules>. Votre nom de chauffeur est public tant que le partage du profil est activé."
+  },
+  "name.length": {
+    "en": "Enter a driver name of 3 to 48 characters.",
+    "t": "Saisissez un nom de chauffeur de 3 à 48 caractères."
+  },
+  "name.letters": {
+    "en": "Driver names must include at least three letters. Choose a different name.",
+    "t": "Un nom de chauffeur doit contenir au moins trois lettres. Choisissez un autre nom."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name, or check the driver naming rules.",
+    "t": "Ce nom n’est pas autorisé. Choisissez-en un autre, ou consultez les règles de nom de chauffeur."
+  },
+  "name.taken": {
+    "en": "That driver name is already taken. Choose a different name.",
+    "t": "Ce nom de chauffeur est déjà pris. Choisissez-en un autre."
+  },
+  "menuItem": {
+    "en": "Set up this computer with orinks.net",
+    "t": "Configurer cet ordinateur avec orinks.net"
+  },
+  "activate.error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start setup again in Freight Fate to get a new one.",
+    "t": "Ce code n’a pas été reconnu, ou il a expiré. Un code reste valable dix minutes. Relancez la configuration dans Freight Fate pour en obtenir un nouveau."
+  },
+  "activate.error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Connectez-vous d’abord, puis saisissez de nouveau votre code."
+  },
+  "activate.error.noDriver": {
+    "en": "Set up your driver first, then come back here.",
+    "t": "Configurez d’abord votre chauffeur, puis revenez ici."
+  },
+  "activate.error.noDriverLink": {
+    "en": "Open the Freight Fate setup page",
+    "t": "Ouvrir la page de configuration de Freight Fate"
+  },
+  "activate.error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Setting up the same computer again uses another slot, so sign out the ones you no longer play on, then enter your code again.",
+    "t": "Vous avez connecté le nombre maximal d’ordinateurs. Configurer de nouveau le même ordinateur occupe une place de plus : déconnectez ceux sur lesquels vous ne jouez plus, puis saisissez de nouveau votre code."
+  },
+  "activate.error.tooManyComputersLink": {
+    "en": "Your computers on the Freight Fate setup page",
+    "t": "Vos ordinateurs sur la page de configuration de Freight Fate"
+  },
+  "activate.error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Trop de tentatives. Attendez une minute, puis réessayez."
+  },
+  "activate.error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Un problème est survenu. Réessayez dans un instant."
+  },
+  "activate.busyCreate": {
+    "en": "Setting up and connecting…",
+    "t": "Création et connexion…"
+  },
+  "activate.busy": {
+    "en": "Connecting…",
+    "t": "Connexion…"
+  },
+  "activate.submitCreate": {
+    "en": "Create driver and connect this computer",
+    "t": "Créer le chauffeur et connecter cet ordinateur"
+  },
+  "activate.submit": {
+    "en": "Connect this computer",
+    "t": "Connecter cet ordinateur"
+  },
+  "activate.doneTitle": {
+    "en": "Computer connected",
+    "t": "Ordinateur connecté"
+  },
+  "activate.doneBody": {
+    "en": "You can return to Freight Fate.",
+    "t": "Vous pouvez retourner dans Freight Fate."
+  },
+  "activate.formTitleCreate": {
+    "en": "Create your driver and activate Freight Fate",
+    "t": "Créez votre chauffeur et activez Freight Fate"
+  },
+  "activate.formTitle": {
+    "en": "Connect this computer",
+    "t": "Connectez cet ordinateur"
+  },
+  "activate.noDriverYet": {
+    "en": "This orinks.net account does not have a Freight Fate driver yet, so this page will also create one.",
+    "t": "Ce compte orinks.net n’a pas encore de chauffeur Freight Fate : cette page va donc aussi en créer un."
+  },
+  "activate.enterCode": {
+    "en": "Enter the activation code Freight Fate is showing on this computer.",
+    "t": "Saisissez le code d’activation affiché par Freight Fate sur cet ordinateur."
+  },
+  "activate.receivedCode": {
+    "en": "We received a code from Freight Fate: {code}. Check it matches the one the game is showing.",
+    "t": "Nous avons reçu un code de Freight Fate : {code}. Vérifiez qu’il correspond à celui affiché par le jeu."
+  },
+  "activate.codeLabel": {
+    "en": "Activation code",
+    "t": "Code d’activation"
+  },
+  "activate.codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and it does not matter whether you use upper or lower case.",
+    "t": "Huit lettres et chiffres, par exemple WKQR-3468. Le tiret est facultatif, et majuscules ou minuscules, peu importe."
+  },
+  "activate.computerLabel": {
+    "en": "Name this computer",
+    "t": "Nom de cet ordinateur"
+  },
+  "activate.computerHint": {
+    "en": "Just for you, to tell your computers apart — for example Desktop or Laptop. Leave it blank for “{defaultName}”.",
+    "t": "Pour vous seul, afin de distinguer vos ordinateurs, par exemple Bureau ou Portable. Laissez vide pour « {defaultName} »."
+  },
+  "activate.defaultComputer": {
+    "en": "My computer",
+    "t": "Mon ordinateur"
+  },
+  "activate.checkingDriver": {
+    "en": "Checking your driver…",
+    "t": "Vérification de votre chauffeur…"
+  },
+  "activate.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — then enter the activation code Freight Fate is showing on this computer.",
+    "t": "Les chauffeurs Freight Fate sont liés à des comptes orinks.net. Connectez-vous, ou créez un compte, puis saisissez le code d’activation affiché par Freight Fate sur cet ordinateur."
+  },
+  "activate.regionLabel": {
+    "en": "Freight Fate activation",
+    "t": "Activation de Freight Fate"
+  },
+  "setup.signInBody": {
+    "en": "Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to set up your driver identity, then connect Freight Fate to it from the game.",
+    "t": "Les chauffeurs Freight Fate sont liés à des comptes orinks.net. Connectez-vous, ou créez un compte, pour configurer l’identité de votre chauffeur, puis connectez-y Freight Fate depuis le jeu."
+  },
+  "setup.regionLabel": {
+    "en": "Freight Fate driver setup",
+    "t": "Configuration du chauffeur Freight Fate"
+  },
+  "setup.yourDriver": {
+    "en": "Your driver",
+    "t": "Votre chauffeur"
+  },
+  "setup.setUpDriver": {
+    "en": "Set up your driver",
+    "t": "Configurez votre chauffeur"
+  },
+  "setup.loadingDriver": {
+    "en": "Loading your driver…",
+    "t": "Chargement de votre chauffeur…"
+  },
+  "setup.signOutCanceled": {
+    "en": "Sign out of {computer} canceled.",
+    "t": "Déconnexion de {computer} annulée."
+  },
+  "setup.driverReady": {
+    "en": "Driver settings ready.",
+    "t": "Les réglages du chauffeur sont prêts."
+  },
+  "setup.saving": {
+    "en": "Saving changes.",
+    "t": "Enregistrement des modifications."
+  },
+  "setup.settingUp": {
+    "en": "Setting up your driver.",
+    "t": "Configuration de votre chauffeur."
+  },
+  "setup.createdSharingOn": {
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Chauffeur prêt. Le partage du profil est activé. Pour connecter Freight Fate, ouvrez le jeu, choisissez « {menuItem} » et saisissez le code qu’il vous donne sur {host}/activate."
+  },
+  "setup.createdSharingOff": {
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Chauffeur prêt. Le partage du profil est désactivé. Pour connecter Freight Fate, ouvrez le jeu, choisissez « {menuItem} » et saisissez le code qu’il vous donne sur {host}/activate."
+  },
+  "setup.savedSharingOn": {
+    "en": "Changes saved. Profile sharing is on.",
+    "t": "Modifications enregistrées. Le partage du profil est activé."
+  },
+  "setup.savedSharingOff": {
+    "en": "Changes saved. Profile sharing is off.",
+    "t": "Modifications enregistrées. Le partage du profil est désactivé."
+  },
+  "setup.saveFailed": {
+    "en": "Save failed. Your changes were not applied. Please try again.",
+    "t": "L’enregistrement a échoué. Vos modifications n’ont pas été appliquées. Réessayez."
+  },
+  "setup.everyComputer": {
+    "en": "every computer",
+    "t": "tous les ordinateurs"
+  },
+  "setup.confirmRotateAll": {
+    "en": "Press again to confirm signing out every computer.",
+    "t": "Appuyez de nouveau pour confirmer la déconnexion de tous les ordinateurs."
+  },
+  "setup.rotatingAll": {
+    "en": "Signing out all computers.",
+    "t": "Déconnexion de tous les ordinateurs."
+  },
+  "setup.rotatedAll": {
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "C’est fait. Tous les ordinateurs sont déconnectés. Chacun doit être activé de nouveau : ouvrez Freight Fate, choisissez « {menuItem} » et saisissez le code qu’il vous donne sur {host}/activate."
+  },
+  "setup.rotateAllFailed": {
+    "en": "Signing out all computers failed. Nothing changed. Please try again.",
+    "t": "La déconnexion de tous les ordinateurs a échoué. Rien n’a changé. Réessayez."
+  },
+  "setup.originalToken": {
+    "en": "the original token",
+    "t": "le jeton d’origine"
+  },
+  "setup.confirmSignOut": {
+    "en": "Press again to confirm signing out {computer}.",
+    "t": "Appuyez de nouveau pour confirmer la déconnexion de {computer}."
+  },
+  "setup.stillSigningOut": {
+    "en": "Still signing out another computer. Try again in a moment.",
+    "t": "Un autre ordinateur est encore en cours de déconnexion. Réessayez dans un instant."
+  },
+  "setup.legacySignedOut": {
+    "en": "Original token signed out. Any computer still using it will need a new token.",
+    "t": "Jeton d’origine déconnecté. Tout ordinateur qui l’utilise encore aura besoin d’un nouveau jeton."
+  },
+  "setup.computerSignedOut": {
+    "en": "{computer} signed out. That computer will need a new token to post again.",
+    "t": "{computer} est déconnecté. Cet ordinateur aura besoin d’un nouveau jeton pour publier de nouveau."
+  },
+  "setup.signOutFailed": {
+    "en": "Signing out {computer} failed. Nothing changed. Please try again.",
+    "t": "La déconnexion de {computer} a échoué. Rien n’a changé. Réessayez."
+  },
+  "setup.legacyLabel": {
+    "en": "Original token (from before this computer list)",
+    "t": "Jeton d’origine (d’avant cette liste d’ordinateurs)"
+  },
+  "setup.computersTitle": {
+    "en": "Your computers",
+    "t": "Vos ordinateurs"
+  },
+  "setup.computersIntro": {
+    "en": "Each computer you play on gets its own token. Connecting a new one never signs out the others, so your desktop keeps working when you set up a laptop.",
+    "t": "Chaque ordinateur sur lequel vous jouez reçoit son propre jeton. En connecter un nouveau ne déconnecte jamais les autres : votre ordinateur de bureau continue de fonctionner quand vous configurez un portable."
+  },
+  "setup.loadingComputers": {
+    "en": "Loading your computers…",
+    "t": "Chargement de vos ordinateurs…"
+  },
+  "setup.noComputers": {
+    "en": "No computers are connected yet.",
+    "t": "Aucun ordinateur n’est encore connecté."
+  },
+  "setup.added": {
+    "en": "Added {date}.",
+    "t": "Ajouté le {date}."
+  },
+  "setup.legacyNote": {
+    "en": "Still works anywhere it was pasted; sign it out once every computer has its own token.",
+    "t": "Fonctionne toujours partout où il a été collé. Déconnectez-le quand chaque ordinateur aura son propre jeton."
+  },
+  "setup.lastPlayed": {
+    "en": "Last played {date}.",
+    "t": "Dernière partie le {date}."
+  },
+  "setup.notUsed": {
+    "en": "Not used yet.",
+    "t": "Pas encore utilisé."
+  },
+  "setup.signingOutLabel": {
+    "en": "Signing out {computer}",
+    "t": "Déconnexion de {computer}"
+  },
+  "setup.confirmSignOutLabel": {
+    "en": "Confirm sign out of {computer}",
+    "t": "Confirmer la déconnexion de {computer}"
+  },
+  "setup.signOutLabel": {
+    "en": "Sign out {computer}",
+    "t": "Déconnecter {computer}"
+  },
+  "setup.signingOut": {
+    "en": "Signing out…",
+    "t": "Déconnexion…"
+  },
+  "setup.confirmSignOutButton": {
+    "en": "Confirm sign out",
+    "t": "Confirmer la déconnexion"
+  },
+  "setup.signOutButton": {
+    "en": "Sign out",
+    "t": "Déconnecter"
+  },
+  "setup.addComputer": {
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Pour ajouter un ordinateur, ouvrez Freight Fate, choisissez « {menuItem} » et saisissez le code qu’il vous donne sur {host}/activate."
+  },
+  "setup.rotateHelp": {
+    "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
+    "t": "Si un jeton a pu fuiter, déconnectez tout d’un coup : plus aucun ordinateur ne publie, et chacun, y compris celui-ci, devra être activé de nouveau."
+  },
+  "setup.rotateConfirmButton": {
+    "en": "Confirm: sign out all computers",
+    "t": "Confirmer : déconnecter tous les ordinateurs"
+  },
+  "setup.rotateButton": {
+    "en": "Sign out all computers",
+    "t": "Déconnecter tous les ordinateurs"
+  },
+  "setup.renameNotice": {
+    "en": "A moderator reset your driver name because it broke the driver naming rules. Choose a new name below and save your changes.",
+    "t": "Un modérateur a réinitialisé le nom de votre chauffeur parce qu’il enfreignait les règles de nom de chauffeur. Choisissez un nouveau nom ci-dessous et enregistrez vos modifications."
+  },
+  "setup.editIntro": {
+    "en": "Update your driver name or profile sharing. Tokens for each of your computers are managed below.",
+    "t": "Modifiez le nom de votre chauffeur ou le partage du profil. Les jetons de chacun de vos ordinateurs se gèrent plus bas."
+  },
+  "setup.createIntro": {
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
+    "t": "Créez l’identité de votre chauffeur. Ensuite, pour y connecter Freight Fate, ouvrez le jeu, choisissez « {menuItem} » et saisissez le code qu’il vous donne sur {host}/activate."
+  },
+  "setup.required": {
+    "en": "Fields marked with * are required.",
+    "t": "Les champs marqués d’un * sont obligatoires."
+  },
+  "setup.sharingLegend": {
+    "en": "Profile sharing",
+    "t": "Partage du profil"
+  },
+  "setup.sharingLabel": {
+    "en": "Profile sharing",
+    "t": "Partage du profil"
+  },
+  "setup.sharingHelp": {
+    "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
+    "t": "Affiche sur orinks.net votre profil de chauffeur, votre statut de service, vos publications du journal de route et vos succès. Les statistiques de carrière viennent d’une sauvegarde cloud acceptée. Le désactiver les retire des pages publiques."
+  },
+  "setup.sharingDetailsLink": {
+    "en": "Profile sharing and Cloud Backup details",
+    "t": "Détails sur le partage du profil et la sauvegarde cloud"
+  },
+  "setup.savingButton": {
+    "en": "Saving…",
+    "t": "Enregistrement…"
+  },
+  "setup.settingUpButton": {
+    "en": "Setting up…",
+    "t": "Configuration…"
+  },
+  "setup.saveButton": {
+    "en": "Save changes",
+    "t": "Enregistrer les modifications"
+  },
+  "setup.setUpButton": {
+    "en": "Set up driver",
+    "t": "Configurer le chauffeur"
+  },
+  "setup.sharingOff": {
+    "en": "Profile sharing is off.",
+    "t": "Le partage du profil est désactivé."
+  },
+  "setup.viewUnlisted": {
+    "en": "View your shared-by-link driver profile",
+    "t": "Voir votre profil de chauffeur partagé par lien"
+  },
+  "setup.viewPublic": {
+    "en": "View your public driver profile",
+    "t": "Voir votre profil de chauffeur public"
+  }
+}
