@@ -36,5 +36,7 @@
   "builds.turnOffFailed": "Build notifications could not be turned off.",
   "builds.working": "Working...",
   "builds.notify": "Notify me about new builds",
-  "builds.turnOff": "Turn off build notifications"
+  "builds.turnOff": "Turn off build notifications",
+  "account.signedInAs": "Signed in as {name}",
+  "account.yourAccount": "your account"
 }
