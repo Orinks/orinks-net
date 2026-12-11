@@ -48,7 +48,7 @@ function articleOf(stored: StoredPaperEdition, key: PaperArticleKey, names: Read
 
 describe("the bank", () => {
   test("the shipped bank is valid", () => {
-    expect(PAPER_ARTICLES.version).toBe(1);
+    expect(PAPER_ARTICLES.version).toBe(2);
     expect(Object.keys(PAPER_ARTICLES.articles)).toEqual(
       ["lead", "driver_of_the_week", "carrier_beat", "road_and_weather", "blotter"],
     );
@@ -112,8 +112,8 @@ describe("issue 2's plain text", () => {
       "Northstar Freight Lines ran the most miles this week: 209,549, with 42 drivers on the road.",
       "Northstar Freight Lines led the carriers this week with 209,549 miles and 42 drivers on the road.",
     ];
-    const rest = " Summit Value Logistics was second with 70,667 miles, 138,882 behind."
-      + " Great Lakes Training Transport finished 3,144 miles back of Summit Value Logistics."
+    const rest = " Summit Value Logistics was second with 70,667 miles, 138,882 miles behind."
+      + " Great Lakes Training Transport finished third, 3,144 miles behind Summit Value Logistics."
       + " Among carriers with at least 10 loads, Northstar Freight Lines was on time most often, 94.9 percent.";
     expect(text).toHaveLength(1);
     expect(leader.map((first) => first + rest)).toContain(text[0]);
@@ -135,7 +135,7 @@ describe("issue 2's plain text", () => {
   test("blotter", () => {
     expect(plainOf(articleOf(issue2, "blotter"))).toEqual([
       "Troopers wrote 23 citations this week. Inspectors put 17 trucks out of service."
-        + " One crash went on the accident register. Shippers filed 14 claims for damaged cargo.",
+        + " Troopers logged one crash on the accident register. Shippers filed 14 claims for damaged cargo.",
     ]);
   });
 
@@ -162,7 +162,7 @@ describe("singular and plural", () => {
     expect(plainOf(articleOf(stored, "lead"))).toEqual(["On the road this week, 1 driver delivered 1 load over 412 miles."]);
     expect(plainOf(articleOf(stored, "blotter"))).toEqual([
       "Troopers wrote 1 citation this week. Inspectors put 1 truck out of service."
-        + " The accident register took 2 crashes. Shippers filed 1 claim for damaged cargo.",
+        + " Troopers logged 2 crashes on the accident register. Shippers filed 1 claim for damaged cargo.",
     ]);
     expect(plainOf(articleOf(stored, "road_and_weather"))).toEqual(["A chain law covered one load. Drivers passed 1 work zone."]);
   });
@@ -197,7 +197,7 @@ describe("the lead", () => {
     expect(plainOf(lead)).toEqual([
       "Dana Rig passed 1,000,000 miles this week.",
       "Sam Hollis got their own authority this week. Freight Fate 1.9.8 came out this week.",
-      "In all, 22 drivers delivered 98 loads over 44,320 miles. First deliveries on this paper's record reached 2 towns.",
+      "In all, 22 drivers delivered 98 loads over 44,320 miles. First deliveries on this paper's record reached 2 cities.",
     ]);
     expect(lead.driverIds).toEqual(["dana", "sam"]);
     expect(lead.absorbs).toEqual(stored.stories.slice(0, 4).map((row) => row.id));
@@ -212,7 +212,7 @@ describe("the lead", () => {
     expect(lead.absorbs).not.toContain(first.id);
     expect(plainOf(lead)).toEqual([
       "On the road this week, 22 drivers delivered 98 loads over 44,320 miles."
-        + " One town took its first delivery on this paper's record.",
+        + " One city took its first delivery on this paper's record.",
     ]);
   });
 
@@ -263,15 +263,49 @@ describe("the Driver of the week", () => {
     expect(article.paragraphs.map((paragraph) => paragraph.length)).toEqual([4, 3, 3]);
     const text = plainOf(article)!;
     expect(text[0]).toMatch(/^Jo Ray (delivered 11 loads this week and drove 3,880 miles|drove 3,880 miles this week, over 11 loads)\. /);
-    expect(text[0]).toContain("They drive for Prairie Link Regional. No driver ran more miles. No driver delivered more loads.");
+    expect(text[0]).toContain("They drive for Prairie Link Regional. They ran the most miles of any driver."
+      + " They delivered the most loads of any driver.");
     expect(text[0]).not.toContain("on time");
     expect(text[1]).toMatch(/^Their longest haul was the longest anyone ran: 2,118 miles\. They delivered the heaviest load, 44,000 pounds\./);
-    expect(text[1]).toContain("into 3 towns, Abilene, Texas and Aberdeen, South Dakota among them.");
+    expect(text[1]).toContain("into 3 cities, Abilene, Texas among them.");
     expect(text[2]).toMatch(/^They earned All Regions|^They earned/);
     expect(text[2]).toContain("which 3 drivers hold.");
     expect(article.driverIds).toEqual(["jo"]);
-    expect(article.absorbs).toEqual([]);
-    expect(article.paragraphs.flat().every((sentence) => !sentence.required)).toBe(true);
+    // The promotion and the mile mark tell Driver news stories, so they take
+    // their place and are required; records, firsts and rare achievements stay.
+    const promotion = stored.stories.find((row) => row.kind === "promotion")!;
+    const mileClub = stored.stories.find((row) => row.kind === "mile_club")!;
+    expect(article.absorbs).toEqual([promotion.id, mileClub.id]);
+    expect(article.paragraphs.map((paragraph) => paragraph.map((sentence) => sentence.required)))
+      .toEqual([[false, false, false, false], [false, false, false], [false, true, true]]);
+  });
+
+  test("a Driver news beat the four-sentence cap drops absorbs nothing; only the endorsement named is absorbed", () => {
+    const stored = edition([
+      story("most_miles", "records", { miles: 3880, deliveries: 11 }, ["jo"]),
+      story("most_deliveries", "records", { count: 11 }, ["jo"]),
+      story("rare_achievement", "achievements", { achievement: "all_regions", holders: 3 }, ["jo"]),
+      story("promotion", "driver_news", { title: "Solo Company Driver", level: 6 }, ["jo"]),
+      story("mile_club", "driver_news", { mark: 100_000 }, ["jo"]),
+      story("delivery_club", "driver_news", { mark: 500 }, ["jo"]),
+      story("endorsement", "driver_news", { endorsement: "hazmat" }, ["jo"]),
+      story("endorsement", "driver_news", { endorsement: "doubles_triples" }, ["jo"]),
+    ], { feature });
+    const article = articleOf(stored, "driver_of_the_week")!;
+    expect(article.paragraphs.at(-1)).toHaveLength(4);
+    const kinds = article.absorbs.map((id) => stored.stories.find((row) => row.id === id)!.kind);
+    expect(kinds).toEqual(["promotion", "mile_club", "delivery_club"]);
+    expect(plainOf(article)!.at(-1)).not.toContain("credential");
+
+    const two = edition(stored.stories.filter((row) => !["promotion", "mile_club", "delivery_club", "rare_achievement"].includes(row.kind)),
+      { feature });
+    const named = articleOf(two, "driver_of_the_week")!;
+    expect(named.absorbs).toHaveLength(1);
+    const absorbed = two.stories.find((row) => row.id === named.absorbs[0])!;
+    // The first by label is the one named: doubles, before hazmat.
+    expect(absorbed.facts.endorsement).toBe("doubles_triples");
+    expect(plainOf(named)!.at(-1)).toContain("They earned a new credential: doubles.");
+    expect(named.paragraphs.at(-1)!.filter((sentence) => sentence.required)).toHaveLength(1);
   });
 
   test("new cities only when there are no firsts", () => {
@@ -287,8 +321,8 @@ describe("the Blotter's most citations", () => {
     const stored = edition([...base(), story("trouble_citations", "blotter", { count: 3 }, ["mo"]),
       story("trouble_citations", "blotter", { count: 1 }, ["sam"])]);
     expect(plainOf(articleOf(stored, "blotter"))).toEqual(["Troopers wrote 9 citations this week. Mo K picked up the most citations, 3."]);
-    // Named trouble stays listed: only the totals are absorbed.
-    expect(articleOf(stored, "blotter")!.absorbs).toEqual([stored.stories[0].id]);
+    // The leader's own citations story is told by the article; the rest stay listed.
+    expect(articleOf(stored, "blotter")!.absorbs).toEqual([stored.stories[0].id, stored.stories[1].id]);
   });
 
   test("names nobody on a tie, on one citation, or once the leader is not nameable", () => {
@@ -298,6 +332,7 @@ describe("the Blotter's most citations", () => {
     const gone = edition([...base(), story("trouble_citations", "blotter", { count: 3 }, ["gone"])]);
     for (const stored of [tie, one, gone]) {
       expect(plainOf(articleOf(stored, "blotter"))).toEqual(["Troopers wrote 9 citations this week."]);
+      expect(articleOf(stored, "blotter")!.absorbs).toEqual([stored.stories[0].id]);
     }
   });
 });

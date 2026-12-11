@@ -79,7 +79,7 @@ describe("the paper as the game speaks it", () => {
     expect(section("Front page")).toEqual([
       "Dana Rig passed 1,000,000 miles this week.",
       "Sam Hollis got their own authority this week.",
-      "In all, 22 drivers delivered 98 loads over 44,320 miles. One town took its first delivery on this paper's record.",
+      "In all, 22 drivers delivered 98 loads over 44,320 miles. One city took its first delivery on this paper's record.",
       "Mo K is first into Aberdeen, South Dakota. The first delivery there on this paper's record.",
     ]);
     expect(section("Driver of the week")[0]).toMatch(/^Jo Ray /);

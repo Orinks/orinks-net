@@ -34,7 +34,12 @@ import {
 export type PaperArticleKey =
   | "lead" | "driver_of_the_week" | "carrier_beat" | "road_and_weather" | "blotter" | "opinion";
 
-/** One sentence. `text` holds {@driverId} markers, never a display name. */
+/**
+ * One sentence. `text` holds {@driverId} markers, never a display name.
+ * `required` marks a sentence that stands in for a story the page no longer
+ * prints: every sentence of the lead, Road and weather and the Blotter, and
+ * the Driver of the week's Driver news beats.
+ */
 export type PaperArticleSentence = { text: string; required: boolean };
 
 export type PaperArticle = {
@@ -84,7 +89,7 @@ const ARTICLE_SLOTS: Record<PlainArticleKey, Record<string, SlotType>> = {
     driver: "driver", miles: n, deliveries: n, carrier: "carrier", on_time: n,
     longest_miles: n, longest_cargo: "cargo", longest_origin: "city", longest_destination: "city",
     heaviest_weight: n, heaviest_cargo: "cargo",
-    firsts: n, first_city_a: "city", first_city_b: "city", new_cities: n,
+    firsts: n, first_city_a: "city", new_cities: n,
     rare_count: n, rare_achievement: "achievement", rare_holders: n,
     title: "title", level: n, promo_carrier: "carrier",
     mile_mark: n, delivery_mark: n, states_mark: n,
@@ -248,28 +253,35 @@ const MARKER = /\{@([a-z0-9_-]+)\}/g;
 function articleOf(
   key: PlainArticleKey,
   section: string,
-  paragraphs: string[][],
-  required: boolean,
+  paragraphs: PaperArticleSentence[][],
   absorbs: string[],
   link?: PaperArticle["link"],
 ): PaperArticle | null {
   const kept = paragraphs.filter((paragraph) => paragraph.length > 0);
   if (kept.length === 0) return null;
   const driverIds: string[] = [];
-  for (const text of kept.flat()) {
+  for (const { text } of kept.flat()) {
     for (const match of text.matchAll(MARKER)) if (!driverIds.includes(match[1])) driverIds.push(match[1]);
   }
   return {
     key,
     section,
-    paragraphs: kept.map((paragraph) => paragraph.map((text) => ({ text, required }))),
+    paragraphs: kept,
     driverIds,
     absorbs,
     ...(link ? { link } : {}),
   };
 }
 
-/** Lays out an article with a `paragraphs` list, at most `cap` sentences a paragraph. */
+/** Every sentence required: the lead, Road and weather and the Blotter stand in for stories. */
+function allRequired(paragraphs: string[][]): PaperArticleSentence[][] {
+  return paragraphs.map((paragraph) => paragraph.map((text) => ({ text, required: true })));
+}
+
+/**
+ * Lays out an article with a `paragraphs` list, at most `cap` sentences a
+ * paragraph, as the beats that printed and their sentences.
+ */
 function laidOut(
   key: PlainArticleKey,
   facts: ArticleFacts,
@@ -278,14 +290,18 @@ function laidOut(
 ) {
   const spec = context.bank.articles[key];
   return (spec.paragraphs ?? []).map((names) => {
-    const sentences: string[] = [];
+    const sentences: Array<{ beat: string; text: string }> = [];
     for (const name of names) {
       if (sentences.length >= cap) break;
       const text = beatSentence(spec.beats[name], facts, context.when, `${context.issue}:${key}:${name}`);
-      if (text) sentences.push(text);
+      if (text) sentences.push({ beat: name, text });
     }
     return sentences;
   });
+}
+
+function textsOf(paragraphs: Array<Array<{ text: string }>>) {
+  return paragraphs.map((paragraph) => paragraph.map((sentence) => sentence.text));
 }
 
 type BuildContext = {
@@ -345,7 +361,7 @@ function buildLead(context: BuildContext): PaperArticle | null {
     ? { href: releaseNotesHref(version), label: `Release notes for Freight Fate ${version}` }
     : undefined;
   const absorbs = [...sentences.map((row) => row.story.id), ...(totals ? [totals.id] : [])];
-  return articleOf("lead", spec.section, paragraphs, true, absorbs, link);
+  return articleOf("lead", spec.section, allRequired(paragraphs), absorbs, link);
 }
 
 /** A driver of the week paragraph holds at most this many sentences. */
@@ -389,7 +405,6 @@ function buildDriverOfTheWeek(
   if (firsts.length > 0) {
     values.firsts = firsts.length;
     set("first_city_a", firsts[0].facts.city);
-    set("first_city_b", firsts[1]?.facts.city);
   } else {
     flags.push("no_firsts");
   }
@@ -420,11 +435,26 @@ function buildDriverOfTheWeek(
   set("lease_carrier", own("leased_on")?.facts.carrier);
   if (own("own_authority")) flags.push("got_own_authority");
 
+  // A beat that tells a Driver news story stands in for it, so the story
+  // leaves Driver news (director, 2026-12-11). Records rows, firsts and rare
+  // achievements stay where they are.
+  const standsIn: Record<string, PaperStory | undefined> = {
+    promotion,
+    mile_mark: own("mile_club"),
+    delivery_mark: own("delivery_club"),
+    states_mark: own("states_mark"),
+    endorsement,
+    truck: own("new_truck_owned"),
+    leased_on: own("leased_on"),
+  };
+
   const facts = factsOf("driver_of_the_week", values, flags);
   const week = beatSentence(spec.beats.week, facts, context.when, `${context.issue}:driver_of_the_week:week`);
   if (!week) return null;
-  const paragraphs = laidOut("driver_of_the_week", facts, context, FEATURE_SENTENCES_PER_PARAGRAPH);
-  return articleOf("driver_of_the_week", spec.section, paragraphs, false, []);
+  const laid = laidOut("driver_of_the_week", facts, context, FEATURE_SENTENCES_PER_PARAGRAPH);
+  const absorbs = laid.flat().flatMap(({ beat }) => (standsIn[beat] ? [standsIn[beat].id] : []));
+  const paragraphs = laid.map((paragraph) => paragraph.map(({ beat, text }) => ({ text, required: standsIn[beat] !== undefined })));
+  return articleOf("driver_of_the_week", spec.section, paragraphs, absorbs);
 }
 
 /** The carrier beat names an on-time leader only among carriers with this many loads. */
@@ -467,7 +497,9 @@ function buildCarrierBeat(context: BuildContext, standings: StoredPaperEdition["
   }
   const facts = factsOf("carrier_beat", values, flags);
   const spec = context.bank.articles.carrier_beat;
-  return articleOf("carrier_beat", spec.section, laidOut("carrier_beat", facts, context), false, []);
+  const paragraphs = textsOf(laidOut("carrier_beat", facts, context))
+    .map((paragraph) => paragraph.map((text) => ({ text, required: false })));
+  return articleOf("carrier_beat", spec.section, paragraphs, []);
 }
 
 function buildRoadAndWeather(context: BuildContext): PaperArticle | null {
@@ -498,7 +530,7 @@ function buildRoadAndWeather(context: BuildContext): PaperArticle | null {
   ];
   const facts = factsOf("road_and_weather", values, flags);
   const spec = context.bank.articles.road_and_weather;
-  return articleOf("road_and_weather", spec.section, laidOut("road_and_weather", facts, context), true,
+  return articleOf("road_and_weather", spec.section, allRequired(textsOf(laidOut("road_and_weather", facts, context))),
     used.map((row) => row.id));
 }
 
@@ -520,15 +552,22 @@ function buildBlotter(context: BuildContext): PaperArticle | null {
   put("crashes", crashes);
   put("claims", claims);
   const trouble = context.stories.filter((row) => row.kind === "trouble_citations" && row.driverIds.length === 1)
-    .map((row) => ({ driverId: row.driverIds[0], count: count(row) ?? 0 }))
+    .map((row) => ({ story: row, driverId: row.driverIds[0], count: count(row) ?? 0 }))
     .sort((a, b) => b.count - a.count);
-  if (trouble.length > 0 && trouble[0].count >= 2 && trouble[1]?.count !== trouble[0].count) {
-    values.top_driver = trouble[0].driverId;
-    values.top_count = trouble[0].count;
+  const top = trouble.length > 0 && trouble[0].count >= 2 && trouble[1]?.count !== trouble[0].count
+    ? trouble[0] : undefined;
+  if (top) {
+    values.top_driver = top.driverId;
+    values.top_count = top.count;
   }
   const facts = factsOf("blotter", values);
   const spec = context.bank.articles.blotter;
-  return articleOf("blotter", spec.section, laidOut("blotter", facts, context), true, used.map((row) => row.id));
+  const laid = laidOut("blotter", facts, context);
+  // The top driver's own citations story is told by the article, so it
+  // leaves the list (director, 2026-12-11).
+  const toldTop = top !== undefined && laid.flat().some(({ beat }) => beat === "top");
+  return articleOf("blotter", spec.section, allRequired(textsOf(laid)),
+    [...used.map((row) => row.id), ...(toldTop ? [top.story.id] : [])]);
 }
 
 /**

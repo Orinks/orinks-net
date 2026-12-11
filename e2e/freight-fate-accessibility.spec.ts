@@ -267,7 +267,7 @@ test("articles are paragraphs under their section heading, before its table or l
 
   const blotter = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Blotter" }) });
   await expect(blotter.locator("p")).toHaveCount(1);
-  await expect(blotter.locator("ul > li")).toHaveCount(2);
+  await expect(blotter.locator("ul > li")).toHaveCount(1);
   expect(await blotter.locator("p + ul").count()).toBe(1);
 
   const standings = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Carrier standings" }) });

@@ -105,7 +105,12 @@ describe("the edition view", () => {
     expect(road.article).toBeDefined();
     expect(road.stories).toEqual([]);
     const blotter = view.sections.find((section) => section.key === "blotter")!;
-    expect(blotter.stories.map((story) => story.id)).toEqual(["trouble_citations.nan-b", "trouble_citations.pat-q"]);
+    // Pat Q's citations are told by the article; Nan B's single one stays listed.
+    expect(blotter.stories.map((story) => story.id)).toEqual(["trouble_citations.nan-b"]);
+    // The Driver of the week tells Jo Ray's promotion and credential.
+    const news = view.sections.find((section) => section.key === "driver_news")!;
+    expect(news.stories.map((story) => story.id)).not.toContain("promotion.jo-ray");
+    expect(news.stories.map((story) => story.id)).not.toContain("endorsement.jo-ray");
     const standings = view.sections.find((section) => section.key === "carrier_standings")!;
     expect(standings.article!.paragraphs).toHaveLength(1);
     expect(standings.table!.rows).toHaveLength(3);

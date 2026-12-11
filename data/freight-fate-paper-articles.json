@@ -1,6 +1,6 @@
 {
   "note": "Sentence bank for The Mile Marker's plain articles, written by the director thread on 2026-12-10. The site keeps a copy at data/freight-fate-paper-articles.json in orinks-net. An article has no headline: it prints as paragraphs under its section's heading. A paragraph is a list of beats, and a beat is one sentence. A slot is a word in braces. A beat prints when the builder has every slot its sentence names and every flag in its 'needs' list. A beat with 'variants' picks one of the variants its facts can fill, by a hash of the issue number, the article key and the beat name. A beat with 'by' picks 'one' when that slot's number is 1 and 'other' when it is not. {slot|singular|plural} prints the first text when that slot's number is 1 and the second when it is not. {when} is on every article: 'this week', or 'in the last two weeks' and so on. Numbers arrive formatted (1,412). No sentence starts with a number. Drivers are 'they'. story_sentences holds a past-tense sentence for each story kind the front page can lead with. The lead has no 'paragraphs' list: the builder lays it out from the front-page stories. Do not reword without the director: this is player-facing text.",
-  "version": 1,
+  "version": 2,
   "story_sentences": {
     "mile_club": {
       "variants": [
@@ -67,8 +67,8 @@
         },
         "firsts": {
           "by": "firsts",
-          "one": "One town took its first delivery on this paper's record.",
-          "other": "First deliveries on this paper's record reached {firsts} towns."
+          "one": "One city took its first delivery on this paper's record.",
+          "other": "First deliveries on this paper's record reached {firsts} cities."
         }
       }
     },
@@ -114,7 +114,7 @@
         },
         "most_miles": {
           "variants": [
-            "No driver ran more miles."
+            "They ran the most miles of any driver."
           ],
           "needs": [
             "holds_most_miles"
@@ -122,7 +122,7 @@
         },
         "most_deliveries": {
           "variants": [
-            "No driver delivered more loads."
+            "They delivered the most loads of any driver."
           ],
           "needs": [
             "holds_most_deliveries"
@@ -130,7 +130,7 @@
         },
         "best_on_time": {
           "variants": [
-            "All {on_time} of their loads arrived on time, and no driver had a longer run without a late one."
+            "All {on_time} of their loads arrived on time, the most of any driver without a late one."
           ]
         },
         "longest": {
@@ -148,7 +148,7 @@
         "firsts": {
           "by": "firsts",
           "one": "They made the first delivery on this paper's record into {first_city_a}.",
-          "other": "They made the first delivery on this paper's record into {firsts} towns, {first_city_a} and {first_city_b} among them."
+          "other": "They made the first delivery on this paper's record into {firsts} cities, {first_city_a} among them."
         },
         "new_cities": {
           "by": "new_cities",
@@ -241,12 +241,12 @@
         },
         "second": {
           "variants": [
-            "{second} was second with {second_miles} miles, {margin} behind."
+            "{second} was second with {second_miles} miles, {margin} miles behind."
           ]
         },
         "third": {
           "variants": [
-            "{third} finished {margin_third} miles back of {second}."
+            "{third} finished third, {margin_third} miles behind {second}."
           ]
         },
         "loads": {
@@ -337,8 +337,8 @@
         },
         "crashes": {
           "by": "crashes",
-          "one": "One crash went on the accident register.",
-          "other": "The accident register took {crashes} crashes."
+          "one": "Troopers logged one crash on the accident register.",
+          "other": "Troopers logged {crashes} crashes on the accident register."
         },
         "claims": {
           "variants": [
