@@ -113,10 +113,54 @@ function standingsSections(section: PaperViewSection, edition: PaperEditionData)
   });
 }
 
+// Short words a period follows inside a sentence: "St. Louis".
+const ABBREVIATION = /(?:^|\s)(?:St|Ste|Mt|Ft|Pt|Jr|Sr|Dr|Mr|Mrs|Ms|No|Inc|Co)\.$/;
+
+/** A paragraph's sentences: a break is a sentence end followed by a space and a capital or a digit. */
+export function paperSentences(text: string) {
+  const sentences: string[] = [];
+  let start = 0;
+  for (const match of text.matchAll(/[.!?](\s+)(?=[A-Z0-9])/g)) {
+    const end = match.index + 1;
+    if (ABBREVIATION.test(text.slice(start, end))) continue;
+    sentences.push(text.slice(start, end));
+    start = end + match[1].length;
+  }
+  sentences.push(text.slice(start));
+  return sentences.filter((sentence) => sentence !== "");
+}
+
+/**
+ * An article paragraph as spoken lines: one line when it fits, otherwise
+ * whole sentences packed into lines up to PAPER_SPEECH_MAX_LINE, so nothing
+ * is cut mid-paragraph (design consult, 2026-12-10). A single sentence past
+ * the limit is cut by fitPaperSpeech.
+ */
+export function articleLines(paragraph: string) {
+  const text = paperSpeechText(paragraph);
+  if (text.length <= PAPER_SPEECH_MAX_LINE) return text ? [text] : [];
+  const lines: string[] = [];
+  for (const sentence of paperSentences(text)) {
+    const last = lines.at(-1);
+    if (last !== undefined && last.length + 1 + sentence.length <= PAPER_SPEECH_MAX_LINE) {
+      lines[lines.length - 1] = `${last} ${sentence}`;
+    } else {
+      lines.push(sentence);
+    }
+  }
+  return lines;
+}
+
 function sectionLines(section: PaperViewSection, edition: PaperEditionData): string[] {
-  if (section.key === "records") return edition.records.map(recordLine);
-  if (section.key === "carrier_standings") return edition.standings.map(standingLine);
-  return section.stories.flatMap((story) => storyLines(section.key, story));
+  // The article comes first, after its byline. Its release notes link is a
+  // web link, not spoken.
+  const paragraphs = (section.article?.paragraphs ?? []).flatMap((paragraph) => articleLines(plain(paragraph)));
+  const byline = section.article?.byline && paragraphs.length > 0
+    ? [paperSpeechText(`By ${section.article.byline}.`)] : [];
+  const article = [...byline, ...paragraphs];
+  if (section.key === "records") return [...article, ...edition.records.map(recordLine)];
+  if (section.key === "carrier_standings") return [...article, ...edition.standings.map(standingLine)];
+  return [...article, ...section.stories.flatMap((story) => storyLines(section.key, story))];
 }
 
 /** One edition as the game's spoken body. `latest` as for the page: only the latest carries Since Monday. */
@@ -152,7 +196,18 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
     ]);
     if (lines.length > 0) speech.sections.push({ heading: paperSpeechText(view.backPage.heading), lines });
   }
-  return fitPaperSpeech(speech);
+  // The disclosure is the one line of a final section of its own, added
+  // after the cut so it is never dropped (director, 2026-12-11).
+  const disclosure = view.disclosure ? paperSpeechText(view.disclosure) : "";
+  const title = view.disclosureTitle ? paperSpeechText(view.disclosureTitle) : "";
+  const fitted = fitPaperSpeech(speech, disclosure && title ? 1 : 0);
+  if (disclosure && title) {
+    fitted.sections.push({
+      heading: title.slice(0, PAPER_SPEECH_MAX_LINE),
+      lines: [disclosure.slice(0, PAPER_SPEECH_MAX_LINE)],
+    });
+  }
+  return fitted;
 }
 
 /**
@@ -161,14 +216,14 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
  * fits, and lines past the issue's limit are dropped from the end, so the
  * back page goes before the front page.
  */
-function fitPaperSpeech(speech: PaperSpeech): PaperSpeech {
+function fitPaperSpeech(speech: PaperSpeech, reserved = 0): PaperSpeech {
   const fit = (line: string) => {
     if (line.length <= PAPER_SPEECH_MAX_LINE) return line;
     const cut = line.slice(0, PAPER_SPEECH_MAX_LINE - 1);
     const space = cut.lastIndexOf(" ");
     return `${(space > 0 ? cut.slice(0, space) : cut).replace(/[,;:]$/, "")}.`;
   };
-  let budget = PAPER_SPEECH_MAX_LINES - (speech.sinceMonday ? 1 : 0);
+  let budget = PAPER_SPEECH_MAX_LINES - (speech.sinceMonday ? 1 : 0) - reserved;
   const sections: PaperSpeechSection[] = [];
   for (const section of speech.sections) {
     if (budget <= 0) break;

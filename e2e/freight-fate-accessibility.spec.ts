@@ -241,15 +241,37 @@ test("Since Monday's standings are two tables after its sentence, drivers in pla
   await expect(section.locator("p").first()).toContainText("As of ");
 });
 
-test("the Road report prints after Freight, its headline-only stories with no paragraph", async ({ page }) => {
+test("the Road report prints after Freight, its week totals as one paragraph", async ({ page }) => {
   await page.goto("/freight-fate/news");
   const h2s = await page.locator("main h2").allTextContents();
   expect(h2s.indexOf("Road report")).toBe(h2s.indexOf("Freight") + 1);
   const section = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Road report" }) });
-  await expect(section.getByRole("heading", { level: 3, name: "Weather drivers met most: heavy rain" })).toBeVisible();
-  await expect(section.getByRole("heading", { level: 3, name: "One load ran under a chain law" })).toBeVisible();
-  await expect(section.getByRole("heading", { level: 3, name: "Drivers passed 14 open scales" })).toBeVisible();
   await expect(section.locator("p")).toHaveCount(1);
+  await expect(section.locator("p")).toContainText("heavy rain, on 9 loads. A chain law covered one load.");
+  await expect(section.locator("h3, ul")).toHaveCount(0);
+});
+
+test("articles are paragraphs under their section heading, before its table or list", async ({ page }) => {
+  await page.goto("/freight-fate/news");
+  const h2s = await page.locator("main h2").allTextContents();
+  expect(h2s.indexOf("Driver of the week")).toBe(h2s.indexOf("Front page") + 1);
+  const feature = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Driver of the week" }) });
+  await expect(feature.locator("h3, ul, table")).toHaveCount(0);
+  // The driver is linked once in the whole article.
+  await expect(feature.getByRole("link")).toHaveCount(1);
+  await expect(feature.getByRole("link", { name: "Jo Ray" })).toHaveAttribute("href", "/freight-fate/drivers/jo-ray");
+
+  const front = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Front page" }) });
+  await expect(front.locator("p").first()).toHaveText("Dana Rig passed 1,000,000 miles this week.");
+  await expect(front.locator("h3")).toHaveCount(1);
+
+  const blotter = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Blotter" }) });
+  await expect(blotter.locator("p")).toHaveCount(1);
+  await expect(blotter.locator("ul > li")).toHaveCount(1);
+  expect(await blotter.locator("p + ul").count()).toBe(1);
+
+  const standings = page.locator("main section").filter({ has: page.getByRole("heading", { level: 2, name: "Carrier standings" }) });
+  expect(await standings.locator("p + div table, p + table").count()).toBe(1);
 });
 
 test("the carrier tables are scrolling stops only while they overflow", async ({ page }) => {

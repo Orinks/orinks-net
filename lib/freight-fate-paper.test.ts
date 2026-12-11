@@ -263,21 +263,33 @@ describe("the front page", () => {
     id, section: "driver_news", kind, driverIds: driver ? [driver] : [], facts: {}, variant: 0, rank,
   });
 
-  test("top three by rank; ties go to whoever led least recently", () => {
+  test("only big news leads: firsts, promotions and most miles stay in their sections", () => {
     const stories = [
-      s("a", "promotion", 60, "ann"), s("b", "promotion", 60, "bea"), s("c", "most_miles", 50, "cy"),
-      s("d", "first_into_city", 90, "dee"), s("e", "week_totals", 95),
+      s("first", "first_into_city", 90, "ann"), s("promo", "promotion", 60, "bea"), s("miles", "most_miles", 50, "cy"),
+      s("half", "mile_club", 40, "dee"), s("totals", "week_totals", 10),
     ];
-    const picked = pickFrontPage(stories, new Map([["ann", 4], ["bea", 2]])).map((story) => story.id);
-    expect(picked).toEqual(["d", "b", "a"]);
+    stories[3].facts = { mark: 500_000 };
+    expect(pickFrontPage(stories, new Map())).toEqual([]);
   });
 
-  test("one story per driver: a driver with three firsts leads with one", () => {
+  test("ranked: a million miles, own authority, record week, a release, then serious trouble by name", () => {
+    const million = { ...s("m", "mile_club", 100, "ann"), facts: { mark: 1_000_000 } };
     const stories = [
-      s("a1", "first_into_city", 90, "ann"), s("a2", "first_into_city", 90, "ann"), s("a3", "first_into_city", 90, "ann"),
-      s("b", "first_into_city", 90, "bea"), s("c", "promotion", 60, "cy"),
+      s("crash", "trouble_crashes", 10, "dee"), s("oos", "trouble_out_of_service", 10, "eve"),
+      s("major", "trouble_major_offenses", 10, "fay"), s("rel", "game_release", 10),
+      s("cite", "trouble_citations", 10, "gus"), s("counts", "blotter_out_of_service", 10),
+      s("auth", "own_authority", 80, "bea"), million, s("rec", "record_week_miles", 70, "cy"),
     ];
-    expect(pickFrontPage(stories, new Map()).map((story) => story.id)).toEqual(["a1", "b", "c"]);
+    expect(pickFrontPage(stories, new Map()).map((story) => story.id)).toEqual(["m", "auth", "rec"]);
+    expect(pickFrontPage(stories.slice(0, 6), new Map()).map((story) => story.id)).toEqual(["rel", "major", "oos"]);
+  });
+
+  test("one story per driver; ties go to whoever led least recently", () => {
+    const stories = [
+      s("a1", "own_authority", 80, "ann"), s("b", "own_authority", 80, "bea"), s("c", "own_authority", 80, "cy"),
+      { ...s("a2", "mile_club", 100, "ann"), facts: { mark: 1_000_000 } }, s("oos", "blotter_out_of_service", 10),
+    ];
+    expect(pickFrontPage(stories, new Map([["bea", 4], ["cy", 2]])).map((story) => story.id)).toEqual(["a2", "c", "b"]);
   });
 });
 

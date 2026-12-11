@@ -3,6 +3,7 @@ import { FreightFateOnlineProviders } from "../../online/providers";
 import { notFound } from "next/navigation";
 import { PAPER_CHROME, readPaperListings } from "@/lib/freight-fate-paper-page";
 import { site } from "@/lib/site";
+import { parseIssue } from "../paper-route";
 import { PaperPreviewClient } from "./preview-client";
 
 // The owner's look at an edition the public cannot read yet. Pages here are
@@ -18,13 +19,20 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const dynamic = "force-dynamic";
 
-export default async function FreightFateNewsPreviewPage() {
+export default async function FreightFateNewsPreviewPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ issue?: string | string[] }>;
+}) {
   // The cached list answers null only while FREIGHT_FATE_PAPER is off.
   const listings = await readPaperListings();
   if (!listings.ok || listings.value === null) notFound();
+  // ?issue=N shows that issue; with no number, the newest.
+  const raw = (await searchParams).issue;
+  const issue = typeof raw === "string" ? parseIssue(raw) ?? undefined : undefined;
   return (
     <FreightFateOnlineProviders>
-      <PaperPreviewClient chrome={PAPER_CHROME} siteName={site.name} />
+      <PaperPreviewClient chrome={PAPER_CHROME} siteName={site.name} issue={issue} />
     </FreightFateOnlineProviders>
   );
 }

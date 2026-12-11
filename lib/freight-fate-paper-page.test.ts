@@ -81,8 +81,69 @@ describe("the edition view", () => {
     expect([...rest].sort((a, b) => order.indexOf(a) - order.indexOf(b))).toEqual(rest);
     expect(keys).not.toContain("firsts");
     for (const section of view.sections) {
-      expect(section.stories.length + (section.table ? 1 : 0) + (section.paragraphs?.length ?? 0)).toBeGreaterThan(0);
+      expect(section.stories.length + (section.table ? 1 : 0) + (section.paragraphs?.length ?? 0)
+        + (section.article?.paragraphs.length ?? 0)).toBeGreaterThan(0);
     }
+  });
+
+  test("Driver of the week prints right after the front page, as its article alone", () => {
+    const keys = view.sections.map((section) => section.key);
+    expect(keys.indexOf("driver_of_the_week")).toBe(keys.indexOf("front_page") + 1);
+    const feature = view.sections.find((section) => section.key === "driver_of_the_week")!;
+    expect(feature.stories).toEqual([]);
+    expect(feature.article!.paragraphs.length).toBeGreaterThan(0);
+  });
+
+  test("an article replaces the stories it covers; the rest of its section stays", () => {
+    const front = view.sections.find((section) => section.key === "front_page")!;
+    expect(front.article!.paragraphs[0]).toEqual([
+      { driverId: "dana-rig", displayName: "Dana Rig" }, { text: " passed 1,000,000 miles this week." },
+    ]);
+    // The first into a city has no lead sentence: it stays as its own story.
+    expect(front.stories.map((story) => story.id)).toEqual(["first_into_city.mo_k"]);
+    const road = view.sections.find((section) => section.key === "road_report")!;
+    expect(road.article).toBeDefined();
+    expect(road.stories).toEqual([]);
+    const blotter = view.sections.find((section) => section.key === "blotter")!;
+    // Pat Q's citations are told by the article; Nan B's single one stays listed.
+    expect(blotter.stories.map((story) => story.id)).toEqual(["trouble_citations.nan-b"]);
+    // The Driver of the week tells Jo Ray's promotion and credential.
+    const news = view.sections.find((section) => section.key === "driver_news")!;
+    expect(news.stories.map((story) => story.id)).not.toContain("promotion.jo-ray");
+    expect(news.stories.map((story) => story.id)).not.toContain("endorsement.jo-ray");
+    const standings = view.sections.find((section) => section.key === "carrier_standings")!;
+    expect(standings.article!.paragraphs).toHaveLength(1);
+    expect(standings.table!.rows).toHaveLength(3);
+  });
+
+  test("an article links each driver once, across all its paragraphs", () => {
+    const feature = view.sections.find((section) => section.key === "driver_of_the_week")!;
+    const links = feature.article!.paragraphs.flat().filter((segment) => "driverId" in segment);
+    expect(links).toEqual([{ driverId: "jo-ray", displayName: "Jo Ray" }]);
+  });
+
+  test("an answer with no articles draws as it did before them", () => {
+    const { articles, ...old } = edition;
+    expect(articles!.length).toBe(5);
+    const before = buildPaperView(old, PAPER_CHROME, { latest: true });
+    expect(before.sections.some((section) => section.article)).toBe(false);
+    expect(before.sections.map((section) => section.key)).not.toContain("driver_of_the_week");
+    const front = before.sections.find((section) => section.key === "front_page")!;
+    expect(front.stories.map((story) => story.id)).toEqual(
+      ["mile_club.dana-rig", "first_into_city.mo_k", "own_authority.sam-hollis", "week_totals.all"],
+    );
+    expect(before.sections.find((section) => section.key === "road_report")!.stories).toHaveLength(5);
+  });
+
+  test("the lead's release notes link is its own field, never a paragraph", () => {
+    const release = {
+      key: "lead", section: "front_page", paragraphs: ["Freight Fate 1.9.8 came out this week."], drivers: [], absorbs: [],
+      link: { href: "https://github.com/orinks-games/Freight-Fate/releases/tag/v1.9.8", label: "Release notes for Freight Fate 1.9.8" },
+    };
+    const withRelease = buildPaperView({ ...edition, articles: [release] }, PAPER_CHROME, { latest: true });
+    const front = withRelease.sections.find((section) => section.key === "front_page")!;
+    expect(front.article!.link).toEqual(release.link);
+    expect(front.article!.paragraphs).toEqual([[{ text: "Freight Fate 1.9.8 came out this week." }]]);
   });
 
   test("sections keep the wording file's order when the backend sends their keys sorted", () => {

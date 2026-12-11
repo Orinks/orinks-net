@@ -2,6 +2,49 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-11-mile-marker-writers",
+      "date": "2026-12-11",
+      "project": "Site",
+      "title": "The Mile Marker hires five writers",
+      "body": [
+        "The Mile Marker's articles now carry bylines. Ruth Calloway edits the paper and writes the front page and the Road report. Mickey Duval covers the carriers, Lottie Bainbridge writes Driver of the week, and Gus Bracken keeps the Blotter. Wendell Akers has a new column, From the Porch.",
+        "The writers and the people they quote are made up. An AI model writes their pieces from the week's records. Each piece is checked against those records before it prints, and one that fails is replaced by the plain article."
+      ],
+      "link": {
+        "href": "/freight-fate/news",
+        "label": "Read the latest Mile Marker"
+      },
+      "draft": true
+    },
+    {
+      "id": "2026-12-10-mile-marker-articles",
+      "date": "2026-12-10",
+      "project": "Site",
+      "title": "The Mile Marker now prints articles",
+      "body": [
+        "The front page, the Road report and the Blotter of The Mile Marker now open with a short article in place of their one-line totals. Carrier standings get a paragraph above the table. A new section, Driver of the week, profiles one driver in each new issue.",
+        "The game's Newspaper app reads the same articles."
+      ],
+      "link": {
+        "href": "/freight-fate/news",
+        "label": "Read the latest Mile Marker"
+      }
+    },
+    {
+      "id": "2026-12-10-mile-marker-names-the-blotter",
+      "date": "2026-12-10",
+      "project": "Site",
+      "title": "The Mile Marker now names drivers in the Blotter and the Road report",
+      "body": [
+        "Starting with the next issue, The Mile Marker names drivers who pick up a citation, a serious violation or a major offense, are put out of service, go on the accident register, or have a cargo claim filed. It also names drivers who are let go by a carrier or have a truck taken back by a lender, and drivers who ran loads under a chain law. The front page now leads only with big news: a million miles, a driver's own authority, the paper's record week, a new release, and the week's serious trouble.",
+        "Only drivers with Profile sharing on are named. Turn it off to stay out of the paper."
+      ],
+      "link": {
+        "href": "/freight-fate/news",
+        "label": "Read the latest Mile Marker"
+      }
+    },
+    {
       "id": "2026-12-06-delete-your-account",
       "date": "2026-12-06",
       "project": "Site",

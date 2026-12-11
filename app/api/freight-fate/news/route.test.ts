@@ -67,7 +67,11 @@ describe("GET /api/freight-fate/news", () => {
     const body = await response.json();
     expect(body).toMatchObject({ version: 1, issue: 3, masthead: "The Mile Marker", dates: "November 16 to 22, 2026" });
     expect(body.sections.map((row: { heading: string }) => row.heading)).toEqual(["Carrier standings", "Back page: fiction"]);
-    expect(body.sections[0].lines[0]).toMatch(/: 1,200 miles, 5 loads, 2 drivers on the road, 80 percent on time\.$/);
+    // The carrier beat comes first, then the standings rows.
+    expect(body.sections[0].lines[0]).toBe(
+      "Northstar Freight Lines was the only carrier with a driver on the road: 1,200 miles over 5 loads.",
+    );
+    expect(body.sections[0].lines[1]).toMatch(/: 1,200 miles, 5 loads, 2 drivers on the road, 80 percent on time\.$/);
   });
 
   test("one past issue by number; a malformed or missing one is not found", async () => {

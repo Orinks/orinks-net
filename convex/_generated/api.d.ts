@@ -23,6 +23,7 @@ import type * as freightFatePaper from "../freightFatePaper.js";
 import type * as freightFatePaperSchema from "../freightFatePaperSchema.js";
 import type * as freightFatePaperStandings from "../freightFatePaperStandings.js";
 import type * as freightFatePaperWeekly from "../freightFatePaperWeekly.js";
+import type * as freightFatePaperWriter from "../freightFatePaperWriter.js";
 import type * as freightFateProfileAchievements from "../freightFateProfileAchievements.js";
 import type * as freightFateProfileCatalog from "../freightFateProfileCatalog.js";
 import type * as freightFateProfileMigration from "../freightFateProfileMigration.js";
@@ -91,6 +92,7 @@ declare const fullApi: ApiFromModules<{
   freightFatePaperSchema: typeof freightFatePaperSchema;
   freightFatePaperStandings: typeof freightFatePaperStandings;
   freightFatePaperWeekly: typeof freightFatePaperWeekly;
+  freightFatePaperWriter: typeof freightFatePaperWriter;
   freightFateProfileAchievements: typeof freightFateProfileAchievements;
   freightFateProfileCatalog: typeof freightFateProfileCatalog;
   freightFateProfileMigration: typeof freightFateProfileMigration;

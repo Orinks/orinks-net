@@ -58,6 +58,9 @@ export const paperLedgerFields = {
   // The issue that last put this driver on the front page; front-page ties
   // go to the oldest.
   lastFrontPageIssue: v.optional(v.number()),
+  // The issue that last made this driver the Driver of the week; ties go to
+  // the oldest.
+  lastFeatureIssue: v.optional(v.number()),
   updatedAt: v.number(),
 };
 
@@ -90,6 +93,8 @@ export const paperTables = {
     // covers both weeks.
     periodStart: v.optional(v.number()),
     bestWeekMiles: v.optional(v.object({ miles: v.number(), driverId: v.string(), issue: v.number() })),
+    // The last issue's Driver of the week, who is skipped in the next one.
+    lastFeatureDriverId: v.optional(v.string()),
     build: v.optional(v.object({
       weekKey: v.string(),
       periodStart: v.number(),
@@ -135,6 +140,8 @@ export const paperTables = {
     longest: v.optional(paperLoadFacts),
     heaviest: v.optional(paperLoadFacts),
     achievements: v.array(v.string()),
+    // Version 2 deliveries that ran under a chain law.
+    chainLaw: v.optional(v.number()),
   })
     .index("by_week", ["weekKey"])
     .index("by_driver_week", ["driverId", "weekKey"]),
@@ -202,6 +209,16 @@ export const paperTables = {
         onTimeRate: v.optional(v.number()),
       })),
     })),
+    // The Driver of the week, from the driver's week. Editions built before
+    // it have none and print no Driver of the week.
+    feature: v.optional(v.object({
+      driverId: v.string(),
+      miles: v.number(),
+      deliveries: v.number(),
+      onTime: v.number(),
+      newCities: v.number(),
+      carrierKey: v.optional(v.string()),
+    })),
   })
     .index("by_issue", ["issue"])
     .index("by_state_issue", ["state", "issue"]),
@@ -266,6 +283,31 @@ export const paperTables = {
     }),
     achievements: v.array(v.string()),
     lastFrontPageIssue: v.optional(v.number()),
+    lastFeatureIssue: v.optional(v.number()),
     ledgerNext: v.optional(v.object(paperLedgerFields)),
   }).index("by_week_driver", ["weekKey", "driverId"]),
+
+  // The writers' pieces (convex/freightFatePaperWriter.ts): one row per issue
+  // and piece, replaced by a new write. Text holds {@driverId} markers, never
+  // a display name.
+  freightFatePaperPieces: defineTable({
+    issue: v.number(),
+    article: v.string(),
+    writer: v.string(),
+    state: v.union(v.literal("written"), v.literal("failed")),
+    paragraphs: v.array(v.string()),
+    driverIds: v.array(v.string()),
+    reasons: v.array(v.string()),
+    fingerprint: v.string(),
+    model: v.string(),
+    attempts: v.number(),
+    writtenAt: v.number(),
+    pulled: v.boolean(),
+  }).index("by_issue", ["issue", "article"]),
+
+  // Calls to the writer endpoint per UTC day, reserved before each call.
+  freightFatePaperWriterCalls: defineTable({
+    day: v.string(),
+    calls: v.number(),
+  }).index("by_day", ["day"]),
 };

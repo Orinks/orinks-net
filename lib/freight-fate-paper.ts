@@ -357,7 +357,19 @@ export const KIND_SLOTS: Record<string, Record<string, SlotType>> = {
   blotter_cargo_claims: { count: n },
   stations_added: { count: n, stations: "textList" },
   game_release: { version: "text" },
-  // Road report, from version 2 deliveries (task N4). Totals only, no drivers.
+  // Trouble, by name (owner, 2026-12-10: drivers with Profile sharing on are
+  // named in trouble stories too). From the weekly safety record difference.
+  trouble_citations: { driver: "driver", count: n },
+  trouble_serious_violations: { driver: "driver", count: n },
+  trouble_major_offenses: { driver: "driver", count: n },
+  trouble_out_of_service: { driver: "driver", count: n },
+  trouble_crashes: { driver: "driver", count: n },
+  trouble_cargo_claims: { driver: "driver", count: n },
+  trouble_terminated: { driver: "driver", carrier: "carrier" },
+  trouble_repossessed: { driver: "driver" },
+  // A driver's loads under a chain law, from version 2 deliveries.
+  road_driver_chain_law: { driver: "driver", count: n },
+  // Road report, from version 2 deliveries (task N4). Week totals.
   road_weather: { weather: "weather", count: n, loads: n },
   road_chain_law: { count: n, loads: n },
   road_work_zones: { count: n, loads: n },
@@ -541,7 +553,7 @@ export type PaperStory = {
   pulled?: boolean;
 };
 
-function fnv1a(text: string) {
+export function fnv1a(text: string) {
   let hash = 0x811c9dc5;
   for (let index = 0; index < text.length; index += 1) {
     hash ^= text.charCodeAt(index);
@@ -551,7 +563,7 @@ function fnv1a(text: string) {
 }
 
 /** Whether a fact resolves to printable text for its slot type. */
-function factResolves(type: SlotType, value: FactValue | undefined) {
+export function factResolves(type: SlotType, value: FactValue | undefined) {
   switch (type) {
     case "driver":
     case "driverList":
@@ -616,7 +628,7 @@ export function driverMarker(driverId: string) {
   return `{@${driverId}}`;
 }
 
-function slotText(type: SlotType, value: FactValue | undefined, driverIds: string[]) {
+export function slotText(type: SlotType, value: FactValue | undefined, driverIds: string[]) {
   switch (type) {
     case "driver":
       return driverMarker(driverIds[0]);
@@ -727,6 +739,10 @@ export type StoredPaperEdition = {
     drivers: Array<{ driverId: string; miles: number; deliveries: number }>;
     carriers: Array<{ carrierKey: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
   };
+  /** The Driver of the week, picked by the weekly job. Editions built before it have none. */
+  feature?: {
+    driverId: string; miles: number; deliveries: number; onTime: number; newCities: number; carrierKey?: string;
+  };
 };
 
 /** The order sections print in: the wording file's. */
@@ -815,10 +831,10 @@ export function renderPaperEdition(edition: StoredPaperEdition, names: ReadonlyM
 
 // --- Front page ---
 //
-// Ranking, highest first, from the design: a million-mile driver, a first
-// delivery into a city, own authority, a record week beating the paper's
-// all-time best, a promotion, the week's most miles. Everything else ranks
-// below those and reaches the front page only on a quiet week.
+// STORY_RANK orders stories inside their own sections. The front page is
+// narrower (owner, 2026-12-10: "Big news items", "serious citations"): only
+// the kinds in FRONT_PAGE_RANK can lead, and a quiet week leads with the
+// week's totals alone.
 
 export const STORY_RANK: Record<string, number> = {
   mile_club_million: 100,
@@ -835,11 +851,33 @@ export function storyRank(kind: string, facts: Record<string, FactValue>) {
 }
 
 /**
- * The top three named stories by rank, one per driver. A tie goes to the
- * driver whose last front-page story is oldest (never on the front page
- * counts as oldest), then to the story id, so the same names do not lead
- * every week. A driver with several top stories leads with one; the rest
- * stay in their own sections.
+ * The stories that can lead, highest first: a million-mile driver, a driver
+ * getting their own authority, the paper's record week, a new release, and
+ * the week's serious trouble by name: a major offense, a driver let go or a
+ * truck taken back, an out-of-service order, a crash.
+ */
+export const FRONT_PAGE_RANK: Record<string, number> = {
+  mile_club_million: 100,
+  own_authority: 90,
+  record_week_miles: 85,
+  game_release: 80,
+  trouble_major_offenses: 75,
+  trouble_terminated: 72,
+  trouble_repossessed: 71,
+  trouble_out_of_service: 70,
+  trouble_crashes: 60,
+};
+
+function frontPageRank(story: Pick<PaperStory, "kind" | "facts">) {
+  if (story.kind === "mile_club") return story.facts.mark === 1_000_000 ? FRONT_PAGE_RANK.mile_club_million : undefined;
+  return FRONT_PAGE_RANK[story.kind];
+}
+
+/**
+ * Up to three front-page stories, by FRONT_PAGE_RANK, one per driver. A tie
+ * goes to the driver whose last front-page story is oldest (never on the
+ * front page counts as oldest), then to the story id, so the same names do
+ * not lead every week. Stories that cannot lead stay in their own sections.
  */
 export function pickFrontPage(
   stories: PaperStory[],
@@ -847,8 +885,8 @@ export function pickFrontPage(
   count = 3,
 ) {
   const ranked = stories
-    .filter((story) => story.driverIds.length > 0)
-    .sort((a, b) => b.rank - a.rank
+    .filter((story) => frontPageRank(story) !== undefined)
+    .sort((a, b) => frontPageRank(b)! - frontPageRank(a)!
       || (lastFrontPage.get(a.driverIds[0]) ?? 0) - (lastFrontPage.get(b.driverIds[0]) ?? 0)
       || a.id.localeCompare(b.id));
   const picked: PaperStory[] = [];

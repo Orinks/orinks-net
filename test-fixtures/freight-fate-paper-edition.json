@@ -1,5 +1,5 @@
 {
-  "note": "A made-up edition for the paper's pages on a development server (FREIGHT_FATE_PAPER_FIXTURE=1): the accessibility spec and reviews read it. Names are invented. gone-driver has no name here, so its stories drop out the way a driver who turned sharing off does.",
+  "note": "A made-up edition for the paper's pages on a development server (FREIGHT_FATE_PAPER_FIXTURE=1): the accessibility spec and reviews read it. Names are invented. gone-driver has no name here, so its stories drop out the way a driver who turned sharing off does. jo-ray is the Driver of the week, so the fixture shows all five plain articles.",
   "latestIssue": 25,
   "drivers": {
     "dana-rig": "Dana Rig",
@@ -62,6 +62,19 @@
         },
         "variant": 0,
         "rank": 80
+      },
+      {
+        "id": "week_totals.all",
+        "section": "front_page",
+        "kind": "week_totals",
+        "driverIds": [],
+        "facts": {
+          "drivers": 22,
+          "loads": 98,
+          "miles": 44320
+        },
+        "variant": 0,
+        "rank": 10
       },
       {
         "id": "first_delivery.lee-ann",
@@ -168,6 +181,19 @@
         "rank": 50
       },
       {
+        "id": "most_deliveries.jo-ray",
+        "section": "records",
+        "kind": "most_deliveries",
+        "driverIds": [
+          "jo-ray"
+        ],
+        "facts": {
+          "count": 11
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
         "id": "busiest_lane.all",
         "section": "freight",
         "kind": "busiest_lane",
@@ -217,12 +243,36 @@
         "rank": 10
       },
       {
+        "id": "road_work_zones.all",
+        "section": "road_report",
+        "kind": "road_work_zones",
+        "driverIds": [],
+        "facts": {
+          "count": 21,
+          "loads": 38
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
         "id": "road_scales.all",
         "section": "road_report",
         "kind": "road_scales",
         "driverIds": [],
         "facts": {
           "count": 14,
+          "loads": 38
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
+        "id": "road_inspections.all",
+        "section": "road_report",
+        "kind": "road_inspections",
+        "driverIds": [],
+        "facts": {
+          "count": 6,
           "loads": 38
         },
         "variant": 0,
@@ -240,10 +290,58 @@
         "rank": 10
       },
       {
+        "id": "blotter_out_of_service.all",
+        "section": "blotter",
+        "kind": "blotter_out_of_service",
+        "driverIds": [],
+        "facts": {
+          "count": 2
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
         "id": "blotter_crashes.all",
         "section": "blotter",
         "kind": "blotter_crashes",
         "driverIds": [],
+        "facts": {
+          "count": 1
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
+        "id": "blotter_cargo_claims.all",
+        "section": "blotter",
+        "kind": "blotter_cargo_claims",
+        "driverIds": [],
+        "facts": {
+          "count": 3
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
+        "id": "trouble_citations.pat-q",
+        "section": "blotter",
+        "kind": "trouble_citations",
+        "driverIds": [
+          "pat-q"
+        ],
+        "facts": {
+          "count": 3
+        },
+        "variant": 0,
+        "rank": 10
+      },
+      {
+        "id": "trouble_citations.nan-b",
+        "section": "blotter",
+        "kind": "trouble_citations",
+        "driverIds": [
+          "nan-b"
+        ],
         "facts": {
           "count": 1
         },
@@ -431,6 +529,14 @@
           "onTimeRate": 85.7
         }
       ]
+    },
+    "feature": {
+      "driverId": "jo-ray",
+      "miles": 3880,
+      "deliveries": 11,
+      "onTime": 11,
+      "newCities": 2,
+      "carrierKey": "prairie_link"
     }
   }
 }

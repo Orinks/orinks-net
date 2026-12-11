@@ -10,6 +10,7 @@ import { PAPER_CHROME, fixtureEdition } from "./freight-fate-paper-page";
 import {
   PAPER_SPEECH_MAX_LINE,
   PAPER_SPEECH_MAX_LINES,
+  articleLines,
   paperSpeech,
   paperSpeechText,
   standingLine,
@@ -50,7 +51,6 @@ describe("the paper as the game speaks it", () => {
 
   test("a headline-only story is the headline and a full stop; a story with a body adds it", () => {
     const front = section("Front page");
-    expect(front).toContain("Dana Rig passes 1,000,000 miles.");
     expect(front).toContain("Mo K is first into Aberdeen, South Dakota. The first delivery there on this paper's record.");
   });
 
@@ -73,6 +73,35 @@ describe("the paper as the game speaks it", () => {
     );
     const archived = paperSpeech(fixtureEdition()!, PAPER_CHROME, { latest: false });
     expect(archived.sections.map((row) => row.heading)).not.toContain("Drivers by miles since Monday");
+  });
+
+  test("a section's article comes first, one line per paragraph", () => {
+    expect(section("Front page")).toEqual([
+      "Dana Rig passed 1,000,000 miles this week.",
+      "Sam Hollis got their own authority this week.",
+      "In all, 22 drivers delivered 98 loads over 44,320 miles. One city took its first delivery on this paper's record.",
+      "Mo K is first into Aberdeen, South Dakota. The first delivery there on this paper's record.",
+    ]);
+    expect(section("Driver of the week")[0]).toMatch(/^Jo Ray /);
+    expect(section("Carrier standings")[0]).toMatch(/^Northstar Freight Lines (ran|led) /);
+    expect(section("Carrier standings")[1]).toBe(
+      "Northstar Freight Lines: 26,400 miles, 58 loads, 12 drivers on the road, 96.5 percent on time.",
+    );
+    expect(section("Road report")).toHaveLength(1);
+    expect(section("Blotter")[0]).toMatch(/^Troopers wrote 14 citations this week\./);
+  });
+
+  test("a long paragraph is whole sentences packed into lines, never cut", () => {
+    const sentence = "Drivers passed 1,412 work zones and 59 open scales near St. Louis, Missouri, on Freight Fate 1.9.8.";
+    const paragraph = Array.from({ length: 12 }, () => sentence).join(" ");
+    const lines = articleLines(paragraph);
+    expect(lines.length).toBe(Math.ceil(12 / Math.floor((PAPER_SPEECH_MAX_LINE + 1) / (sentence.length + 1))));
+    expect(lines.join(" ")).toBe(paragraph);
+    for (const line of lines) {
+      expect(line.length).toBeLessThanOrEqual(PAPER_SPEECH_MAX_LINE);
+      expect(line.startsWith("Drivers passed")).toBe(true);
+    }
+    expect(articleLines("Short and sweet.")).toEqual(["Short and sweet."]);
   });
 
   test("one of anything is singular", () => {

@@ -34,12 +34,14 @@ import {
   nextEditionState,
   paperMode,
   paperReleaseFrom,
-  renderPaperEdition,
   weekKeyOf,
   weekStartMs,
   type EditionEvent,
   type EditionState,
 } from "../lib/freight-fate-paper";
+import { renderPaperEditionWithArticles } from "../lib/freight-fate-paper-articles";
+import { applyPaperPieces } from "../lib/freight-fate-paper-print";
+import { issuePieces, paperWriterModeNow } from "./freightFatePaperWriter";
 
 // The paper's own copy of the sharing consent version (freightFate.ts
 // SHARING_CONSENT_VERSION). Importing freightFate.ts here would pull the
@@ -236,7 +238,10 @@ export async function runDailyBatch(ctx: MutationCtx, now: number) {
       }
       if (conditions) {
         week.conditions.loads += 1;
-        if (conditions.chainLaw === true) week.conditions.chainLaw += 1;
+        if (conditions.chainLaw === true) {
+          week.conditions.chainLaw += 1;
+          tally.chainLaw = (tally.chainLaw ?? 0) + 1;
+        }
         for (const field of ["workZones", "scales", "inspections"] as const) {
           const value = conditions[field];
           if (Number.isInteger(value) && (value as number) >= 0 && (value as number) <= 500) {
@@ -423,6 +428,7 @@ export const runPaperSchedule = internalAction({
         weekly = await ctx.runMutation(internal.freightFatePaperWeekly.finishWeek, {
           now, ...(release ? { release } : {}),
         });
+        await scheduleWriters(ctx, weekly);
       } else {
         weekly = begun;
       }
@@ -435,6 +441,21 @@ export const runPaperSchedule = internalAction({
     return { mode, events, weekly, standings: await runStandings(ctx, now) };
   },
 });
+
+/**
+ * Once a new edition is up with its plain articles, the writers' run for it
+ * is scheduled. Nothing here may fail the weekly job.
+ */
+async function scheduleWriters(ctx: ActionCtx, weekly: unknown) {
+  try {
+    if (paperWriterModeNow() === "off") return;
+    const result = weekly as { status?: string; issue?: number } | null;
+    if (result?.status !== "published" || typeof result.issue !== "number") return;
+    await ctx.scheduler.runAfter(0, internal.freightFatePaperWriter.writeIssue, { issue: result.issue });
+  } catch (error) {
+    console.error("Paper writers not scheduled:", error instanceof Error ? error.message : String(error));
+  }
+}
 
 /**
  * The open period's standings onto the newest edition. A failure leaves the
@@ -585,19 +606,40 @@ async function latestReadable(ctx: QueryCtx, admin: boolean) {
   return !published || (preview && preview.issue > published.issue) ? preview : published;
 }
 
-/** The edition with its text, from the driver rows as they are now. */
-export async function renderEdition(ctx: QueryCtx, edition: Doc<"freightFatePaperEditions">) {
+/** The drivers an edition names who are nameable now, by id. */
+export async function nameableDrivers(ctx: QueryCtx, edition: Doc<"freightFatePaperEditions">) {
   const ids = new Set<string>();
   for (const story of edition.stories) for (const id of story.driverIds) ids.add(id);
   for (const row of edition.records) ids.add(row.driverId);
   for (const row of edition.standingsSoFar?.drivers ?? []) ids.add(row.driverId);
+  if (edition.feature) ids.add(edition.feature.driverId);
   const names = new Map<string, string>();
   for (const driverId of ids) {
     const driver = await ctx.db.query("freightFateDrivers")
       .withIndex("by_driver_id", (q) => q.eq("driverId", driverId)).unique();
     if (paperNameable(driver)) names.set(driverId, driver.displayName);
   }
-  return renderPaperEdition(edition, names);
+  return names;
+}
+
+/**
+ * The edition with its text, from the driver rows as they are now. With the
+ * writers on, a stored piece prints over its plain article (lib/
+ * freight-fate-paper-print.ts); the games admin's answer also says why a
+ * piece did not print, and whether the writers are on.
+ */
+export async function renderEdition(ctx: QueryCtx, edition: Doc<"freightFatePaperEditions">, options: { admin?: boolean } = {}) {
+  const names = await nameableDrivers(ctx, edition);
+  const rendered = renderPaperEditionWithArticles(edition, names);
+  const writer = paperWriterModeNow();
+  if (writer === "off") return rendered;
+  const admin = options.admin === true;
+  const pieces = await issuePieces(ctx, edition.issue);
+  const printed = applyPaperPieces(rendered, edition, names, pieces, {
+    print: writer === "on" || admin,
+    admin,
+  });
+  return admin ? { ...printed, writerMode: writer } : printed;
 }
 
 /** The latest edition a reader may see, or one by number; null when there is none. */
@@ -611,7 +653,7 @@ export const getEdition = query({
       ? await latestReadable(ctx, admin)
       : await editionByIssue(ctx, args.issue);
     if (!edition || !editionReadable(edition.state, mode, admin)) return null;
-    return await renderEdition(ctx, edition);
+    return await renderEdition(ctx, edition, { admin });
   },
 });
 

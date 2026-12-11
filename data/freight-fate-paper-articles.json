@@ -1,0 +1,356 @@
+{
+  "note": "Sentence bank for The Mile Marker's plain articles, written by the director thread on 2026-12-10. The site keeps a copy at data/freight-fate-paper-articles.json in orinks-net. An article has no headline: it prints as paragraphs under its section's heading. A paragraph is a list of beats, and a beat is one sentence. A slot is a word in braces. A beat prints when the builder has every slot its sentence names and every flag in its 'needs' list. A beat with 'variants' picks one of the variants its facts can fill, by a hash of the issue number, the article key and the beat name. A beat with 'by' picks 'one' when that slot's number is 1 and 'other' when it is not. {slot|singular|plural} prints the first text when that slot's number is 1 and the second when it is not. {when} is on every article: 'this week', or 'in the last two weeks' and so on. Numbers arrive formatted (1,412). No sentence starts with a number. Drivers are 'they'. story_sentences holds a past-tense sentence for each story kind the front page can lead with. The lead has no 'paragraphs' list: the builder lays it out from the front-page stories. Do not reword without the director: this is player-facing text.",
+  "version": 2,
+  "story_sentences": {
+    "mile_club": {
+      "variants": [
+        "{driver} passed {mark} miles {when}.",
+        "{driver} passed {mark} miles {when}, over {deliveries} deliveries."
+      ]
+    },
+    "own_authority": {
+      "variants": [
+        "{driver} got their own authority {when}.",
+        "{driver} left {from_carrier} {when} and got their own authority."
+      ]
+    },
+    "record_week_miles": {
+      "variants": [
+        "{driver} set the paper's record week with {miles} miles."
+      ]
+    },
+    "game_release": {
+      "variants": [
+        "Freight Fate {version} came out {when}."
+      ]
+    },
+    "trouble_major_offenses": {
+      "by": "count",
+      "one": "{driver} was booked for a major offense {when}.",
+      "other": "{driver} was booked for {count} major offenses {when}."
+    },
+    "trouble_terminated": {
+      "variants": [
+        "{driver} was let go {when}.",
+        "{carrier} let {driver} go {when}."
+      ]
+    },
+    "trouble_repossessed": {
+      "variants": [
+        "A lender took back {driver}'s truck {when}."
+      ]
+    },
+    "trouble_out_of_service": {
+      "by": "count",
+      "one": "Inspectors put {driver} out of service {when}.",
+      "other": "Inspectors put {driver} out of service {count} times {when}."
+    },
+    "trouble_crashes": {
+      "by": "count",
+      "one": "{driver} went on the accident register {when}.",
+      "other": "{driver} went on the accident register {count} times {when}."
+    }
+  },
+  "articles": {
+    "lead": {
+      "section": "front_page",
+      "beats": {
+        "totals_open": {
+          "variants": [
+            "On the road {when}, {drivers} {drivers|driver|drivers} delivered {loads} {loads|load|loads} over {miles} miles."
+          ]
+        },
+        "totals_after": {
+          "variants": [
+            "In all, {drivers} {drivers|driver|drivers} delivered {loads} {loads|load|loads} over {miles} miles."
+          ]
+        },
+        "firsts": {
+          "by": "firsts",
+          "one": "One city took its first delivery on this paper's record.",
+          "other": "First deliveries on this paper's record reached {firsts} cities."
+        }
+      }
+    },
+    "driver_of_the_week": {
+      "section": "driver_of_the_week",
+      "paragraphs": [
+        [
+          "week",
+          "carrier",
+          "most_miles",
+          "most_deliveries",
+          "best_on_time"
+        ],
+        [
+          "longest",
+          "heaviest",
+          "firsts",
+          "new_cities"
+        ],
+        [
+          "rare",
+          "promotion",
+          "mile_mark",
+          "delivery_mark",
+          "states_mark",
+          "endorsement",
+          "truck",
+          "leased_on",
+          "own_authority"
+        ]
+      ],
+      "beats": {
+        "week": {
+          "variants": [
+            "{driver} delivered {deliveries} {deliveries|load|loads} {when} and drove {miles} miles.",
+            "{driver} drove {miles} miles {when}, over {deliveries} {deliveries|load|loads}."
+          ]
+        },
+        "carrier": {
+          "variants": [
+            "They drive for {carrier}."
+          ]
+        },
+        "most_miles": {
+          "variants": [
+            "They ran the most miles of any driver."
+          ],
+          "needs": [
+            "holds_most_miles"
+          ]
+        },
+        "most_deliveries": {
+          "variants": [
+            "They delivered the most loads of any driver."
+          ],
+          "needs": [
+            "holds_most_deliveries"
+          ]
+        },
+        "best_on_time": {
+          "variants": [
+            "All {on_time} of their loads arrived on time, the most of any driver without a late one."
+          ]
+        },
+        "longest": {
+          "variants": [
+            "Their longest haul was the longest anyone ran: {longest_miles} miles.",
+            "Their longest haul was the longest anyone ran: {longest_miles} miles, {longest_cargo} from {longest_origin} to {longest_destination}."
+          ]
+        },
+        "heaviest": {
+          "variants": [
+            "They delivered the heaviest load, {heaviest_weight} pounds.",
+            "They delivered the heaviest load, {heaviest_weight} pounds of {heaviest_cargo}."
+          ]
+        },
+        "firsts": {
+          "by": "firsts",
+          "one": "They made the first delivery on this paper's record into {first_city_a}.",
+          "other": "They made the first delivery on this paper's record into {firsts} cities, {first_city_a} among them."
+        },
+        "new_cities": {
+          "by": "new_cities",
+          "one": "One of their deliveries went to a city that was new to them.",
+          "other": "They delivered to {new_cities} cities that were new to them.",
+          "needs": [
+            "no_firsts"
+          ]
+        },
+        "rare": {
+          "by": "rare_count",
+          "one": "They earned {rare_achievement}, which {rare_holders} {rare_holders|driver holds|drivers hold}.",
+          "other": "They earned {rare_count} rare achievements. The rarest is {rare_achievement}, which {rare_holders} {rare_holders|driver holds|drivers hold}."
+        },
+        "promotion": {
+          "variants": [
+            "They made {title}, level {level}.",
+            "{promo_carrier} promoted them to {title}, level {level}."
+          ]
+        },
+        "mile_mark": {
+          "variants": [
+            "They passed {mile_mark} career miles."
+          ]
+        },
+        "delivery_mark": {
+          "variants": [
+            "They delivered load number {delivery_mark} of their career."
+          ]
+        },
+        "states_mark": {
+          "variants": [
+            "They have now delivered in {states_mark} states."
+          ]
+        },
+        "endorsement": {
+          "variants": [
+            "They earned a new credential: {endorsement}."
+          ]
+        },
+        "truck": {
+          "variants": [
+            "They bought a truck: {truck}."
+          ]
+        },
+        "leased_on": {
+          "variants": [
+            "They leased on with {lease_carrier}."
+          ]
+        },
+        "own_authority": {
+          "variants": [
+            "They got their own authority."
+          ],
+          "needs": [
+            "got_own_authority"
+          ]
+        }
+      }
+    },
+    "carrier_beat": {
+      "section": "carrier_standings",
+      "paragraphs": [
+        [
+          "only",
+          "leader",
+          "second",
+          "third",
+          "loads",
+          "on_time"
+        ]
+      ],
+      "beats": {
+        "only": {
+          "variants": [
+            "{first} was the only carrier with a driver on the road: {first_miles} miles over {first_loads} {first_loads|load|loads}."
+          ],
+          "needs": [
+            "single_carrier"
+          ]
+        },
+        "leader": {
+          "variants": [
+            "{first} ran the most miles {when}: {first_miles}, with {first_drivers} {first_drivers|driver|drivers} on the road.",
+            "{first} led the carriers {when} with {first_miles} miles and {first_drivers} {first_drivers|driver|drivers} on the road."
+          ],
+          "needs": [
+            "several_carriers"
+          ]
+        },
+        "second": {
+          "variants": [
+            "{second} was second with {second_miles} miles, {margin} miles behind."
+          ]
+        },
+        "third": {
+          "variants": [
+            "{third} finished third, {margin_third} miles behind {second}."
+          ]
+        },
+        "loads": {
+          "variants": [
+            "{loads_leader} moved the most loads, {loads_leader_loads}."
+          ]
+        },
+        "on_time": {
+          "variants": [
+            "Among carriers with at least {on_time_floor} loads, {on_time_leader} was on time most often, {on_time_rate} percent."
+          ]
+        }
+      }
+    },
+    "road_and_weather": {
+      "section": "road_report",
+      "paragraphs": [
+        [
+          "weather",
+          "chain",
+          "zones_scales",
+          "zones",
+          "scales",
+          "inspections"
+        ]
+      ],
+      "beats": {
+        "weather": {
+          "variants": [
+            "Drivers met {weather} more than any other weather, on {weather_loads} {weather_loads|load|loads}.",
+            "The weather drivers met most was {weather}, on {weather_loads} {weather_loads|load|loads}."
+          ]
+        },
+        "chain": {
+          "by": "chain",
+          "one": "A chain law covered one load.",
+          "other": "Chain laws covered {chain} loads."
+        },
+        "zones_scales": {
+          "variants": [
+            "Drivers passed {zones} work {zones|zone|zones} and {scales} open {scales|scale|scales}."
+          ]
+        },
+        "zones": {
+          "variants": [
+            "Drivers passed {zones} work {zones|zone|zones}."
+          ],
+          "needs": [
+            "zones_only"
+          ]
+        },
+        "scales": {
+          "variants": [
+            "Drivers passed {scales} open {scales|scale|scales}."
+          ],
+          "needs": [
+            "scales_only"
+          ]
+        },
+        "inspections": {
+          "variants": [
+            "Inspectors found nothing wrong at {inspections} {inspections|inspection|inspections}."
+          ]
+        }
+      }
+    },
+    "blotter": {
+      "section": "blotter",
+      "paragraphs": [
+        [
+          "citations",
+          "out_of_service",
+          "crashes",
+          "claims",
+          "top"
+        ]
+      ],
+      "beats": {
+        "citations": {
+          "variants": [
+            "Troopers wrote {citations} {citations|citation|citations} {when}."
+          ]
+        },
+        "out_of_service": {
+          "variants": [
+            "Inspectors put {out_of_service} {out_of_service|truck|trucks} out of service."
+          ]
+        },
+        "crashes": {
+          "by": "crashes",
+          "one": "Troopers logged one crash on the accident register.",
+          "other": "Troopers logged {crashes} crashes on the accident register."
+        },
+        "claims": {
+          "variants": [
+            "Shippers filed {claims} {claims|claim|claims} for damaged cargo."
+          ]
+        },
+        "top": {
+          "variants": [
+            "{top_driver} picked up the most citations, {top_count}."
+          ]
+        }
+      }
+    }
+  }
+}

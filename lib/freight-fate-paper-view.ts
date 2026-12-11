@@ -18,6 +18,30 @@ export type PaperRenderedStory = {
   link?: { href: string; label: string };
 };
 
+/** One plain article, as renderEdition returns it (lib/freight-fate-paper-articles.ts). */
+export type PaperRenderedArticle = {
+  key: string;
+  section: string;
+  /** Each paragraph's text, with {@driverId} markers. */
+  paragraphs: string[];
+  drivers: PaperDriverName[];
+  /** Ids of the stories the article replaces on the page. */
+  absorbs: string[];
+  link?: { href: string; label: string };
+  /** The writer's name, when a writer's piece prints in place of the plain article. */
+  byline?: string;
+  /** Only in the games admin's answer: how the writer's piece fared. */
+  trial?: PaperTrial;
+};
+
+export type PaperTrial = {
+  writer: string;
+  state: "printed" | "failed" | "stale" | "pulled";
+  /** The plain paragraphs, with {@driverId} markers, when a piece prints over them. */
+  plain?: string[];
+  reasons?: string[];
+};
+
 /** renderEdition's answer, as the site's reads return it. */
 export type PaperEditionData = {
   issue: number;
@@ -40,6 +64,14 @@ export type PaperEditionData = {
     drivers: Array<{ driverId: string; displayName: string; miles: number; deliveries: number }>;
     carriers: Array<{ carrierKey: string; carrier: string; drivers: number; loads: number; miles: number; onTimeRate?: number }>;
   } | null;
+  /** Absent from answers built before the articles existed: those draw as before. */
+  articles?: PaperRenderedArticle[];
+  /** Present when any writer's piece prints. */
+  disclosure?: string;
+  /** The heading the game's reader gives the disclosure. */
+  disclosureTitle?: string;
+  /** Only in the games admin's answer, while the writers are on. */
+  writerMode?: string;
 };
 
 export type PaperIssueListing = {
@@ -86,7 +118,7 @@ export const NEW_HIRES_AS_LIST = 4;
  * hundred stories, so each prints as a list item rather than a heading:
  * moving by heading then goes section to section.
  */
-export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "achievements"]);
+export const LIST_SECTIONS: ReadonlySet<string> = new Set(["driver_news", "firsts", "road_report", "blotter", "achievements"]);
 
 export type PaperViewTable = {
   id: string;
@@ -100,9 +132,26 @@ export type PaperViewTable = {
   }>;
 };
 
+/** A section's article: paragraphs right after its heading, then the release notes link if any. */
+export type PaperViewArticle = {
+  paragraphs: PaperTextSegment[][];
+  link?: { href: string; label: string };
+  /** The writer's name, printed before the paragraphs. */
+  byline?: string;
+  /** The games admin's preview only. */
+  trial?: {
+    writer: string;
+    state: PaperTrial["state"];
+    plain?: PaperTextSegment[][];
+    reasons?: string[];
+  };
+};
+
 export type PaperViewSection = {
   key: string;
   heading: string;
+  /** Printed before the section's table or stories. */
+  article?: PaperViewArticle;
   stories: PaperViewStory[];
   table?: PaperViewTable;
   /** Since Monday's standings, after its paragraph. */
@@ -125,6 +174,10 @@ export type PaperView = {
   lastDay: PaperDay;
   sections: PaperViewSection[];
   backPage: { heading: string; pieces: Array<{ id: string; title: string; body: string[] }> } | null;
+  /** The line saying the writers are made up, when any writer's piece prints. */
+  disclosure?: string;
+  /** Its heading in the game's reader; the page prints none. */
+  disclosureTitle?: string;
 };
 
 // --- Eastern dates ---
@@ -334,6 +387,36 @@ export const PAPER_HREF = "/freight-fate/news";
 export const PAPER_ARCHIVE_HREF = "/freight-fate/news/archive";
 export const PAPER_PAGE_SIZE = 20;
 
+/**
+ * An article's paragraphs as segments, each driver linked only the first time
+ * the article names them, across all its paragraphs.
+ */
+export function articleView(article: PaperRenderedArticle): PaperViewArticle {
+  const linkedOnce = (texts: string[]) => {
+    const linked = new Set<string>();
+    return texts.map((text) => paperTextSegments(text, article.drivers).map((segment) => {
+      if ("text" in segment) return segment;
+      if (linked.has(segment.driverId)) return { text: segment.displayName };
+      linked.add(segment.driverId);
+      return segment;
+    }));
+  };
+  const trial = article.trial;
+  return {
+    paragraphs: linkedOnce(article.paragraphs),
+    ...(article.link ? { link: article.link } : {}),
+    ...(article.byline ? { byline: article.byline } : {}),
+    ...(trial ? {
+      trial: {
+        writer: trial.writer,
+        state: trial.state,
+        ...(trial.plain ? { plain: linkedOnce(trial.plain) } : {}),
+        ...(trial.reasons ? { reasons: trial.reasons } : {}),
+      },
+    } : {}),
+  };
+}
+
 // --- The view ---
 
 function viewStory(story: PaperRenderedStory): PaperViewStory {
@@ -368,11 +451,21 @@ export function buildPaperView(
     });
   }
 
+  // An article prints under its section's heading and takes the place of the
+  // stories it covers. One article per section; a second is ignored.
+  const articles = new Map<string, PaperViewArticle>();
+  for (const article of edition.articles ?? []) {
+    if (!articles.has(article.section)) articles.set(article.section, articleView(article));
+  }
+  const absorbed = new Set((edition.articles ?? []).flatMap((article) => article.absorbs));
+
   // Sections the chrome does not know yet go last, in the order they came.
   const order = [...chrome.sectionOrder, ...Object.keys(edition.sections).filter((key) => !chrome.sectionOrder.includes(key))];
   for (const key of order) {
     const heading = edition.sections[key];
     if (heading === undefined || key === "back_page") continue;
+    const article = articles.get(key);
+    const withArticle = article ? { article } : {};
     if (key === "records") {
       if (edition.records.length > 0) {
         sections.push({
@@ -394,22 +487,27 @@ export function buildPaperView(
       continue;
     }
     if (key === "carrier_standings") {
-      if (edition.standings.length > 0) {
+      if (edition.standings.length > 0 || article) {
         sections.push({
-          key, heading, stories: [],
-          table: {
-            id: "paper-standings-caption",
-            caption: chrome.standings.caption,
-            columns: chrome.standings.columns,
-            rows: edition.standings.map(carrierRow),
-          },
+          key, heading, ...withArticle, stories: [],
+          ...(edition.standings.length > 0 ? {
+            table: {
+              id: "paper-standings-caption",
+              caption: chrome.standings.caption,
+              columns: chrome.standings.columns,
+              rows: edition.standings.map(carrierRow),
+            },
+          } : {}),
         });
       }
       continue;
     }
-    const stories: PaperViewStory[] = edition.stories.filter((story) => story.section === key)
+    const stories: PaperViewStory[] = edition.stories
+      .filter((story) => story.section === key && !absorbed.has(story.id))
       .map((story) => viewStory(story));
-    if (stories.length > 0) sections.push({ key, heading, stories, ...(LIST_SECTIONS.has(key) ? { asList: true } : {}) });
+    if (stories.length > 0 || article) {
+      sections.push({ key, heading, ...withArticle, stories, ...(LIST_SECTIONS.has(key) ? { asList: true } : {}) });
+    }
   }
 
   const { firstDay, lastDay } = paperPeriodDays(edition.periodStart, edition.periodEnd);
@@ -425,6 +523,8 @@ export function buildPaperView(
         pieces: edition.backPage.map((piece) => ({ id: piece.id, title: `${piece.kindLabel}: ${piece.title}`, body: piece.body })),
       }
       : null,
+    ...(edition.disclosure ? { disclosure: edition.disclosure } : {}),
+    ...(edition.disclosure && edition.disclosureTitle ? { disclosureTitle: edition.disclosureTitle } : {}),
   };
 }
 

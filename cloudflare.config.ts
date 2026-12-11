@@ -70,6 +70,11 @@ export default defineConfig(({ mode }) => {
           exportName: "GameRooms",
         }),
 
+        // Workers AI, for the paper's writers. Only the signed endpoint
+        // app/api/freight-fate/news/write calls it. No `dev.remote`: a local
+        // run has no model, so it can never spend the account's allowance.
+        AI: bindings.ai(),
+
         // Plain, non-secret runtime values.
         // The site reads VERCEL_ENV for robots.txt (only "production" is
         // indexed) and the visit counter's bucket.
