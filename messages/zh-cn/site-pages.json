@@ -1,0 +1,174 @@
+{
+  "about.title": {
+    "en": "About",
+    "t": "关于"
+  },
+  "about.who": {
+    "en": "Welcome to the digital domain of Joshua Tubbs. Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "欢迎来到 Joshua Tubbs 的数字小天地。Joshua Tubbs 是一名 <youtube>YouTube 视频作者</youtube>和 <twitch>Twitch 主播</twitch>，偶尔还会<stories>写点故事</stories>。"
+  },
+  "about.platforms": {
+    "en": "You can also find him on these platforms:",
+    "t": "你也可以在这些平台上找到他："
+  },
+  "gameMods.title": {
+    "en": "Game Mods",
+    "t": "游戏模组"
+  },
+  "gameMods.intro": {
+    "en": "Mods that change existing games, including Eurofly Enhanced Mod.",
+    "t": "修改现有游戏的模组，包括 Eurofly Enhanced Mod。"
+  },
+  "gameMods.eurofly": {
+    "en": "Changes Eurofly's menu voice, alerts, reverser tone, and aircraft-system text.",
+    "t": "更改 Eurofly 的菜单语音、警报、反推提示音和飞机系统文字。"
+  },
+  "eurofly.intro": {
+    "en": "Are you tired of some of the audio and string choices that were made in the base download of <eurofly>Eurofly</eurofly>, the number one arcade flight simulator for the blind? You are not alone. Eurofly Enhanced Mod changes a number of the default audio and strings to be more realistic.",
+    "t": "<eurofly>Eurofly</eurofly> 是面向盲人的头号街机飞行模拟游戏。你是不是对它基础版里的一些声音和文字不太满意？不只你一个人这么想。Eurofly Enhanced Mod 更改了不少默认的声音和文字，让它们更贴近真实。"
+  },
+  "eurofly.highlights": {
+    "en": "Feature highlights",
+    "t": "主要功能"
+  },
+  "eurofly.feature.1": {
+    "en": "Changed the menu files to use a different voice.",
+    "t": "菜单文件换用了另一种语音。"
+  },
+  "eurofly.feature.2": {
+    "en": "Removed the reverser tone.",
+    "t": "去掉了反推提示音。"
+  },
+  "eurofly.feature.3": {
+    "en": "Changed a number of alerts to be less verbose.",
+    "t": "一些警报变得更简短。"
+  },
+  "eurofly.feature.4": {
+    "en": "Changed aircraft-related strings to better reflect real world aircraft systems.",
+    "t": "与飞机有关的文字更贴近真实的飞机系统。"
+  },
+  "eurofly.changelog": {
+    "en": "Changelog",
+    "t": "更新记录"
+  },
+  "eurofly.changelogBody": {
+    "en": "In this recovered backup, the old tasks folder used for translation was removed. Most of those tasks have been added to the English version of the game. A number of tasks in the main campaign still contain typos, but the mod is available again for those who missed the original release.",
+    "t": "在这份找回的备份里，以前用于翻译的旧任务文件夹已经删除。其中大部分任务已加入游戏的英文版。主线战役里还有一些任务存在错别字，但这个模组重新提供了，错过最初发布的人可以下载。"
+  },
+  "eurofly.download": {
+    "en": "Download",
+    "t": "下载"
+  },
+  "eurofly.downloadLink": {
+    "en": "Download Eurofly Enhanced Mod V1.4",
+    "t": "下载 Eurofly Enhanced Mod V1.4"
+  },
+  "playlists.title": {
+    "en": "Playlists",
+    "t": "歌单"
+  },
+  "playlists.intro": {
+    "en": "Spotify playlists I want to share, including personal favorites, LastFM-generated listening snapshots, and selected collaborations.",
+    "t": "我想分享的 Spotify 歌单：个人最爱、LastFM 生成的收听快照，以及一些合作歌单。"
+  },
+  "playlists.updatesIntro": {
+    "en": "Songs recently added to the Spotify playlists shared on this page.",
+    "t": "最近加入本页 Spotify 歌单的歌曲。"
+  },
+  "playlists.open": {
+    "en": "Open <name>{title}</name> on Spotify",
+    "t": "在 Spotify 上打开 <name>{title}</name>"
+  },
+  "playlists.embedTitle": {
+    "en": "{title} Spotify playlist",
+    "t": "Spotify 歌单 {title}"
+  },
+  "playlists.snapshots.title": {
+    "en": "Short-window charts",
+    "t": "短期榜单"
+  },
+  "playlists.snapshots.intro": {
+    "en": "These rotate more often, so they are linked separately instead of taking over the page with several similar embeds.",
+    "t": "这些歌单更新得更频繁，所以单独给出链接，而不是在页面上放一堆相似的播放器。"
+  },
+  "whatsNew.title": {
+    "en": "What's New",
+    "t": "最新动态"
+  },
+  "whatsNew.description": {
+    "en": "Announcements and recent activity across the site, the games, and the featured projects.",
+    "t": "本站、游戏和精选项目的公告与近期动态。"
+  },
+  "whatsNew.intro": {
+    "en": "What changed lately: announcements for the site and its games, followed by public activity from the featured project repositories.",
+    "t": "最近的变化：先是本站和游戏的公告，然后是精选项目仓库里的公开动态。"
+  },
+  "whatsNew.feed": {
+    "en": "Prefer a feed reader? <feed>Subscribe to the What's New RSS feed</feed>.",
+    "t": "更喜欢用订阅阅读器？<feed>订阅最新动态的 RSS 源（英文）</feed>。"
+  },
+  "whatsNew.announcements": {
+    "en": "Announcements",
+    "t": "公告"
+  },
+  "whatsNew.older": {
+    "en": "Older announcements ({count})",
+    "t": "更早的公告（{count}）"
+  },
+  "whatsNew.repos.title": {
+    "en": "From the repositories",
+    "t": "来自代码仓库"
+  },
+  "whatsNew.repos.intro": {
+    "en": "Releases and commits from the featured project repositories — the same feed the homepage follows.",
+    "t": "精选项目仓库里的版本发布和提交，和首页关注的是同一个动态源。"
+  },
+  "playlist.3nDfYlTVy4D1jmxrQfelKS": {
+    "en": "The real trucker-song references behind Freight Fate achievements, ordered by Spotify popularity.",
+    "t": "Freight Fate 成就里提到的真实卡车司机歌曲，按 Spotify 热度排序。"
+  },
+  "playlist.0WcVpFqMZoLyXWsQRu1is5": {
+    "en": "A playlist for underground country discoveries and favorites.",
+    "t": "一个收录地下乡村音乐新发现和心头好的歌单。"
+  },
+  "playlist.51EbaH9V4D4wdOANgUdrSA": {
+    "en": "A LastFM-generated snapshot of my high school-era listening history.",
+    "t": "LastFM 生成的快照，记录我高中时期听的歌。"
+  },
+  "playlist.3BOXda0s6NOkJn7F3Hy8FJ": {
+    "en": "A LastFM-generated playlist covering my college-years top tracks.",
+    "t": "LastFM 生成的歌单，收录我大学时期听得最多的歌。"
+  },
+  "playlist.4IaGadLelNoV74kraVC2fg": {
+    "en": "A longer-window LastFM playlist for the past year of listening.",
+    "t": "时间跨度更长的 LastFM 歌单，收录过去一年听的歌。"
+  },
+  "playlist.04ZdQaaTb50pt8yI6gTKuB": {
+    "en": "My personal country favorites playlist.",
+    "t": "我个人最爱的乡村音乐歌单。"
+  },
+  "playlist.0T4QH6Cb3FgvBnwyRAsReP": {
+    "en": "A personal favorites playlist with a wider mix of styles.",
+    "t": "风格更杂的个人最爱歌单。"
+  },
+  "playlist.5Q4oUBSzxuTBFEheV1V6lL": {
+    "en": "My playlist for favorite cover versions.",
+    "t": "我最喜欢的翻唱歌单。"
+  },
+  "playlist.1Q2GN18r7TIGjvzlFdDVOx": {
+    "en": "My role reversal / vanilla femdom playlist.",
+    "t": "我的角色互换 / 轻度女主导歌单。"
+  },
+  "playlist.31BThqfdbj6F6fYsfTMc9A": {
+    "en": "A weekly LastFM track chart snapshot.",
+    "t": "LastFM 每周歌曲榜快照。"
+  },
+  "playlist.0b57pSlgQ07vgfOLFWYUw2": {
+    "en": "A short-window LastFM snapshot for the past 30 days.",
+    "t": "LastFM 短期快照：过去 30 天。"
+  },
+  "playlist.4ze8nETp2sFK08RTTpkYmp": {
+    "en": "A current-week LastFM snapshot for the past 7 days.",
+    "t": "LastFM 本周快照：过去 7 天。"
+  }
+}

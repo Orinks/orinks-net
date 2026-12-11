@@ -6,7 +6,29 @@ import { LOCALES, isTranslatedLocale, type Locale } from "@/lib/i18n/locales";
  * page joins the translated site by adding its `app/[lang]/` route, its
  * message files, and its address here.
  */
-export const TRANSLATED_PAGES = ["/", "/freight-fate", "/freight-fate/downloads"] as const;
+export const TRANSLATED_PAGES = [
+  "/",
+  "/freight-fate",
+  "/freight-fate/downloads",
+  "/about",
+  "/projects",
+  "/game-mods",
+  "/eurofly-enhanced-mod",
+  "/playlists",
+  "/whats-new",
+  "/accessiweather",
+  "/accessiweather/downloads",
+  "/portkeydrop",
+  "/portkeydrop/downloads",
+  "/station-scout",
+  "/station-scout/downloads",
+  "/accessiclock",
+  "/accessiclock/downloads",
+  "/accessisky",
+  "/accessisky/downloads",
+  "/spectra",
+  "/spectra/downloads",
+] as const;
 
 export type TranslatedPage = (typeof TRANSLATED_PAGES)[number];
 

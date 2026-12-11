@@ -51,7 +51,8 @@ describe("addresses", () => {
       href: "/pt-br/freight-fate/downloads#soundtrack",
       english: false,
     });
-    expect(localeHref("es", "/about")).toEqual({ href: "/about", english: true });
+    // Admin pages stay English.
+    expect(localeHref("es", "/freight-fate/review-stations")).toEqual({ href: "/freight-fate/review-stations", english: true });
     expect(localeHref("es", "https://github.com/Orinks")).toEqual({ href: "https://github.com/Orinks", english: false });
     expect(localeHref("en", "/about")).toEqual({ href: "/about", english: false });
   });
