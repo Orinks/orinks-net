@@ -15,6 +15,9 @@ for (const path of [
   "/ja",
   "/ja/freight-fate/downloads",
   "/zh-cn/freight-fate",
+  "/es/freight-fate/drivers",
+  "/ja/freight-fate/updates",
+  "/fr/freight-fate/drivers/missing-driver-1234",
 ]) {
   test(`${path} has no automated WCAG A/AA violations`, async ({ page }) => {
     await page.goto(path);
@@ -39,6 +42,12 @@ test("updates and unavailable routes use ordinary SSR semantics without chatter"
   await expect(page).toHaveTitle(/Freight Fate Profile Unavailable/);
   await expect(page.getByRole("heading", { level: 1, name: "Freight Fate Profile Unavailable" })).toBeVisible();
   await expect(page.locator("main")).not.toContainText("missing-driver-1234");
+
+  await page.goto("/ja/freight-fate/drivers/missing-driver-1234");
+  await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+  await expect(page.locator("main")).not.toContainText("missing-driver-1234");
+  expect(await page.title()).not.toContain("missing-driver-1234");
+  await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
 });
 
 test("private-like and malformed profile URLs have identical non-leaking output", async ({ page }) => {

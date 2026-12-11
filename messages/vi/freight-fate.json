@@ -66,17 +66,5 @@
   "links.paper": {
     "en": "{paper}, the weekly driver newspaper",
     "t": "{paper}, tờ báo hằng tuần của các tài xế"
-  },
-  "live.title": {
-    "en": "Drivers",
-    "t": "Tài xế"
-  },
-  "live.drivers": {
-    "en": "Driver directory",
-    "t": "Danh bạ tài xế"
-  },
-  "live.updates": {
-    "en": "Freight Fate updates",
-    "t": "Tin mới về Freight Fate"
   }
 }

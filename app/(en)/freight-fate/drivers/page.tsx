@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { PageHeader } from "@/components/PageHeader";
-import { FreightFateDriverDirectory } from "@/components/FreightFateDriverDirectory";
-import { paperLink } from "@/lib/freight-fate-paper-page";
+import { DriverDirectoryPage } from "@/components/FreightFateDriverPages";
+import { languageAlternates } from "@/lib/i18n/pages";
+import { getTranslator } from "@/lib/i18n/messages";
 
-export const metadata: Metadata = { title: "Freight Fate Driver Directory" };
+export const metadata: Metadata = {
+  title: getTranslator("en", "ff-drivers")("directory.metaTitle"),
+  alternates: languageAlternates("/freight-fate/drivers"),
+};
 
 // Rendered per request. The data under it is still a one-minute snapshot
 // (getFreightFateDriverDirectorySnapshot, with its freshness guard), so this
@@ -15,17 +18,5 @@ export const metadata: Metadata = { title: "Freight Fate Driver Directory" };
 export const dynamic = "force-dynamic";
 
 export default async function FreightFateDriversPage() {
-  const paper = await paperLink();
-  return (
-    <div className="space-y-8">
-      <PageHeader
-        title="Driver directory"
-        intro="Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty."
-      />
-      <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold prose-li:my-1">
-        {paper ? <p><a href={paper.href}>{paper.label}</a></p> : null}
-        <FreightFateDriverDirectory />
-      </div>
-    </div>
-  );
+  return <DriverDirectoryPage />;
 }

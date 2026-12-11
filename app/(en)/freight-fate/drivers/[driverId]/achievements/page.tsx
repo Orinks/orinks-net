@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DriverProfileView, parseAchievementCursor, safeProfile } from "../profile-view";
+import { DriverProfileView, parseAchievementCursor, profileMetadata } from "../profile-view";
 
 type Props = {
   params: Promise<{ driverId: string }>;
@@ -7,8 +7,7 @@ type Props = {
 };
 
 export async function generateMetadata({ params }: Pick<Props, "params">): Promise<Metadata> {
-  const profile = await safeProfile((await params).driverId);
-  return profile ? { title: `Achievements for ${profile.driver.displayName}` } : { title: "Freight Fate Profile Unavailable" };
+  return profileMetadata((await params).driverId, "achievements");
 }
 
 export default async function Page({ params, searchParams }: Props) {

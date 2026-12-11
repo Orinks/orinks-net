@@ -15,8 +15,5 @@
   "links.suggestStation": "Suggest a radio station",
   "links.github": "GitHub repository",
   "links.issues": "Report an issue",
-  "links.paper": "{paper}, the weekly driver newspaper",
-  "live.title": "Drivers",
-  "live.drivers": "Driver directory",
-  "live.updates": "Freight Fate updates"
+  "links.paper": "{paper}, the weekly driver newspaper"
 }

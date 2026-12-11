@@ -1,0 +1,618 @@
+{
+  "directory.metaTitle": {
+    "en": "Freight Fate Driver Directory",
+    "t": "Справочник водителей Freight Fate"
+  },
+  "directory.title": {
+    "en": "Driver directory",
+    "t": "Справочник водителей"
+  },
+  "directory.intro": {
+    "en": "Every Freight Fate driver with a public profile, whether they are on duty right now or not, and when each was last on duty.",
+    "t": "Все водители Freight Fate с открытым профилем, в рейсе они сейчас или нет, и когда каждый последний раз был в рейсе."
+  },
+  "directory.unreachable": {
+    "en": "We can't show the driver directory right now. This doesn't affect your game or your driver profile. Check back in a few minutes.",
+    "t": "Сейчас не получается показать справочник водителей. На вашу игру и профиль водителя это не влияет. Загляните через несколько минут."
+  },
+  "directory.notAvailable": {
+    "en": "The driver directory is not available on this site.",
+    "t": "Справочник водителей на этом сайте недоступен."
+  },
+  "directory.empty": {
+    "en": "No drivers have a public profile yet.",
+    "t": "Пока ни у одного водителя нет открытого профиля."
+  },
+  "directory.noneOnDuty": {
+    "en": "None are on duty right now.",
+    "t": "Сейчас никого нет в рейсе."
+  },
+  "directory.listLabel": {
+    "en": "Driver directory",
+    "t": "Справочник водителей"
+  },
+  "updates.metaTitle": {
+    "en": "Freight Fate Updates",
+    "t": "Новости Freight Fate"
+  },
+  "updates.title": {
+    "en": "Freight Fate Updates",
+    "t": "Новости Freight Fate"
+  },
+  "updates.heading": {
+    "en": "Freight Fate updates",
+    "t": "Новости Freight Fate"
+  },
+  "updates.compactHeading": {
+    "en": "Driver updates",
+    "t": "Новости водителей"
+  },
+  "updates.show": {
+    "en": "Show recent updates",
+    "t": "Показать последние новости"
+  },
+  "updates.unavailable": {
+    "en": "Freight Fate updates are temporarily unavailable.",
+    "t": "Новости Freight Fate временно недоступны."
+  },
+  "updates.none": {
+    "en": "No Freight Fate updates yet.",
+    "t": "Новостей Freight Fate пока нет."
+  },
+  "updates.paginationLabel": {
+    "en": "Updates pagination",
+    "t": "Страницы новостей"
+  },
+  "updates.backNewest": {
+    "en": "Back to newest updates",
+    "t": "К самым новым новостям"
+  },
+  "updates.older": {
+    "en": "Older updates",
+    "t": "Более ранние новости"
+  },
+  "updates.viewAll": {
+    "en": "View all Freight Fate updates",
+    "t": "Все новости Freight Fate"
+  },
+  "updates.itemHeading": {
+    "en": "<driver>{name}</driver>: {event}",
+    "t": "<driver>{name}</driver>: {event}"
+  },
+  "event.delivery_completed": {
+    "en": "Delivery completed",
+    "t": "Доставка выполнена"
+  },
+  "event.achievement_earned": {
+    "en": "Achievement earned",
+    "t": "Получено достижение"
+  },
+  "event.career_milestone": {
+    "en": "Career milestone",
+    "t": "Веха карьеры"
+  },
+  "profile.metaTitle": {
+    "en": "{name} - Freight Fate Driver",
+    "t": "{name} - водитель Freight Fate"
+  },
+  "profile.metaAchievements": {
+    "en": "Achievements for {name}",
+    "t": "Достижения: {name}"
+  },
+  "profile.metaPlaces": {
+    "en": "Places visited by {name}",
+    "t": "Посещённые места: {name}"
+  },
+  "profile.metaJournal": {
+    "en": "Road Journal for {name}",
+    "t": "Путевой журнал: {name}"
+  },
+  "profile.unavailable": {
+    "en": "Freight Fate Profile Unavailable",
+    "t": "Профиль Freight Fate недоступен"
+  },
+  "profile.navLabel": {
+    "en": "Freight Fate profile sections",
+    "t": "Разделы профиля Freight Fate"
+  },
+  "profile.nav.overview": {
+    "en": "Profile overview",
+    "t": "Обзор профиля"
+  },
+  "profile.nav.roadJournal": {
+    "en": "Road journal",
+    "t": "Путевой журнал"
+  },
+  "profile.nav.achievements": {
+    "en": "Achievements",
+    "t": "Достижения"
+  },
+  "profile.nav.places": {
+    "en": "Places visited",
+    "t": "Посещённые места"
+  },
+  "profile.sharingOn": {
+    "en": "Profile sharing is on.",
+    "t": "Открытый профиль включён."
+  },
+  "profile.careerHeading": {
+    "en": "Current career",
+    "t": "Текущая карьера"
+  },
+  "profile.careerName": {
+    "en": "Career name",
+    "t": "Название карьеры"
+  },
+  "profile.careerStatus": {
+    "en": "Career status",
+    "t": "Состояние карьеры"
+  },
+  "profile.careerEnded": {
+    "en": "Ended. The CDL is disqualified for life; this is the last career on record.",
+    "t": "Окончена. Права CDL отозваны пожизненно; это последняя карьера в записях."
+  },
+  "profile.employment": {
+    "en": "Employment",
+    "t": "Занятость"
+  },
+  "profile.employment.company_driver": {
+    "en": "Company driver",
+    "t": "Штатный водитель"
+  },
+  "profile.employment.leased_owner_operator": {
+    "en": "Leased-on owner-operator",
+    "t": "Водитель-собственник по договору с перевозчиком"
+  },
+  "profile.employment.independent_authority": {
+    "en": "Own authority",
+    "t": "Самостоятельный перевозчик"
+  },
+  "profile.employment.owner_operator": {
+    "en": "Owner-operator",
+    "t": "Водитель-собственник"
+  },
+  "profile.employment.companyFor": {
+    "en": "Company driver for {carrier}",
+    "t": "Штатный водитель, перевозчик: {carrier}"
+  },
+  "profile.employment.leasedWith": {
+    "en": "Leased-on owner-operator with {carrier}",
+    "t": "Водитель-собственник по договору с перевозчиком {carrier}"
+  },
+  "profile.carrier": {
+    "en": "Carrier",
+    "t": "Перевозчик"
+  },
+  "profile.driverLevel": {
+    "en": "Driver level",
+    "t": "Уровень водителя"
+  },
+  "profile.careerTitle": {
+    "en": "Career title",
+    "t": "Звание в карьере"
+  },
+  "profile.levelDriver": {
+    "en": "Level {level} driver",
+    "t": "Водитель уровня {level}"
+  },
+  "profile.tractor": {
+    "en": "Tractor",
+    "t": "Тягач"
+  },
+  "profile.tractorAssigned": {
+    "en": "{truck} (carrier-assigned)",
+    "t": "{truck} (выдан перевозчиком)"
+  },
+  "profile.tractorOwned": {
+    "en": "{truck} (owned)",
+    "t": "{truck} (собственный)"
+  },
+  "profile.fleetTier": {
+    "en": "Carrier fleet tier",
+    "t": "Уровень автопарка перевозчика"
+  },
+  "profile.noCareer": {
+    "en": "No current career has been shared yet.",
+    "t": "Текущей карьерой пока не поделились."
+  },
+  "profile.statusOnDuty": {
+    "en": "<label>Status:</label> On duty. <line>{presence}</line> Updated <time>{when}</time>.",
+    "t": "<label>Статус:</label> В рейсе. <line>{presence}</line> Обновлено <time>{when}</time>."
+  },
+  "profile.statusOffDuty": {
+    "en": "<label>Status:</label> Off duty.",
+    "t": "<label>Статус:</label> Не в рейсе."
+  },
+  "profile.resumeHeading": {
+    "en": "Current career resume",
+    "t": "Итоги текущей карьеры"
+  },
+  "profile.noResume": {
+    "en": "No current career resume has been shared yet.",
+    "t": "Итогами текущей карьеры пока не поделились."
+  },
+  "profile.deliveries": {
+    "en": "Lifetime deliveries",
+    "t": "Всего доставок"
+  },
+  "profile.miles": {
+    "en": "Lifetime miles",
+    "t": "Всего миль"
+  },
+  "profile.onTime": {
+    "en": "On-time percentage",
+    "t": "Доля доставок вовремя"
+  },
+  "profile.damageFree": {
+    "en": "Damage-free percentage",
+    "t": "Доля доставок без повреждений"
+  },
+  "profile.safetyRecord": {
+    "en": "Safety record",
+    "t": "Нарушения и происшествия"
+  },
+  "profile.statesVisited": {
+    "en": "States visited",
+    "t": "Штатов посещено"
+  },
+  "profile.citiesVisited": {
+    "en": "Cities visited",
+    "t": "Городов посещено"
+  },
+  "profile.longestHaul": {
+    "en": "Longest haul",
+    "t": "Самый длинный рейс"
+  },
+  "profile.earnings": {
+    "en": "Lifetime career earnings",
+    "t": "Заработано за карьеру"
+  },
+  "profile.netWorth": {
+    "en": "Net worth",
+    "t": "Чистые активы"
+  },
+  "profile.reputation": {
+    "en": "Reputation",
+    "t": "Репутация"
+  },
+  "profile.reputationValue": {
+    "en": "{value} out of 100",
+    "t": "{value} из 100"
+  },
+  "profile.endorsements": {
+    "en": "Endorsements",
+    "t": "Отметки в правах"
+  },
+  "profile.noneYet": {
+    "en": "None yet",
+    "t": "Пока нет"
+  },
+  "profile.listSeparator": {
+    "en": ", ",
+    "t": ", "
+  },
+  "profile.achievementsHeading": {
+    "en": "Achievements",
+    "t": "Достижения"
+  },
+  "profile.category": {
+    "en": "<label>Category:</label> <value>{category}</value>",
+    "t": "<label>Категория:</label> <value>{category}</value>"
+  },
+  "profile.earned": {
+    "en": "Earned <time>{when}</time>.",
+    "t": "Получено <time>{when}</time>."
+  },
+  "profile.unlocked": {
+    "en": "Unlocked.",
+    "t": "Открыто."
+  },
+  "profile.unlockedEarned": {
+    "en": "Unlocked. Earned <time>{when}</time>.",
+    "t": "Открыто. Получено <time>{when}</time>."
+  },
+  "profile.viewAllAchievements": {
+    "en": "<link>View all achievements</link>.",
+    "t": "<link>Все достижения</link>."
+  },
+  "profile.noAchievements": {
+    "en": "No achievements yet.",
+    "t": "Достижений пока нет."
+  },
+  "profile.achievementsPagination": {
+    "en": "Achievements pagination",
+    "t": "Страницы достижений"
+  },
+  "profile.achievementsBack": {
+    "en": "Back to newest achievements",
+    "t": "К самым новым достижениям"
+  },
+  "profile.achievementsOlder": {
+    "en": "Older achievements",
+    "t": "Более ранние достижения"
+  },
+  "profile.journalHeading": {
+    "en": "Road journal",
+    "t": "Путевой журнал"
+  },
+  "profile.viewJournal": {
+    "en": "<link>View the full road journal</link>.",
+    "t": "<link>Весь путевой журнал</link>."
+  },
+  "profile.noJournal": {
+    "en": "No road-journal entries yet.",
+    "t": "В путевом журнале пока нет записей."
+  },
+  "profile.newestFirst": {
+    "en": "Newest entries first.",
+    "t": "Сначала самые новые записи."
+  },
+  "profile.journalPagination": {
+    "en": "Road journal pagination",
+    "t": "Страницы путевого журнала"
+  },
+  "profile.journalBack": {
+    "en": "Back to newest road-journal entries",
+    "t": "К самым новым записям журнала"
+  },
+  "profile.journalOlder": {
+    "en": "Older road-journal entries",
+    "t": "Более ранние записи журнала"
+  },
+  "profile.placesHeading": {
+    "en": "Places visited",
+    "t": "Посещённые места"
+  },
+  "profile.placesLater": {
+    "en": "The list appears the next time this career is backed up.",
+    "t": "Список появится при следующей резервной копии этой карьеры."
+  },
+  "profile.noDeliveries": {
+    "en": "No deliveries yet.",
+    "t": "Доставок пока нет."
+  },
+  "profile.viewAllUpdates": {
+    "en": "<link>View all Freight Fate updates</link>.",
+    "t": "<link>Все новости Freight Fate</link>."
+  },
+  "directory.profiles#one": {
+    "en": "{count} driver has a public profile.",
+    "t": "Открытый профиль у {count} водителя."
+  },
+  "directory.profiles#few": {
+    "en": "{count} drivers have a public profile.",
+    "t": "Открытый профиль у {count} водителей."
+  },
+  "directory.profiles#many": {
+    "en": "{count} drivers have a public profile.",
+    "t": "Открытый профиль у {count} водителей."
+  },
+  "directory.profiles#other": {
+    "en": "{count} drivers have a public profile.",
+    "t": "Открытый профиль у {count} водителя."
+  },
+  "directory.profilesMore#one": {
+    "en": "More than {count} driver has a public profile. This is the one most recently on duty.",
+    "t": "Открытый профиль больше чем у {count} водителя. Здесь те, кто был в рейсе позже всех."
+  },
+  "directory.profilesMore#few": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Открытый профиль больше чем у {count} водителей. Здесь {count}, кто был в рейсе позже всех."
+  },
+  "directory.profilesMore#many": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Открытый профиль больше чем у {count} водителей. Здесь {count}, кто был в рейсе позже всех."
+  },
+  "directory.profilesMore#other": {
+    "en": "More than {count} drivers have a public profile. These are the {count} most recently on duty.",
+    "t": "Открытый профиль больше чем у {count} водителя. Здесь {count}, кто был в рейсе позже всех."
+  },
+  "directory.onDuty#one": {
+    "en": "{count} is on duty right now.",
+    "t": "Сейчас в рейсе {count}."
+  },
+  "directory.onDuty#few": {
+    "en": "{count} are on duty right now.",
+    "t": "Сейчас в рейсе {count}."
+  },
+  "directory.onDuty#many": {
+    "en": "{count} are on duty right now.",
+    "t": "Сейчас в рейсе {count}."
+  },
+  "directory.onDuty#other": {
+    "en": "{count} are on duty right now.",
+    "t": "Сейчас в рейсе {count}."
+  },
+  "profile.longestHaulMiles#one": {
+    "en": "{count} mile",
+    "t": "{count} миля"
+  },
+  "profile.longestHaulMiles#few": {
+    "en": "{count} miles",
+    "t": "{count} мили"
+  },
+  "profile.longestHaulMiles#many": {
+    "en": "{count} miles",
+    "t": "{count} миль"
+  },
+  "profile.longestHaulMiles#other": {
+    "en": "{count} miles",
+    "t": "{count} мили"
+  },
+  "profile.dollars#one": {
+    "en": "{count} dollar",
+    "t": "{count} доллар"
+  },
+  "profile.dollars#few": {
+    "en": "{count} dollars",
+    "t": "{count} доллара"
+  },
+  "profile.dollars#many": {
+    "en": "{count} dollars",
+    "t": "{count} долларов"
+  },
+  "profile.dollars#other": {
+    "en": "{count} dollars",
+    "t": "{count} доллара"
+  },
+  "safety.citations#one": {
+    "en": "{count} citation",
+    "t": "{count} штраф"
+  },
+  "safety.citations#few": {
+    "en": "{count} citations",
+    "t": "{count} штрафа"
+  },
+  "safety.citations#many": {
+    "en": "{count} citations",
+    "t": "{count} штрафов"
+  },
+  "safety.citations#other": {
+    "en": "{count} citations",
+    "t": "{count} штрафа"
+  },
+  "safety.serious#one": {
+    "en": "{count} serious violation",
+    "t": "{count} серьёзное нарушение"
+  },
+  "safety.serious#few": {
+    "en": "{count} serious violations",
+    "t": "{count} серьёзных нарушения"
+  },
+  "safety.serious#many": {
+    "en": "{count} serious violations",
+    "t": "{count} серьёзных нарушений"
+  },
+  "safety.serious#other": {
+    "en": "{count} serious violations",
+    "t": "{count} серьёзного нарушения"
+  },
+  "safety.major#one": {
+    "en": "{count} major offense",
+    "t": "{count} грубое нарушение"
+  },
+  "safety.major#few": {
+    "en": "{count} major offenses",
+    "t": "{count} грубых нарушения"
+  },
+  "safety.major#many": {
+    "en": "{count} major offenses",
+    "t": "{count} грубых нарушений"
+  },
+  "safety.major#other": {
+    "en": "{count} major offenses",
+    "t": "{count} грубого нарушения"
+  },
+  "safety.outOfService#one": {
+    "en": "{count} out-of-service order",
+    "t": "{count} запрет на движение"
+  },
+  "safety.outOfService#few": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} запрета на движение"
+  },
+  "safety.outOfService#many": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} запретов на движение"
+  },
+  "safety.outOfService#other": {
+    "en": "{count} out-of-service orders",
+    "t": "{count} запрета на движение"
+  },
+  "safety.crashes#one": {
+    "en": "{count} crash",
+    "t": "{count} авария"
+  },
+  "safety.crashes#few": {
+    "en": "{count} crashes",
+    "t": "{count} аварии"
+  },
+  "safety.crashes#many": {
+    "en": "{count} crashes",
+    "t": "{count} аварий"
+  },
+  "safety.crashes#other": {
+    "en": "{count} crashes",
+    "t": "{count} аварии"
+  },
+  "safety.cargoClaims#one": {
+    "en": "{count} cargo claim",
+    "t": "{count} претензия по грузу"
+  },
+  "safety.cargoClaims#few": {
+    "en": "{count} cargo claims",
+    "t": "{count} претензии по грузу"
+  },
+  "safety.cargoClaims#many": {
+    "en": "{count} cargo claims",
+    "t": "{count} претензий по грузу"
+  },
+  "safety.cargoClaims#other": {
+    "en": "{count} cargo claims",
+    "t": "{count} претензии по грузу"
+  },
+  "safety.equipmentDamage#one": {
+    "en": "{count} preventable equipment damage incident",
+    "t": "{count} случай повреждения техники по вине водителя"
+  },
+  "safety.equipmentDamage#few": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} случая повреждения техники по вине водителя"
+  },
+  "safety.equipmentDamage#many": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} случаев повреждения техники по вине водителя"
+  },
+  "safety.equipmentDamage#other": {
+    "en": "{count} preventable equipment damage incidents",
+    "t": "{count} случая повреждения техники по вине водителя"
+  },
+  "safety.terminations#one": {
+    "en": "{count} carrier termination",
+    "t": "{count} увольнение перевозчиком"
+  },
+  "safety.terminations#few": {
+    "en": "{count} carrier terminations",
+    "t": "{count} увольнения перевозчиками"
+  },
+  "safety.terminations#many": {
+    "en": "{count} carrier terminations",
+    "t": "{count} увольнений перевозчиками"
+  },
+  "safety.terminations#other": {
+    "en": "{count} carrier terminations",
+    "t": "{count} увольнения перевозчиками"
+  },
+  "safety.repossessions#one": {
+    "en": "{count} repossession",
+    "t": "{count} изъятие имущества"
+  },
+  "safety.repossessions#few": {
+    "en": "{count} repossessions",
+    "t": "{count} изъятия имущества"
+  },
+  "safety.repossessions#many": {
+    "en": "{count} repossessions",
+    "t": "{count} изъятий имущества"
+  },
+  "safety.repossessions#other": {
+    "en": "{count} repossessions",
+    "t": "{count} изъятия имущества"
+  },
+  "profile.achievementCount#one": {
+    "en": "{count} achievement.",
+    "t": "{count} достижение."
+  },
+  "profile.achievementCount#few": {
+    "en": "{count} achievements.",
+    "t": "{count} достижения."
+  },
+  "profile.achievementCount#many": {
+    "en": "{count} achievements.",
+    "t": "{count} достижений."
+  },
+  "profile.achievementCount#other": {
+    "en": "{count} achievements.",
+    "t": "{count} достижения."
+  }
+}

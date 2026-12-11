@@ -30,6 +30,10 @@ export function getMessages<N extends Namespace>(locale: Locale, namespace: N): 
   for (const key of Object.keys(source)) {
     out[key] = translated[key]?.t || source[key];
   }
+  // Plural forms English does not have, such as Russian "few" and "many".
+  for (const [key, line] of Object.entries(translated)) {
+    if (!(key in out) && key.includes("#") && line.t) out[key] = line.t;
+  }
   return out as Record<MessageKey<N>, string>;
 }
 
