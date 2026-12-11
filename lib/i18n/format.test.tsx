@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, test } from "vitest";
 import { formatMessage, formatRich, placeholdersOf, pluralForms, pluralKey, tagsOf } from "@/lib/i18n/format";
-import { localeHref, languageAlternates, stripLocale } from "@/lib/i18n/pages";
+import { localeHref, languageAlternates, matchesPagePattern, stripLocale } from "@/lib/i18n/pages";
 
 describe("formatMessage", () => {
   test("fills placeholders and formats numbers in the page's language", () => {
@@ -54,6 +54,14 @@ describe("addresses", () => {
     expect(localeHref("es", "/about")).toEqual({ href: "/about", english: true });
     expect(localeHref("es", "https://github.com/Orinks")).toEqual({ href: "https://github.com/Orinks", english: false });
     expect(localeHref("en", "/about")).toEqual({ href: "/about", english: false });
+  });
+
+  test("a bracketed segment matches any one segment", () => {
+    expect(matchesPagePattern("/freight-fate/drivers/[driverId]", "/freight-fate/drivers/abc123")).toBe(true);
+    expect(matchesPagePattern("/freight-fate/drivers/[driverId]", "/freight-fate/drivers/")).toBe(false);
+    expect(matchesPagePattern("/freight-fate/drivers/[driverId]", "/freight-fate/drivers/abc/places")).toBe(false);
+    expect(matchesPagePattern("/freight-fate/drivers/[driverId]/places", "/freight-fate/drivers/abc/places")).toBe(true);
+    expect(matchesPagePattern("/freight-fate", "/freight-fate")).toBe(true);
   });
 
   test("splits a request path into its language and English address", () => {
