@@ -150,5 +150,13 @@
   "builds.turnOff": {
     "en": "Turn off build notifications",
     "t": "Отключить уведомления"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "Вы вошли как {name}"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "ваш аккаунт"
   }
 }

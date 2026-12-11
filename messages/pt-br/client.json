@@ -150,5 +150,13 @@
   "builds.turnOff": {
     "en": "Turn off build notifications",
     "t": "Desativar os avisos"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "Conectado como {name}"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "sua conta"
   }
 }

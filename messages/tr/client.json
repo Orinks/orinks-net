@@ -150,5 +150,13 @@
   "builds.turnOff": {
     "en": "Turn off build notifications",
     "t": "Bildirimleri kapat"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "{name} olarak giriş yapıldı"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "hesabınız"
   }
 }

@@ -3,6 +3,7 @@
 import { Show, UserButton, useUser } from "@clerk/nextjs";
 import Link from "next/link";
 import type { ComponentProps } from "react";
+import { useClientT } from "@/components/i18n/ClientMessages";
 import { forgotPasswordHref, signInHref, signUpHref } from "@/lib/account-hrefs";
 import { useReturnPath } from "@/lib/use-return-path";
 import { userDisplayName } from "@/lib/user-name";
@@ -41,26 +42,30 @@ export function AccountControls({
 }: AccountControlsProps) {
   // Sign-in happens on its own page, and the redirect back lands on this
   // page's heading (RouteFocusManager), so there is no focus to manage here.
+  const t = useClientT();
   const { user } = useUser();
   const returnPath = useReturnPath();
+  const name = userDisplayName(user, t("account.yourAccount"));
 
   return (
     <div className="flex flex-wrap items-center gap-2">
       <Show when="signed-out">
         <Link className={signInClassName ?? defaultSignIn} href={signInHref(returnPath)}>
-          Sign in
+          {t("account.signIn")}
         </Link>
         <Link className={signUpClassName ?? defaultSignUp} href={signUpHref(returnPath)}>
-          Create account
+          {t("account.createAccount")}
         </Link>
         <Link className={forgotClassName ?? defaultForgot} href={forgotPasswordHref(returnPath)}>
-          Forgot password?
+          {t("account.forgotPassword")}
         </Link>
       </Show>
       <Show when="signed-in">
         <span className={nameClassName ?? "text-sm font-semibold text-slate-700"}>
-          <span className="sr-only">Signed in as </span>
-          {userDisplayName(user, "your account")}
+          {/* One sentence for the screen reader, the name alone on screen:
+              word order differs by language. */}
+          <span className="sr-only">{t("account.signedInAs", { name })}</span>
+          <span aria-hidden="true">{name}</span>
         </span>
         <UserButton appearance={userButtonAppearance} />
       </Show>
