@@ -1,0 +1,126 @@
+{
+  "tagline": {
+    "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
+    "t": "運送会社の配車デスクを切り盛りしましょう。トラックも積荷も電話も、すべてあなたの担当です。"
+  },
+  "summary": {
+    "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
+    "t": "Freight Fate: Dispatch は、目の見えない人、見えにくい人のためのオーディオ経営ゲームです。Windows、macOS、Linux に対応しています。新しい運送会社の配車デスクを任され、誰に何を運ばせるかを決め、顧客とドライバーをつなぎとめ、会社を赤字から守ります。"
+  },
+  "intro.1": {
+    "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
+    "t": "Freight Fate: Dispatch は、目の見えない人、見えにくい人のためのオーディオゲームです。経営の苦しい運送会社の責任者として、鳴りやまない電話、思わぬトラブル、遅れた配達のひとつひとつが倒産につながりかねない日々に向き合います。"
+  },
+  "intro.2": {
+    "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
+    "t": "テンポのよい文章と音楽、そして新しい出来事を知らせるデスクの電話のベルがゲームを進めます。アーケードのような制限時間も、慌ただしいクリックもありません。時間はあなたが動いたときだけ進み、手元にはコーヒーと記録と決断だけが残ります。"
+  },
+  "download": {
+    "en": "Download Freight Fate: Dispatch",
+    "t": "Freight Fate: Dispatch をダウンロード"
+  },
+  "platforms": {
+    "en": "Windows, macOS, Linux",
+    "t": "Windows、macOS、Linux"
+  },
+  "inEnglish": {
+    "en": "The game is in English.",
+    "t": "ゲームは英語です。"
+  },
+  "cover.title": {
+    "en": "Cover the Freight",
+    "t": "荷物をさばく"
+  },
+  "cover.body": {
+    "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
+    "t": "契約顧客は翌日の積荷を前日に送ってきます。そして、何があったかをいつまでも忘れません。"
+  },
+  "cover.commitments": {
+    "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
+    "t": "<b>約束を守る：</b>時間どおりに届ければ、まずまずの運賃で安定して荷物を回してくれます。断ったり時間枠に遅れたりすると、黙って量を減らし、最後には取引そのものを打ち切ります。"
+  },
+  "cover.spot": {
+    "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
+    "t": "<b>スポット市場で勝負する：</b>ボードの残りは、仲介業者が安いスポット荷物と強気な態度で埋めていきます。運賃を押し上げれば利益が増えるかもしれませんが、捨て値でも運ぶほど追い詰められた会社に荷物を持っていかれることもあります。"
+  },
+  "drivers.title": {
+    "en": "Know Your Drivers",
+    "t": "ドライバーを知る"
+  },
+  "drivers.body": {
+    "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
+    "t": "同じドライバーは二人といません。欠点がわかるのは、たいてい三つ先の州で立ち往生したときです。いつも飛ばしてログに時速 80 マイルを記録し、スピード違反の切符を記念品のように集める人がいます。教会のように堅実なのに、十二時間続けて連絡がつかなくなる人もいます。北東部には絶対に行きたくない人もいれば、冷凍トレーラーは引かない人もいます。公平な距離を割り当て、家族のもとへ帰してあげれば、ずっとついてきてくれます。こき使ったり、給料なしで待たせたりすれば、日曜の夜には二週間後の退職届が机に置かれています。"
+  },
+  "legal.title": {
+    "en": "Stay Legal (Or Gamble at the Scales)",
+    "t": "法律を守る（それとも計量所で賭けに出る）"
+  },
+  "legal.body": {
+    "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
+    "t": "運転時間規制は本物どおりです。運転は 11 時間まで、勤務は 1 日 14 時間まで、8 日間で 70 時間まで。ドライバーの時間が尽き、ぎりぎりの配達がかかっているとき、決めるのはあなたです。止めて損を受け入れるか、それでも走らせて計量所を避けられるよう祈るか。検査、運転日誌の違反、免許停止は、安全スコアに点数を積み上げます。上がりすぎると、DOT の監査官がクリップボードと悪い知らせを持ってやって来ます。"
+  },
+  "phone.title": {
+    "en": "Answer the Phone",
+    "t": "電話に出る"
+  },
+  "phone.body": {
+    "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
+    "t": "朝の配車計画は昼にはもう崩れています。デスクの電話が鳴るたびに、新しい混乱がやって来ます。I-80 の吹雪でトラックが故障した。荷主がドライバーを荷積み場で何時間も無給で待たせている。仲介業者が、急ぎで実入りのいい荷物にすぐトラックがほしいと言ってくる。中断のたびに選択を迫られ、どの答えにも代償があります。"
+  },
+  "money.title": {
+    "en": "Make the Money Work",
+    "t": "お金を回す"
+  },
+  "money.body": {
+    "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
+    "t": "運賃は配達した日に入るわけではありません。仲介業者や顧客が請求書を払うまでには三十日以上かかります。でも、軽油、ドライバーの給料、トラックの月々のローン、保険、ターミナルの家賃は待ってくれません。"
+  },
+  "money.factor": {
+    "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
+    "t": "請求書をファクタリング会社に売れば、各請求書の一部と引き換えに翌日には現金が入ります。"
+  },
+  "money.hold": {
+    "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
+    "t": "全額の入金を待ち、その間は銀行の融資枠でしのぎます。ただし、まるひと月上限いっぱいのままにしておくと、銀行は融資を引き上げ、扉に鍵をかけてしまいます。"
+  },
+  "grow.title": {
+    "en": "Grow the Carrier",
+    "t": "会社を育てる"
+  },
+  "grow.body": {
+    "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
+    "t": "毎週日曜日は週間成績表で締めくくられます。評判がじわじわ上がるにつれ、大手の荷主が営業電話に応じてくれるようになり、お得意さまが割のいい専属ルートを持ちかけ、ついに新しい町に二つ目のターミナルを開けるようになります。"
+  },
+  "grow.crew": {
+    "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
+    "t": "<b>仲間を連れてくる：</b><ff>Freight Fate</ff> で走ったことがありますか？ 今あるキャリアのファイルから、ベテランのドライバーをそのまま取り込み、新しい配車チームの柱にしましょう。"
+  },
+  "links.title": {
+    "en": "Links",
+    "t": "リンク"
+  },
+  "links.freightFate": {
+    "en": "Freight Fate, the driving game",
+    "t": "運転ゲーム Freight Fate"
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "GitHub リポジトリ"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "問題を報告"
+  },
+  "downloads.title": {
+    "en": "Freight Fate: Dispatch Downloads",
+    "t": "Freight Fate: Dispatch のダウンロード"
+  },
+  "downloads.description": {
+    "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
+    "t": "Windows、Apple シリコン搭載の macOS、Linux 向けの Freight Fate: Dispatch をダウンロードできます。"
+  },
+  "downloads.unzip": {
+    "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
+    "t": "Windows では、Program Files 以外の場所にゲームを展開してください。ゲームはキャリアを自分のフォルダーに保存しますが、Windows はそこへの書き込みを許可しません。"
+  }
+}

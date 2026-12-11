@@ -10,7 +10,7 @@ afterEach(cleanup);
 
 const full: PlayerPage = {
   name: "Quiet Heron",
-  ranked: [{ label: "Safecracker", daily: 1200, weekly: null, monthly: 1500 }],
+  ranked: [{ label: "Safecracker", game: "Safecracker", relaxed: false, daily: 1200, weekly: null, monthly: 1500 }],
   specials: ["A test special"],
   fromGame: [{ name: "Safecracker", best: 1500, unlocks: null }],
 };

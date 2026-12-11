@@ -161,6 +161,58 @@ import viContact from "./vi/contact.json";
 import viReport from "./vi/report.json";
 import viSitePages from "./vi/site-pages.json";
 
+import enGames from "./en/games.json";
+import esGames from "./es/games.json";
+import frGames from "./fr/games.json";
+import deGames from "./de/games.json";
+import ptBrGames from "./pt-br/games.json";
+import itGames from "./it/games.json";
+import ruGames from "./ru/games.json";
+import plGames from "./pl/games.json";
+import zhCnGames from "./zh-cn/games.json";
+import jaGames from "./ja/games.json";
+import trGames from "./tr/games.json";
+import viGames from "./vi/games.json";
+
+import enDispatch from "./en/dispatch.json";
+import esDispatch from "./es/dispatch.json";
+import frDispatch from "./fr/dispatch.json";
+import deDispatch from "./de/dispatch.json";
+import ptBrDispatch from "./pt-br/dispatch.json";
+import itDispatch from "./it/dispatch.json";
+import ruDispatch from "./ru/dispatch.json";
+import plDispatch from "./pl/dispatch.json";
+import zhCnDispatch from "./zh-cn/dispatch.json";
+import jaDispatch from "./ja/dispatch.json";
+import trDispatch from "./tr/dispatch.json";
+import viDispatch from "./vi/dispatch.json";
+
+import enSaltwake from "./en/saltwake.json";
+import esSaltwake from "./es/saltwake.json";
+import frSaltwake from "./fr/saltwake.json";
+import deSaltwake from "./de/saltwake.json";
+import ptBrSaltwake from "./pt-br/saltwake.json";
+import itSaltwake from "./it/saltwake.json";
+import ruSaltwake from "./ru/saltwake.json";
+import plSaltwake from "./pl/saltwake.json";
+import zhCnSaltwake from "./zh-cn/saltwake.json";
+import jaSaltwake from "./ja/saltwake.json";
+import trSaltwake from "./tr/saltwake.json";
+import viSaltwake from "./vi/saltwake.json";
+
+import enWickets from "./en/wickets.json";
+import esWickets from "./es/wickets.json";
+import frWickets from "./fr/wickets.json";
+import deWickets from "./de/wickets.json";
+import ptBrWickets from "./pt-br/wickets.json";
+import itWickets from "./it/wickets.json";
+import ruWickets from "./ru/wickets.json";
+import plWickets from "./pl/wickets.json";
+import zhCnWickets from "./zh-cn/wickets.json";
+import jaWickets from "./ja/wickets.json";
+import trWickets from "./tr/wickets.json";
+import viWickets from "./vi/wickets.json";
+
 export const english = {
   "common": enCommon,
   "client": enClient,
@@ -172,6 +224,10 @@ export const english = {
   "carriers": enCarriers,
   "carrier-words": enCarrierWords,
   "stations": enStations,
+  "games": enGames,
+  "dispatch": enDispatch,
+  "saltwake": enSaltwake,
+  "wickets": enWickets,
   "contact": enContact,
   "report": enReport,
   "site-pages": enSitePages,
@@ -194,6 +250,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": esCarriers,
     "carrier-words": esCarrierWords,
     "stations": esStations,
+    "games": esGames,
+    "dispatch": esDispatch,
+    "saltwake": esSaltwake,
+    "wickets": esWickets,
     "contact": esContact,
     "report": esReport,
     "site-pages": esSitePages,
@@ -209,6 +269,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": frCarriers,
     "carrier-words": frCarrierWords,
     "stations": frStations,
+    "games": frGames,
+    "dispatch": frDispatch,
+    "saltwake": frSaltwake,
+    "wickets": frWickets,
     "contact": frContact,
     "report": frReport,
     "site-pages": frSitePages,
@@ -224,6 +288,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": deCarriers,
     "carrier-words": deCarrierWords,
     "stations": deStations,
+    "games": deGames,
+    "dispatch": deDispatch,
+    "saltwake": deSaltwake,
+    "wickets": deWickets,
     "contact": deContact,
     "report": deReport,
     "site-pages": deSitePages,
@@ -239,6 +307,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": ptBrCarriers,
     "carrier-words": ptBrCarrierWords,
     "stations": ptBrStations,
+    "games": ptBrGames,
+    "dispatch": ptBrDispatch,
+    "saltwake": ptBrSaltwake,
+    "wickets": ptBrWickets,
     "contact": ptBrContact,
     "report": ptBrReport,
     "site-pages": ptBrSitePages,
@@ -254,6 +326,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": itCarriers,
     "carrier-words": itCarrierWords,
     "stations": itStations,
+    "games": itGames,
+    "dispatch": itDispatch,
+    "saltwake": itSaltwake,
+    "wickets": itWickets,
     "contact": itContact,
     "report": itReport,
     "site-pages": itSitePages,
@@ -269,6 +345,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": ruCarriers,
     "carrier-words": ruCarrierWords,
     "stations": ruStations,
+    "games": ruGames,
+    "dispatch": ruDispatch,
+    "saltwake": ruSaltwake,
+    "wickets": ruWickets,
     "contact": ruContact,
     "report": ruReport,
     "site-pages": ruSitePages,
@@ -284,6 +364,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": plCarriers,
     "carrier-words": plCarrierWords,
     "stations": plStations,
+    "games": plGames,
+    "dispatch": plDispatch,
+    "saltwake": plSaltwake,
+    "wickets": plWickets,
     "contact": plContact,
     "report": plReport,
     "site-pages": plSitePages,
@@ -299,6 +383,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": zhCnCarriers,
     "carrier-words": zhCnCarrierWords,
     "stations": zhCnStations,
+    "games": zhCnGames,
+    "dispatch": zhCnDispatch,
+    "saltwake": zhCnSaltwake,
+    "wickets": zhCnWickets,
     "contact": zhCnContact,
     "report": zhCnReport,
     "site-pages": zhCnSitePages,
@@ -314,6 +402,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": jaCarriers,
     "carrier-words": jaCarrierWords,
     "stations": jaStations,
+    "games": jaGames,
+    "dispatch": jaDispatch,
+    "saltwake": jaSaltwake,
+    "wickets": jaWickets,
     "contact": jaContact,
     "report": jaReport,
     "site-pages": jaSitePages,
@@ -329,6 +421,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": trCarriers,
     "carrier-words": trCarrierWords,
     "stations": trStations,
+    "games": trGames,
+    "dispatch": trDispatch,
+    "saltwake": trSaltwake,
+    "wickets": trWickets,
     "contact": trContact,
     "report": trReport,
     "site-pages": trSitePages,
@@ -344,6 +440,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": viCarriers,
     "carrier-words": viCarrierWords,
     "stations": viStations,
+    "games": viGames,
+    "dispatch": viDispatch,
+    "saltwake": viSaltwake,
+    "wickets": viWickets,
     "contact": viContact,
     "report": viReport,
     "site-pages": viSitePages,
