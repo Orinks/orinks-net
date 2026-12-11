@@ -150,5 +150,13 @@
   "builds.turnOff": {
     "en": "Turn off build notifications",
     "t": "Tắt thông báo"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "Đã đăng nhập với tên {name}"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "tài khoản của bạn"
   }
 }

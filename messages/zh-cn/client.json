@@ -150,5 +150,13 @@
   "builds.turnOff": {
     "en": "Turn off build notifications",
     "t": "关闭新版本通知"
+  },
+  "account.signedInAs": {
+    "en": "Signed in as {name}",
+    "t": "已登录：{name}"
+  },
+  "account.yourAccount": {
+    "en": "your account",
+    "t": "你的账号"
   }
 }
