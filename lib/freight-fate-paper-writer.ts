@@ -266,10 +266,21 @@ function straightQuotes(value: string): string {
   return value.replace(/[‘’ʼ]/g, "'").replace(/[“”]/g, '"');
 }
 
+/**
+ * A byline: "By " and at most six words, no digit, and no sentence after it.
+ * "By Friday the rain had moved east." is a real opening and stays.
+ */
+function isByline(line: string): boolean {
+  const trimmed = line.trim();
+  if (!trimmed.startsWith("By ")) return false;
+  if (trimmed.split(/\s+/).length > 6 || /\d/.test(trimmed)) return false;
+  return !/[.?!]["']?\s+\S/.test(trimmed);
+}
+
 /** The model's answer as paragraphs. */
 export function parseWriterText(raw: string): string[] {
   const lines = raw.trim().replace(/[‘’ʼ]/g, "'").split(/\r?\n/);
-  if (lines.length > 0 && lines[0].trimStart().startsWith("By ")) lines.shift();
+  if (lines.length > 0 && isByline(lines[0])) lines.shift();
   return lines
     .join("\n")
     .split(/\n\s*\n/)
@@ -592,7 +603,10 @@ export function checkWriterPiece(sheet: WriterSheet, rawParagraphs: string[], op
       const saidOutside = (outside.match(SAID) ?? []).length;
       if (saidOutside === 0) add('The sentence with the quote must say who said it, with the word "said".');
       if (saidCount !== saidOutside || saidOutside > 1) add('Write "said" only once, in the sentence with the quote.');
-      const namedSources = writers.sources.filter((s) => phrasePattern(s.name, "u").test(outside));
+      // "Della's Blue Plate Diner" in June's role names a place, not a speaker.
+      const namedSources = writers.sources.filter((s) =>
+        new RegExp(`(?<![\\p{L}\\d])${escapeRegExp(s.name)}(?![\\p{L}\\d])(?!'s(?![\\p{L}\\d]))`, "u").test(outside),
+      );
       if (namedSources.length !== 1) {
         add("The sentence with the quote must name exactly one person from the list of people you may quote.");
       }

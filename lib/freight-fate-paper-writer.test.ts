@@ -245,6 +245,25 @@ describe("each check fails what it should", () => {
     expect(reasons(QUOTE_LEAD, piece)).toContain('Write "said" only in a sentence that quotes a person from the list.');
   });
 
+  it("a source's role that names another source's place", () => {
+    const june = '"The pie case was empty by noon," said June, a driver who grew up waiting tables at Della\'s Blue Plate Diner.';
+    expect(reasons(QUOTE_LEAD, [QUOTE_PIECE[0], QUOTE_PIECE[1].replace(QUOTE_SENTENCE, june)])).toEqual([]);
+  });
+
+  it("a possessive names nobody", () => {
+    const cook = '"The pie case was empty by noon," said Della\'s cook.';
+    expect(reasons(QUOTE_LEAD, [QUOTE_PIECE[0], QUOTE_PIECE[1].replace(QUOTE_SENTENCE, cook)])).toContain(
+      "The sentence with the quote must name exactly one person from the list of people you may quote.",
+    );
+  });
+
+  for (const source of PAPER_WRITERS.sources) {
+    it(`a quote from ${source.name}, with the role as written`, () => {
+      const sentence = `"The road was quiet," said ${source.name}, ${source.role}.`;
+      expect(reasons(QUOTE_LEAD, [QUOTE_PIECE[0], QUOTE_PIECE[1].replace(QUOTE_SENTENCE, sentence)])).toEqual([]);
+    });
+  }
+
   it("a quote with no source named", () => {
     const piece = [QUOTE_PIECE[0], QUOTE_PIECE[1].replace(QUOTE_SENTENCE, '"That is a lot of coffee," said a waitress.')];
     expect(reasons(QUOTE_LEAD, piece)).toContain(
@@ -468,6 +487,18 @@ describe("parseWriterText", () => {
 
   it("keeps a first line that is not a byline", () => {
     expect(parseWriterText("Bystanders were few.")).toEqual(["Bystanders were few."]);
+    expect(parseWriterText("By Friday the rain had moved east.\n\nTroopers wrote 23 citations.")).toEqual([
+      "By Friday the rain had moved east.",
+      "Troopers wrote 23 citations.",
+    ]);
+    expect(parseWriterText("By December 6 the roads were dry.")).toEqual(["By December 6 the roads were dry."]);
+    expect(parseWriterText("By Ruth Calloway. Troopers wrote citations.")).toEqual([
+      "By Ruth Calloway. Troopers wrote citations.",
+    ]);
+  });
+
+  it("drops a byline with a title", () => {
+    expect(parseWriterText("By Ruth Calloway, editor\nTroopers wrote 23 citations.")).toEqual(["Troopers wrote 23 citations."]);
   });
 });
 
