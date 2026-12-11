@@ -286,4 +286,28 @@ export const paperTables = {
     lastFeatureIssue: v.optional(v.number()),
     ledgerNext: v.optional(v.object(paperLedgerFields)),
   }).index("by_week_driver", ["weekKey", "driverId"]),
+
+  // The writers' pieces (convex/freightFatePaperWriter.ts): one row per issue
+  // and piece, replaced by a new write. Text holds {@driverId} markers, never
+  // a display name.
+  freightFatePaperPieces: defineTable({
+    issue: v.number(),
+    article: v.string(),
+    writer: v.string(),
+    state: v.union(v.literal("written"), v.literal("failed")),
+    paragraphs: v.array(v.string()),
+    driverIds: v.array(v.string()),
+    reasons: v.array(v.string()),
+    fingerprint: v.string(),
+    model: v.string(),
+    attempts: v.number(),
+    writtenAt: v.number(),
+    pulled: v.boolean(),
+  }).index("by_issue", ["issue", "article"]),
+
+  // Calls to the writer endpoint per UTC day, reserved before each call.
+  freightFatePaperWriterCalls: defineTable({
+    day: v.string(),
+    calls: v.number(),
+  }).index("by_day", ["day"]),
 };

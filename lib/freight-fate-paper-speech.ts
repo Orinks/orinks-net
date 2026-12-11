@@ -152,8 +152,12 @@ export function articleLines(paragraph: string) {
 }
 
 function sectionLines(section: PaperViewSection, edition: PaperEditionData): string[] {
-  // The article comes first. Its release notes link is a web link, not spoken.
-  const article = (section.article?.paragraphs ?? []).flatMap((paragraph) => articleLines(plain(paragraph)));
+  // The article comes first, after its byline. Its release notes link is a
+  // web link, not spoken.
+  const paragraphs = (section.article?.paragraphs ?? []).flatMap((paragraph) => articleLines(plain(paragraph)));
+  const byline = section.article?.byline && paragraphs.length > 0
+    ? [paperSpeechText(`By ${section.article.byline}.`)] : [];
+  const article = [...byline, ...paragraphs];
   if (section.key === "records") return [...article, ...edition.records.map(recordLine)];
   if (section.key === "carrier_standings") return [...article, ...edition.standings.map(standingLine)];
   return [...article, ...section.stories.flatMap((story) => storyLines(section.key, story))];
@@ -192,7 +196,13 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
     ]);
     if (lines.length > 0) speech.sections.push({ heading: paperSpeechText(view.backPage.heading), lines });
   }
-  return fitPaperSpeech(speech);
+  const fitted = fitPaperSpeech(speech, view.disclosure ? 1 : 0);
+  // The disclosure is the issue's last line, after the budget cut, on
+  // whichever section ends up last (design consult, 2026-12-11).
+  const disclosure = view.disclosure ? paperSpeechText(view.disclosure) : "";
+  const last = fitted.sections.at(-1);
+  if (disclosure && last) last.lines.push(disclosure.slice(0, PAPER_SPEECH_MAX_LINE));
+  return fitted;
 }
 
 /**
@@ -201,14 +211,14 @@ export function paperSpeech(edition: PaperEditionData, chrome: PaperChrome, opti
  * fits, and lines past the issue's limit are dropped from the end, so the
  * back page goes before the front page.
  */
-function fitPaperSpeech(speech: PaperSpeech): PaperSpeech {
+function fitPaperSpeech(speech: PaperSpeech, reserved = 0): PaperSpeech {
   const fit = (line: string) => {
     if (line.length <= PAPER_SPEECH_MAX_LINE) return line;
     const cut = line.slice(0, PAPER_SPEECH_MAX_LINE - 1);
     const space = cut.lastIndexOf(" ");
     return `${(space > 0 ? cut.slice(0, space) : cut).replace(/[,;:]$/, "")}.`;
   };
-  let budget = PAPER_SPEECH_MAX_LINES - (speech.sinceMonday ? 1 : 0);
+  let budget = PAPER_SPEECH_MAX_LINES - (speech.sinceMonday ? 1 : 0) - reserved;
   const sections: PaperSpeechSection[] = [];
   for (const section of speech.sections) {
     if (budget <= 0) break;

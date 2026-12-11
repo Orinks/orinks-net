@@ -62,6 +62,17 @@ export type RenderedArticle = {
   drivers: Array<{ driverId: string; displayName: string }>;
   absorbs: string[];
   link?: { href: string; label: string };
+  /** The writer's name, when a writer's piece prints in place of the plain article. */
+  byline?: string;
+  /** Only in the games admin's answer. */
+  trial?: {
+    writer: string;
+    state: "printed" | "failed" | "stale" | "pulled";
+    /** The plain paragraphs, when a piece prints over them. */
+    plain?: string[];
+    /** For "failed". */
+    reasons?: string[];
+  };
 };
 
 /** The Driver of the week, as the weekly job stored it on the edition. */

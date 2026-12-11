@@ -2,7 +2,15 @@ import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 import { PaperScrollRegion } from "./PaperScrollRegion";
 import type { PaperTextSegment } from "@/lib/freight-fate-paper-text";
-import type { PaperView, PaperViewSection, PaperViewTable } from "@/lib/freight-fate-paper-view";
+import type { PaperView, PaperViewArticle, PaperViewSection, PaperViewTable } from "@/lib/freight-fate-paper-view";
+
+/** The preview page's words for a writer's piece; the public page passes none. */
+export type PaperTrialWords = {
+  plainHeading: string;
+  whyHeading: (writer: string) => string;
+  stale: string;
+  pulled: string;
+};
 
 // One edition of the driver newspaper, as a document: the masthead is the
 // page's h1, each section an h2, each story an h3 and its paragraph. No
@@ -62,7 +70,34 @@ function PaperTable({ table }: { table: PaperViewTable }) {
   return table.columns.length > 3 ? <PaperScrollRegion labelledBy={table.id}>{content}</PaperScrollRegion> : content;
 }
 
-function PaperSection({ section }: { section: PaperViewSection }) {
+/**
+ * How a writer's piece fared, at the end of its section, so the heading
+ * owns nothing of the section's own stories or tables (design consult,
+ * 2026-12-11).
+ */
+function PaperTrialNote({ trial, words }: { trial: NonNullable<PaperViewArticle["trial"]>; words: PaperTrialWords }) {
+  if (trial.state === "printed") {
+    if (!trial.plain) return null;
+    return (
+      <>
+        <h3>{words.plainHeading}</h3>
+        {trial.plain.map((paragraph, index) => <p key={index}><PaperSegments segments={paragraph} /></p>)}
+      </>
+    );
+  }
+  return (
+    <>
+      <h3>{words.whyHeading(trial.writer)}</h3>
+      {trial.state === "failed" && trial.reasons && trial.reasons.length > 0
+        ? <ul>{trial.reasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>
+        : null}
+      {trial.state === "stale" ? <p>{words.stale}</p> : null}
+      {trial.state === "pulled" ? <p>{words.pulled}</p> : null}
+    </>
+  );
+}
+
+function PaperSection({ section, trialWords }: { section: PaperViewSection; trialWords?: PaperTrialWords }) {
   return (
     <section className="py-8">
       <h2 className="mb-4 text-2xl font-bold text-ink">
@@ -70,6 +105,7 @@ function PaperSection({ section }: { section: PaperViewSection }) {
         {section.headingDay ? <>, <time dateTime={section.headingDay.iso}>{section.headingDay.label}</time></> : null}
       </h2>
       <div className="prose prose-slate max-w-none prose-a:text-action prose-a:font-semibold">
+        {section.article?.byline ? <p>By {section.article.byline}</p> : null}
         {section.article?.paragraphs.map((paragraph, index) => (
           <p key={`article-${index}`}><PaperSegments segments={paragraph} /></p>
         ))}
@@ -110,12 +146,19 @@ function PaperSection({ section }: { section: PaperViewSection }) {
             ) : null}
           </div>
         ))}
+        {trialWords && section.article?.trial ? <PaperTrialNote trial={section.article.trial} words={trialWords} /> : null}
       </div>
     </section>
   );
 }
 
-export function FreightFatePaperEdition({ view, title, children }: { view: PaperView; title: string; children?: ReactNode }) {
+export function FreightFatePaperEdition({ view, title, children, trialWords }: {
+  view: PaperView;
+  title: string;
+  children?: ReactNode;
+  /** The owner's preview: how each writer's piece fared. */
+  trialWords?: PaperTrialWords;
+}) {
   return (
     <>
       <header className="border-b border-line pb-8">
@@ -126,7 +169,7 @@ export function FreightFatePaperEdition({ view, title, children }: { view: Paper
           <time dateTime={view.lastDay.iso}>{view.lastDay.label}</time>
         </p>
       </header>
-      {view.sections.map((section) => <PaperSection key={section.key} section={section} />)}
+      {view.sections.map((section) => <PaperSection key={section.key} section={section} trialWords={trialWords} />)}
       {view.backPage ? (
         <section className="py-8">
           <h2 className="mb-4 text-2xl font-bold text-ink">{view.backPage.heading}</h2>
@@ -140,6 +183,7 @@ export function FreightFatePaperEdition({ view, title, children }: { view: Paper
           </div>
         </section>
       ) : null}
+      {view.disclosure ? <p className="border-t border-line py-8 text-lg">{view.disclosure}</p> : null}
       {children}
     </>
   );

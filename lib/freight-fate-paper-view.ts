@@ -28,6 +28,18 @@ export type PaperRenderedArticle = {
   /** Ids of the stories the article replaces on the page. */
   absorbs: string[];
   link?: { href: string; label: string };
+  /** The writer's name, when a writer's piece prints in place of the plain article. */
+  byline?: string;
+  /** Only in the games admin's answer: how the writer's piece fared. */
+  trial?: PaperTrial;
+};
+
+export type PaperTrial = {
+  writer: string;
+  state: "printed" | "failed" | "stale" | "pulled";
+  /** The plain paragraphs, with {@driverId} markers, when a piece prints over them. */
+  plain?: string[];
+  reasons?: string[];
 };
 
 /** renderEdition's answer, as the site's reads return it. */
@@ -54,6 +66,10 @@ export type PaperEditionData = {
   } | null;
   /** Absent from answers built before the articles existed: those draw as before. */
   articles?: PaperRenderedArticle[];
+  /** Present when any writer's piece prints. */
+  disclosure?: string;
+  /** Only in the games admin's answer, while the writers are on. */
+  writerMode?: string;
 };
 
 export type PaperIssueListing = {
@@ -118,6 +134,15 @@ export type PaperViewTable = {
 export type PaperViewArticle = {
   paragraphs: PaperTextSegment[][];
   link?: { href: string; label: string };
+  /** The writer's name, printed before the paragraphs. */
+  byline?: string;
+  /** The games admin's preview only. */
+  trial?: {
+    writer: string;
+    state: PaperTrial["state"];
+    plain?: PaperTextSegment[][];
+    reasons?: string[];
+  };
 };
 
 export type PaperViewSection = {
@@ -147,6 +172,8 @@ export type PaperView = {
   lastDay: PaperDay;
   sections: PaperViewSection[];
   backPage: { heading: string; pieces: Array<{ id: string; title: string; body: string[] }> } | null;
+  /** The line saying the writers are made up, when any writer's piece prints. */
+  disclosure?: string;
 };
 
 // --- Eastern dates ---
@@ -361,14 +388,29 @@ export const PAPER_PAGE_SIZE = 20;
  * the article names them, across all its paragraphs.
  */
 export function articleView(article: PaperRenderedArticle): PaperViewArticle {
-  const linked = new Set<string>();
-  const paragraphs = article.paragraphs.map((text) => paperTextSegments(text, article.drivers).map((segment) => {
-    if ("text" in segment) return segment;
-    if (linked.has(segment.driverId)) return { text: segment.displayName };
-    linked.add(segment.driverId);
-    return segment;
-  }));
-  return { paragraphs, ...(article.link ? { link: article.link } : {}) };
+  const linkedOnce = (texts: string[]) => {
+    const linked = new Set<string>();
+    return texts.map((text) => paperTextSegments(text, article.drivers).map((segment) => {
+      if ("text" in segment) return segment;
+      if (linked.has(segment.driverId)) return { text: segment.displayName };
+      linked.add(segment.driverId);
+      return segment;
+    }));
+  };
+  const trial = article.trial;
+  return {
+    paragraphs: linkedOnce(article.paragraphs),
+    ...(article.link ? { link: article.link } : {}),
+    ...(article.byline ? { byline: article.byline } : {}),
+    ...(trial ? {
+      trial: {
+        writer: trial.writer,
+        state: trial.state,
+        ...(trial.plain ? { plain: linkedOnce(trial.plain) } : {}),
+        ...(trial.reasons ? { reasons: trial.reasons } : {}),
+      },
+    } : {}),
+  };
 }
 
 // --- The view ---
@@ -477,6 +519,7 @@ export function buildPaperView(
         pieces: edition.backPage.map((piece) => ({ id: piece.id, title: `${piece.kindLabel}: ${piece.title}`, body: piece.body })),
       }
       : null,
+    ...(edition.disclosure ? { disclosure: edition.disclosure } : {}),
   };
 }
 

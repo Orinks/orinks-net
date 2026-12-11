@@ -1,6 +1,6 @@
 {
   "note": "Story wording for the Freight Fate paper, written by the director thread on 2026-11-22. The site keeps a copy at data/freight-fate-paper-phrases.json in orinks-net. A slot is a word in braces. 'always' lists the slots a story of that kind always has. The renderer may use a variant only when every slot it names is present, and every kind has at least one variant that needs only its 'always' slots. A headline states the whole fact. A body holds only what its headline does not say, and an empty body means the story is its headline alone: the page prints no paragraph for it. The slot 'when' is present on every story and is never listed ('this week', or 'in the last two weeks' and so on when an edition covers more than one); no wording uses it today, because the page gives the edition's dates. No heading or caption names the week except the record_week_miles headline, and that kind runs only in an edition that covers one week. Numbers arrive already formatted (1,412). A kind with 'one' and 'other' picks by its count slot. The standings columns are in the order the page prints them. Do not reword without the director: this is player-facing text.",
-  "version": 5,
+  "version": 6,
   "kinds": {
     "first_delivery": {
       "section": "driver_news",
@@ -701,6 +701,7 @@
     "achievements": "Achievements",
     "on_the_dial": "On the dial",
     "game_news": "Game news",
+    "opinion": "From the Porch",
     "back_page": "Back page: fiction"
   },
   "tables": {

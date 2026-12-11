@@ -2,6 +2,21 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-11-mile-marker-writers",
+      "date": "2026-12-11",
+      "project": "Site",
+      "title": "The Mile Marker hires five writers",
+      "body": [
+        "The Mile Marker's articles now carry bylines. Ruth Calloway edits the paper and writes the front page and the Road report. Mickey Duval covers the carriers, Lottie Bainbridge writes Driver of the week, and Gus Bracken keeps the Blotter. Wendell Akers has a new column, From the Porch.",
+        "The writers and the people they quote are made up. An AI model writes their pieces from the week's records. Each piece is checked against those records before it prints, and one that fails is replaced by the plain article."
+      ],
+      "link": {
+        "href": "/freight-fate/news",
+        "label": "Read the latest Mile Marker"
+      },
+      "draft": true
+    },
+    {
       "id": "2026-12-10-mile-marker-articles",
       "date": "2026-12-10",
       "project": "Site",

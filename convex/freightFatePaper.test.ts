@@ -241,6 +241,27 @@ describe("game news", () => {
   });
 });
 
+describe("the writers after a weekly build", () => {
+  async function scheduled(t: T) {
+    return t.run(async (ctx) => (await ctx.db.system.query("_scheduled_functions").collect())
+      .filter((row) => row.name.includes("writeIssue")));
+  }
+
+  test("with the writers on, a new edition schedules its writers' run", async () => {
+    vi.stubEnv("FREIGHT_FATE_PAPER_WRITER", "preview");
+    const { t, week2 } = await buildWorld();
+    expect(week2.weekly).toMatchObject({ status: "published", issue: 1 });
+    const rows = await scheduled(t);
+    expect(rows).toHaveLength(1);
+    expect(rows[0].args).toEqual([{ issue: 1 }]);
+  });
+
+  test("with the writers off, nothing is scheduled", async () => {
+    const { t } = await buildWorld();
+    expect(await scheduled(t)).toHaveLength(0);
+  });
+});
+
 describe("who can be named", () => {
   test("the paper's consent version is the site's", () => {
     expect(PAPER_SHARING_CONSENT_VERSION).toBe(SHARING_CONSENT_VERSION);

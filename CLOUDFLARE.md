@@ -129,6 +129,30 @@ a call from `vite dev` or a test would run on Cloudflare and use the real
 account's daily allowance. The binding is declared without `dev.remote`, so a
 local call fails instead, and the tests pass a fake binding.
 
+### The Mile Marker's writers
+
+The writers are switched by `FREIGHT_FATE_PAPER_WRITER`, an environment
+variable on the Convex deployment. It is read the way `FREIGHT_FATE_PAPER` is
+read in `convex/freightFatePaper.ts`. It is not a Worker value.
+
+| Value | Meaning |
+|---|---|
+| unset, `off`, or anything else | No piece is written. No stored piece prints. |
+| `preview` | Pieces are written and stored. Only the games admin sees them. |
+| `on` | Pieces are written and stored. Every reader sees them. |
+
+With the setting off, nothing calls the writer endpoint. When it is on or in
+preview, the weekly build schedules `freightFatePaperWriter:writeIssue` for
+each new issue. The games admin can also start it from the preview page.
+One run makes at most 12 calls, and the backend makes at most 40 calls a UTC
+day, so the writers stay inside the free daily allowance.
+
+To take a piece down, run this from the site checkout on the owner's PC:
+
+```
+npx convex run freightFatePaperWriter:pullPiece '{"issue": 3, "article": "lead"}' --prod
+```
+
 ## Code changes needed for Workers
 
 - `vite.config.ts`, `cloudflare.config.ts` (new): the vinext and Cloudflare
