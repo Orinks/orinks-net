@@ -1,0 +1,270 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Перевозчики Freight Fate"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Перевозчики, на которых может работать штатный водитель в Freight Fate: схемы оплаты, диспетчер, техника и обучение."
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}: перевозчик Freight Fate"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Перевозчики Freight Fate"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "В Freight Fate каждый штатный водитель работает на одного из этих перевозчиков, которого выбирают в начале карьеры. Все они дают грузовик и оплачивают его расходы. Различаются они тем, как устроена схема оплаты и какую работу присылает диспетчер."
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "Сравните перевозчиков"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "Схема оплаты и диспетчер у каждого перевозчика"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "Перевозчик"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "Доля от оплаты"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "Минимум за милю"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "Оплата за остановку"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "Премия за пунктуальность"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "Диспетчер"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "Каждый груз оплачивается по большей из двух сумм: минимальной ставке или доле от оплаты. <pay>Как платят штатному водителю</pay>."
+  },
+  "value.percent#few": {
+    "en": "{count} percent",
+    "t": "{count} процента"
+  },
+  "value.percent#many": {
+    "en": "{count} percent",
+    "t": "{count} процентов"
+  },
+  "value.percent#one": {
+    "en": "{count} percent",
+    "t": "{count} процент"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "{count} процента"
+  },
+  "value.centsPerMile#few": {
+    "en": "{count} cents a mile",
+    "t": "{count} цента за милю"
+  },
+  "value.centsPerMile#many": {
+    "en": "{count} cents a mile",
+    "t": "{count} центов за милю"
+  },
+  "value.centsPerMile#one": {
+    "en": "{count} cent a mile",
+    "t": "{count} цент за милю"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "{count} цента за милю"
+  },
+  "value.dollarsPerMile#few": {
+    "en": "{count} dollars a mile",
+    "t": "{count} доллара за милю"
+  },
+  "value.dollarsPerMile#many": {
+    "en": "{count} dollars a mile",
+    "t": "{count} долларов за милю"
+  },
+  "value.dollarsPerMile#one": {
+    "en": "{count} dollar a mile",
+    "t": "{count} доллар за милю"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "{count} доллара за милю"
+  },
+  "value.stopPay#few": {
+    "en": "{count} dollars a load",
+    "t": "{count} доллара за груз"
+  },
+  "value.stopPay#many": {
+    "en": "{count} dollars a load",
+    "t": "{count} долларов за груз"
+  },
+  "value.stopPay#one": {
+    "en": "{count} dollar a load",
+    "t": "{count} доллар за груз"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "{count} доллара за груз"
+  },
+  "value.shareOfEachLoad#few": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} процента от оплаты каждого груза"
+  },
+  "value.shareOfEachLoad#many": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} процентов от оплаты каждого груза"
+  },
+  "value.shareOfEachLoad#one": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} процент от оплаты каждого груза"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "{count} процента от оплаты каждого груза"
+  },
+  "value.shareOfTheLoad#few": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} процента от оплаты груза"
+  },
+  "value.shareOfTheLoad#many": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} процентов от оплаты груза"
+  },
+  "value.shareOfTheLoad#one": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} процент от оплаты груза"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "{count} процента от оплаты груза"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "Сравнить всех перевозчиков Freight Fate"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "Схема оплаты"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}."
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "На доске заказов чаще эти грузы: {freight}."
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "У этого перевозчика меню домашней базы начинается с города {city}, и вы можете выбрать любой город."
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "Как платят штатному водителю"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "Каждый груз оплачивается по большей из двух сумм: минимальной ставке, то есть оплате за остановку плюс минимуму за каждую пройденную милю, или доле от оплаты, то есть проценту от того, сколько платит сам груз. За доставку вовремя сверху добавляется премия за пунктуальность."
+  },
+  "pay.reputation#few": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Доверие диспетчера тоже приносит деньги. Репутация выше стартовой даёт до {count} процентов сверху от оплаты груза, а полную сумму при репутации 100."
+  },
+  "pay.reputation#many": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Доверие диспетчера тоже приносит деньги. Репутация выше стартовой даёт до {count} процентов сверху от оплаты груза, а полную сумму при репутации 100."
+  },
+  "pay.reputation#one": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Доверие диспетчера тоже приносит деньги. Репутация выше стартовой даёт до {count} процента сверху от оплаты груза, а полную сумму при репутации 100."
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "Доверие диспетчера тоже приносит деньги. Репутация выше стартовой даёт до {count} процента сверху от оплаты груза, а полную сумму при репутации 100."
+  },
+  "pay.reposition#few": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Когда диспетчер отправляет вас порожняком в другой город, такой перегон оплачивается в размере {count} процентов от вашего минимума за милю. Поездка без прицепа в соседний город по своей воле не оплачивается."
+  },
+  "pay.reposition#many": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Когда диспетчер отправляет вас порожняком в другой город, такой перегон оплачивается в размере {count} процентов от вашего минимума за милю. Поездка без прицепа в соседний город по своей воле не оплачивается."
+  },
+  "pay.reposition#one": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Когда диспетчер отправляет вас порожняком в другой город, такой перегон оплачивается в размере {count} процента от вашего минимума за милю. Поездка без прицепа в соседний город по своей воле не оплачивается."
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "Когда диспетчер отправляет вас порожняком в другой город, такой перегон оплачивается в размере {count} процента от вашего минимума за милю. Поездка без прицепа в соседний город по своей воле не оплачивается."
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "Что оплачивает перевозчик"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "Перевозчик даёт тягач, топливо, ремонт, прицеп, лицензию на перевозки и страховку. Ваши расчёты — это зарплата и премии."
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "Техника по уровню"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "Тягач вы не выбираете. Перевозчик выдаёт его из того класса автопарка, который открыл ваш уровень:"
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "С уровня {level}: {tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "Плохая история вождения, проблемы с правами или долг могут держать вашу технику ниже класса вашего уровня, пока всё не уладится."
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "Обучение за счёт перевозчика"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "Перевозчик оплачивает эти курсы, когда вы достигаете уровня:"
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "Уровень {level}: {credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "Любой из этих курсов можно оплатить самому и получить раньше."
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "Эти никогда не даются с уровнем, только через свой курс: {credentials}."
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "Как стать водителем-собственником"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "С уровня {level} можно выкупить грузовик и стать водителем-собственником по договору с вашим перевозчиком, а можно остаться штатным водителем. Водитель-собственник владеет грузовиком и сам оплачивает его расходы."
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "Карьеру можно начать и водителем-собственником с первого дня, по договору с перевозчиком {carriers}."
+  }
+}

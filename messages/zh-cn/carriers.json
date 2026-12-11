@@ -1,0 +1,174 @@
+{
+  "meta.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate 的承运商"
+  },
+  "meta.description": {
+    "en": "The carriers a Freight Fate company driver can work for: wage plans, dispatch, equipment, and training.",
+    "t": "Freight Fate 里公司司机可以效力的承运商：工资方案、调度、车辆和培训。"
+  },
+  "meta.carrierTitle": {
+    "en": "{carrier} - Freight Fate Carrier",
+    "t": "{carrier}：Freight Fate 承运商"
+  },
+  "list.title": {
+    "en": "Freight Fate Carriers",
+    "t": "Freight Fate 的承运商"
+  },
+  "list.intro": {
+    "en": "Every company driver in Freight Fate works for one of these carriers, chosen when the career starts. They all supply the truck and pay its running costs. They differ in how the wage plan is weighted and in what dispatch sends you.",
+    "t": "在 Freight Fate 里，每位公司司机都为其中一家承运商工作，在职业开始时选定。它们都提供卡车并承担运营费用，不同之处在于工资方案的侧重，以及调度派给你的活儿。"
+  },
+  "list.compare": {
+    "en": "Compare the carriers",
+    "t": "比较各家承运商"
+  },
+  "table.caption": {
+    "en": "Wage plan and dispatch for each carrier",
+    "t": "各承运商的工资方案和调度"
+  },
+  "table.carrier": {
+    "en": "Carrier",
+    "t": "承运商"
+  },
+  "table.payShare": {
+    "en": "Pay share",
+    "t": "分成"
+  },
+  "table.minPerMile": {
+    "en": "Per-mile floor",
+    "t": "每英里保底"
+  },
+  "table.stopPay": {
+    "en": "Stop pay",
+    "t": "停靠点补贴"
+  },
+  "table.onTimeBonus": {
+    "en": "On-time bonus",
+    "t": "准时奖金"
+  },
+  "table.dispatch": {
+    "en": "Dispatch",
+    "t": "调度"
+  },
+  "payNote": {
+    "en": "Each load pays the larger of the wage floor and the pay share. <pay>How company pay works</pay>.",
+    "t": "每单货按工资保底和分成中较高的一项付钱。<pay>公司司机的工资怎么算</pay>。"
+  },
+  "value.percent#other": {
+    "en": "{count} percent",
+    "t": "百分之{count}"
+  },
+  "value.centsPerMile#other": {
+    "en": "{count} cents a mile",
+    "t": "每英里{count}美分"
+  },
+  "value.dollarsPerMile#other": {
+    "en": "{count} dollars a mile",
+    "t": "每英里{count}美元"
+  },
+  "value.stopPay#other": {
+    "en": "{count} dollars a load",
+    "t": "每单{count}美元"
+  },
+  "value.shareOfEachLoad#other": {
+    "en": "{count} percent of what each load pays",
+    "t": "每单货运费的百分之{count}"
+  },
+  "value.shareOfTheLoad#other": {
+    "en": "{count} percent of what the load pays",
+    "t": "该单货运费的百分之{count}"
+  },
+  "carrier.compareLink": {
+    "en": "Compare all Freight Fate carriers",
+    "t": "比较 Freight Fate 的所有承运商"
+  },
+  "carrier.wagePlan": {
+    "en": "Wage plan",
+    "t": "工资方案"
+  },
+  "carrier.dispatch": {
+    "en": "{dispatch}.",
+    "t": "{dispatch}。"
+  },
+  "carrier.favors": {
+    "en": "The freight board favors {freight}.",
+    "t": "调度板偏向这些货物：{freight}。"
+  },
+  "carrier.homeTerminal": {
+    "en": "The home terminal menu starts on {city} for this carrier, and you can pick any city.",
+    "t": "选这家承运商时，基地菜单从{city}开始，你可以选任何城市。"
+  },
+  "pay.title": {
+    "en": "How company pay works",
+    "t": "公司司机的工资怎么算"
+  },
+  "pay.body": {
+    "en": "Each load pays the larger of two amounts: the wage floor, which is the stop pay plus the per-mile floor for every mile driven, or the pay share, a percentage of what the load itself pays. Delivering on time adds the on-time bonus on top.",
+    "t": "每单货按两个金额中较高的一个付钱：一是工资保底，即停靠点补贴加上每跑一英里的每英里保底；二是分成，即这单货本身运费的一个百分比。准时送达，还要再加上准时奖金。"
+  },
+  "pay.reputation#other": {
+    "en": "Dispatch trust pays as well. A reputation above where you started earns up to {count} percent more of the load's pay, the full amount at a reputation of 100.",
+    "t": "调度信任度也能带来收入。声誉高于起步值时，最多可多拿该单运费的百分之{count}，声誉达到 100 时拿满。"
+  },
+  "pay.reposition#other": {
+    "en": "When dispatch sends you empty to another city, that reposition pays {count} percent of your per-mile floor. Bobtailing to a nearby city on your own pays nothing.",
+    "t": "调度让你空车去另一座城市时，这段调车按你每英里保底的百分之{count}付钱。自己空车头开去附近城市，没有收入。"
+  },
+  "covered.title": {
+    "en": "What the carrier covers",
+    "t": "承运商承担哪些费用"
+  },
+  "covered.body": {
+    "en": "The carrier supplies the tractor, fuel, repairs, trailer, authority, and insurance. Your settlements are your wages and bonuses.",
+    "t": "承运商提供牵引车、燃油、维修、挂车、运输许可和保险。你的结算就是工资和奖金。"
+  },
+  "equipment.title": {
+    "en": "Equipment as you level",
+    "t": "随等级提升的车辆"
+  },
+  "equipment.intro": {
+    "en": "You do not choose a tractor. The carrier assigns one from the fleet tier your level has earned:",
+    "t": "牵引车不由你挑。承运商会从你的等级已解锁的车队档次里给你分配一辆："
+  },
+  "equipment.tier": {
+    "en": "Level {level} and up: {tier}",
+    "t": "{level} 级及以上：{tier}"
+  },
+  "equipment.held": {
+    "en": "A poor driving record, a license problem, or money you owe can hold your equipment back below the tier your level earns until it clears.",
+    "t": "驾驶记录差、驾照有问题或欠钱，都可能让你的车辆停留在低于你等级应得的档次，直到问题解决。"
+  },
+  "training.title": {
+    "en": "Carrier-sponsored training",
+    "t": "承运商出资的培训"
+  },
+  "training.intro": {
+    "en": "Your carrier pays for these courses when you reach the level:",
+    "t": "你达到相应等级时，承运商会为这些课程买单："
+  },
+  "training.level": {
+    "en": "Level {level}: {credentials}",
+    "t": "{level} 级：{credentials}"
+  },
+  "training.early": {
+    "en": "You can pay for one of these courses yourself to hold it sooner.",
+    "t": "你也可以自己出钱上其中一门课，提前拿到。"
+  },
+  "training.courseOnly": {
+    "en": "{credentials} are never sponsored by level; only their own course earns them.",
+    "t": "以下资格从不随等级发放，只能通过各自的课程获得：{credentials}。"
+  },
+  "ownerOperator.title": {
+    "en": "Becoming an owner-operator",
+    "t": "成为车主司机"
+  },
+  "ownerOperator.buyIn": {
+    "en": "From level {level} you can buy in as an owner-operator, leased on to your carrier, or stay a company driver by choice. An owner-operator owns the truck and pays its running costs.",
+    "t": "从 {level} 级起，你可以出钱买车成为车主司机，挂靠你的承运商；也可以选择继续当公司司机。车主司机拥有卡车，并自行承担运营费用。"
+  },
+  "ownerOperator.dayOne": {
+    "en": "A career can also start as an owner-operator from day one, leased on to {carriers}.",
+    "t": "职业也可以从第一天起就以车主司机身份开始，挂靠 {carriers}。"
+  }
+}

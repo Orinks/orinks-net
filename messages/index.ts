@@ -10,6 +10,8 @@ import enProjects from "./en/projects.json";
 import enFreightFate from "./en/freight-fate.json";
 import enDownloads from "./en/downloads.json";
 import enClerk from "./en/clerk.json";
+import enCarriers from "./en/carriers.json";
+import enCarrierWords from "./en/carrier-words.json";
 
 import esCommon from "./es/common.json";
 import esClient from "./es/client.json";
@@ -18,6 +20,8 @@ import esProjects from "./es/projects.json";
 import esFreightFate from "./es/freight-fate.json";
 import esDownloads from "./es/downloads.json";
 import esClerk from "./es/clerk.json";
+import esCarriers from "./es/carriers.json";
+import esCarrierWords from "./es/carrier-words.json";
 import frCommon from "./fr/common.json";
 import frClient from "./fr/client.json";
 import frHome from "./fr/home.json";
@@ -25,6 +29,8 @@ import frProjects from "./fr/projects.json";
 import frFreightFate from "./fr/freight-fate.json";
 import frDownloads from "./fr/downloads.json";
 import frClerk from "./fr/clerk.json";
+import frCarriers from "./fr/carriers.json";
+import frCarrierWords from "./fr/carrier-words.json";
 import deCommon from "./de/common.json";
 import deClient from "./de/client.json";
 import deHome from "./de/home.json";
@@ -32,6 +38,8 @@ import deProjects from "./de/projects.json";
 import deFreightFate from "./de/freight-fate.json";
 import deDownloads from "./de/downloads.json";
 import deClerk from "./de/clerk.json";
+import deCarriers from "./de/carriers.json";
+import deCarrierWords from "./de/carrier-words.json";
 import ptBrCommon from "./pt-br/common.json";
 import ptBrClient from "./pt-br/client.json";
 import ptBrHome from "./pt-br/home.json";
@@ -39,6 +47,8 @@ import ptBrProjects from "./pt-br/projects.json";
 import ptBrFreightFate from "./pt-br/freight-fate.json";
 import ptBrDownloads from "./pt-br/downloads.json";
 import ptBrClerk from "./pt-br/clerk.json";
+import ptBrCarriers from "./pt-br/carriers.json";
+import ptBrCarrierWords from "./pt-br/carrier-words.json";
 import itCommon from "./it/common.json";
 import itClient from "./it/client.json";
 import itHome from "./it/home.json";
@@ -46,6 +56,8 @@ import itProjects from "./it/projects.json";
 import itFreightFate from "./it/freight-fate.json";
 import itDownloads from "./it/downloads.json";
 import itClerk from "./it/clerk.json";
+import itCarriers from "./it/carriers.json";
+import itCarrierWords from "./it/carrier-words.json";
 import ruCommon from "./ru/common.json";
 import ruClient from "./ru/client.json";
 import ruHome from "./ru/home.json";
@@ -53,6 +65,8 @@ import ruProjects from "./ru/projects.json";
 import ruFreightFate from "./ru/freight-fate.json";
 import ruDownloads from "./ru/downloads.json";
 import ruClerk from "./ru/clerk.json";
+import ruCarriers from "./ru/carriers.json";
+import ruCarrierWords from "./ru/carrier-words.json";
 import plCommon from "./pl/common.json";
 import plClient from "./pl/client.json";
 import plHome from "./pl/home.json";
@@ -60,6 +74,8 @@ import plProjects from "./pl/projects.json";
 import plFreightFate from "./pl/freight-fate.json";
 import plDownloads from "./pl/downloads.json";
 import plClerk from "./pl/clerk.json";
+import plCarriers from "./pl/carriers.json";
+import plCarrierWords from "./pl/carrier-words.json";
 import zhCnCommon from "./zh-cn/common.json";
 import zhCnClient from "./zh-cn/client.json";
 import zhCnHome from "./zh-cn/home.json";
@@ -67,6 +83,8 @@ import zhCnProjects from "./zh-cn/projects.json";
 import zhCnFreightFate from "./zh-cn/freight-fate.json";
 import zhCnDownloads from "./zh-cn/downloads.json";
 import zhCnClerk from "./zh-cn/clerk.json";
+import zhCnCarriers from "./zh-cn/carriers.json";
+import zhCnCarrierWords from "./zh-cn/carrier-words.json";
 import jaCommon from "./ja/common.json";
 import jaClient from "./ja/client.json";
 import jaHome from "./ja/home.json";
@@ -74,6 +92,8 @@ import jaProjects from "./ja/projects.json";
 import jaFreightFate from "./ja/freight-fate.json";
 import jaDownloads from "./ja/downloads.json";
 import jaClerk from "./ja/clerk.json";
+import jaCarriers from "./ja/carriers.json";
+import jaCarrierWords from "./ja/carrier-words.json";
 import trCommon from "./tr/common.json";
 import trClient from "./tr/client.json";
 import trHome from "./tr/home.json";
@@ -81,6 +101,8 @@ import trProjects from "./tr/projects.json";
 import trFreightFate from "./tr/freight-fate.json";
 import trDownloads from "./tr/downloads.json";
 import trClerk from "./tr/clerk.json";
+import trCarriers from "./tr/carriers.json";
+import trCarrierWords from "./tr/carrier-words.json";
 import viCommon from "./vi/common.json";
 import viClient from "./vi/client.json";
 import viHome from "./vi/home.json";
@@ -88,6 +110,8 @@ import viProjects from "./vi/projects.json";
 import viFreightFate from "./vi/freight-fate.json";
 import viDownloads from "./vi/downloads.json";
 import viClerk from "./vi/clerk.json";
+import viCarriers from "./vi/carriers.json";
+import viCarrierWords from "./vi/carrier-words.json";
 
 export const english = {
   "common": enCommon,
@@ -97,6 +121,8 @@ export const english = {
   "freight-fate": enFreightFate,
   "downloads": enDownloads,
   "clerk": enClerk,
+  "carriers": enCarriers,
+  "carrier-words": enCarrierWords,
 };
 
 export type Namespace = keyof typeof english;
@@ -113,6 +139,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": esFreightFate,
     "downloads": esDownloads,
     "clerk": esClerk,
+    "carriers": esCarriers,
+    "carrier-words": esCarrierWords,
   },
   "fr": {
     "common": frCommon,
@@ -122,6 +150,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": frFreightFate,
     "downloads": frDownloads,
     "clerk": frClerk,
+    "carriers": frCarriers,
+    "carrier-words": frCarrierWords,
   },
   "de": {
     "common": deCommon,
@@ -131,6 +161,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": deFreightFate,
     "downloads": deDownloads,
     "clerk": deClerk,
+    "carriers": deCarriers,
+    "carrier-words": deCarrierWords,
   },
   "pt-br": {
     "common": ptBrCommon,
@@ -140,6 +172,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ptBrFreightFate,
     "downloads": ptBrDownloads,
     "clerk": ptBrClerk,
+    "carriers": ptBrCarriers,
+    "carrier-words": ptBrCarrierWords,
   },
   "it": {
     "common": itCommon,
@@ -149,6 +183,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": itFreightFate,
     "downloads": itDownloads,
     "clerk": itClerk,
+    "carriers": itCarriers,
+    "carrier-words": itCarrierWords,
   },
   "ru": {
     "common": ruCommon,
@@ -158,6 +194,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ruFreightFate,
     "downloads": ruDownloads,
     "clerk": ruClerk,
+    "carriers": ruCarriers,
+    "carrier-words": ruCarrierWords,
   },
   "pl": {
     "common": plCommon,
@@ -167,6 +205,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": plFreightFate,
     "downloads": plDownloads,
     "clerk": plClerk,
+    "carriers": plCarriers,
+    "carrier-words": plCarrierWords,
   },
   "zh-cn": {
     "common": zhCnCommon,
@@ -176,6 +216,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": zhCnFreightFate,
     "downloads": zhCnDownloads,
     "clerk": zhCnClerk,
+    "carriers": zhCnCarriers,
+    "carrier-words": zhCnCarrierWords,
   },
   "ja": {
     "common": jaCommon,
@@ -185,6 +227,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": jaFreightFate,
     "downloads": jaDownloads,
     "clerk": jaClerk,
+    "carriers": jaCarriers,
+    "carrier-words": jaCarrierWords,
   },
   "tr": {
     "common": trCommon,
@@ -194,6 +238,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": trFreightFate,
     "downloads": trDownloads,
     "clerk": trClerk,
+    "carriers": trCarriers,
+    "carrier-words": trCarrierWords,
   },
   "vi": {
     "common": viCommon,
@@ -203,5 +249,7 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": viFreightFate,
     "downloads": viDownloads,
     "clerk": viClerk,
+    "carriers": viCarriers,
+    "carrier-words": viCarrierWords,
   },
 };

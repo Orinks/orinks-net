@@ -13,6 +13,8 @@ export const TRANSLATED_PAGES = [
   "/",
   "/freight-fate",
   "/freight-fate/downloads",
+  "/freight-fate/carriers",
+  "/freight-fate/carriers/[carrierKey]",
 ] as const;
 
 /** An English address that exists in every language. */
