@@ -1,5 +1,5 @@
 import { PageHeader } from "@/components/PageHeader";
-import { FreightFateOnlineProviders } from "@/app/freight-fate/online/providers";
+import { FreightFateOnlineProviders } from "@/app/(en)/freight-fate/online/providers";
 import { ActivateGate } from "./activate-client";
 
 export const metadata = {
