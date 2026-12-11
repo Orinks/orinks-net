@@ -2,6 +2,7 @@ import { resolveMx } from "node:dns/promises";
 import { gunzipSync } from "node:zlib";
 import { anyApi } from "convex/server";
 import { clientIp } from "@/lib/client-ip";
+import { gamePagePath } from "@/lib/i18n/game-language";
 import { getConvexClient } from "@/lib/convex";
 import { translateMessage, workersAiBinding, type Translation } from "@/lib/message-translate";
 import { gamesServerSecret } from "@/lib/games/stores";
@@ -254,7 +255,7 @@ async function takeIn(
   request: Request,
   deps: Deps,
   options: { emptyDescription?: boolean; limits?: Limits } = {},
-): Promise<{ report: ProblemReport; ip: string | null } | Response> {
+): Promise<{ report: ProblemReport; ip: string | null; language: unknown } | Response> {
   const limits = options.limits ?? REPORT_LIMITS;
   const ip = clientIp(request);
   if (isBlocked(ip, parseBlockList(process.env.PROBLEM_REPORT_BLOCK))) {
@@ -271,7 +272,9 @@ async function takeIn(
     return refuse(429, "too many reports from this address today");
   }
   if (!(await deps.allow(`${limits.key}all`, limits.perDay))) return refuse(429, "too many reports today");
-  return { report, ip };
+  // The game's language, for the form's address; never a reason to refuse.
+  const language = (read.body as Record<string, unknown>).language;
+  return { report, ip, language };
 }
 
 /** Emails `report`; the answer for the route that asked. */
@@ -325,7 +328,9 @@ export function createHandler(deps: Deps) {
 
 /**
  * POST /api/problem-reports/open: the game's logs, kept for the web form.
- * Answers 201 with the link's `code` and `url`.
+ * Answers 201 with the link's `code` and `url`. A `language` the site knows
+ * (`pl`, `pt_BR`) gives the form's address in that language; none, or one it
+ * does not know, gives the English form.
  */
 export function createOpenHandler(deps: Deps) {
   return async function POST(request: Request) {
@@ -339,7 +344,7 @@ export function createOpenHandler(deps: Deps) {
       return refuse(502, "the report could not be kept");
     }
     if (!code) return refuse(503, "problem reports are not set up on this server");
-    const url = `${new URL(request.url).origin}/report/${code}`;
+    const url = `${new URL(request.url).origin}${gamePagePath(taken.language, `/report/${code}`)}`;
     return Response.json({ code, url }, { status: 201 });
   };
 }

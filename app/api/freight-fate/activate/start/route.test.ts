@@ -9,10 +9,11 @@ vi.mock("@/lib/freight-fate-online", () => ({
 
 import { POST } from "./route";
 
-function post(headers: Record<string, string> = {}) {
+function post(headers: Record<string, string> = {}, body?: unknown) {
   return new Request("https://orinks.net/api/freight-fate/activate/start", {
     method: "POST",
     headers,
+    ...(body === undefined ? {} : { body: JSON.stringify(body) }),
   });
 }
 
@@ -61,6 +62,30 @@ describe("POST /api/freight-fate/activate/start", () => {
       clientKey: "203.0.113.7",
       siteOrigin: "https://orinks.net",
     });
+  });
+
+  test("asks for the activation page in the game's language", async () => {
+    const cases = [
+      ["pl", "pl"],
+      ["pt_BR", "pt-br"],
+      ["zh_CN", "zh-cn"],
+    ] as const;
+    for (const [language, locale] of cases) {
+      mocks.start.mockClear();
+      const response = await POST(post({}, { machine_key: "pc", language }));
+      expect(response.status).toBe(200);
+      expect(mocks.start.mock.calls[0]![0].locale).toBe(locale);
+    }
+  });
+
+  test("keeps the English page for no language, English, or a code it does not know", async () => {
+    const bodies = [undefined, { machine_key: "pc" }, { language: "en" }, { language: "nl" }, { language: 7 }, "not json"];
+    for (const body of bodies) {
+      mocks.start.mockClear();
+      const response = await POST(post({}, body));
+      expect(response.status).toBe(200);
+      expect(mocks.start.mock.calls[0]![0]).not.toHaveProperty("locale");
+    }
   });
 
   test("falls back to a placeholder key when no proxy supplied one", async () => {

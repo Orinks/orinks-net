@@ -170,6 +170,26 @@ describe("POST /api/problem-reports/open", () => {
     expect(d.sent).toHaveLength(0);
   });
 
+  it("gives the form's address in the game's language", async () => {
+    const code = "ab".repeat(20);
+    const cases = [
+      [undefined, `https://orinks.net/report/${code}`],
+      ["en", `https://orinks.net/report/${code}`],
+      ["nl", `https://orinks.net/report/${code}`],
+      [42, `https://orinks.net/report/${code}`],
+      ["pl", `https://orinks.net/pl/report/${code}`],
+      ["pt_BR", `https://orinks.net/pt-br/report/${code}`],
+      ["zh_CN", `https://orinks.net/zh-cn/report/${code}`],
+    ] as const;
+    for (const [language, url] of cases) {
+      const open = createOpenHandler(deps({ stage: async () => code }));
+      const body = language === undefined ? sentAhead : { ...sentAhead, language };
+      const response = await open(post(body));
+      expect(response.status).toBe(201);
+      expect(await response.json()).toEqual({ code, url });
+    }
+  });
+
   it("still checks the report and the game", async () => {
     const d = deps();
     const open = createOpenHandler(d);

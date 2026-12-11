@@ -13,6 +13,8 @@ import type {
 import { formatUserCode } from "@/convex/freightFateActivation";
 import { normalizeFreightFateDriverId } from "@/convex/freightFateRequest";
 import { guestName } from "@/lib/hearken-online";
+import type { Locale } from "@/lib/i18n/locales";
+import { localeHref } from "@/lib/i18n/pages";
 
 export type FreightFateVisibility = "public" | "private" | "unlisted";
 
@@ -628,6 +630,8 @@ export async function startFreightFateActivation(input: {
   // A guest connecting an account: its driver id and token, so the guest is
   // retired once the account holds this computer.
   guest?: { driverId: string; driverToken: string };
+  // The language of the activation page the game opens; English when absent.
+  locale?: Locale;
 }) {
   const client = getConvexClient();
   if (!client) {
@@ -648,7 +652,7 @@ export async function startFreightFateActivation(input: {
   // against, so the dash the game speaks and the dash the page forgives can
   // never drift apart.
   const formatted = formatUserCode(started.userCode);
-  const verificationUri = `${input.siteOrigin}/activate`;
+  const verificationUri = `${input.siteOrigin}${localeHref(input.locale ?? "en", "/activate").href}`;
   return {
     device_code: started.deviceCode,
     user_code: formatted,
