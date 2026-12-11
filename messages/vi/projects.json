@@ -1,22 +1,278 @@
 {
+  "page.title": {
+    "en": "Projects",
+    "t": "Dự án"
+  },
+  "page.intro": {
+    "en": "Desktop apps for weather, file transfers, internet radio, clocks, and API documentation.",
+    "t": "Ứng dụng máy tính cho thời tiết, truyền tệp, radio Internet, đồng hồ và tài liệu API."
+  },
+  "page.downloads": {
+    "en": "Downloads and releases",
+    "t": "Tải xuống và các bản phát hành"
+  },
+  "landing.downloads": {
+    "en": "Downloads",
+    "t": "Tải xuống"
+  },
+  "landing.manual": {
+    "en": "User manual",
+    "t": "Hướng dẫn sử dụng"
+  },
+  "landing.highlights": {
+    "en": "Highlights",
+    "t": "Điểm nổi bật"
+  },
+  "landing.status": {
+    "en": "Status",
+    "t": "Tình trạng"
+  },
+  "landing.links": {
+    "en": "Links",
+    "t": "Liên kết"
+  },
+  "landing.englishOnly": {
+    "en": "{project} is available in English only.",
+    "t": "{project} chỉ có bản tiếng Anh."
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": "Kho mã trên GitHub"
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": "Báo lỗi"
+  },
+  "links.orinksGithub": {
+    "en": "Orinks on GitHub",
+    "t": "Orinks trên GitHub"
+  },
+  "downloadsPage.title": {
+    "en": "{project} Downloads",
+    "t": "Tải {project}"
+  },
+  "downloadsPage.back": {
+    "en": "Back to {project}",
+    "t": "Quay lại trang {project}"
+  },
+  "downloadsPage.unavailable": {
+    "en": "Public downloads are not available for {project} yet. The project page will link current builds here when there is a release ready to share.",
+    "t": "{project} chưa có bản tải công khai. Khi có bản phát hành sẵn sàng để chia sẻ, trang dự án sẽ đặt liên kết tới các bản hiện tại ở đây."
+  },
   "accessiweather.tagline": {
     "en": "A free desktop weather app. For the casual check-in or the deep dive.",
     "t": "Ứng dụng thời tiết miễn phí cho máy tính. Xem nhanh hay tìm hiểu kỹ đều được."
+  },
+  "accessiweather.summary": {
+    "en": "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
+    "t": "AccessiWeather gom dự báo, cảnh báo và dữ liệu thời tiết chi tiết vào một ứng dụng máy tính mã nguồn mở cho Windows, macOS và Linux. Mọi thứ nằm trong các mục tách bạch rõ ràng, nên bạn có thể đi thẳng tới thứ mình cần."
+  },
+  "accessiweather.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Có bản ổn định và bản dựng hằng đêm."
+  },
+  "accessiweather.feature.1": {
+    "en": "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
+    "t": "Thời tiết hiện tại, dự báo theo ngày và theo giờ, cùng cảnh báo thời tiết nguy hiểm, xếp vào từng mục riêng không chen lấn nhau."
+  },
+  "accessiweather.feature.2": {
+    "en": "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
+    "t": "Phủ cả Mỹ lẫn các nước khác với National Weather Service, Open-Meteo và Pirate Weather, kèm chế độ Tự động kết hợp các nguồn tốt nhất cho khu vực của bạn."
+  },
+  "accessiweather.feature.3": {
+    "en": "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
+    "t": "Cho người mê thời tiết: chất lượng không khí, chỉ số UV, thời tiết hàng không, lịch sử thời tiết, dự báo biển, NOAA Weather Radio và Forecaster Notes với toàn văn các bản tin của NWS."
+  },
+  "accessiweather.feature.4": {
+    "en": "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
+    "t": "Giải thích bằng AI tùy chọn và trò chuyện với Weather Assistant qua OpenRouter, khi một bản dự báo cần được nói bằng lời dễ hiểu."
+  },
+  "accessiweather.feature.5": {
+    "en": "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+    "t": "Thông báo trên màn hình với các gói âm thanh tùy chọn, cùng diễn biến mưa từng phút và cảnh báo mưa tự điều chỉnh."
+  },
+  "accessiweather.downloads.intro": {
+    "en": "Stable releases and nightly builds for AccessiWeather.",
+    "t": "Các bản ổn định và bản dựng hằng đêm của AccessiWeather."
+  },
+  "accessiweather.downloads.choose": {
+    "en": "Use the stable release for the most dependable build, or choose a nightly when you want the newest fixes and are comfortable with development snapshots.",
+    "t": "Dùng bản ổn định nếu bạn muốn bản đáng tin cậy nhất, hoặc chọn bản dựng hằng đêm nếu bạn muốn các bản sửa lỗi mới nhất và không ngại dùng bản đang phát triển."
+  },
+  "accessiweather.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. AccessiWeather updates itself in place from inside the AppImage. It downloads the new version, verifies it, and restarts on its own.",
+    "t": "Trên Linux, hãy chọn tệp <strong>AppImage cho Linux</strong>. Tệp này chạy trên mọi bản phân phối hiện đại, gồm Fedora, Ubuntu, Arch và openSUSE. Cấp quyền thực thi cho tệp rồi chạy nó. AccessiWeather tự cập nhật ngay bên trong AppImage: tải bản mới, kiểm tra rồi tự khởi động lại."
+  },
+  "accessiweather.downloads.tarball": {
+    "en": "The Linux tarball remains available for Ubuntu and Debian systems. Tarball updates download and verify themselves, then tell you where the file was saved so you can install it.",
+    "t": "Tệp tar.gz cho Linux vẫn có sẵn cho Ubuntu và Debian. Với tệp này, bản cập nhật tự tải về và tự kiểm tra, rồi cho bạn biết tệp được lưu ở đâu để bạn cài đặt."
   },
   "portkeydrop.tagline": {
     "en": "A desktop file transfer client for SFTP, FTP, FTPS, and WebDAV.",
     "t": "Ứng dụng truyền tệp trên máy tính qua SFTP, FTP, FTPS và WebDAV."
   },
+  "portkeydrop.summary": {
+    "en": "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
+    "t": "PortkeyDrop là ứng dụng khách trên máy tính cho SFTP, FTP, FTPS và WebDAV. Kết nối tới máy chủ của bạn, di chuyển tệp và theo dõi từng lần truyền."
+  },
+  "portkeydrop.status": {
+    "en": "Stable releases and nightly builds are available.",
+    "t": "Có bản ổn định và bản dựng hằng đêm."
+  },
+  "portkeydrop.maintainerNote": {
+    "en": "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.",
+    "t": "PortkeyDrop do Orinks khởi đầu và hiện do Nick6489 duy trì, người dẫn dắt việc phát triển trên GitHub."
+  },
+  "portkeydrop.feature.1": {
+    "en": "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
+    "t": "Một ứng dụng khách cho cả SFTP, FTP, FTPS và WebDAV, không phải chuyển qua lại giữa nhiều ứng dụng."
+  },
+  "portkeydrop.feature.2": {
+    "en": "Dual-pane layout for local and remote files.",
+    "t": "Bố cục hai ngăn cho tệp trên máy và tệp từ xa."
+  },
+  "portkeydrop.feature.3": {
+    "en": "Quick Connect and Site Manager keep your saved servers a keystroke away.",
+    "t": "Quick Connect và Site Manager giữ các máy chủ đã lưu chỉ cách bạn một phím bấm."
+  },
+  "portkeydrop.feature.4": {
+    "en": "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
+    "t": "Mật khẩu kết nối được lưu trong kho khóa bảo mật của hệ thống, không bao giờ ghi ra ổ đĩa dưới dạng văn bản thường."
+  },
+  "portkeydrop.feature.5": {
+    "en": "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+    "t": "Tiến độ, hàng đợi và lỗi truyền tệp hiện thành dòng trạng thái đơn giản, dễ đọc, để bạn luôn biết mọi việc đang thế nào."
+  },
+  "portkeydrop.downloads.intro": {
+    "en": "Stable releases and nightly builds for PortkeyDrop.",
+    "t": "Các bản ổn định và bản dựng hằng đêm của PortkeyDrop."
+  },
+  "portkeydrop.downloads.choose": {
+    "en": "Use the stable release for regular file transfers, or choose a nightly build when you want the newest transfer and accessibility fixes.",
+    "t": "Dùng bản ổn định cho việc truyền tệp hằng ngày, hoặc chọn bản dựng hằng đêm nếu bạn muốn các bản sửa lỗi mới nhất về truyền tệp và trợ năng."
+  },
+  "portkeydrop.downloads.appImage": {
+    "en": "On Linux, choose the <strong>Linux AppImage</strong> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The Linux tarball remains available for Ubuntu and Debian systems.",
+    "t": "Trên Linux, hãy chọn tệp <strong>AppImage cho Linux</strong>. Tệp này chạy trên mọi bản phân phối hiện đại, gồm Fedora, Ubuntu, Arch và openSUSE. Cấp quyền thực thi cho tệp rồi chạy nó. Tệp tar.gz cho Linux vẫn có sẵn cho Ubuntu và Debian."
+  },
   "station-scout.tagline": {
     "en": "Internet radio that remembers what you heard, when you want it to.",
     "t": "Radio internet ghi nhớ những gì bạn đã nghe, khi bạn muốn."
+  },
+  "station-scout.summary": {
+    "en": "Ever caught a song on an internet radio station and thought \"what was that?\" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.",
+    "t": "Bạn đã bao giờ nghe một bài hát trên radio Internet và tự hỏi “bài gì thế nhỉ?” Đến lúc mở được Shazam thì bài đã hết. Station Scout là trình phát radio Internet ghi lại từng bài hát giúp bạn. Tìm đài qua Radio Browser, dán một URL trực tiếp, hoặc mở những đài quen thuộc."
+  },
+  "station-scout.status": {
+    "en": "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 có cho Windows, macOS và Linux."
+  },
+  "station-scout.audience": {
+    "en": "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    "t": "Khi muốn ghi lại một buổi nghe, hãy bật theo dõi. Khi buổi nghe kết thúc, bạn chọn lưu lại trên máy hay biến nó thành một danh sách phát Spotify. Với những chương trình bạn không muốn bỏ lỡ, hãy đặt hẹn giờ theo đài hoặc theo chương trình. Việc theo dõi tự bắt đầu và tự dừng, nên bạn có thể ghi lại set của DJ mình yêu thích mà không cần canh đồng hồ."
+  },
+  "station-scout.feature.1": {
+    "en": "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
+    "t": "Duyệt hàng nghìn đài qua Radio Browser, hoặc dán URL trực tiếp của một luồng phát để nghe bất cứ thứ gì."
+  },
+  "station-scout.feature.2": {
+    "en": "Tracking is off by default, turn it on whenever you want a listening session logged.",
+    "t": "Theo dõi mặc định tắt. Hãy bật khi bạn muốn ghi lại một buổi nghe."
+  },
+  "station-scout.feature.3": {
+    "en": "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
+    "t": "Khi kết thúc một buổi nghe có theo dõi, chọn lưu lại trên máy hoặc biến nó thành danh sách phát Spotify."
+  },
+  "station-scout.feature.4": {
+    "en": "Scrobbles to Last.fm in real time when you want it to.",
+    "t": "Scrobble lên Last.fm theo thời gian thực khi bạn muốn."
+  },
+  "station-scout.feature.5": {
+    "en": "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+    "t": "Hẹn giờ theo đài và theo chương trình tự bật và tắt theo dõi, để ghi lại set của một DJ cụ thể."
+  },
+  "station-scout.downloads.intro": {
+    "en": "Station Scout v1.0.0 builds for Windows, macOS, and Linux.",
+    "t": "Station Scout v1.0.0 cho Windows, macOS và Linux."
+  },
+  "station-scout.downloads.choose": {
+    "en": "Download the Windows installer for the simplest setup, use the portable ZIP when you want a folder-based Windows build, or choose the macOS and Linux archives for those platforms.",
+    "t": "Tải trình cài đặt cho Windows để cài đặt đơn giản nhất, dùng tệp ZIP portable nếu bạn muốn bản Windows nằm gọn trong một thư mục, hoặc chọn các tệp nén cho macOS và Linux."
   },
   "accessiclock.tagline": {
     "en": "A planned Windows desktop clock.",
     "t": "Đồng hồ để bàn cho Windows, đang lên kế hoạch."
   },
+  "accessiclock.summary": {
+    "en": "AccessiClock is a planned Windows desktop clock that is in development.",
+    "t": "AccessiClock là một đồng hồ để bàn cho Windows đang được phát triển."
+  },
+  "accessiclock.status": {
+    "en": "In development.",
+    "t": "Đang phát triển."
+  },
+  "accessiclock.audience": {
+    "en": "Planned for Windows desktop users.",
+    "t": "Dự kiến dành cho người dùng Windows trên máy tính."
+  },
+  "accessiclock.feature.1": {
+    "en": "Downloads will be added after the first public build is ready.",
+    "t": "Bản tải xuống sẽ có khi bản phát hành công khai đầu tiên sẵn sàng."
+  },
   "spectra.tagline": {
     "en": "An OpenAPI documentation browser and REST client for opening specifications and sending requests.",
     "t": "Trình xem tài liệu OpenAPI kiêm REST client để mở đặc tả và gửi yêu cầu."
+  },
+  "spectra.summary": {
+    "en": "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
+    "t": "Mở một đặc tả OpenAPI 3 hoặc Swagger 2 từ tệp hoặc URL, duyệt các endpoint theo thẻ và gửi yêu cầu từ bàn phím."
+  },
+  "spectra.status": {
+    "en": "Available for Windows as a portable ZIP.",
+    "t": "Có cho Windows dưới dạng tệp ZIP portable."
+  },
+  "spectra.audience": {
+    "en": "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    "t": "Dành cho lập trình viên cần xem mô tả OpenAPI, endpoint và chi tiết yêu cầu mà không phải vật lộn với giao diện tài liệu chỉ dùng được bằng mắt."
+  },
+  "spectra.feature.1": {
+    "en": "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
+    "t": "Điều hướng OpenAPI theo tiêu đề, danh sách và di chuyển bằng bàn phím dễ đoán."
+  },
+  "spectra.feature.2": {
+    "en": "REST request workflows that keep response details readable.",
+    "t": "Quy trình gửi yêu cầu REST giữ cho phần phản hồi dễ đọc."
+  },
+  "spectra.feature.3": {
+    "en": "A base URL filled in from the spec's servers, so each request only needs its path.",
+    "t": "URL gốc được lấy từ danh sách máy chủ trong đặc tả, nên mỗi yêu cầu chỉ cần đường dẫn của nó."
+  },
+  "spectra.downloads.body": {
+    "en": "Extract the ZIP and run Spectra.exe from the extracted folder. Nothing is installed.",
+    "t": "Giải nén tệp ZIP và chạy Spectra.exe từ thư mục vừa giải nén. Không cần cài đặt gì."
+  },
+  "accessisky.intro": {
+    "en": "AccessiSky is no longer being actively maintained.",
+    "t": "AccessiSky không còn được bảo trì tích cực nữa."
+  },
+  "accessisky.archived": {
+    "en": "AccessiSky remains available as an archived project, but it is no longer a current Orinks project and should not be treated as maintained software.",
+    "t": "AccessiSky vẫn còn đó dưới dạng dự án đã lưu trữ, nhưng không còn là dự án hiện tại của Orinks và không nên được xem là phần mềm còn được bảo trì."
+  },
+  "accessisky.oldDownloads": {
+    "en": "Existing downloads and release notes remain on GitHub for people who still need the old v0.2.0 pre-release.",
+    "t": "Các bản tải và ghi chú phát hành vẫn nằm trên GitHub cho những ai còn cần bản tiền phát hành v0.2.0 cũ."
+  },
+  "accessisky.repo": {
+    "en": "Archived GitHub repository",
+    "t": "Kho mã đã lưu trữ trên GitHub"
+  },
+  "accessisky.release": {
+    "en": "AccessiSky v0.2.0 release",
+    "t": "Bản phát hành AccessiSky v0.2.0"
+  },
+  "accessisky.downloads.body": {
+    "en": "AccessiSky downloads are kept as archival links only. The project is no longer a current Orinks project and is not being actively maintained.",
+    "t": "Các bản tải AccessiSky chỉ được giữ lại dưới dạng liên kết lưu trữ. Dự án không còn là dự án hiện tại của Orinks và không còn được bảo trì tích cực."
   }
 }

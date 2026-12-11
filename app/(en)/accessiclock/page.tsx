@@ -1,10 +1,11 @@
-import { ProjectLanding } from "@/components/ProjectLanding";
-import { getProject } from "@/lib/site";
+import { AppLanding } from "@/components/pages/AppPages";
+import { languageAlternates } from "@/lib/i18n/pages";
 
 export const metadata = {
   title: "AccessiClock",
+  alternates: languageAlternates("/accessiclock"),
 };
 
-export default function AccessiClockPage() {
-  return <ProjectLanding project={getProject("/accessiclock")!} />;
+export default function Page() {
+  return <AppLanding href="/accessiclock" />;
 }

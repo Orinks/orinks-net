@@ -3,7 +3,13 @@ import { clientIp } from "@/lib/client-ip";
 import { anyApi } from "convex/server";
 import type { HumanCheck } from "@/convex/turnstile";
 import { getConvexClient } from "@/lib/convex";
-import { formatContactEmail, validateContactSubmission, type ContactTranslation } from "@/lib/contact";
+import {
+  contactServerError,
+  formatContactEmail,
+  validateContactSubmission,
+  type ContactServerCode,
+  type ContactTranslation,
+} from "@/lib/contact";
 import { translateMessage, workersAiBinding } from "@/lib/message-translate";
 
 export const runtime = "nodejs";
@@ -32,53 +38,44 @@ async function verifyTurnstile(token: string, remoteIp: string | null) {
   }
 }
 
+/**
+ * A refusal: its code, for the form to show in the page's language, and the
+ * English text every caller has always read.
+ */
+function refuse(code: ContactServerCode, status: number, extra: Record<string, unknown> = {}) {
+  return NextResponse.json({ ...extra, code, error: contactServerError(code) }, { status });
+}
+
 export async function POST(request: Request) {
   let body: unknown;
 
   try {
     body = await request.json();
   } catch {
-    return NextResponse.json({ error: "That request could not be read." }, { status: 400 });
+    return refuse("unreadable", 400);
   }
 
-  const { values, errors } = validateContactSubmission(body);
+  const { values, errors, codes } = validateContactSubmission(body);
 
   if (Object.keys(errors).length > 0) {
-    return NextResponse.json(
-      { error: "Some details need fixing before this can send.", fieldErrors: errors },
-      { status: 400 },
-    );
+    return refuse("fields", 400, { fieldCodes: codes, fieldErrors: errors });
   }
 
   const token = (body as { turnstileToken?: unknown }).turnstileToken;
 
   if (typeof token !== "string" || !token) {
-    return NextResponse.json(
-      { captcha: true, error: "Confirm you are human, then send again." },
-      { status: 400 },
-    );
+    return refuse("captchaMissing", 400, { captcha: true });
   }
 
   const remoteIp = clientIp(request);
   const verification = await verifyTurnstile(token, remoteIp);
 
   if (verification.result === "unconfigured") {
-    return NextResponse.json(
-      { error: "The contact form is not configured yet. Please email orin8722@gmail.com instead." },
-      { status: 503 },
-    );
+    return refuse("unconfigured", 503);
   }
 
   if (verification.result !== "passed") {
-    return NextResponse.json(
-      {
-        captcha: true,
-        error: verification.result === "retry"
-          ? "That human check expired. Confirm you are human again, then send."
-          : "That human check could not be confirmed. Please try again.",
-      },
-      { status: 400 },
-    );
+    return refuse(verification.result === "retry" ? "captchaExpired" : "captchaFailed", 400, { captcha: true });
   }
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -86,10 +83,7 @@ export async function POST(request: Request) {
   const to = process.env.CONTACT_TO_EMAIL;
 
   if (!apiKey || !from || !to) {
-    return NextResponse.json(
-      { error: "The contact form is not configured yet. Please email orin8722@gmail.com instead." },
-      { status: 503 },
-    );
+    return refuse("unconfigured", 503);
   }
 
   // A message in another language gets English above it. Off Workers there
@@ -123,10 +117,7 @@ export async function POST(request: Request) {
       method: "POST",
     });
   } catch {
-    return NextResponse.json(
-      { error: "Your message could not be sent just now. Please try again in a moment." },
-      { status: 502 },
-    );
+    return refuse("sendFailed", 502);
   }
 
   if (!response.ok) {
@@ -134,10 +125,7 @@ export async function POST(request: Request) {
       `Contact form: Resend rejected the send with ${response.status}: ${await response.text()}`,
     );
 
-    return NextResponse.json(
-      { error: "Your message could not be sent just now. Please try again in a moment." },
-      { status: 502 },
-    );
+    return refuse("sendFailed", 502);
   }
 
   return NextResponse.json({ ok: true });

@@ -25,7 +25,10 @@ vi.mock("convex/react", async () => {
   };
 });
 vi.mock("@/components/AccountControls", () => ({ AccountControls: () => <button type="button">Sign in</button> }));
-vi.mock("@/components/turnstile", () => ({ loadTurnstileScript: () => new Promise(() => {}) }));
+vi.mock("@/components/turnstile", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("@/components/turnstile")>()),
+  loadTurnstileScript: () => new Promise(() => {}),
+}));
 
 import { PageMessagesProvider } from "@/components/i18n/PageMessages";
 import { REFUSALS, SUGGESTION_RECEIVED, SUGGESTION_RECEIVED_UNHEARD } from "@/convex/freightFateStationRules";

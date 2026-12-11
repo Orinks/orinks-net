@@ -177,103 +177,94 @@ export const gameSummaries: GameSummary[] = [
   },
 ];
 
-export const portkeyDropMaintainerNote =
-  "PortkeyDrop was started by Orinks and is now maintained by Nick6489, who leads its development on GitHub.";
+// The apps' text lives in messages/en/projects.json, keyed by the page's
+// address without its slash; localizeProject (lib/project-pages.ts) reads the
+// same keys in the page's language.
+const projectLine = (key: keyof typeof projectText) => projectText[key];
+const projectLinks = (repo: string) => [
+  { href: `https://github.com/${repo}`, label: projectLine("links.github"), key: "links.github" },
+  { href: `https://github.com/${repo}/issues`, label: projectLine("links.issues"), key: "links.issues" },
+];
+
+export const portkeyDropMaintainerNote = projectLine("portkeydrop.maintainerNote");
 
 export const projectSummaries: ProjectPage[] = [
   {
     href: "/accessiweather",
     title: "AccessiWeather",
-    tagline: projectText["accessiweather.tagline"],
-    summary:
-      "AccessiWeather brings forecasts, alerts, and detailed weather data into one open-source desktop app for Windows, macOS, and Linux. Everything lives in clearly separated sections, so you can jump straight to what you need.",
-    status: "Stable releases and nightly builds are available.",
+    tagline: projectLine("accessiweather.tagline"),
+    summary: projectLine("accessiweather.summary"),
+    status: projectLine("accessiweather.status"),
     features: [
-      "Current conditions, daily and hourly forecasts, and severe weather alerts, organized into focused sections that don't get in your way.",
-      "US and international coverage from the National Weather Service, Open-Meteo, and Pirate Weather, with an Automatic mode that fuses the best sources for your region.",
-      "For weather enthusiasts: air quality, UV index, aviation weather, weather history, marine forecasts, NOAA Weather Radio, and Forecaster Notes for full NWS text products.",
-      "Optional AI explanations and a Weather Assistant chat through OpenRouter, for when a forecast needs to be put in plain language.",
-      "Desktop notifications with optional sound packs, plus minute-by-minute precipitation timelines and adaptive rain alerts.",
+      projectLine("accessiweather.feature.1"),
+      projectLine("accessiweather.feature.2"),
+      projectLine("accessiweather.feature.3"),
+      projectLine("accessiweather.feature.4"),
+      projectLine("accessiweather.feature.5"),
     ],
     downloadsHref: "/accessiweather/downloads",
     manualHref: "/accessiweather/user-manual",
-    links: [
-      { href: "https://github.com/Orinks/AccessiWeather", label: "GitHub repository" },
-      { href: "https://github.com/Orinks/AccessiWeather/issues", label: "Report an issue" },
-    ],
+    links: projectLinks("Orinks/AccessiWeather"),
   },
   {
     href: "/portkeydrop",
     title: "PortkeyDrop",
-    tagline: projectText["portkeydrop.tagline"],
-    summary:
-      "PortkeyDrop is a desktop client for SFTP, FTP, FTPS, and WebDAV. Connect to your servers, move files, and track every transfer.",
-    status: "Stable releases and nightly builds are available.",
+    tagline: projectLine("portkeydrop.tagline"),
+    summary: projectLine("portkeydrop.summary"),
+    status: projectLine("portkeydrop.status"),
     maintainerNote: portkeyDropMaintainerNote,
     features: [
-      "One client for SFTP, FTP, FTPS, and WebDAV, so there's no juggling separate apps.",
-      "Dual-pane layout for local and remote files.",
-      "Quick Connect and Site Manager keep your saved servers a keystroke away.",
-      "Connection passwords are stored in your system's secure keyring, never written to disk in plaintext.",
-      "Transfer progress, queue, and errors are shown as plain, readable status text, so you always know where things stand.",
+      projectLine("portkeydrop.feature.1"),
+      projectLine("portkeydrop.feature.2"),
+      projectLine("portkeydrop.feature.3"),
+      projectLine("portkeydrop.feature.4"),
+      projectLine("portkeydrop.feature.5"),
     ],
     downloadsHref: "/portkeydrop/downloads",
-    links: [
-      { href: "https://github.com/Nick6489/PortkeyDrop", label: "GitHub repository" },
-      { href: "https://github.com/Nick6489/PortkeyDrop/issues", label: "Report an issue" },
-    ],
+    links: projectLinks("Nick6489/PortkeyDrop"),
   },
   {
     href: "/station-scout",
     title: "Station Scout",
-    tagline: projectText["station-scout.tagline"],
-    summary:
-      'Ever caught a song on an internet radio station and thought "what was that?" By the time you have reached for Shazam, the song is over. Station Scout is an internet radio player that catches every song so you do not have to. Find stations through Radio Browser, paste in a direct URL, or tune into your regulars.',
-    status: "Station Scout v1.0.0 is available for Windows, macOS, and Linux.",
-    audience:
-      "When you want a session logged, turn tracking on. When the session ends, choose whether to save it locally or turn it into a Spotify playlist. For the shows you actually plan around, set timers per station or per show. Tracking starts and stops on its own, so you can capture a favorite internet DJ's set without watching the clock.",
+    tagline: projectLine("station-scout.tagline"),
+    summary: projectLine("station-scout.summary"),
+    status: projectLine("station-scout.status"),
+    audience: projectLine("station-scout.audience"),
     features: [
-      "Browse thousands of stations through Radio Browser, or paste a direct stream URL to play anything.",
-      "Tracking is off by default, turn it on whenever you want a listening session logged.",
-      "At the end of a tracked session, choose to save it locally or turn it into a Spotify playlist.",
-      "Scrobbles to Last.fm in real time when you want it to.",
-      "Per-station and per-show timers that start and stop tracking automatically, so you can capture a specific DJ's set.",
+      projectLine("station-scout.feature.1"),
+      projectLine("station-scout.feature.2"),
+      projectLine("station-scout.feature.3"),
+      projectLine("station-scout.feature.4"),
+      projectLine("station-scout.feature.5"),
     ],
     downloadsHref: "/station-scout/downloads",
-    links: [
-      { href: "https://github.com/Orinks/station-scout", label: "GitHub repository" },
-      { href: "https://github.com/Orinks/station-scout/issues", label: "Report an issue" },
-    ],
+    links: projectLinks("Orinks/station-scout"),
   },
   {
     href: "/accessiclock",
     title: "AccessiClock",
-    tagline: projectText["accessiclock.tagline"],
-    summary: "AccessiClock is a planned Windows desktop clock that is in development.",
-    status: "In development.",
-    audience: "Planned for Windows desktop users.",
-    features: [
-            "Downloads will be added after the first public build is ready.",
-    ],
+    tagline: projectLine("accessiclock.tagline"),
+    summary: projectLine("accessiclock.summary"),
+    status: projectLine("accessiclock.status"),
+    audience: projectLine("accessiclock.audience"),
+    features: [projectLine("accessiclock.feature.1")],
     downloadsHref: "/accessiclock/downloads",
-    links: [{ href: "https://github.com/Orinks", label: "Orinks on GitHub" }],
+    links: [{ href: "https://github.com/Orinks", label: projectLine("links.orinksGithub"), key: "links.orinksGithub" }],
   },
   {
     href: "/spectra",
     title: "Spectra",
-    tagline: projectText["spectra.tagline"],
-    summary:
-      "Open an OpenAPI 3 or Swagger 2 spec from a file or URL, browse its endpoints by tag, and send requests from the keyboard.",
-    status: "Available for Windows as a portable ZIP.",
-    audience:
-      "Built for developers who need to inspect OpenAPI descriptions, endpoints, and request details without fighting a visual-only docs UI.",
+    tagline: projectLine("spectra.tagline"),
+    summary: projectLine("spectra.summary"),
+    status: projectLine("spectra.status"),
+    audience: projectLine("spectra.audience"),
     features: [
-      "OpenAPI navigation shaped around headings, lists, and predictable keyboard movement.",
-      "REST request workflows that keep response details readable.",
-      "A base URL filled in from the spec's servers, so each request only needs its path.",
+      projectLine("spectra.feature.1"),
+      projectLine("spectra.feature.2"),
+      projectLine("spectra.feature.3"),
     ],
     downloadsHref: "/spectra/downloads",
-    links: [{ href: "https://github.com/Orinks/spectra", label: "GitHub repository" }],
+    links: [projectLinks("Orinks/spectra")[0]],
   },
 ];
 

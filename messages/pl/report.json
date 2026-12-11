@@ -1,0 +1,118 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "Zgłoś problem"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "Zgłoś problem"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "Zgłoś problem: {app}"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "Ten link wygasł albo zgłoszenie zostało już wysłane. Aby wysłać nowe, wybierz w grze ponownie Zgłoś problem albo <contact>napisz przez formularz kontaktowy</contact>."
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "Wersja {version}."
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "Wersja {version}. Przy ostatnim uruchomieniu nieoczekiwanie się zamknęła."
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "Co się stało"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "Co zrobiłeś i czego się spodziewałeś?"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "Co robiłeś, gdy gra się zamknęła?"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "Twój adres e-mail"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Służy tylko do odpowiedzi."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Wymagane."
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "Logi wysyłane ze zgłoszeniem"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "Opisz, co się stało."
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "Skróć opis do najwyżej {limit} znaków. Teraz ma ich {count}."
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Wpisz adres e-mail, żeby odpowiedź do ciebie dotarła."
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "Wpisz adres e-mail w rodzaju nazwa@example.com."
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "Na ten adres nie da się dostarczyć poczty. Sprawdź go."
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "Spróbuj ponownie za chwilę."
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "Prawdopodobnie zerwało połączenie. Spróbuj ponownie."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this report",
+    "t": "W zgłoszeniu jest {count} problem"
+  },
+  "summary.problems#few": {
+    "en": "There are {count} problems with this report",
+    "t": "W zgłoszeniu są {count} problemy"
+  },
+  "summary.problems#many": {
+    "en": "There are {count} problems with this report",
+    "t": "W zgłoszeniu jest {count} problemów"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "W zgłoszeniu jest {count} problemu"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "Nie udało się wysłać tego zgłoszenia"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "Wyślij zgłoszenie"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "Wysyłanie zgłoszenia."
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "Zgłoszenie zostało wysłane"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "Odpowiedź, jeśli będzie, trafi na {address}. Możesz zamknąć tę kartę."
+  }
+}

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { AccountControls } from "@/components/AccountControls";
 import { useClientT } from "@/components/i18n/ClientMessages";
-import { loadTurnstileScript } from "@/components/turnstile";
+import { TURNSTILE_LANGUAGE, loadTurnstileScript } from "@/components/turnstile";
 import { api } from "@/convex/_generated/api";
 import {
   PROVINCE_OPTIONS,
@@ -162,7 +162,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
   const suggestAnonymous = useAction(api.freightFateStationVetting.suggestStationAnonymous);
   const suggestListedSignedIn = useAction(api.freightFateStationVetting.suggestListedStationsSignedIn);
   const suggestListedAnonymous = useAction(api.freightFateStationVetting.suggestListedStationsAnonymous);
-  const captcha = useHumanCheck(siteKey, t.lang);
+  const captcha = useHumanCheck(siteKey, TURNSTILE_LANGUAGE[t.locale]);
   const [values, setValues] = useState<Values>(EMPTY);
   const [problem, setProblem] = useState<{ field: Target | null; message: string } | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -572,7 +572,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
 }
 
 /** Cloudflare's checkbox, for a visitor with no driver to sign in with. */
-function useHumanCheck(siteKey: string | undefined, language: string) {
+function useHumanCheck(siteKey: string | undefined, language: string | undefined) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetRef = useRef<string | null>(null);
   const [token, setToken] = useState("");
@@ -597,7 +597,7 @@ function useHumanCheck(siteKey: string | undefined, language: string) {
           "expired-callback": () => setToken(""),
           // On a translated page the checkbox's own words follow the page.
           // English pages keep Turnstile's default, the browser's language.
-          ...(language === "en" ? {} : { language: language.toLowerCase() }),
+          ...(language ? { language } : {}),
           sitekey: siteKey,
           size: "compact",
         });

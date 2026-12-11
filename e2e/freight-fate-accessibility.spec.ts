@@ -15,6 +15,16 @@ for (const path of [
   "/ja",
   "/ja/freight-fate/downloads",
   "/zh-cn/freight-fate",
+  "/es/contact",
+  "/ja/contact",
+  "/pt-br/report/0000000000000000000000000000000000000000",
+  "/es/accessiweather",
+  "/ja/whats-new",
+  "/ru/playlists",
+  "/tr/portkeydrop/downloads",
+  "/es/freight-fate/carriers",
+  "/ja/freight-fate/carriers/northstar",
+  "/ru/freight-fate/suggest-a-station",
 ]) {
   test(`${path} has no automated WCAG A/AA violations`, async ({ page }) => {
     await page.goto(path);

@@ -13,7 +13,9 @@ describe("paper head", () => {
   // Before the fix that render threw and the pages shipped with no title.
   it("renders as HTML with its title and feed link", async () => {
     const metadata = await paperMetadata();
-    const html = renderMetadataToHtml({ ...metadata, metadataBase: new URL("https://orinks.net") }, "/freight-fate/news");
+    // Next's Metadata type and vinext's differ only in where null is allowed.
+    const head = { ...metadata, metadataBase: new URL("https://orinks.net") } as Parameters<typeof renderMetadataToHtml>[0];
+    const html = renderMetadataToHtml(head, "/freight-fate/news");
     expect(html).toContain("<title>The Mile Marker, issue 7</title>");
     expect(html).toContain('type="application/rss+xml"');
     expect(html).toContain("/freight-fate/news/feed.xml");

@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
+import { formatMessage } from "@/lib/i18n/format";
+import { getMessages } from "@/lib/i18n/messages";
 import {
   CONTACT_LIMITS,
+  contactErrorText,
+  contactServerText,
   formatContactEmail,
   TRANSLATION_UNAVAILABLE_NOTICE,
   validateContactSubmission,
@@ -231,5 +235,32 @@ describe("formatContactEmail with a translation", () => {
     expect(mail.subject).toBe(plain.subject);
     expect(mail.text).toBe(`${TRANSLATION_UNAVAILABLE_NOTICE}\n\n${plain.text}`);
     expect(mail.html).toContain(plain.html);
+  });
+});
+
+describe("contact errors in the page's language", () => {
+  it("keeps the English texts the form has always shown", () => {
+    const { errors, codes } = validateContactSubmission({
+      name: "x".repeat(101),
+      email: "nope",
+      subject: "Hi\nthere",
+      message: "x".repeat(5001),
+    });
+    expect(codes).toEqual({ name: "name.long", email: "email.shape", subject: "subject.breaks", message: "message.long" });
+    expect(errors).toEqual({
+      name: "Your name is too long. Use 100 characters or fewer.",
+      email: "Enter a complete email address, for example name@example.com.",
+      subject: "Your subject cannot contain line breaks.",
+      message: "Your message is too long. Use 5000 characters or fewer.",
+    });
+  });
+
+  it("writes a code's text from the page's messages, with the limit as that language writes numbers", () => {
+    const say = (key: string, values?: Record<string, string | number>) =>
+      formatMessage(getMessages("de", "contact")[key as "heading"], values, "de");
+    expect(contactErrorText("message.long", say, "de")).toBe(
+      "Deine Nachricht ist zu lang. Verwende höchstens 5.000 Zeichen.",
+    );
+    expect(contactServerText("unconfigured", say)).toContain("orin8722@gmail.com");
   });
 });

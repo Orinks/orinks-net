@@ -1,0 +1,174 @@
+{
+  "about.title": {
+    "en": "About",
+    "t": "プロフィール"
+  },
+  "about.who": {
+    "en": "Welcome to the digital domain of Joshua Tubbs. Joshua Tubbs is a <youtube>YouTuber</youtube>, <twitch>Twitch streamer</twitch>, and is even known to <stories>write a thing or two</stories>.",
+    "t": "Joshua Tubbs のデジタルな拠点へようこそ。Joshua Tubbs は <youtube>YouTuber</youtube> で <twitch>Twitch 配信者</twitch>、ときどき<stories>小説も書いています</stories>。"
+  },
+  "about.platforms": {
+    "en": "You can also find him on these platforms:",
+    "t": "以下のプラットフォームでも活動しています。"
+  },
+  "gameMods.title": {
+    "en": "Game Mods",
+    "t": "ゲーム Mod"
+  },
+  "gameMods.intro": {
+    "en": "Mods that change existing games, including Eurofly Enhanced Mod.",
+    "t": "既存のゲームを変える Mod です。Eurofly Enhanced Mod もそのひとつです。"
+  },
+  "gameMods.eurofly": {
+    "en": "Changes Eurofly's menu voice, alerts, reverser tone, and aircraft-system text.",
+    "t": "Eurofly のメニューの音声、警告、逆噴射の音、航空機システムのテキストを変更します。"
+  },
+  "eurofly.intro": {
+    "en": "Are you tired of some of the audio and string choices that were made in the base download of <eurofly>Eurofly</eurofly>, the number one arcade flight simulator for the blind? You are not alone. Eurofly Enhanced Mod changes a number of the default audio and strings to be more realistic.",
+    "t": "視覚障害者向けアーケードフライトシミュレーターの定番、<eurofly>Eurofly</eurofly>。その標準ダウンロードの音やテキストに、不満を感じたことはありませんか。あなただけではありません。Eurofly Enhanced Mod は、標準の音やテキストをいくつも変更して、より本物らしくします。"
+  },
+  "eurofly.highlights": {
+    "en": "Feature highlights",
+    "t": "主な変更点"
+  },
+  "eurofly.feature.1": {
+    "en": "Changed the menu files to use a different voice.",
+    "t": "メニューファイルの音声を別の声に変更しました。"
+  },
+  "eurofly.feature.2": {
+    "en": "Removed the reverser tone.",
+    "t": "逆噴射の音を削除しました。"
+  },
+  "eurofly.feature.3": {
+    "en": "Changed a number of alerts to be less verbose.",
+    "t": "いくつかの警告を短くしました。"
+  },
+  "eurofly.feature.4": {
+    "en": "Changed aircraft-related strings to better reflect real world aircraft systems.",
+    "t": "航空機に関するテキストを、実際の航空機システムに近い内容に変更しました。"
+  },
+  "eurofly.changelog": {
+    "en": "Changelog",
+    "t": "変更履歴"
+  },
+  "eurofly.changelogBody": {
+    "en": "In this recovered backup, the old tasks folder used for translation was removed. Most of those tasks have been added to the English version of the game. A number of tasks in the main campaign still contain typos, but the mod is available again for those who missed the original release.",
+    "t": "この復元したバックアップでは、翻訳に使っていた古いミッションフォルダーを削除しました。それらのミッションの多くは、すでにゲームの英語版に追加されています。メインキャンペーンのミッションには誤字が残っているものもありますが、最初のリリースを逃した人のために、Mod を再び公開しています。"
+  },
+  "eurofly.download": {
+    "en": "Download",
+    "t": "ダウンロード"
+  },
+  "eurofly.downloadLink": {
+    "en": "Download Eurofly Enhanced Mod V1.4",
+    "t": "Eurofly Enhanced Mod V1.4 をダウンロード"
+  },
+  "playlists.title": {
+    "en": "Playlists",
+    "t": "プレイリスト"
+  },
+  "playlists.intro": {
+    "en": "Spotify playlists I want to share, including personal favorites, LastFM-generated listening snapshots, and selected collaborations.",
+    "t": "共有したい Spotify のプレイリストです。個人的なお気に入り、LastFM が作った再生記録のスナップショット、いくつかのコラボレーションがあります。"
+  },
+  "playlists.updatesIntro": {
+    "en": "Songs recently added to the Spotify playlists shared on this page.",
+    "t": "このページの Spotify プレイリストに最近追加された曲です。"
+  },
+  "playlists.open": {
+    "en": "Open <name>{title}</name> on Spotify",
+    "t": "Spotify で <name>{title}</name> を開く"
+  },
+  "playlists.embedTitle": {
+    "en": "{title} Spotify playlist",
+    "t": "Spotify プレイリスト {title}"
+  },
+  "playlists.snapshots.title": {
+    "en": "Short-window charts",
+    "t": "短期間のチャート"
+  },
+  "playlists.snapshots.intro": {
+    "en": "These rotate more often, so they are linked separately instead of taking over the page with several similar embeds.",
+    "t": "これらはよく入れ替わるので、似たプレーヤーをいくつも並べる代わりに、リンクだけを載せています。"
+  },
+  "whatsNew.title": {
+    "en": "What's New",
+    "t": "新着情報"
+  },
+  "whatsNew.description": {
+    "en": "Announcements and recent activity across the site, the games, and the featured projects.",
+    "t": "サイト、ゲーム、注目プロジェクトのお知らせと最近の動き。"
+  },
+  "whatsNew.intro": {
+    "en": "What changed lately: announcements for the site and its games, followed by public activity from the featured project repositories.",
+    "t": "最近の変更です。サイトとゲームのお知らせのあとに、注目プロジェクトのリポジトリの公開アクティビティを載せています。"
+  },
+  "whatsNew.feed": {
+    "en": "Prefer a feed reader? <feed>Subscribe to the What's New RSS feed</feed>.",
+    "t": "フィードリーダーを使いますか？ <feed>新着情報の RSS フィードを購読する（英語）</feed>。"
+  },
+  "whatsNew.announcements": {
+    "en": "Announcements",
+    "t": "お知らせ"
+  },
+  "whatsNew.older": {
+    "en": "Older announcements ({count})",
+    "t": "過去のお知らせ（{count}）"
+  },
+  "whatsNew.repos.title": {
+    "en": "From the repositories",
+    "t": "リポジトリから"
+  },
+  "whatsNew.repos.intro": {
+    "en": "Releases and commits from the featured project repositories — the same feed the homepage follows.",
+    "t": "注目プロジェクトのリポジトリのリリースとコミットです。ホームページと同じフィードです。"
+  },
+  "playlist.3nDfYlTVy4D1jmxrQfelKS": {
+    "en": "The real trucker-song references behind Freight Fate achievements, ordered by Spotify popularity.",
+    "t": "Freight Fate の実績のもとになった実在のトラッカーソングを、Spotify の人気順に並べました。"
+  },
+  "playlist.0WcVpFqMZoLyXWsQRu1is5": {
+    "en": "A playlist for underground country discoveries and favorites.",
+    "t": "アンダーグラウンドなカントリーの発見とお気に入りのプレイリスト。"
+  },
+  "playlist.51EbaH9V4D4wdOANgUdrSA": {
+    "en": "A LastFM-generated snapshot of my high school-era listening history.",
+    "t": "高校時代に聴いていた曲を LastFM がまとめたスナップショット。"
+  },
+  "playlist.3BOXda0s6NOkJn7F3Hy8FJ": {
+    "en": "A LastFM-generated playlist covering my college-years top tracks.",
+    "t": "大学時代によく聴いた曲を LastFM がまとめたプレイリスト。"
+  },
+  "playlist.4IaGadLelNoV74kraVC2fg": {
+    "en": "A longer-window LastFM playlist for the past year of listening.",
+    "t": "長めの期間の LastFM プレイリスト。この 1 年に聴いた曲です。"
+  },
+  "playlist.04ZdQaaTb50pt8yI6gTKuB": {
+    "en": "My personal country favorites playlist.",
+    "t": "個人的なお気に入りのカントリーのプレイリスト。"
+  },
+  "playlist.0T4QH6Cb3FgvBnwyRAsReP": {
+    "en": "A personal favorites playlist with a wider mix of styles.",
+    "t": "ジャンルを広めにまとめた、個人的なお気に入りのプレイリスト。"
+  },
+  "playlist.5Q4oUBSzxuTBFEheV1V6lL": {
+    "en": "My playlist for favorite cover versions.",
+    "t": "お気に入りのカバー曲のプレイリスト。"
+  },
+  "playlist.1Q2GN18r7TIGjvzlFdDVOx": {
+    "en": "My role reversal / vanilla femdom playlist.",
+    "t": "役割逆転 / ソフトな女性上位のプレイリスト。"
+  },
+  "playlist.31BThqfdbj6F6fYsfTMc9A": {
+    "en": "A weekly LastFM track chart snapshot.",
+    "t": "LastFM の週間トラックチャートのスナップショット。"
+  },
+  "playlist.0b57pSlgQ07vgfOLFWYUw2": {
+    "en": "A short-window LastFM snapshot for the past 30 days.",
+    "t": "短期間の LastFM スナップショット。直近 30 日です。"
+  },
+  "playlist.4ze8nETp2sFK08RTTpkYmp": {
+    "en": "A current-week LastFM snapshot for the past 7 days.",
+    "t": "今週の LastFM スナップショット。直近 7 日です。"
+  }
+}

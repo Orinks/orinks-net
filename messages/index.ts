@@ -13,6 +13,9 @@ import enClerk from "./en/clerk.json";
 import enCarriers from "./en/carriers.json";
 import enCarrierWords from "./en/carrier-words.json";
 import enStations from "./en/stations.json";
+import enContact from "./en/contact.json";
+import enReport from "./en/report.json";
+import enSitePages from "./en/site-pages.json";
 
 import esCommon from "./es/common.json";
 import esClient from "./es/client.json";
@@ -24,6 +27,9 @@ import esClerk from "./es/clerk.json";
 import esCarriers from "./es/carriers.json";
 import esCarrierWords from "./es/carrier-words.json";
 import esStations from "./es/stations.json";
+import esContact from "./es/contact.json";
+import esReport from "./es/report.json";
+import esSitePages from "./es/site-pages.json";
 import frCommon from "./fr/common.json";
 import frClient from "./fr/client.json";
 import frHome from "./fr/home.json";
@@ -34,6 +40,9 @@ import frClerk from "./fr/clerk.json";
 import frCarriers from "./fr/carriers.json";
 import frCarrierWords from "./fr/carrier-words.json";
 import frStations from "./fr/stations.json";
+import frContact from "./fr/contact.json";
+import frReport from "./fr/report.json";
+import frSitePages from "./fr/site-pages.json";
 import deCommon from "./de/common.json";
 import deClient from "./de/client.json";
 import deHome from "./de/home.json";
@@ -44,6 +53,9 @@ import deClerk from "./de/clerk.json";
 import deCarriers from "./de/carriers.json";
 import deCarrierWords from "./de/carrier-words.json";
 import deStations from "./de/stations.json";
+import deContact from "./de/contact.json";
+import deReport from "./de/report.json";
+import deSitePages from "./de/site-pages.json";
 import ptBrCommon from "./pt-br/common.json";
 import ptBrClient from "./pt-br/client.json";
 import ptBrHome from "./pt-br/home.json";
@@ -54,6 +66,9 @@ import ptBrClerk from "./pt-br/clerk.json";
 import ptBrCarriers from "./pt-br/carriers.json";
 import ptBrCarrierWords from "./pt-br/carrier-words.json";
 import ptBrStations from "./pt-br/stations.json";
+import ptBrContact from "./pt-br/contact.json";
+import ptBrReport from "./pt-br/report.json";
+import ptBrSitePages from "./pt-br/site-pages.json";
 import itCommon from "./it/common.json";
 import itClient from "./it/client.json";
 import itHome from "./it/home.json";
@@ -64,6 +79,9 @@ import itClerk from "./it/clerk.json";
 import itCarriers from "./it/carriers.json";
 import itCarrierWords from "./it/carrier-words.json";
 import itStations from "./it/stations.json";
+import itContact from "./it/contact.json";
+import itReport from "./it/report.json";
+import itSitePages from "./it/site-pages.json";
 import ruCommon from "./ru/common.json";
 import ruClient from "./ru/client.json";
 import ruHome from "./ru/home.json";
@@ -74,6 +92,9 @@ import ruClerk from "./ru/clerk.json";
 import ruCarriers from "./ru/carriers.json";
 import ruCarrierWords from "./ru/carrier-words.json";
 import ruStations from "./ru/stations.json";
+import ruContact from "./ru/contact.json";
+import ruReport from "./ru/report.json";
+import ruSitePages from "./ru/site-pages.json";
 import plCommon from "./pl/common.json";
 import plClient from "./pl/client.json";
 import plHome from "./pl/home.json";
@@ -84,6 +105,9 @@ import plClerk from "./pl/clerk.json";
 import plCarriers from "./pl/carriers.json";
 import plCarrierWords from "./pl/carrier-words.json";
 import plStations from "./pl/stations.json";
+import plContact from "./pl/contact.json";
+import plReport from "./pl/report.json";
+import plSitePages from "./pl/site-pages.json";
 import zhCnCommon from "./zh-cn/common.json";
 import zhCnClient from "./zh-cn/client.json";
 import zhCnHome from "./zh-cn/home.json";
@@ -94,6 +118,9 @@ import zhCnClerk from "./zh-cn/clerk.json";
 import zhCnCarriers from "./zh-cn/carriers.json";
 import zhCnCarrierWords from "./zh-cn/carrier-words.json";
 import zhCnStations from "./zh-cn/stations.json";
+import zhCnContact from "./zh-cn/contact.json";
+import zhCnReport from "./zh-cn/report.json";
+import zhCnSitePages from "./zh-cn/site-pages.json";
 import jaCommon from "./ja/common.json";
 import jaClient from "./ja/client.json";
 import jaHome from "./ja/home.json";
@@ -104,6 +131,9 @@ import jaClerk from "./ja/clerk.json";
 import jaCarriers from "./ja/carriers.json";
 import jaCarrierWords from "./ja/carrier-words.json";
 import jaStations from "./ja/stations.json";
+import jaContact from "./ja/contact.json";
+import jaReport from "./ja/report.json";
+import jaSitePages from "./ja/site-pages.json";
 import trCommon from "./tr/common.json";
 import trClient from "./tr/client.json";
 import trHome from "./tr/home.json";
@@ -114,6 +144,9 @@ import trClerk from "./tr/clerk.json";
 import trCarriers from "./tr/carriers.json";
 import trCarrierWords from "./tr/carrier-words.json";
 import trStations from "./tr/stations.json";
+import trContact from "./tr/contact.json";
+import trReport from "./tr/report.json";
+import trSitePages from "./tr/site-pages.json";
 import viCommon from "./vi/common.json";
 import viClient from "./vi/client.json";
 import viHome from "./vi/home.json";
@@ -124,6 +157,9 @@ import viClerk from "./vi/clerk.json";
 import viCarriers from "./vi/carriers.json";
 import viCarrierWords from "./vi/carrier-words.json";
 import viStations from "./vi/stations.json";
+import viContact from "./vi/contact.json";
+import viReport from "./vi/report.json";
+import viSitePages from "./vi/site-pages.json";
 
 export const english = {
   "common": enCommon,
@@ -136,6 +172,9 @@ export const english = {
   "carriers": enCarriers,
   "carrier-words": enCarrierWords,
   "stations": enStations,
+  "contact": enContact,
+  "report": enReport,
+  "site-pages": enSitePages,
 };
 
 export type Namespace = keyof typeof english;
@@ -155,6 +194,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": esCarriers,
     "carrier-words": esCarrierWords,
     "stations": esStations,
+    "contact": esContact,
+    "report": esReport,
+    "site-pages": esSitePages,
   },
   "fr": {
     "common": frCommon,
@@ -167,6 +209,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": frCarriers,
     "carrier-words": frCarrierWords,
     "stations": frStations,
+    "contact": frContact,
+    "report": frReport,
+    "site-pages": frSitePages,
   },
   "de": {
     "common": deCommon,
@@ -179,6 +224,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": deCarriers,
     "carrier-words": deCarrierWords,
     "stations": deStations,
+    "contact": deContact,
+    "report": deReport,
+    "site-pages": deSitePages,
   },
   "pt-br": {
     "common": ptBrCommon,
@@ -191,6 +239,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": ptBrCarriers,
     "carrier-words": ptBrCarrierWords,
     "stations": ptBrStations,
+    "contact": ptBrContact,
+    "report": ptBrReport,
+    "site-pages": ptBrSitePages,
   },
   "it": {
     "common": itCommon,
@@ -203,6 +254,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": itCarriers,
     "carrier-words": itCarrierWords,
     "stations": itStations,
+    "contact": itContact,
+    "report": itReport,
+    "site-pages": itSitePages,
   },
   "ru": {
     "common": ruCommon,
@@ -215,6 +269,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": ruCarriers,
     "carrier-words": ruCarrierWords,
     "stations": ruStations,
+    "contact": ruContact,
+    "report": ruReport,
+    "site-pages": ruSitePages,
   },
   "pl": {
     "common": plCommon,
@@ -227,6 +284,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": plCarriers,
     "carrier-words": plCarrierWords,
     "stations": plStations,
+    "contact": plContact,
+    "report": plReport,
+    "site-pages": plSitePages,
   },
   "zh-cn": {
     "common": zhCnCommon,
@@ -239,6 +299,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": zhCnCarriers,
     "carrier-words": zhCnCarrierWords,
     "stations": zhCnStations,
+    "contact": zhCnContact,
+    "report": zhCnReport,
+    "site-pages": zhCnSitePages,
   },
   "ja": {
     "common": jaCommon,
@@ -251,6 +314,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": jaCarriers,
     "carrier-words": jaCarrierWords,
     "stations": jaStations,
+    "contact": jaContact,
+    "report": jaReport,
+    "site-pages": jaSitePages,
   },
   "tr": {
     "common": trCommon,
@@ -263,6 +329,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": trCarriers,
     "carrier-words": trCarrierWords,
     "stations": trStations,
+    "contact": trContact,
+    "report": trReport,
+    "site-pages": trSitePages,
   },
   "vi": {
     "common": viCommon,
@@ -275,5 +344,8 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "carriers": viCarriers,
     "carrier-words": viCarrierWords,
     "stations": viStations,
+    "contact": viContact,
+    "report": viReport,
+    "site-pages": viSitePages,
   },
 };
