@@ -1,86 +1,86 @@
 {
   "tagline": {
     "en": "A watersports roguelite where the sea remembers.",
-    "t": ""
+    "t": "一款大海会记住一切的水上运动 Roguelite 游戏。"
   },
   "summary": {
     "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
-    "t": ""
+    "t": "Saltwake 是一款面向盲人和视障玩家的音频水上运动 Roguelite 游戏，支持 Windows、macOS 和 Linux。你被冲上 Greywater Quay 的岸边，失去了记忆，却有个淹不死的习惯，然后你出海追逐潮汐：在开阔水域上航行，途中有赛艇、摩托艇绕标、自由潜水、穿越风暴、钓鱼和救援。每一次出航都会把一个长篇小说规模的故事推得更深：一座被淹没的小镇，一艘失踪的渡轮，还有大海等着你偿还的那笔债。"
   },
   "status": {
     "en": "Stable releases and developer snapshots are available.",
-    "t": ""
+    "t": "提供稳定版和开发快照。"
   },
   "features.1": {
     "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
-    "t": ""
+    "t": "六种水上运动比赛，由立体声定位的声音提示引导，每个提示都配有语音：竞速、绕标、潜水、风暴航行、钓鱼和救援拖曳。"
   },
   "features.2": {
     "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
-    "t": ""
+    "t": "每次出航都不白费的 Roguelite 结构：分支航海图、单次出航加成、四个带首领的区域，还有一艘沉船替你存下一半打捞所得，而故事会保留一切。"
   },
   "features.3": {
     "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
-    "t": ""
+    "t": "一个分三幕、跨越多次出航讲述的谜团，共一百多个故事场景，六个角色的故事会随你的声望、事迹和拜访而发展。"
   },
   "features.4": {
     "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
-    "t": ""
+    "t": "十八首配乐和所有音效都由代码合成，所以全部音频都能从源代码重新生成。"
   },
   "features.5": {
     "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
-    "t": ""
+    "t": "长期成长：开放更深水域的声望等级、六艘船、永久装备，以及通关后的难度标记。"
   },
   "features.6": {
     "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
-    "t": ""
+    "t": "天生便携：存档就在游戏自己的文件夹里。解压即玩，无需安装。"
   },
   "downloadsButton": {
     "en": "Downloads",
-    "t": ""
+    "t": "下载"
   },
   "inEnglish": {
     "en": "The game is in English.",
-    "t": ""
+    "t": "游戏为英文。"
   },
   "highlights": {
     "en": "Highlights",
-    "t": ""
+    "t": "亮点"
   },
   "statusTitle": {
     "en": "Status",
-    "t": ""
+    "t": "现状"
   },
   "links.title": {
     "en": "Links",
-    "t": ""
+    "t": "链接"
   },
   "links.github": {
     "en": "GitHub repository",
-    "t": ""
+    "t": "GitHub 仓库"
   },
   "links.issues": {
     "en": "Report an issue",
-    "t": ""
+    "t": "报告问题"
   },
   "downloads.title": {
     "en": "Saltwake Downloads",
-    "t": ""
+    "t": "Saltwake 下载"
   },
   "downloads.intro": {
     "en": "Stable releases and developer snapshots for Saltwake.",
-    "t": ""
+    "t": "Saltwake 的稳定版和开发快照。"
   },
   "downloads.body": {
     "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
-    "t": ""
+    "t": "日常出海用稳定版；想在新功能和修复进入稳定版之前抢先体验，就选开发快照。Windows 和 macOS 版本都是便携版：解压即玩，无需安装。"
   },
   "downloads.linux": {
     "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
-    "t": ""
+    "t": "在 Linux 上，请选择 <b>Linux AppImage</b> 下载。它能在任何较新的发行版上运行，包括 Fedora、Ubuntu、Arch 和 openSUSE。把文件设为可执行，然后运行。游戏会在 AppImage 内部自行更新。如果你更喜欢自己解压的文件夹，Linux tar 包依然可用。"
   },
   "downloads.back": {
     "en": "Back to Saltwake",
-    "t": ""
+    "t": "返回 Saltwake"
   }
 }

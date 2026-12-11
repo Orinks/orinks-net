@@ -24,7 +24,7 @@ export function WicketsPage({ locale = "en" }: { locale?: Locale }) {
       <PageHeader title="Wicket's" intro={t("intro")} />
       <Section>
         <p>{t.rich("games", { g: englishName(locale) })}</p>
-        <p>{t("story")}</p>
+        <p>{t.rich("story", { g: englishName(locale) })}</p>
         <p>{t("challenges")}</p>
         <p>{t("free")}</p>
         {locale !== "en" ? <p>{t("inEnglish")}</p> : null}

@@ -1,370 +1,370 @@
 {
   "meta.description": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "Görme engelli ve az gören oyuncular için sesli oyunlardan oluşan bir derleme: Windows, macOS ve Linux için aksiyon oyunları, bulmacalar, rahatlatıcı etkinlikler ve masa oyunları."
   },
   "intro": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "Görme engelli ve az gören oyuncular için sesli oyunlardan oluşan bir derleme: Windows, macOS ve Linux için aksiyon oyunları, bulmacalar, rahatlatıcı etkinlikler ve masa oyunları."
   },
   "games": {
     "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
-    "t": ""
+    "t": "Wicket's bir oyun derlemesidir; içinde çınlayan fenerlere doğru kürek çektiğiniz <g>Lantern Lake</g>, üç şeritte geçen bir kızak kovalamacası olan <g>Neon Rail: Black Sky Run</g>, bir çan dizisi bulmacası olan <g>Belfry</g> ve birlikte müzik yapan bitkilere baktığınız <g>Rooftop Garden</g> var."
   },
   "story": {
-    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
-    "t": ""
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "İsteğe bağlı salon hikâyesi, on iki yıldır karanlık duran bir oyun salonunu yeniden açan yeni işletmeciyi anlatır. <g>Long Hall</g>’u aydınlatmak ve müdavimleriyle tanışmak için önerilen oyunları oynayın ya da oyunları doğrudan <g>Play</g>’den seçin."
   },
   "challenges": {
     "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
-    "t": ""
+    "t": "Günlük, haftalık ve aylık meydan okumalar tanıdık oyunlara yeni hedefler ekler; mevsimlik oyunlar da bayramlar ve özel günler için etkinlikler ekler."
   },
   "free": {
     "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
-    "t": ""
+    "t": "Wicket's; Windows, Apple Silicon’lı macOS ve Linux için ücretsizdir."
   },
   "inEnglish": {
     "en": "The games are in English.",
-    "t": ""
+    "t": "Oyunlar İngilizcedir."
   },
   "download": {
     "en": "Download Wicket's",
-    "t": ""
+    "t": "Wicket's oyununu indirin"
   },
   "leaderboards": {
     "en": "Leaderboards",
-    "t": ""
+    "t": "Liderlik tabloları"
   },
   "releases": {
     "en": "Wicket's releases on GitHub",
-    "t": ""
+    "t": "GitHub’da Wicket's sürümleri"
   },
   "credits": {
     "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
-    "t": ""
+    "t": "Orinks tarafından bir yapay zekâ kodlama asistanının yardımıyla yapıldı; ses sentezinde genny ve Klang kullanılır."
   },
   "downloads.title": {
     "en": "Wicket's Downloads",
-    "t": ""
+    "t": "Wicket's indirmeleri"
   },
   "downloads.description": {
     "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
-    "t": ""
+    "t": "Wicket's oyununu Windows, Apple Silicon’lı macOS ya da Linux için indirin; güncellerken kayıtlarınızı nasıl koruyacağınız da burada."
   },
   "downloads.intro": {
     "en": "Releases of Wicket's for Windows, macOS and Linux.",
-    "t": ""
+    "t": "Windows, macOS ve Linux için Wicket's sürümleri."
   },
   "downloads.unpack": {
     "en": "Download the package for your system and unpack it. No installer is required.",
-    "t": ""
+    "t": "Sisteminize uygun paketi indirip çıkarın. Kurulum gerekmez."
   },
   "downloads.windows": {
     "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
-    "t": ""
+    "t": "<b>Windows:</b> İndirdiğiniz dosyayı çıkarın ve Wicket's uygulamasını çalıştırın."
   },
   "downloads.mac": {
     "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
-    "t": ""
+    "t": "<b>macOS:</b> Bu sürüm Apple Silicon’lı Mac’lerde çalışır. İndirdiğiniz dosyayı çıkarın ve Wicket's.app uygulamasını açın."
   },
   "downloads.linux": {
     "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
-    "t": ""
+    "t": "<b>Linux:</b> Tar arşivini çıkarın ve içindeki wickets programını çalıştırın."
   },
   "downloads.updating": {
     "en": "Updating and keeping your saves",
-    "t": ""
+    "t": "Kayıtları kaybetmeden güncelleme"
   },
   "downloads.saves": {
     "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
-    "t": ""
+    "t": "Windows ve Linux’ta ayarlar ve kayıtlar oyunun yanındaki <code>saves</code> klasöründe kalır. Yeni sürümü eski kopyanın üzerine çıkarın ya da başlatmadan önce eski <code>saves</code> klasörünü yeni kopyaya taşıyın."
   },
   "downloads.macSaves": {
     "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
-    "t": ""
+    "t": "macOS’ta uygulamayı değiştirin. Ayarlarınız ve kayıtlarınız <code>~/Library/Application Support/Wickets</code> içinde kalır."
   },
   "about": {
     "en": "About Wicket's and its games",
-    "t": ""
+    "t": "Wicket's ve oyunları hakkında"
   },
   "boards.title": {
     "en": "Wicket's Leaderboards",
-    "t": ""
+    "t": "Wicket's liderlik tabloları"
   },
   "boards.description": {
     "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
-    "t": ""
+    "t": "Wicket's oyununun günlük, haftalık ve aylık meydan okuma liderlik tabloları."
   },
   "boards.unavailable": {
     "en": "The leaderboards are unavailable right now. Try again later.",
-    "t": ""
+    "t": "Liderlik tabloları şu anda kullanılamıyor. Daha sonra yeniden deneyin."
   },
   "boards.sample": {
     "en": "Sample scores.",
-    "t": ""
+    "t": "Örnek puanlar."
   },
   "player.title": {
     "en": "{name} in Wicket's",
-    "t": ""
+    "t": "Wicket's: {name}"
   },
   "player.hidden": {
     "en": "This player's page is hidden.",
-    "t": ""
+    "t": "Bu oyuncunun sayfası gizli."
   },
   "player.boards": {
     "en": "Wicket's leaderboards",
-    "t": ""
+    "t": "Wicket's liderlik tabloları"
   },
   "player.ranked": {
     "en": "Ranked bests",
-    "t": ""
+    "t": "Sıralamadaki en iyi puanlar"
   },
   "player.noRanked": {
     "en": "No ranked scores yet.",
-    "t": ""
+    "t": "Henüz sıralama puanı yok."
   },
   "player.game": {
     "en": "Game",
-    "t": ""
+    "t": "Oyun"
   },
   "player.daily": {
     "en": "Daily",
-    "t": ""
+    "t": "Günlük"
   },
   "player.weekly": {
     "en": "Weekly",
-    "t": ""
+    "t": "Haftalık"
   },
   "player.monthly": {
     "en": "Monthly",
-    "t": ""
+    "t": "Aylık"
   },
   "player.none": {
     "en": "None",
-    "t": ""
+    "t": "Yok"
   },
   "player.specials": {
     "en": "Holiday specials beaten",
-    "t": ""
+    "t": "Tamamlanan bayram özel oyunları"
   },
   "player.fromGame": {
     "en": "From the game",
-    "t": ""
+    "t": "Oyundan"
   },
   "player.fromGameNote": {
     "en": "Sent by the player's game, not checked.",
-    "t": ""
+    "t": "Oyuncunun oyunu tarafından gönderildi, doğrulanmadı."
   },
   "player.best": {
     "en": "Best",
-    "t": ""
+    "t": "En iyi"
   },
   "player.unlocks": {
     "en": "Unlocks",
-    "t": ""
+    "t": "Açılanlar"
   },
   "board.game": {
     "en": "Game",
-    "t": ""
+    "t": "Oyun"
   },
   "board.allGames": {
     "en": "All games",
-    "t": ""
+    "t": "Tüm oyunlar"
   },
   "board.group": {
     "en": "Board",
-    "t": ""
+    "t": "Tablo"
   },
   "board.earlier": {
     "en": "Earlier boards",
-    "t": ""
+    "t": "Önceki tablolar"
   },
   "board.pace": {
     "en": "Pace",
-    "t": ""
+    "t": "Tempo"
   },
   "board.period.daily": {
     "en": "Today",
-    "t": ""
+    "t": "Bugün"
   },
   "board.period.weekly": {
     "en": "This week",
-    "t": ""
+    "t": "Bu hafta"
   },
   "board.period.monthly": {
     "en": "This month",
-    "t": ""
+    "t": "Bu ay"
   },
   "board.pace.main": {
     "en": "Normal and Quick",
-    "t": ""
+    "t": "Normal ve hızlı"
   },
   "board.pace.relaxed": {
     "en": "Relaxed",
-    "t": ""
+    "t": "Rahat"
   },
   "board.previous.daily": {
     "en": "Previous day",
-    "t": ""
+    "t": "Önceki gün"
   },
   "board.previous.weekly": {
     "en": "Previous week",
-    "t": ""
+    "t": "Önceki hafta"
   },
   "board.previous.monthly": {
     "en": "Previous month",
-    "t": ""
+    "t": "Önceki ay"
   },
   "board.next.daily": {
     "en": "Next day",
-    "t": ""
+    "t": "Sonraki gün"
   },
   "board.next.weekly": {
     "en": "Next week",
-    "t": ""
+    "t": "Sonraki hafta"
   },
   "board.next.monthly": {
     "en": "Next month",
-    "t": ""
+    "t": "Sonraki ay"
   },
   "board.title": {
     "en": "<g>{game}</g>, {when}",
-    "t": ""
+    "t": "<g>{game}</g>, {when}"
   },
   "board.titleRelaxed": {
     "en": "<g>{game}</g>, {when}, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>, {when}, rahat tempo"
   },
   "board.titleAll": {
     "en": "All games, {when}",
-    "t": ""
+    "t": "Tüm oyunlar, {when}"
   },
   "board.when.daily.0": {
     "en": "today",
-    "t": ""
+    "t": "bugün"
   },
   "board.when.daily.1": {
     "en": "yesterday",
-    "t": ""
+    "t": "dün"
   },
   "board.when.weekly.0": {
     "en": "this week",
-    "t": ""
+    "t": "bu hafta"
   },
   "board.when.weekly.1": {
     "en": "last week",
-    "t": ""
+    "t": "geçen hafta"
   },
   "board.when.monthly.0": {
     "en": "this month",
-    "t": ""
+    "t": "bu ay"
   },
   "board.when.monthly.1": {
     "en": "last month",
-    "t": ""
+    "t": "geçen ay"
   },
   "board.when.weekOf": {
     "en": "week of {date}",
-    "t": ""
+    "t": "{date} haftası"
   },
   "board.failed": {
     "en": "The scores could not be read. Try again later.",
-    "t": ""
+    "t": "Puanlar okunamadı. Daha sonra yeniden deneyin."
   },
   "board.reading": {
     "en": "Reading the scores…",
-    "t": ""
+    "t": "Puanlar okunuyor…"
   },
   "board.noScores": {
     "en": "No scores.",
-    "t": ""
+    "t": "Puan yok."
   },
   "board.noScoresYet": {
     "en": "No scores yet.",
-    "t": ""
+    "t": "Henüz puan yok."
   },
   "board.ends": {
     "en": "Ends <time>{date}</time>.",
-    "t": ""
+    "t": "Bitiş: <time>{date}</time>."
   },
   "board.ended": {
     "en": "Ended <time>{date}</time>.",
-    "t": ""
+    "t": "Bitti: <time>{date}</time>."
   },
   "board.players#one": {
     "en": "{count} player.",
-    "t": ""
+    "t": "{count} oyuncu."
   },
   "board.players#other": {
     "en": "{count} players.",
-    "t": ""
+    "t": "{count} oyuncu."
   },
   "board.top#one": {
     "en": "Top {shown} of {count} player.",
-    "t": ""
+    "t": "{count} oyuncu içinden ilk {shown}."
   },
   "board.top#other": {
     "en": "Top {shown} of {count} players.",
-    "t": ""
+    "t": "{count} oyuncu içinden ilk {shown}."
   },
   "board.points": {
     "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
-    "t": ""
+    "t": "Her oyundaki sıralama için puan: birinciye {points}, onuncuya kadar inerek 1."
   },
   "board.rank": {
     "en": "Rank",
-    "t": ""
+    "t": "Sıra"
   },
   "board.player": {
     "en": "Player",
-    "t": ""
+    "t": "Oyuncu"
   },
   "board.pointsColumn": {
     "en": "Points",
-    "t": ""
+    "t": "Puan"
   },
   "board.places": {
     "en": "Places",
-    "t": ""
+    "t": "Sıralamalar"
   },
   "board.score": {
     "en": "Score",
-    "t": ""
+    "t": "Puan"
   },
   "board.placing": {
     "en": "{place} in <g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>: {place}"
   },
   "board.place": {
     "en": "{rank}",
-    "t": ""
+    "t": "{rank}."
   },
   "board.separator": {
     "en": ", ",
-    "t": ""
+    "t": "; "
   },
   "hide.title": {
     "en": "Your page",
-    "t": ""
+    "t": "Sayfanız"
   },
   "hide.label": {
     "en": "Hide my page",
-    "t": ""
+    "t": "Sayfamı gizle"
   },
   "hide.signIn": {
     "en": "Sign in again, then try again.",
-    "t": ""
+    "t": "Yeniden oturum açın, sonra tekrar deneyin."
   },
   "hide.failed": {
     "en": "That did not save. Try again.",
-    "t": ""
+    "t": "Kaydedilemedi. Tekrar deneyin."
   },
   "player.row": {
     "en": "<g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>"
   },
   "player.relaxedRow": {
     "en": "<g>{game}</g>, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>, rahat tempo"
   }
 }

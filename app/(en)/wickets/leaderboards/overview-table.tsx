@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Ends, playersPhrase } from "./board-table";
-import { boardT, type BoardTranslator } from "./board-text";
+import type { BoardTranslator } from "./board-text";
 import {
   FIRST_PLACE_POINTS,
   TOP,
@@ -15,14 +15,14 @@ export function OverviewTable({
   ended,
   names,
   labelledBy,
-  bt = boardT(),
+  bt,
 }: {
   overview: Overview;
   endsAt: number;
   ended: boolean;
   names: Record<string, string>;
   labelledBy: string;
-  bt?: BoardTranslator;
+  bt: BoardTranslator;
 }) {
   const ends = <Ends at={endsAt} bt={bt} ended={ended} />;
   if (overview.entries.length === 0) {

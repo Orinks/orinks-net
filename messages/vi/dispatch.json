@@ -1,126 +1,126 @@
 {
   "tagline": {
     "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
-    "t": ""
+    "t": "Điều hành bàn điều phối của một hãng vận tải. Mỗi chiếc xe tải, mỗi lô hàng và mỗi cuộc gọi đều do bạn lo."
   },
   "summary": {
     "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
-    "t": ""
+    "t": "Freight Fate: Dispatch là trò chơi quản lý bằng âm thanh dành cho người chơi mù và khiếm thị, cho Windows, macOS và Linux. Bạn điều hành bàn điều phối của một hãng vận tải mới: quyết định ai chở hàng gì, giữ chân khách hàng, giữ chân tài xế và giữ cho hãng không lỗ."
   },
   "intro.1": {
     "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
-    "t": ""
+    "t": "Freight Fate: Dispatch là trò chơi âm thanh dành cho người chơi mù và khiếm thị. Bạn ngồi vào chiếc ghế nóng của một hãng vận tải đang chật vật, nơi mỗi tiếng chuông điện thoại, mỗi sự cố bất ngờ và mỗi chuyến giao trễ đều có thể khiến bạn phá sản."
   },
   "intro.2": {
     "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
-    "t": ""
+    "t": "Trò chơi được dẫn dắt bằng những dòng chữ gọn ghẽ, âm nhạc và tiếng chuông điện thoại bàn khô khốc báo hiệu mỗi sự việc mới. Ở đây không có đồng hồ đếm ngược kiểu trò chơi điện tử hay bấm chuột cuống cuồng. Thời gian chỉ trôi khi bạn hành động, để bạn một mình với ly cà phê, sổ sách và các quyết định của mình."
   },
   "download": {
     "en": "Download Freight Fate: Dispatch",
-    "t": ""
+    "t": "Tải Freight Fate: Dispatch"
   },
   "platforms": {
     "en": "Windows, macOS, Linux",
-    "t": ""
+    "t": "Windows, macOS, Linux"
   },
   "inEnglish": {
     "en": "The game is in English.",
-    "t": ""
+    "t": "Trò chơi bằng tiếng Anh."
   },
   "cover.title": {
     "en": "Cover the Freight",
-    "t": ""
+    "t": "Lo đủ hàng"
   },
   "cover.body": {
     "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
-    "t": ""
+    "t": "Khách hàng hợp đồng gửi các lô hàng của ngày mai từ hôm trước, và họ nhớ rất lâu, không dễ bỏ qua."
   },
   "cover.commitments": {
     "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
-    "t": ""
+    "t": "<b>Giữ lời hứa:</b> giao đúng hẹn thì họ sẽ cho bạn nguồn hàng đều đặn với giá cước tử tế. Từ chối hoặc lỡ khung giờ giao, họ sẽ lặng lẽ rút bớt hàng rồi cắt hẳn hợp đồng."
   },
   "cover.spot": {
     "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
-    "t": ""
+    "t": "<b>Thử sức ở thị trường hàng lẻ:</b> các bên môi giới lấp đầy phần còn lại của bảng bằng những lô hàng lẻ giá rẻ kèm thái độ khó chịu. Ép giá cao hơn thì có thể bạn tăng được biên lợi nhuận, hoặc phải nhìn lô hàng rơi vào tay một hãng đủ túng quẫn để chở nó với giá bèo."
   },
   "drivers.title": {
     "en": "Know Your Drivers",
-    "t": ""
+    "t": "Hiểu tài xế của bạn"
   },
   "drivers.body": {
     "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
-    "t": ""
+    "t": "Không có hai tài xế nào giống nhau, và bạn chỉ biết điểm yếu của họ khi họ bị kẹt cách đó ba tiểu bang. Có người lúc nào cũng phóng nhanh, ghi tốc độ 80 dặm một giờ và sưu tầm vé phạt như đồ lưu niệm. Có người cẩn thận vô cùng nhưng im bặt mười hai tiếng liền. Có người không muốn dính dáng gì tới vùng Đông Bắc; có người không chịu kéo rơ-moóc lạnh. Cho họ số dặm công bằng và đưa họ về nhà với gia đình, họ sẽ ở lại với bạn. Vắt kiệt sức họ hoặc để họ ngồi chờ không lương, tối Chủ nhật bạn sẽ nhận được đơn báo nghỉ việc trước hai tuần."
   },
   "legal.title": {
     "en": "Stay Legal (Or Gamble at the Scales)",
-    "t": ""
+    "t": "Đúng luật (hay liều ở trạm cân)"
   },
   "legal.body": {
     "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
-    "t": ""
+    "t": "Các quy định về giờ lái là quy định thật: 11 giờ lái, ngày làm việc 14 giờ và 70 giờ trong 8 ngày. Khi tài xế hết giờ mà một chuyến giao gấp đang treo đó, bạn quyết định: cho dừng và chịu thiệt, hoặc bảo cứ chạy và cầu cho họ né được trạm cân. Các lần kiểm tra, lỗi sổ nhật trình và bằng lái bị đình chỉ đều cộng điểm vào chỉ số an toàn của bạn. Để nó lên quá cao, thanh tra DOT sẽ tới cùng bìa kẹp hồ sơ và tin xấu."
   },
   "phone.title": {
     "en": "Answer the Phone",
-    "t": ""
+    "t": "Nghe điện thoại"
   },
   "phone.body": {
     "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
-    "t": ""
+    "t": "Kế hoạch điều phối buổi sáng đã đổ bể trước buổi trưa. Điện thoại bàn reo và kéo theo một đợt hỗn loạn mới: một xe tải chết máy trong bão tuyết trên I-80, một chủ hàng giữ tài xế của bạn ở bến bốc hàng hàng giờ liền mà không trả tiền chờ, hoặc một bên môi giới gọi tới với lô hàng gấp, cước cao, cần xe ngay lập tức. Mỗi lần bị gián đoạn đòi hỏi một lựa chọn, và mỗi câu trả lời đều có cái giá của nó."
   },
   "money.title": {
     "en": "Make the Money Work",
-    "t": ""
+    "t": "Xoay vòng tiền"
   },
   "money.body": {
     "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
-    "t": ""
+    "t": "Hàng giao xong không có nghĩa là có tiền ngay. Bên môi giới và khách hàng mất ba mươi ngày hoặc lâu hơn mới thanh toán hóa đơn. Nhưng dầu diesel, lương tài xế, tiền góp xe hằng tháng, bảo hiểm và tiền thuê bến bãi thì không chờ."
   },
   "money.factor": {
     "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
-    "t": ""
+    "t": "Bán hóa đơn cho công ty bao thanh toán để có tiền ngay ngày mai, đổi lại họ giữ một phần mỗi hóa đơn."
   },
   "money.hold": {
     "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
-    "t": ""
+    "t": "Chờ thanh toán đủ và dựa vào hạn mức tín dụng ngân hàng để vượt qua khoảng trống. Có điều đừng để hạn mức chạm trần suốt cả tháng, không thì ngân hàng sẽ thu hồi khoản vay và khóa cửa hãng."
   },
   "grow.title": {
     "en": "Grow the Carrier",
-    "t": ""
+    "t": "Phát triển hãng"
   },
   "grow.body": {
     "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
-    "t": ""
+    "t": "Mỗi Chủ nhật khép lại bằng bảng đánh giá tuần. Khi uy tín của bạn nhích dần lên, những chủ hàng lớn bắt đầu nghe các cuộc gọi chào hàng của bạn, khách quen đưa ra các tuyến chuyên chở riêng béo bở, và cuối cùng bạn đủ sức mở bến thứ hai ở một thành phố mới."
   },
   "grow.crew": {
     "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
-    "t": ""
+    "t": "<b>Đưa đội của bạn sang:</b> Bạn đã chạy các chuyến trong <ff>Freight Fate</ff>? Nhập các tài xế lão luyện thẳng từ tệp sự nghiệp sẵn có để làm nòng cốt cho đội điều phối mới."
   },
   "links.title": {
     "en": "Links",
-    "t": ""
+    "t": "Liên kết"
   },
   "links.freightFate": {
     "en": "Freight Fate, the driving game",
-    "t": ""
+    "t": "Freight Fate, trò chơi lái xe"
   },
   "links.github": {
     "en": "GitHub repository",
-    "t": ""
+    "t": "Kho mã trên GitHub"
   },
   "links.issues": {
     "en": "Report an issue",
-    "t": ""
+    "t": "Báo lỗi"
   },
   "downloads.title": {
     "en": "Freight Fate: Dispatch Downloads",
-    "t": ""
+    "t": "Tải Freight Fate: Dispatch"
   },
   "downloads.description": {
     "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
-    "t": ""
+    "t": "Tải Freight Fate: Dispatch cho Windows, macOS chạy Apple Silicon hoặc Linux."
   },
   "downloads.unzip": {
     "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
-    "t": ""
+    "t": "Trên Windows, hãy giải nén trò chơi vào nơi nào đó không nằm trong Program Files. Trò chơi lưu sự nghiệp trong thư mục riêng của nó, và Windows không cho nó ghi vào đó."
   }
 }

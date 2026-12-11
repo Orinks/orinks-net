@@ -1,19 +1,19 @@
 {
   "meta.description": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": "Une collection de jeux audio pour les joueurs aveugles et malvoyants : jeux d’action, casse-têtes, activités de détente et jeux de table pour Windows, macOS et Linux."
+    "t": "Une collection de jeux audio pour les joueurs aveugles et malvoyants : jeux d’action, casse-têtes, activités de détente et jeux de table pour Windows, macOS et Linux."
   },
   "intro": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": "Une collection de jeux audio pour les joueurs aveugles et malvoyants : jeux d’action, casse-têtes, activités de détente et jeux de table pour Windows, macOS et Linux."
+    "t": "Une collection de jeux audio pour les joueurs aveugles et malvoyants : jeux d’action, casse-têtes, activités de détente et jeux de table pour Windows, macOS et Linux."
   },
   "games": {
     "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
-    "t": "Wicket's est une collection de jeux qui comprend <g>Lantern Lake</g>, où vous pagayez vers des lanternes qui tintent ; <g>Neon Rail: Black Sky Run</g>, une poursuite en glisseur sur trois voies ; <g>Belfry</g>, un casse-tête de séquences de cloches ; et <g>Rooftop Garden</g>, où vous soignez des plantes qui jouent de la musique ensemble."
+    "t": "Wicket's est une collection de jeux qui comprend <g>Lantern Lake</g>, où vous pagayez vers des lanternes qui tintent ; <g>Neon Rail: Black Sky Run</g>, une poursuite en glisseur sur trois voies ; <g>Belfry</g>, un casse-tête de séquences de cloches ; et <g>Rooftop Garden</g>, où vous soignez des plantes qui jouent de la musique ensemble."
   },
   "story": {
-    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
-    "t": "Son histoire facultative du salon suit la personne qui rouvre un salon de jeux resté dans le noir pendant douze ans. Jouez aux jeux suggérés pour rallumer le Long Hall et rencontrer ses habitués, ou choisissez directement vos jeux dans Play."
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "Son histoire facultative du salon suit la personne qui rouvre un salon de jeux resté dans le noir pendant douze ans. Jouez aux jeux suggérés pour rallumer le <g>Long Hall</g> et rencontrer ses habitués, ou choisissez directement vos jeux dans <g>Play</g>."
   },
   "challenges": {
     "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
@@ -41,7 +41,7 @@
   },
   "credits": {
     "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
-    "t": "Créé par Orinks avec l’aide d’un assistant de programmation IA ; la synthèse sonore utilise genny et Klang."
+    "t": "Créé par Orinks avec l’aide d’un assistant de programmation IA ; la synthèse sonore utilise genny et Klang."
   },
   "downloads.title": {
     "en": "Wicket's Downloads",
@@ -61,15 +61,15 @@
   },
   "downloads.windows": {
     "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
-    "t": "<b>Windows :</b> décompressez le téléchargement et lancez Wicket's."
+    "t": "<b>Windows :</b> décompressez le téléchargement et lancez Wicket's."
   },
   "downloads.mac": {
     "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
-    "t": "<b>macOS :</b> cette version fonctionne sur les Mac Apple Silicon. Décompressez le téléchargement et ouvrez Wicket's.app."
+    "t": "<b>macOS :</b> cette version fonctionne sur les Mac Apple Silicon. Décompressez le téléchargement et ouvrez Wicket's.app."
   },
   "downloads.linux": {
     "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
-    "t": "<b>Linux :</b> décompressez l’archive tar et lancez le programme wickets qu’elle contient."
+    "t": "<b>Linux :</b> décompressez l’archive tar et lancez le programme wickets qu’elle contient."
   },
   "downloads.updating": {
     "en": "Updating and keeping your saves",
@@ -285,11 +285,11 @@
   },
   "board.ends": {
     "en": "Ends <time>{date}</time>.",
-    "t": "Fin : <time>{date}</time>."
+    "t": "Fin : <time>{date}</time>."
   },
   "board.ended": {
     "en": "Ended <time>{date}</time>.",
-    "t": "Terminé : <time>{date}</time>."
+    "t": "Terminé : <time>{date}</time>."
   },
   "board.players#many": {
     "en": "{count} players.",
@@ -317,7 +317,7 @@
   },
   "board.points": {
     "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
-    "t": "Points selon la place dans chaque jeu : {points} pour la première, jusqu’à 1 pour la dixième."
+    "t": "Points selon la place dans chaque jeu : {points} pour la première, jusqu’à 1 pour la dixième."
   },
   "board.rank": {
     "en": "Rank",
@@ -341,7 +341,7 @@
   },
   "board.placing": {
     "en": "{place} in <g>{game}</g>",
-    "t": "<g>{game}</g> : {place}"
+    "t": "<g>{game}</g> : {place}"
   },
   "board.place": {
     "en": "{rank}",

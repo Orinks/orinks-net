@@ -6,7 +6,7 @@ import { periodEnd, periodKey } from "@/lib/wickets-leaderboards/periods";
 import { ALL_GAMES, boardId, boardTime, oldest, type Choice } from "@/lib/wickets-leaderboards/choice";
 import { overview } from "@/lib/wickets-leaderboards/overview";
 import { BoardTable } from "./board-table";
-import { boardT, type BoardKey, type BoardText, type BoardTranslator } from "./board-text";
+import { useBoardT, type BoardKey, type BoardTranslator } from "./board-text";
 import { OverviewTable } from "./overview-table";
 
 /** A game and the boards the page has already read: every one on the
@@ -37,7 +37,7 @@ export function boardTitle(
   choice: { period: Period; ago: number },
   pace: BoardPace,
   now: number,
-  bt: BoardTranslator = boardT(),
+  bt: BoardTranslator,
 ) {
   const values = { game: game.name, when: bt.when(choice, now) };
   return bt.rich(hasRelaxed(game, choice.period) && pace === "relaxed" ? "board.titleRelaxed" : "board.title", values);
@@ -56,18 +56,14 @@ function kindOf(game: string, period: Period, pace: BoardPace) {
 export function BoardPicker({
   games,
   initial,
-  text,
   action = "/wickets/leaderboards",
 }: {
   games: PickerGame[];
   initial: Choice;
-  /** The page's language; English without it. */
-  text?: BoardText;
   /** The page's own address, for the buttons without scripts. */
   action?: string;
 }) {
-  const bt = boardT(text);
-  const english = text === undefined || text.lang === "en";
+  const bt = useBoardT();
   const [choice, setChoice] = useState(initial);
   const [read, setRead] = useState<Record<string, Read>>({});
   // A game not in the list (one not out yet, for a player who is not its
@@ -169,7 +165,7 @@ export function BoardPicker({
           >
             <option value={ALL_GAMES}>{bt.t("board.allGames")}</option>
             {games.map((g) => (
-              <option key={g.id} lang={english ? undefined : "en"} value={g.id}>
+              <option key={g.id} lang={bt.english ? undefined : "en"} value={g.id}>
                 {g.name}
               </option>
             ))}

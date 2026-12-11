@@ -5,7 +5,7 @@
   },
   "summary": {
     "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
-    "t": "Freight Fate: Dispatch est un jeu de gestion audio pour les joueurs aveugles et malvoyants, pour Windows, macOS et Linux. Vous tenez le bureau d’un nouveau transporteur : vous décidez qui transporte quoi, vous gardez vos clients et vos chauffeurs, et vous évitez que l’entreprise passe dans le rouge."
+    "t": "Freight Fate: Dispatch est un jeu de gestion audio pour les joueurs aveugles et malvoyants, pour Windows, macOS et Linux. Vous tenez le bureau d’un nouveau transporteur : vous décidez qui transporte quoi, vous gardez vos clients et vos chauffeurs, et vous évitez que l’entreprise passe dans le rouge."
   },
   "intro.1": {
     "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
@@ -37,11 +37,11 @@
   },
   "cover.commitments": {
     "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
-    "t": "<b>Tenez vos engagements :</b> livrez à l’heure et ils vous confieront du fret régulier à des tarifs corrects. Refusez ou manquez un créneau, et ils réduiront discrètement leur volume avant de vous retirer leur compte."
+    "t": "<b>Tenez vos engagements :</b> livrez à l’heure et ils vous confieront du fret régulier à des tarifs corrects. Refusez ou manquez un créneau, et ils réduiront discrètement leur volume avant de vous retirer leur compte."
   },
   "cover.spot": {
     "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
-    "t": "<b>Jouez le marché spot :</b> les courtiers remplissent le reste du tableau avec des chargements spot bon marché et beaucoup d’aplomb. Négociez un meilleur tarif et vous gonflerez peut-être vos marges, ou vous verrez le chargement partir chez un transporteur assez désespéré pour le prendre pour trois fois rien."
+    "t": "<b>Jouez le marché spot :</b> les courtiers remplissent le reste du tableau avec des chargements spot bon marché et beaucoup d’aplomb. Négociez un meilleur tarif et vous gonflerez peut-être vos marges, ou vous verrez le chargement partir chez un transporteur assez désespéré pour le prendre pour trois fois rien."
   },
   "drivers.title": {
     "en": "Know Your Drivers",
@@ -49,7 +49,7 @@
   },
   "drivers.body": {
     "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
-    "t": "Il n’y a pas deux chauffeurs pareils, et vous ne découvrez leurs défauts que lorsqu’ils sont coincés à trois États de là. L’un roule à fond, affiche 80 miles à l’heure et collectionne les contraventions comme des souvenirs. Un autre est d’une prudence exemplaire mais ne donne plus de nouvelles pendant douze heures d’affilée. Certains ne veulent pas entendre parler du Nord-Est ; d’autres refusent de tirer une remorque frigorifique. Donnez-leur des kilométrages équitables et ramenez-les auprès de leur famille, et ils resteront fidèles. Épuisez-les ou laissez-les à l’arrêt sans paie, et vous aurez leur préavis de deux semaines sur le bureau dimanche soir."
+    "t": "Il n’y a pas deux chauffeurs pareils, et vous ne découvrez leurs défauts que lorsqu’ils sont coincés à trois États de là. L’un roule à fond, affiche 80 miles à l’heure et collectionne les contraventions comme des souvenirs. Un autre est d’une prudence exemplaire mais ne donne plus de nouvelles pendant douze heures d’affilée. Certains ne veulent pas entendre parler du Nord-Est ; d’autres refusent de tirer une remorque frigorifique. Donnez-leur des kilométrages équitables et ramenez-les auprès de leur famille, et ils resteront fidèles. Épuisez-les ou laissez-les à l’arrêt sans paie, et vous aurez leur préavis de deux semaines sur le bureau dimanche soir."
   },
   "legal.title": {
     "en": "Stay Legal (Or Gamble at the Scales)",
@@ -57,7 +57,7 @@
   },
   "legal.body": {
     "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
-    "t": "Les règles de temps de service sont les vraies : 11 heures de conduite, une journée de travail de 14 heures et 70 heures sur 8 jours. Quand un chauffeur n’a plus d’heures et qu’une livraison serrée est en jeu, c’est vous qui décidez : vous l’arrêtez et encaissez la perte, ou vous lui dites de rouler quand même en priant pour qu’il évite la station de pesage. Les contrôles, les infractions au carnet de route et les permis suspendus ajoutent des points à votre score de sécurité. S’il monte trop haut, les auditeurs du DOT débarquent avec leurs dossiers et de mauvaises nouvelles."
+    "t": "Les règles de temps de service sont les vraies : 11 heures de conduite, une journée de travail de 14 heures et 70 heures sur 8 jours. Quand un chauffeur n’a plus d’heures et qu’une livraison serrée est en jeu, c’est vous qui décidez : vous l’arrêtez et encaissez la perte, ou vous lui dites de rouler quand même en priant pour qu’il évite la station de pesage. Les contrôles, les infractions au carnet de route et les permis suspendus ajoutent des points à votre score de sécurité. S’il monte trop haut, les auditeurs du DOT débarquent avec leurs dossiers et de mauvaises nouvelles."
   },
   "phone.title": {
     "en": "Answer the Phone",
@@ -65,7 +65,7 @@
   },
   "phone.body": {
     "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
-    "t": "Le plan de répartition du matin est mort à midi. Le téléphone du bureau sonne et apporte une nouvelle vague de chaos : un camion en panne dans une tempête de neige sur la I-80, un expéditeur qui retient votre chauffeur au quai pendant des heures d’attente non payées, ou un courtier qui vous appelle avec un chargement urgent et bien payé qui a besoin d’un camion tout de suite. Chaque interruption exige un choix, et chaque réponse a un prix."
+    "t": "Le plan de répartition du matin est mort à midi. Le téléphone du bureau sonne et apporte une nouvelle vague de chaos : un camion en panne dans une tempête de neige sur la I-80, un expéditeur qui retient votre chauffeur au quai pendant des heures d’attente non payées, ou un courtier qui vous appelle avec un chargement urgent et bien payé qui a besoin d’un camion tout de suite. Chaque interruption exige un choix, et chaque réponse a un prix."
   },
   "money.title": {
     "en": "Make the Money Work",
@@ -93,7 +93,7 @@
   },
   "grow.crew": {
     "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
-    "t": "<b>Amenez votre équipe :</b> vous avez déjà roulé dans <ff>Freight Fate</ff> ? Importez vos chauffeurs expérimentés directement depuis vos fichiers de carrière pour former le noyau de votre nouvelle équipe."
+    "t": "<b>Amenez votre équipe :</b> vous avez déjà roulé dans <ff>Freight Fate</ff> ? Importez vos chauffeurs expérimentés directement depuis vos fichiers de carrière pour former le noyau de votre nouvelle équipe."
   },
   "links.title": {
     "en": "Links",

@@ -1,5 +1,5 @@
 import type { WicketsBoard } from "@/lib/wickets-leaderboards";
-import { boardT, type BoardTranslator } from "./board-text";
+import type { BoardTranslator } from "./board-text";
 
 /** "Top 10 of 1,234 players.", "1 player." or "3 players." */
 export function playersPhrase(bt: BoardTranslator, shown: number, of: number) {
@@ -8,7 +8,7 @@ export function playersPhrase(bt: BoardTranslator, shown: number, of: number) {
 }
 
 /** When the board closes, or closed. */
-export function Ends({ at, ended, bt = boardT() }: { at: number; ended: boolean; bt?: BoardTranslator }) {
+export function Ends({ at, ended, bt }: { at: number; ended: boolean; bt: BoardTranslator }) {
   return (
     <>
       {bt.rich(ended ? "board.ended" : "board.ends", { date: bt.ends(at) }, {
@@ -24,12 +24,12 @@ export function BoardTable({
   board,
   ended,
   labelledBy,
-  bt = boardT(),
+  bt,
 }: {
   board: WicketsBoard;
   ended: boolean;
   labelledBy: string;
-  bt?: BoardTranslator;
+  bt: BoardTranslator;
 }) {
   if (board.entries.length === 0) {
     return (

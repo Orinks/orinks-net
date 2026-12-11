@@ -7,9 +7,8 @@ import { useState } from "react";
 import { api } from "@/convex/_generated/api";
 import type { Choice } from "@/lib/wickets-leaderboards/choice";
 import { BoardPicker, type PickerGame } from "./board-picker";
-import type { BoardText } from "./board-text";
 
-type BoardsProps = { games: PickerGame[]; initial: Choice; text?: BoardText; action?: string };
+type BoardsProps = { games: PickerGame[]; initial: Choice; action?: string };
 
 /** The games a viewer sees: games not out yet only for Wicket's testers. */
 export function visibleGames(games: PickerGame[], tester: boolean) {

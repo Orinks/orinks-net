@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { anyApi } from "convex/server";
+import { PageText } from "@/components/i18n/PageText";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
 import { getConvexClient } from "@/lib/convex";
@@ -9,12 +10,11 @@ import { convexRecords } from "@/lib/games/records";
 import { gamesServerSecret } from "@/lib/games/stores";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
-import { getTranslator, pickMessages } from "@/lib/i18n/messages";
-import { languageAlternates } from "@/lib/i18n/pages";
+import { getTranslator } from "@/lib/i18n/messages";
+import { isTranslatedPage, languageAlternates } from "@/lib/i18n/pages";
 import { readPlayerPage, type PlayerPage } from "@/lib/wickets-profile";
 import { GamesProviders } from "@/app/(en)/games/connect/providers";
 import { HidePage } from "@/app/(en)/wickets/players/[player]/hide-page";
-import { HIDE_KEYS } from "@/app/(en)/wickets/players/[player]/hide-text";
 import { PlayerPageView } from "@/app/(en)/wickets/players/[player]/player-page-view";
 
 type Loaded = { page: PlayerPage } | { hidden: string } | null;
@@ -42,10 +42,11 @@ function decode(raw: string) {
 export function playerMetadata(raw: string, locale: Locale = "en"): Metadata {
   const name = decode(raw);
   if (!name) return { robots: { index: false } };
+  const path = `/wickets/players/${raw}`;
   return {
     title: getTranslator(locale, "wickets")("player.title", { name }),
     robots: { index: false },
-    alternates: languageAlternates(`/wickets/players/${raw}`),
+    alternates: isTranslatedPage(path) ? languageAlternates(path) : undefined,
   };
 }
 
@@ -70,7 +71,9 @@ export async function WicketsPlayerPage({ raw, locale = "en" }: { raw: string; l
         </>
       )}
       <GamesProviders>
-        <HidePage name={shown} text={locale === "en" ? undefined : pickMessages(locale, "wickets", HIDE_KEYS)} />
+        <PageText locale={locale} namespaces={["wickets"]}>
+          <HidePage name={shown} />
+        </PageText>
       </GamesProviders>
       <Section>
         <p>

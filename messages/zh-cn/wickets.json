@@ -1,370 +1,362 @@
 {
   "meta.description": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "一套面向盲人和视障玩家的音频游戏合集：动作游戏、益智游戏、休闲活动和桌面游戏，支持 Windows、macOS 和 Linux。"
   },
   "intro": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "一套面向盲人和视障玩家的音频游戏合集：动作游戏、益智游戏、休闲活动和桌面游戏，支持 Windows、macOS 和 Linux。"
   },
   "games": {
     "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
-    "t": ""
+    "t": "Wicket's 是一套游戏合集，其中有 <g>Lantern Lake</g>，你划船驶向叮当作响的灯笼；<g>Neon Rail: Black Sky Run</g>，一场三条航道上的滑行艇追逐；<g>Belfry</g>，一个钟声序列谜题；还有 <g>Rooftop Garden</g>，你照料一起演奏音乐的植物。"
   },
   "story": {
-    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
-    "t": ""
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "可选的游戏厅故事讲的是一位新主人重新打开一间已经黑了十二年的游戏厅。玩推荐的游戏来点亮 <g>Long Hall</g>、认识常客，或者直接在 <g>Play</g> 里选游戏。"
   },
   "challenges": {
     "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
-    "t": ""
+    "t": "每日、每周和每月挑战为熟悉的游戏加入新目标，季节游戏则为节日和特殊日子加入活动。"
   },
   "free": {
     "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
-    "t": ""
+    "t": "Wicket's 可在 Windows、Apple 芯片 macOS 和 Linux 上免费游玩。"
   },
   "inEnglish": {
     "en": "The games are in English.",
-    "t": ""
+    "t": "游戏为英文。"
   },
   "download": {
     "en": "Download Wicket's",
-    "t": ""
+    "t": "下载 Wicket's"
   },
   "leaderboards": {
     "en": "Leaderboards",
-    "t": ""
+    "t": "排行榜"
   },
   "releases": {
     "en": "Wicket's releases on GitHub",
-    "t": ""
+    "t": "GitHub 上的 Wicket's 版本"
   },
   "credits": {
     "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
-    "t": ""
+    "t": "由 Orinks 在 AI 编程助手的协助下制作；声音合成使用 genny 和 Klang。"
   },
   "downloads.title": {
     "en": "Wicket's Downloads",
-    "t": ""
+    "t": "Wicket's 下载"
   },
   "downloads.description": {
     "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
-    "t": ""
+    "t": "下载适用于 Windows、Apple 芯片 macOS 或 Linux 的 Wicket's，并了解更新时如何保留存档。"
   },
   "downloads.intro": {
     "en": "Releases of Wicket's for Windows, macOS and Linux.",
-    "t": ""
+    "t": "适用于 Windows、macOS 和 Linux 的 Wicket's 版本。"
   },
   "downloads.unpack": {
     "en": "Download the package for your system and unpack it. No installer is required.",
-    "t": ""
+    "t": "下载适合你系统的安装包并解压。无需安装程序。"
   },
   "downloads.windows": {
     "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
-    "t": ""
+    "t": "<b>Windows：</b>解压下载的文件，运行 Wicket's。"
   },
   "downloads.mac": {
     "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
-    "t": ""
+    "t": "<b>macOS：</b>此版本在 Apple 芯片 Mac 上运行。解压下载的文件，打开 Wicket's.app。"
   },
   "downloads.linux": {
     "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
-    "t": ""
+    "t": "<b>Linux：</b>解压 tar 包，运行其中的 wickets 程序。"
   },
   "downloads.updating": {
     "en": "Updating and keeping your saves",
-    "t": ""
+    "t": "更新并保留存档"
   },
   "downloads.saves": {
     "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
-    "t": ""
+    "t": "在 Windows 和 Linux 上，设置和存档保存在游戏旁边的 <code>saves</code> 文件夹里。把新版本解压覆盖旧版本，或者在启动新版本之前，把旧的 <code>saves</code> 文件夹移到新版本里。"
   },
   "downloads.macSaves": {
     "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
-    "t": ""
+    "t": "在 macOS 上，替换应用即可。你的设置和存档保存在 <code>~/Library/Application Support/Wickets</code>。"
   },
   "about": {
     "en": "About Wicket's and its games",
-    "t": ""
+    "t": "关于 Wicket's 及其游戏"
   },
   "boards.title": {
     "en": "Wicket's Leaderboards",
-    "t": ""
+    "t": "Wicket's 排行榜"
   },
   "boards.description": {
     "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
-    "t": ""
+    "t": "Wicket's 每日、每周和每月挑战的排行榜。"
   },
   "boards.unavailable": {
     "en": "The leaderboards are unavailable right now. Try again later.",
-    "t": ""
+    "t": "排行榜暂时无法使用。请稍后再试。"
   },
   "boards.sample": {
     "en": "Sample scores.",
-    "t": ""
+    "t": "示例分数。"
   },
   "player.title": {
     "en": "{name} in Wicket's",
-    "t": ""
+    "t": "{name} 的 Wicket's 页面"
   },
   "player.hidden": {
     "en": "This player's page is hidden.",
-    "t": ""
+    "t": "这位玩家的页面已隐藏。"
   },
   "player.boards": {
     "en": "Wicket's leaderboards",
-    "t": ""
+    "t": "Wicket's 排行榜"
   },
   "player.ranked": {
     "en": "Ranked bests",
-    "t": ""
+    "t": "排行最佳成绩"
   },
   "player.noRanked": {
     "en": "No ranked scores yet.",
-    "t": ""
+    "t": "还没有排行成绩。"
   },
   "player.game": {
     "en": "Game",
-    "t": ""
+    "t": "游戏"
   },
   "player.daily": {
     "en": "Daily",
-    "t": ""
+    "t": "每日"
   },
   "player.weekly": {
     "en": "Weekly",
-    "t": ""
+    "t": "每周"
   },
   "player.monthly": {
     "en": "Monthly",
-    "t": ""
+    "t": "每月"
   },
   "player.none": {
     "en": "None",
-    "t": ""
+    "t": "无"
   },
   "player.specials": {
     "en": "Holiday specials beaten",
-    "t": ""
+    "t": "已通关的节日特别关"
   },
   "player.fromGame": {
     "en": "From the game",
-    "t": ""
+    "t": "来自游戏"
   },
   "player.fromGameNote": {
     "en": "Sent by the player's game, not checked.",
-    "t": ""
+    "t": "由玩家的游戏发送，未经核实。"
   },
   "player.best": {
     "en": "Best",
-    "t": ""
+    "t": "最佳"
   },
   "player.unlocks": {
     "en": "Unlocks",
-    "t": ""
+    "t": "解锁"
   },
   "board.game": {
     "en": "Game",
-    "t": ""
+    "t": "游戏"
   },
   "board.allGames": {
     "en": "All games",
-    "t": ""
+    "t": "所有游戏"
   },
   "board.group": {
     "en": "Board",
-    "t": ""
+    "t": "排行榜"
   },
   "board.earlier": {
     "en": "Earlier boards",
-    "t": ""
+    "t": "往期排行榜"
   },
   "board.pace": {
     "en": "Pace",
-    "t": ""
+    "t": "节奏"
   },
   "board.period.daily": {
     "en": "Today",
-    "t": ""
+    "t": "今天"
   },
   "board.period.weekly": {
     "en": "This week",
-    "t": ""
+    "t": "本周"
   },
   "board.period.monthly": {
     "en": "This month",
-    "t": ""
+    "t": "本月"
   },
   "board.pace.main": {
     "en": "Normal and Quick",
-    "t": ""
+    "t": "普通和快速"
   },
   "board.pace.relaxed": {
     "en": "Relaxed",
-    "t": ""
+    "t": "悠闲"
   },
   "board.previous.daily": {
     "en": "Previous day",
-    "t": ""
+    "t": "前一天"
   },
   "board.previous.weekly": {
     "en": "Previous week",
-    "t": ""
+    "t": "上一周"
   },
   "board.previous.monthly": {
     "en": "Previous month",
-    "t": ""
+    "t": "上个月"
   },
   "board.next.daily": {
     "en": "Next day",
-    "t": ""
+    "t": "后一天"
   },
   "board.next.weekly": {
     "en": "Next week",
-    "t": ""
+    "t": "下一周"
   },
   "board.next.monthly": {
     "en": "Next month",
-    "t": ""
+    "t": "下个月"
   },
   "board.title": {
     "en": "<g>{game}</g>, {when}",
-    "t": ""
+    "t": "<g>{game}</g>，{when}"
   },
   "board.titleRelaxed": {
     "en": "<g>{game}</g>, {when}, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>，{when}，悠闲节奏"
   },
   "board.titleAll": {
     "en": "All games, {when}",
-    "t": ""
+    "t": "所有游戏，{when}"
   },
   "board.when.daily.0": {
     "en": "today",
-    "t": ""
+    "t": "今天"
   },
   "board.when.daily.1": {
     "en": "yesterday",
-    "t": ""
+    "t": "昨天"
   },
   "board.when.weekly.0": {
     "en": "this week",
-    "t": ""
+    "t": "本周"
   },
   "board.when.weekly.1": {
     "en": "last week",
-    "t": ""
+    "t": "上周"
   },
   "board.when.monthly.0": {
     "en": "this month",
-    "t": ""
+    "t": "本月"
   },
   "board.when.monthly.1": {
     "en": "last month",
-    "t": ""
+    "t": "上个月"
   },
   "board.when.weekOf": {
     "en": "week of {date}",
-    "t": ""
+    "t": "{date}这一周"
   },
   "board.failed": {
     "en": "The scores could not be read. Try again later.",
-    "t": ""
+    "t": "无法读取分数。请稍后再试。"
   },
   "board.reading": {
     "en": "Reading the scores…",
-    "t": ""
+    "t": "正在读取分数…"
   },
   "board.noScores": {
     "en": "No scores.",
-    "t": ""
+    "t": "没有分数。"
   },
   "board.noScoresYet": {
     "en": "No scores yet.",
-    "t": ""
+    "t": "还没有分数。"
   },
   "board.ends": {
     "en": "Ends <time>{date}</time>.",
-    "t": ""
+    "t": "结束时间：<time>{date}</time>。"
   },
   "board.ended": {
     "en": "Ended <time>{date}</time>.",
-    "t": ""
-  },
-  "board.players#one": {
-    "en": "{count} player.",
-    "t": ""
+    "t": "已于 <time>{date}</time> 结束。"
   },
   "board.players#other": {
     "en": "{count} players.",
-    "t": ""
-  },
-  "board.top#one": {
-    "en": "Top {shown} of {count} player.",
-    "t": ""
+    "t": "{count} 名玩家。"
   },
   "board.top#other": {
     "en": "Top {shown} of {count} players.",
-    "t": ""
+    "t": "{count} 名玩家中的前 {shown} 名。"
   },
   "board.points": {
     "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
-    "t": ""
+    "t": "每个游戏的名次积分：第一名得 {points} 分，依次递减，第十名得 1 分。"
   },
   "board.rank": {
     "en": "Rank",
-    "t": ""
+    "t": "名次"
   },
   "board.player": {
     "en": "Player",
-    "t": ""
+    "t": "玩家"
   },
   "board.pointsColumn": {
     "en": "Points",
-    "t": ""
+    "t": "积分"
   },
   "board.places": {
     "en": "Places",
-    "t": ""
+    "t": "各游戏名次"
   },
   "board.score": {
     "en": "Score",
-    "t": ""
+    "t": "分数"
   },
   "board.placing": {
     "en": "{place} in <g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>：{place}"
   },
   "board.place": {
     "en": "{rank}",
-    "t": ""
+    "t": "第 {rank} 名"
   },
   "board.separator": {
     "en": ", ",
-    "t": ""
+    "t": "；"
   },
   "hide.title": {
     "en": "Your page",
-    "t": ""
+    "t": "你的页面"
   },
   "hide.label": {
     "en": "Hide my page",
-    "t": ""
+    "t": "隐藏我的页面"
   },
   "hide.signIn": {
     "en": "Sign in again, then try again.",
-    "t": ""
+    "t": "请重新登录，然后再试一次。"
   },
   "hide.failed": {
     "en": "That did not save. Try again.",
-    "t": ""
+    "t": "没有保存成功。请再试一次。"
   },
   "player.row": {
     "en": "<g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>"
   },
   "player.relaxedRow": {
     "en": "<g>{game}</g>, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>，悠闲节奏"
   }
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PageText } from "@/components/i18n/PageText";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
 import {
@@ -12,11 +13,10 @@ import {
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
 import { ALL_GAMES, boardId, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
 import { linkTo } from "@/lib/i18n/links";
-import { langTag, type Locale } from "@/lib/i18n/locales";
-import { getTranslator, pickMessages } from "@/lib/i18n/messages";
+import type { Locale } from "@/lib/i18n/locales";
+import { getTranslator } from "@/lib/i18n/messages";
 import { localeHref } from "@/lib/i18n/pages";
 import type { PickerGame } from "@/app/(en)/wickets/leaderboards/board-picker";
-import { BOARD_KEYS } from "@/app/(en)/wickets/leaderboards/board-text";
 import { TesterBoards } from "@/app/(en)/wickets/leaderboards/tester-boards";
 
 export type Search = Record<string, string | string[] | undefined>;
@@ -75,18 +75,13 @@ export async function WicketsLeaderboardsPage({ search, locale = "en" }: { searc
   );
 
   const about = linkTo(locale, "/wickets", t("about"));
-  // English hands over nothing: the picker's English is its default.
-  const text = locale === "en" ? undefined : { lang: langTag(locale), messages: pickMessages(locale, "wickets", BOARD_KEYS) };
   return (
     <>
       <PageHeader title={t("boards.title")} intro={live ? undefined : t("boards.sample")} />
       <Section>
-        <TesterBoards
-          action={localeHref(locale, "/wickets/leaderboards").href}
-          games={games}
-          initial={initial}
-          text={text}
-        />
+        <PageText locale={locale} namespaces={["wickets"]}>
+          <TesterBoards action={localeHref(locale, "/wickets/leaderboards").href} games={games} initial={initial} />
+        </PageText>
         <p className="mt-8">
           <Link href={about.href}>{about.label}</Link>
         </p>

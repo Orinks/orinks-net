@@ -1,58 +1,58 @@
 {
   "meta.title": {
     "en": "Games",
-    "t": ""
+    "t": "Gry"
   },
   "title": {
     "en": "Games",
-    "t": ""
+    "t": "Gry"
   },
   "intro": {
     "en": "Games in the browser and on the desktop for blind and visually impaired players.",
-    "t": ""
+    "t": "Gry w przeglądarce i na komputer dla niewidomych i słabowidzących graczy."
   },
   "card.play": {
     "en": "Play now: {game}",
-    "t": ""
+    "t": "Zagraj teraz: {game}"
   },
   "card.preview": {
     "en": "Play preview: {game}",
-    "t": ""
+    "t": "Zagraj w wersję testową: {game}"
   },
   "card.downloads": {
     "en": "Downloads: {game}",
-    "t": ""
+    "t": "Pobieranie: {game}"
   },
   "card.details": {
     "en": "View {game} details",
-    "t": ""
+    "t": "Szczegóły: {game}"
   },
   "card.link": {
     "en": "{game}: {link}",
-    "t": ""
+    "t": "{game}: {link}"
   },
   "card.inEnglish": {
     "en": "The game is in English.",
-    "t": ""
+    "t": "Gra jest po angielsku."
   },
   "midnightSignal.summary": {
     "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
-    "t": ""
+    "t": "Dźwiękowy roguelite z quizem muzycznym dla niewidomych i słabowidzących graczy, nadawany skądś za kanałem 99. Przetrwaj rundy, odzyskaj taśmy-matki i utrzymaj sygnał przy życiu. Grasz prosto w przeglądarce."
   },
   "spaceColony.summary": {
     "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
-    "t": ""
+    "t": "Gra dźwiękowa, która łączy gry w stylu Space Invaders z grami o zarządzaniu zasobami."
   },
   "spaceColony.links.prototype": {
     "en": "Syngen prototype source",
-    "t": ""
+    "t": "Kod prototypu w Syngen"
   },
   "spaceColony.links.original": {
     "en": "Original project",
-    "t": ""
+    "t": "Pierwotny projekt"
   },
   "spaceColony.links.syngen": {
     "en": "Syngen on GitHub",
-    "t": ""
+    "t": "Syngen na GitHubie"
   }
 }

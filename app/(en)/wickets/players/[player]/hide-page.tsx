@@ -5,11 +5,13 @@ import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import { Section } from "@/components/Section";
 import { api } from "@/convex/_generated/api";
-import { ENGLISH_HIDE_TEXT as ENGLISH, type HideText } from "./hide-text";
+import { usePageT } from "@/components/i18n/PageMessages";
+import english from "@/messages/en/wickets.json";
 
 /** On the player's own page, signed in: a switch to hide it. Nothing for
  * anyone else. */
-export function HidePage({ name, text = ENGLISH }: { name: string; text?: HideText }) {
+export function HidePage({ name }: { name: string }) {
+  const t = usePageT("wickets", english);
   const me = useQuery(api.games.getMyGamesPlayer);
   const setHidden = useMutation(api.games.setProfileHidden);
   const router = useRouter();
@@ -32,18 +34,18 @@ export function HidePage({ name, text = ENGLISH }: { name: string; text?: HideTe
         router.refresh();
       } else {
         setLocal(!next);
-        setStatus(text["hide.signIn"]);
+        setStatus(t("hide.signIn"));
       }
     } catch {
       setLocal(!next);
-      setStatus(text["hide.failed"]);
+      setStatus(t("hide.failed"));
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <Section title={text["hide.title"]}>
+    <Section title={t("hide.title")}>
       <p>
         <input
           aria-disabled={busy || undefined}
@@ -53,7 +55,7 @@ export function HidePage({ name, text = ENGLISH }: { name: string; text?: HideTe
           onChange={(event) => toggle(event.target.checked)}
           type="checkbox"
         />
-        <label htmlFor={id}>{text["hide.label"]}</label>
+        <label htmlFor={id}>{t("hide.label")}</label>
       </p>
       <p aria-atomic="true" aria-live="polite" role="status">
         {status}

@@ -1,370 +1,362 @@
 {
   "meta.description": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "目の見えない人、見えにくい人のためのオーディオゲーム集です。アクション、パズル、のんびり遊べるもの、テーブルゲームを収録し、Windows、macOS、Linux に対応しています。"
   },
   "intro": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "目の見えない人、見えにくい人のためのオーディオゲーム集です。アクション、パズル、のんびり遊べるもの、テーブルゲームを収録し、Windows、macOS、Linux に対応しています。"
   },
   "games": {
     "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
-    "t": ""
+    "t": "Wicket's には、鳴り響くランタンを目指してパドルをこぐ <g>Lantern Lake</g>、三車線を駆けるスキマーの追跡劇 <g>Neon Rail: Black Sky Run</g>、鐘の順番を当てるパズル <g>Belfry</g>、いっしょに音楽を奏でる植物を育てる <g>Rooftop Garden</g> などのゲームが入っています。"
   },
   "story": {
-    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
-    "t": ""
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "おまけのパーラーの物語では、十二年間明かりの消えていた遊技場を、新しい管理人が再び開きます。おすすめのゲームを遊んで <g>Long Hall</g> に明かりをともし、常連客と知り合うこともできますし、<g>Play</g> から直接ゲームを選ぶこともできます。"
   },
   "challenges": {
     "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
-    "t": ""
+    "t": "毎日、毎週、毎月のチャレンジが、おなじみのゲームに新しい目標を加えます。季節のゲームは、祝日や特別な日のための遊びを加えます。"
   },
   "free": {
     "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
-    "t": ""
+    "t": "Wicket's は Windows、Apple シリコン搭載の macOS、Linux で無料です。"
   },
   "inEnglish": {
     "en": "The games are in English.",
-    "t": ""
+    "t": "ゲームは英語です。"
   },
   "download": {
     "en": "Download Wicket's",
-    "t": ""
+    "t": "Wicket's をダウンロード"
   },
   "leaderboards": {
     "en": "Leaderboards",
-    "t": ""
+    "t": "ランキング"
   },
   "releases": {
     "en": "Wicket's releases on GitHub",
-    "t": ""
+    "t": "GitHub の Wicket's リリース"
   },
   "credits": {
     "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
-    "t": ""
+    "t": "Orinks が AI コーディングアシスタントの助けを借りて制作。音の合成には genny と Klang を使っています。"
   },
   "downloads.title": {
     "en": "Wicket's Downloads",
-    "t": ""
+    "t": "Wicket's のダウンロード"
   },
   "downloads.description": {
     "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
-    "t": ""
+    "t": "Windows、Apple シリコン搭載の macOS、Linux 向けの Wicket's をダウンロードできます。更新時にセーブデータを残す方法も載せています。"
   },
   "downloads.intro": {
     "en": "Releases of Wicket's for Windows, macOS and Linux.",
-    "t": ""
+    "t": "Windows、macOS、Linux 向けの Wicket's です。"
   },
   "downloads.unpack": {
     "en": "Download the package for your system and unpack it. No installer is required.",
-    "t": ""
+    "t": "お使いのシステム用のパッケージをダウンロードして展開してください。インストーラーは不要です。"
   },
   "downloads.windows": {
     "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
-    "t": ""
+    "t": "<b>Windows：</b>ダウンロードしたファイルを展開し、Wicket's を起動します。"
   },
   "downloads.mac": {
     "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
-    "t": ""
+    "t": "<b>macOS：</b>Apple シリコン搭載の Mac で動きます。ダウンロードしたファイルを展開し、Wicket's.app を開きます。"
   },
   "downloads.linux": {
     "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
-    "t": ""
+    "t": "<b>Linux：</b>tar アーカイブを展開し、中の wickets プログラムを起動します。"
   },
   "downloads.updating": {
     "en": "Updating and keeping your saves",
-    "t": ""
+    "t": "セーブデータを残したまま更新する"
   },
   "downloads.saves": {
     "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
-    "t": ""
+    "t": "Windows と Linux では、設定とセーブデータはゲームの隣の <code>saves</code> フォルダーに残ります。新しいバージョンを古いコピーの上に展開するか、起動する前に古い <code>saves</code> フォルダーを新しいコピーに移してください。"
   },
   "downloads.macSaves": {
     "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
-    "t": ""
+    "t": "macOS では、アプリを置き換えてください。設定とセーブデータは <code>~/Library/Application Support/Wickets</code> に残ります。"
   },
   "about": {
     "en": "About Wicket's and its games",
-    "t": ""
+    "t": "Wicket's とそのゲームについて"
   },
   "boards.title": {
     "en": "Wicket's Leaderboards",
-    "t": ""
+    "t": "Wicket's のランキング"
   },
   "boards.description": {
     "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
-    "t": ""
+    "t": "Wicket's の毎日、毎週、毎月のチャレンジのランキングです。"
   },
   "boards.unavailable": {
     "en": "The leaderboards are unavailable right now. Try again later.",
-    "t": ""
+    "t": "現在ランキングを利用できません。しばらくしてからもう一度お試しください。"
   },
   "boards.sample": {
     "en": "Sample scores.",
-    "t": ""
+    "t": "サンプルのスコアです。"
   },
   "player.title": {
     "en": "{name} in Wicket's",
-    "t": ""
+    "t": "Wicket's の {name}"
   },
   "player.hidden": {
     "en": "This player's page is hidden.",
-    "t": ""
+    "t": "このプレイヤーのページは非表示になっています。"
   },
   "player.boards": {
     "en": "Wicket's leaderboards",
-    "t": ""
+    "t": "Wicket's のランキング"
   },
   "player.ranked": {
     "en": "Ranked bests",
-    "t": ""
+    "t": "ランキングのベストスコア"
   },
   "player.noRanked": {
     "en": "No ranked scores yet.",
-    "t": ""
+    "t": "ランキングのスコアはまだありません。"
   },
   "player.game": {
     "en": "Game",
-    "t": ""
+    "t": "ゲーム"
   },
   "player.daily": {
     "en": "Daily",
-    "t": ""
+    "t": "毎日"
   },
   "player.weekly": {
     "en": "Weekly",
-    "t": ""
+    "t": "毎週"
   },
   "player.monthly": {
     "en": "Monthly",
-    "t": ""
+    "t": "毎月"
   },
   "player.none": {
     "en": "None",
-    "t": ""
+    "t": "なし"
   },
   "player.specials": {
     "en": "Holiday specials beaten",
-    "t": ""
+    "t": "クリアした祝日スペシャル"
   },
   "player.fromGame": {
     "en": "From the game",
-    "t": ""
+    "t": "ゲームから"
   },
   "player.fromGameNote": {
     "en": "Sent by the player's game, not checked.",
-    "t": ""
+    "t": "プレイヤーのゲームから送られたもので、確認はしていません。"
   },
   "player.best": {
     "en": "Best",
-    "t": ""
+    "t": "ベスト"
   },
   "player.unlocks": {
     "en": "Unlocks",
-    "t": ""
+    "t": "解放"
   },
   "board.game": {
     "en": "Game",
-    "t": ""
+    "t": "ゲーム"
   },
   "board.allGames": {
     "en": "All games",
-    "t": ""
+    "t": "すべてのゲーム"
   },
   "board.group": {
     "en": "Board",
-    "t": ""
+    "t": "ランキング"
   },
   "board.earlier": {
     "en": "Earlier boards",
-    "t": ""
+    "t": "過去のランキング"
   },
   "board.pace": {
     "en": "Pace",
-    "t": ""
+    "t": "ペース"
   },
   "board.period.daily": {
     "en": "Today",
-    "t": ""
+    "t": "今日"
   },
   "board.period.weekly": {
     "en": "This week",
-    "t": ""
+    "t": "今週"
   },
   "board.period.monthly": {
     "en": "This month",
-    "t": ""
+    "t": "今月"
   },
   "board.pace.main": {
     "en": "Normal and Quick",
-    "t": ""
+    "t": "ノーマルとクイック"
   },
   "board.pace.relaxed": {
     "en": "Relaxed",
-    "t": ""
+    "t": "ゆったり"
   },
   "board.previous.daily": {
     "en": "Previous day",
-    "t": ""
+    "t": "前の日"
   },
   "board.previous.weekly": {
     "en": "Previous week",
-    "t": ""
+    "t": "前の週"
   },
   "board.previous.monthly": {
     "en": "Previous month",
-    "t": ""
+    "t": "前の月"
   },
   "board.next.daily": {
     "en": "Next day",
-    "t": ""
+    "t": "次の日"
   },
   "board.next.weekly": {
     "en": "Next week",
-    "t": ""
+    "t": "次の週"
   },
   "board.next.monthly": {
     "en": "Next month",
-    "t": ""
+    "t": "次の月"
   },
   "board.title": {
     "en": "<g>{game}</g>, {when}",
-    "t": ""
+    "t": "<g>{game}</g>、{when}"
   },
   "board.titleRelaxed": {
     "en": "<g>{game}</g>, {when}, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>、{when}、ゆったりペース"
   },
   "board.titleAll": {
     "en": "All games, {when}",
-    "t": ""
+    "t": "すべてのゲーム、{when}"
   },
   "board.when.daily.0": {
     "en": "today",
-    "t": ""
+    "t": "今日"
   },
   "board.when.daily.1": {
     "en": "yesterday",
-    "t": ""
+    "t": "昨日"
   },
   "board.when.weekly.0": {
     "en": "this week",
-    "t": ""
+    "t": "今週"
   },
   "board.when.weekly.1": {
     "en": "last week",
-    "t": ""
+    "t": "先週"
   },
   "board.when.monthly.0": {
     "en": "this month",
-    "t": ""
+    "t": "今月"
   },
   "board.when.monthly.1": {
     "en": "last month",
-    "t": ""
+    "t": "先月"
   },
   "board.when.weekOf": {
     "en": "week of {date}",
-    "t": ""
+    "t": "{date}からの週"
   },
   "board.failed": {
     "en": "The scores could not be read. Try again later.",
-    "t": ""
+    "t": "スコアを読み込めませんでした。しばらくしてからもう一度お試しください。"
   },
   "board.reading": {
     "en": "Reading the scores…",
-    "t": ""
+    "t": "スコアを読み込んでいます…"
   },
   "board.noScores": {
     "en": "No scores.",
-    "t": ""
+    "t": "スコアはありません。"
   },
   "board.noScoresYet": {
     "en": "No scores yet.",
-    "t": ""
+    "t": "スコアはまだありません。"
   },
   "board.ends": {
     "en": "Ends <time>{date}</time>.",
-    "t": ""
+    "t": "終了：<time>{date}</time>。"
   },
   "board.ended": {
     "en": "Ended <time>{date}</time>.",
-    "t": ""
-  },
-  "board.players#one": {
-    "en": "{count} player.",
-    "t": ""
+    "t": "<time>{date}</time>に終了しました。"
   },
   "board.players#other": {
     "en": "{count} players.",
-    "t": ""
-  },
-  "board.top#one": {
-    "en": "Top {shown} of {count} player.",
-    "t": ""
+    "t": "{count} 人のプレイヤー。"
   },
   "board.top#other": {
     "en": "Top {shown} of {count} players.",
-    "t": ""
+    "t": "{count} 人中、上位 {shown} 人。"
   },
   "board.points": {
     "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
-    "t": ""
+    "t": "各ゲームの順位に応じたポイント：1 位は {points} ポイントで、10 位の 1 ポイントまで下がります。"
   },
   "board.rank": {
     "en": "Rank",
-    "t": ""
+    "t": "順位"
   },
   "board.player": {
     "en": "Player",
-    "t": ""
+    "t": "プレイヤー"
   },
   "board.pointsColumn": {
     "en": "Points",
-    "t": ""
+    "t": "ポイント"
   },
   "board.places": {
     "en": "Places",
-    "t": ""
+    "t": "各ゲームの順位"
   },
   "board.score": {
     "en": "Score",
-    "t": ""
+    "t": "スコア"
   },
   "board.placing": {
     "en": "{place} in <g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>：{place}"
   },
   "board.place": {
     "en": "{rank}",
-    "t": ""
+    "t": "{rank} 位"
   },
   "board.separator": {
     "en": ", ",
-    "t": ""
+    "t": "、"
   },
   "hide.title": {
     "en": "Your page",
-    "t": ""
+    "t": "あなたのページ"
   },
   "hide.label": {
     "en": "Hide my page",
-    "t": ""
+    "t": "自分のページを非表示にする"
   },
   "hide.signIn": {
     "en": "Sign in again, then try again.",
-    "t": ""
+    "t": "もう一度サインインしてから、やり直してください。"
   },
   "hide.failed": {
     "en": "That did not save. Try again.",
-    "t": ""
+    "t": "保存できませんでした。もう一度お試しください。"
   },
   "player.row": {
     "en": "<g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>"
   },
   "player.relaxedRow": {
     "en": "<g>{game}</g>, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>、ゆったりペース"
   }
 }

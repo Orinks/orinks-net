@@ -1,126 +1,126 @@
 {
   "tagline": {
     "en": "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
-    "t": ""
+    "t": "Comande o escritório de uma transportadora. Cada caminhão, cada carga e cada telefonema ficam por sua conta."
   },
   "summary": {
     "en": "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
-    "t": ""
+    "t": "Freight Fate: Dispatch é um jogo de gerenciamento em áudio para jogadores cegos e com baixa visão, para Windows, macOS e Linux. Você comanda o escritório de uma transportadora nova: decide quem leva o quê, mantém seus clientes, mantém seus motoristas e mantém a empresa fora do vermelho."
   },
   "intro.1": {
     "en": "An audio game for blind and visually impaired players, Freight Fate: Dispatch puts you in the hot seat of a struggling trucking carrier where every ringing phone, unexpected crisis, and missed delivery can put you out of business.",
-    "t": ""
+    "t": "Freight Fate: Dispatch é um jogo de áudio para jogadores cegos e com baixa visão. Ele coloca você no comando de uma transportadora em dificuldades, onde cada telefone tocando, cada crise inesperada e cada entrega perdida pode tirar você do negócio."
   },
   "intro.2": {
     "en": "Driven by sharp text, music, and the stark ring of a desk phone signaling a new event, there are no arcade timers or frantic clicking here. Time only moves when you act, leaving you alone with your coffee, your logs, and your decisions.",
-    "t": ""
+    "t": "Tudo anda com textos diretos, música e o toque seco do telefone do escritório anunciando cada novo acontecimento. Aqui não há cronômetro de fliperama nem cliques frenéticos. O tempo só passa quando você age, e deixa você sozinho com seu café, seus registros e suas decisões."
   },
   "download": {
     "en": "Download Freight Fate: Dispatch",
-    "t": ""
+    "t": "Baixar Freight Fate: Dispatch"
   },
   "platforms": {
     "en": "Windows, macOS, Linux",
-    "t": ""
+    "t": "Windows, macOS, Linux"
   },
   "inEnglish": {
     "en": "The game is in English.",
-    "t": ""
+    "t": "O jogo está em inglês."
   },
   "cover.title": {
     "en": "Cover the Freight",
-    "t": ""
+    "t": "Cubra as cargas"
   },
   "cover.body": {
     "en": "Your contract customers send tomorrow’s loads the day before, and they have long, unforgiving memories.",
-    "t": ""
+    "t": "Seus clientes de contrato mandam as cargas de amanhã na véspera, e eles têm memória longa e pouco tolerante."
   },
   "cover.commitments": {
     "en": "<b>Keep your commitments:</b> Deliver on time and they’ll throw you steady freight at decent rates. Turn them down or miss a window, and they’ll quietly claw back their volume before pulling their account entirely.",
-    "t": ""
+    "t": "<b>Cumpra seus compromissos:</b> entregue no prazo e eles vão mandar frete constante a preços decentes. Recuse ou perca uma janela de entrega, e eles vão tirar volume de você em silêncio antes de cancelar a conta de vez."
   },
   "cover.spot": {
     "en": "<b>Play the spot market:</b> Brokers fill the rest of the board with cheap spot loads and attitude. Push them for a better rate and you might pad your margins, or watch the load vanish to a carrier desperate enough to haul it for pennies.",
-    "t": ""
+    "t": "<b>Jogue no mercado spot:</b> os corretores enchem o resto do quadro com cargas spot baratas e muita atitude. Pressione por um preço melhor e talvez você engorde a margem, ou veja a carga ir para uma transportadora desesperada o bastante para levá-la por uns trocados."
   },
   "drivers.title": {
     "en": "Know Your Drivers",
-    "t": ""
+    "t": "Conheça seus motoristas"
   },
   "drivers.body": {
     "en": "No two drivers are alike, and you only learn their faults when they’re stranded three states away. One runs hot, logs 80 miles an hour, and collects speeding tickets like souvenirs. Another is safe as a church but goes radio-silent for twelve hours straight. Some want nothing to do with the Northeast; others won’t pull a reefer unit. Give them fair miles and get them home to their families, and they stay loyal. Run them ragged or leave them sitting unpaid, and you’ll be staring at a two-week notice by Sunday night.",
-    "t": ""
+    "t": "Não há dois motoristas iguais, e você só descobre os defeitos deles quando estão parados a três estados de distância. Um vive acelerado, registra 80 milhas por hora e coleciona multas como lembrancinhas. Outro é seguro como uma igreja, mas some do rádio por doze horas seguidas. Alguns não querem saber do Nordeste dos EUA; outros não puxam carreta frigorífica. Dê a eles milhas justas e leve-os para casa, para a família, e eles ficam fiéis. Esgote-os ou deixe-os parados sem pagamento, e no domingo à noite você vai estar com um aviso prévio de duas semanas na mão."
   },
   "legal.title": {
     "en": "Stay Legal (Or Gamble at the Scales)",
-    "t": ""
+    "t": "Fique dentro da lei (ou arrisque na balança)"
   },
   "legal.body": {
     "en": "The Hours of Service regulations are the real ones: 11 hours of driving, a 14-hour workday, and 70 hours in 8 days. When a driver is out of hours and a tight delivery is on the line, the choice is yours: shut them down and take the hit, or tell them to run it anyway and pray they bypass the weigh station. Inspections, logbook citations, and suspended licenses pile points onto your safety score. Let it climb too high, and the DOT auditors show up with clipboards and bad news.",
-    "t": ""
+    "t": "As regras de horas de serviço são as reais: 11 horas de direção, uma jornada de 14 horas e 70 horas em 8 dias. Quando um motorista fica sem horas e uma entrega apertada está em jogo, a escolha é sua: parar o motorista e engolir o prejuízo, ou mandar seguir mesmo assim e rezar para ele escapar do posto de pesagem. Fiscalizações, infrações no diário de bordo e carteiras suspensas somam pontos na sua nota de segurança. Se ela subir demais, os auditores do DOT aparecem com pranchetas e más notícias."
   },
   "phone.title": {
     "en": "Answer the Phone",
-    "t": ""
+    "t": "Atenda o telefone"
   },
   "phone.body": {
     "en": "The morning dispatch plan is dead by noon. The desk phone rings, bringing a fresh wave of operational chaos: a truck has broken down in a blizzard on I-80, a shipper is holding your driver at the dock for hours of unpaid detention, or a broker is hitting your line with a hot, high-paying load that needs a truck now. Every interruption demands a choice, and every answer carries a cost.",
-    "t": ""
+    "t": "O plano de despacho da manhã morre até o meio-dia. O telefone do escritório toca e traz uma nova onda de caos: um caminhão quebrou numa nevasca na I-80, um embarcador está segurando seu motorista na doca por horas de espera sem pagamento, ou um corretor liga com uma carga urgente e bem paga que precisa de um caminhão agora. Cada interrupção exige uma escolha, e cada resposta tem um custo."
   },
   "money.title": {
     "en": "Make the Money Work",
-    "t": ""
+    "t": "Faça o dinheiro render"
   },
   "money.body": {
     "en": "Freight doesn’t pay the day it drops. Brokers and customers take thirty days or more to settle an invoice. But diesel, driver pay, monthly truck notes, insurance, and terminal rent don’t wait.",
-    "t": ""
+    "t": "O frete não paga no dia da entrega. Corretores e clientes levam trinta dias ou mais para quitar uma fatura. Mas o diesel, o salário dos motoristas, as parcelas mensais dos caminhões, o seguro e o aluguel do terminal não esperam."
   },
   "money.factor": {
     "en": "Factor your invoices to get cash tomorrow in exchange for a cut of every invoice.",
-    "t": ""
+    "t": "Antecipe suas faturas com uma empresa de factoring para receber amanhã, em troca de uma parte de cada fatura."
   },
   "money.hold": {
     "en": "Hold out for the full payout and lean on your bank line of credit to survive the gap. Just don’t stay maxed out for a full month, or the bank will call the loan and padlock the doors.",
-    "t": ""
+    "t": "Espere o pagamento completo e use a linha de crédito do banco para atravessar o intervalo. Só não fique no limite um mês inteiro, ou o banco cobra o empréstimo e passa o cadeado nas portas."
   },
   "grow.title": {
     "en": "Grow the Carrier",
-    "t": ""
+    "t": "Faça a transportadora crescer"
   },
   "grow.body": {
     "en": "Every Sunday closes with your weekly scorecard. As your reputation grinds upward, bigger shippers start taking your sales calls, loyal customers offer lucrative dedicated lanes, and you can finally afford to open a second terminal in a new city.",
-    "t": ""
+    "t": "Todo domingo termina com seu balanço da semana. À medida que sua reputação sobe aos poucos, embarcadores maiores começam a atender suas ligações comerciais, clientes fiéis oferecem rotas dedicadas lucrativas e você finalmente pode abrir um segundo terminal em outra cidade."
   },
   "grow.crew": {
     "en": "<b>Bring Your Crew:</b> Already ran routes in <ff>Freight Fate</ff>? Import your veteran drivers straight from your existing career files to anchor your new dispatch roster.",
-    "t": ""
+    "t": "<b>Traga sua equipe:</b> já fez viagens em <ff>Freight Fate</ff>? Importe seus motoristas veteranos direto dos arquivos de carreira que você já tem para formar a base da sua nova equipe."
   },
   "links.title": {
     "en": "Links",
-    "t": ""
+    "t": "Links"
   },
   "links.freightFate": {
     "en": "Freight Fate, the driving game",
-    "t": ""
+    "t": "Freight Fate, o jogo de direção"
   },
   "links.github": {
     "en": "GitHub repository",
-    "t": ""
+    "t": "Repositório no GitHub"
   },
   "links.issues": {
     "en": "Report an issue",
-    "t": ""
+    "t": "Relatar um problema"
   },
   "downloads.title": {
     "en": "Freight Fate: Dispatch Downloads",
-    "t": ""
+    "t": "Downloads de Freight Fate: Dispatch"
   },
   "downloads.description": {
     "en": "Download Freight Fate: Dispatch for Windows, macOS on Apple Silicon, or Linux.",
-    "t": ""
+    "t": "Baixe Freight Fate: Dispatch para Windows, macOS em Apple Silicon ou Linux."
   },
   "downloads.unzip": {
     "en": "On Windows, unzip the game somewhere other than Program Files. It keeps your careers in its own folder, and Windows won't let it write there.",
-    "t": ""
+    "t": "No Windows, descompacte o jogo em algum lugar fora de Arquivos de Programas. Ele guarda suas carreiras na própria pasta, e o Windows não deixa ele gravar ali."
   }
 }

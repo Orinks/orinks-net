@@ -1,50 +1,41 @@
+"use client";
+
 import type { ReactNode } from "react";
-import { formatMessage, formatRich, pluralKey, type MessageValues } from "@/lib/i18n/format";
+import { usePageT, type PageTranslator } from "@/components/i18n/PageMessages";
+import { pluralKey, type MessageValues, type TagRenderers } from "@/lib/i18n/format";
 import { endsPhrase, scorePhrase, type Period } from "@/lib/wickets-leaderboards";
 import { periodStart } from "@/lib/wickets-leaderboards/periods";
 import { boardTime } from "@/lib/wickets-leaderboards/choice";
 import { ordinal } from "@/lib/wickets-leaderboards/overview";
-import english from "@/messages/en/wickets.json";
+import englishText from "@/messages/en/wickets.json";
 
-// The leaderboard's text for the client components, in the page's
-// language. The page picks these keys (`board.*` in the wickets namespace)
-// for its language and hands them over as a prop, so the browser gets only
-// the one language. Without the prop (tests) the text is English.
+// The leaderboard's formats and phrases in the page's language, built on
+// the page's text (`usePageT("wickets", ...)`, handed over by PageText).
 
-type WicketsKey = keyof typeof english;
+type WicketsKey = keyof typeof englishText;
 export type BoardKey = Extract<WicketsKey, `board.${string}`>;
-export const BOARD_KEYS = (Object.keys(english) as WicketsKey[]).filter((key): key is BoardKey =>
-  key.startsWith("board."),
-);
-
-export type BoardText = { lang: string; messages: Record<string, string> };
-
-export const ENGLISH_BOARD_TEXT: BoardText = {
-  lang: "en",
-  messages: Object.fromEntries(BOARD_KEYS.map((key) => [key, english[key]])),
-};
 
 /** English keeps the site's long-standing US formats. */
 function intlTag(lang: string) {
   return lang === "en" ? "en-US" : lang;
 }
 
-export function boardT(text: BoardText = ENGLISH_BOARD_TEXT) {
-  const { lang, messages } = text;
+/** The page's text for the board, in the page's language. */
+export function useBoardT() {
+  return boardT(usePageT("wickets", englishText));
+}
+
+export function boardT(pt: PageTranslator<WicketsKey>) {
+  const lang = pt.lang;
   const english = lang === "en";
-  const line = (key: string) => messages[key] ?? key;
-  const t = (key: BoardKey, values?: MessageValues) => formatMessage(line(key), values, lang);
+  const t = (key: BoardKey, values?: MessageValues) => pt(key, values);
   /** A game's name stays English inside a translated line. */
   const name = (inner: ReactNode) => (english ? inner : <span lang="en">{inner}</span>);
-  const rich = (key: BoardKey, values?: MessageValues, tags: Record<string, (inner: ReactNode) => ReactNode> = {}) =>
-    formatRich(line(key), { g: name, ...tags }, values, lang);
+  const rich = (key: BoardKey, values?: MessageValues, tags: TagRenderers = {}) =>
+    pt.rich(key, { g: name, ...tags }, values);
   /** `{count}` English writes as digits, as it always has. */
   const plural = (base: string, count: number, values?: MessageValues) =>
-    formatMessage(
-      messages[pluralKey(base, count, lang)] ?? messages[`${base}#other`] ?? base,
-      { count: english ? String(count) : count, ...values },
-      lang,
-    );
+    pt(pluralKey(base, count, lang) as WicketsKey, { count: english ? String(count) : count, ...values });
   const score = (value: number) => (english ? scorePhrase(value) : new Intl.NumberFormat(lang).format(value));
   /** "today", "yesterday", "December 1", "week of November 23", "October 2026". */
   const when = (choice: { period: Period; ago: number }, now: number) => {

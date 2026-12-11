@@ -13,15 +13,15 @@
   },
   "card.play": {
     "en": "Play now: {game}",
-    "t": "Jouer maintenant : {game}"
+    "t": "Jouer maintenant : {game}"
   },
   "card.preview": {
     "en": "Play preview: {game}",
-    "t": "Essayer la préversion : {game}"
+    "t": "Essayer la préversion : {game}"
   },
   "card.downloads": {
     "en": "Downloads: {game}",
-    "t": "Téléchargements : {game}"
+    "t": "Téléchargements : {game}"
   },
   "card.details": {
     "en": "View {game} details",
@@ -29,7 +29,7 @@
   },
   "card.link": {
     "en": "{game}: {link}",
-    "t": "{game} : {link}"
+    "t": "{game} : {link}"
   },
   "card.inEnglish": {
     "en": "The game is in English.",

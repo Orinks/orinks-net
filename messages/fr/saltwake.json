@@ -5,7 +5,7 @@
   },
   "summary": {
     "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
-    "t": "Saltwake est un roguelite audio de sports nautiques pour les joueurs aveugles et malvoyants, pour Windows, macOS et Linux. Vous échouez à Greywater Quay sans mémoire, avec une fâcheuse tendance à ne pas vous noyer, puis vous partez sur les marées : des traversées en pleine mer remplies de courses de bateaux, de slaloms en jet-ski, de plongées en apnée, de traversées de tempêtes, de pêche et de sauvetages. Chaque traversée approfondit une histoire de la taille d’un roman sur une ville engloutie, un ferry disparu et la dette que la mer attend que vous régliez."
+    "t": "Saltwake est un roguelite audio de sports nautiques pour les joueurs aveugles et malvoyants, pour Windows, macOS et Linux. Vous échouez à Greywater Quay sans mémoire, avec une fâcheuse tendance à ne pas vous noyer, puis vous partez sur les marées : des traversées en pleine mer remplies de courses de bateaux, de slaloms en jet-ski, de plongées en apnée, de traversées de tempêtes, de pêche et de sauvetages. Chaque traversée approfondit une histoire de la taille d’un roman sur une ville engloutie, un ferry disparu et la dette que la mer attend que vous régliez."
   },
   "status": {
     "en": "Stable releases and developer snapshots are available.",
@@ -13,11 +13,11 @@
   },
   "features.1": {
     "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
-    "t": "Six épreuves de sports nautiques guidées par des sons placés en stéréo, chacun doublé d’une annonce parlée : course, slalom, plongée, traversées dans la tempête, pêche et remorquages de sauvetage."
+    "t": "Six épreuves de sports nautiques guidées par des sons placés en stéréo, chacun doublé d’une annonce parlée : course, slalom, plongée, traversées dans la tempête, pêche et remorquages de sauvetage."
   },
   "features.2": {
     "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
-    "t": "Une structure roguelite où aucune traversée n’est perdue : des cartes marines à embranchements, des bonus propres à chaque traversée, quatre régions avec leurs boss, et une épave qui met de côté la moitié de votre butin pendant que l’histoire garde tout."
+    "t": "Une structure roguelite où aucune traversée n’est perdue : des cartes marines à embranchements, des bonus propres à chaque traversée, quatre régions avec leurs boss, et une épave qui met de côté la moitié de votre butin pendant que l’histoire garde tout."
   },
   "features.3": {
     "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
@@ -29,11 +29,11 @@
   },
   "features.5": {
     "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
-    "t": "Progression permanente : des niveaux de renommée qui ouvrent des eaux plus profondes, six embarcations, de l’équipement permanent et des marques de difficulté après la victoire."
+    "t": "Progression permanente : des niveaux de renommée qui ouvrent des eaux plus profondes, six embarcations, de l’équipement permanent et des marques de difficulté après la victoire."
   },
   "features.6": {
     "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
-    "t": "Portable par conception : les sauvegardes restent dans le dossier du jeu. Décompressez et jouez, sans installation."
+    "t": "Portable par conception : les sauvegardes restent dans le dossier du jeu. Décompressez et jouez, sans installation."
   },
   "downloadsButton": {
     "en": "Downloads",
@@ -73,7 +73,7 @@
   },
   "downloads.body": {
     "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
-    "t": "Prenez la version stable pour les marées de tous les jours, ou choisissez un instantané de développement si vous voulez les nouveautés et les corrections avant qu’elles n’arrivent dans une version stable. Les versions Windows et macOS sont portables : décompressez et jouez, sans installation."
+    "t": "Prenez la version stable pour les marées de tous les jours, ou choisissez un instantané de développement si vous voulez les nouveautés et les corrections avant qu’elles n’arrivent dans une version stable. Les versions Windows et macOS sont portables : décompressez et jouez, sans installation."
   },
   "downloads.linux": {
     "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",

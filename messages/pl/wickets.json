@@ -1,370 +1,386 @@
 {
   "meta.description": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "Zbiór gier dźwiękowych dla niewidomych i słabowidzących graczy: gry akcji, łamigłówki, spokojne zajęcia i gry stołowe na Windows, macOS i Linux."
   },
   "intro": {
     "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
-    "t": ""
+    "t": "Zbiór gier dźwiękowych dla niewidomych i słabowidzących graczy: gry akcji, łamigłówki, spokojne zajęcia i gry stołowe na Windows, macOS i Linux."
   },
   "games": {
     "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
-    "t": ""
+    "t": "Wicket's to zbiór gier, w którym są między innymi <g>Lantern Lake</g>, gdzie wiosłujesz do dzwoniących lampionów; <g>Neon Rail: Black Sky Run</g>, pościg ślizgaczem na trzech pasach; <g>Belfry</g>, łamigłówka z sekwencjami dzwonów; i <g>Rooftop Garden</g>, gdzie opiekujesz się roślinami, które grają razem."
   },
   "story": {
-    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
-    "t": ""
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the <g>Long Hall</g> and meet its regulars, or choose games directly from <g>Play</g>.",
+    "t": "Opcjonalna historia salonu opowiada o nowym prowadzeniu salonu gier, który przez dwanaście lat stał w ciemności. Graj w proponowane gry, żeby rozświetlić <g>Long Hall</g> i poznać stałych bywalców, albo wybieraj gry wprost z <g>Play</g>."
   },
   "challenges": {
     "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
-    "t": ""
+    "t": "Wyzwania dzienne, tygodniowe i miesięczne dodają nowe cele w znanych grach, a gry sezonowe dodają zajęcia na święta i wyjątkowe dni."
   },
   "free": {
     "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
-    "t": ""
+    "t": "Wicket's jest darmowy na Windows, macOS z Apple Silicon i Linux."
   },
   "inEnglish": {
     "en": "The games are in English.",
-    "t": ""
+    "t": "Gry są po angielsku."
   },
   "download": {
     "en": "Download Wicket's",
-    "t": ""
+    "t": "Pobierz Wicket's"
   },
   "leaderboards": {
     "en": "Leaderboards",
-    "t": ""
+    "t": "Rankingi"
   },
   "releases": {
     "en": "Wicket's releases on GitHub",
-    "t": ""
+    "t": "Wersje Wicket's na GitHubie"
   },
   "credits": {
     "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
-    "t": ""
+    "t": "Stworzone przez Orinks z pomocą asystenta programowania AI; synteza dźwięku korzysta z genny i Klang."
   },
   "downloads.title": {
     "en": "Wicket's Downloads",
-    "t": ""
+    "t": "Wicket's do pobrania"
   },
   "downloads.description": {
     "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
-    "t": ""
+    "t": "Pobierz Wicket's na Windows, macOS z Apple Silicon albo Linux, z instrukcją, jak zachować zapisy przy aktualizacji."
   },
   "downloads.intro": {
     "en": "Releases of Wicket's for Windows, macOS and Linux.",
-    "t": ""
+    "t": "Wersje Wicket's na Windows, macOS i Linux."
   },
   "downloads.unpack": {
     "en": "Download the package for your system and unpack it. No installer is required.",
-    "t": ""
+    "t": "Pobierz paczkę dla swojego systemu i rozpakuj ją. Instalator nie jest potrzebny."
   },
   "downloads.windows": {
     "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
-    "t": ""
+    "t": "<b>Windows:</b> rozpakuj pobrany plik i uruchom Wicket's."
   },
   "downloads.mac": {
     "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
-    "t": ""
+    "t": "<b>macOS:</b> wersja działa na Macach z Apple Silicon. Rozpakuj pobrany plik i otwórz Wicket's.app."
   },
   "downloads.linux": {
     "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
-    "t": ""
+    "t": "<b>Linux:</b> rozpakuj archiwum tar i uruchom program wickets ze środka."
   },
   "downloads.updating": {
     "en": "Updating and keeping your saves",
-    "t": ""
+    "t": "Aktualizacja bez utraty zapisów"
   },
   "downloads.saves": {
     "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
-    "t": ""
+    "t": "W Windows i Linuksie ustawienia i zapisy zostają w folderze <code>saves</code> obok gry. Rozpakuj nową wersję na starą kopię albo przenieś stary folder <code>saves</code> do nowej kopii przed jej uruchomieniem."
   },
   "downloads.macSaves": {
     "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
-    "t": ""
+    "t": "W macOS podmień aplikację. Twoje ustawienia i zapisy zostają w <code>~/Library/Application Support/Wickets</code>."
   },
   "about": {
     "en": "About Wicket's and its games",
-    "t": ""
+    "t": "O Wicket's i jego grach"
   },
   "boards.title": {
     "en": "Wicket's Leaderboards",
-    "t": ""
+    "t": "Rankingi Wicket's"
   },
   "boards.description": {
     "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
-    "t": ""
+    "t": "Rankingi wyzwań dziennych, tygodniowych i miesięcznych w Wicket's."
   },
   "boards.unavailable": {
     "en": "The leaderboards are unavailable right now. Try again later.",
-    "t": ""
+    "t": "Rankingi są teraz niedostępne. Spróbuj ponownie później."
   },
   "boards.sample": {
     "en": "Sample scores.",
-    "t": ""
+    "t": "Przykładowe wyniki."
   },
   "player.title": {
     "en": "{name} in Wicket's",
-    "t": ""
+    "t": "{name} w Wicket's"
   },
   "player.hidden": {
     "en": "This player's page is hidden.",
-    "t": ""
+    "t": "Strona tego gracza jest ukryta."
   },
   "player.boards": {
     "en": "Wicket's leaderboards",
-    "t": ""
+    "t": "Rankingi Wicket's"
   },
   "player.ranked": {
     "en": "Ranked bests",
-    "t": ""
+    "t": "Najlepsze wyniki rankingowe"
   },
   "player.noRanked": {
     "en": "No ranked scores yet.",
-    "t": ""
+    "t": "Nie ma jeszcze wyników rankingowych."
   },
   "player.game": {
     "en": "Game",
-    "t": ""
+    "t": "Gra"
   },
   "player.daily": {
     "en": "Daily",
-    "t": ""
+    "t": "Dzienny"
   },
   "player.weekly": {
     "en": "Weekly",
-    "t": ""
+    "t": "Tygodniowy"
   },
   "player.monthly": {
     "en": "Monthly",
-    "t": ""
+    "t": "Miesięczny"
   },
   "player.none": {
     "en": "None",
-    "t": ""
+    "t": "Brak"
   },
   "player.specials": {
     "en": "Holiday specials beaten",
-    "t": ""
+    "t": "Pokonane wyzwania świąteczne"
   },
   "player.fromGame": {
     "en": "From the game",
-    "t": ""
+    "t": "Z gry"
   },
   "player.fromGameNote": {
     "en": "Sent by the player's game, not checked.",
-    "t": ""
+    "t": "Wysłane przez grę gracza, niesprawdzone."
   },
   "player.best": {
     "en": "Best",
-    "t": ""
+    "t": "Najlepszy"
   },
   "player.unlocks": {
     "en": "Unlocks",
-    "t": ""
+    "t": "Odblokowania"
   },
   "board.game": {
     "en": "Game",
-    "t": ""
+    "t": "Gra"
   },
   "board.allGames": {
     "en": "All games",
-    "t": ""
+    "t": "Wszystkie gry"
   },
   "board.group": {
     "en": "Board",
-    "t": ""
+    "t": "Ranking"
   },
   "board.earlier": {
     "en": "Earlier boards",
-    "t": ""
+    "t": "Wcześniejsze rankingi"
   },
   "board.pace": {
     "en": "Pace",
-    "t": ""
+    "t": "Tempo"
   },
   "board.period.daily": {
     "en": "Today",
-    "t": ""
+    "t": "Dziś"
   },
   "board.period.weekly": {
     "en": "This week",
-    "t": ""
+    "t": "Ten tydzień"
   },
   "board.period.monthly": {
     "en": "This month",
-    "t": ""
+    "t": "Ten miesiąc"
   },
   "board.pace.main": {
     "en": "Normal and Quick",
-    "t": ""
+    "t": "Normalne i szybkie"
   },
   "board.pace.relaxed": {
     "en": "Relaxed",
-    "t": ""
+    "t": "Spokojne"
   },
   "board.previous.daily": {
     "en": "Previous day",
-    "t": ""
+    "t": "Poprzedni dzień"
   },
   "board.previous.weekly": {
     "en": "Previous week",
-    "t": ""
+    "t": "Poprzedni tydzień"
   },
   "board.previous.monthly": {
     "en": "Previous month",
-    "t": ""
+    "t": "Poprzedni miesiąc"
   },
   "board.next.daily": {
     "en": "Next day",
-    "t": ""
+    "t": "Następny dzień"
   },
   "board.next.weekly": {
     "en": "Next week",
-    "t": ""
+    "t": "Następny tydzień"
   },
   "board.next.monthly": {
     "en": "Next month",
-    "t": ""
+    "t": "Następny miesiąc"
   },
   "board.title": {
     "en": "<g>{game}</g>, {when}",
-    "t": ""
+    "t": "<g>{game}</g>, {when}"
   },
   "board.titleRelaxed": {
     "en": "<g>{game}</g>, {when}, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>, {when}, spokojne tempo"
   },
   "board.titleAll": {
     "en": "All games, {when}",
-    "t": ""
+    "t": "Wszystkie gry, {when}"
   },
   "board.when.daily.0": {
     "en": "today",
-    "t": ""
+    "t": "dziś"
   },
   "board.when.daily.1": {
     "en": "yesterday",
-    "t": ""
+    "t": "wczoraj"
   },
   "board.when.weekly.0": {
     "en": "this week",
-    "t": ""
+    "t": "ten tydzień"
   },
   "board.when.weekly.1": {
     "en": "last week",
-    "t": ""
+    "t": "poprzedni tydzień"
   },
   "board.when.monthly.0": {
     "en": "this month",
-    "t": ""
+    "t": "ten miesiąc"
   },
   "board.when.monthly.1": {
     "en": "last month",
-    "t": ""
+    "t": "poprzedni miesiąc"
   },
   "board.when.weekOf": {
     "en": "week of {date}",
-    "t": ""
+    "t": "tydzień od {date}"
   },
   "board.failed": {
     "en": "The scores could not be read. Try again later.",
-    "t": ""
+    "t": "Nie udało się odczytać wyników. Spróbuj ponownie później."
   },
   "board.reading": {
     "en": "Reading the scores…",
-    "t": ""
+    "t": "Odczytywanie wyników…"
   },
   "board.noScores": {
     "en": "No scores.",
-    "t": ""
+    "t": "Brak wyników."
   },
   "board.noScoresYet": {
     "en": "No scores yet.",
-    "t": ""
+    "t": "Nie ma jeszcze wyników."
   },
   "board.ends": {
     "en": "Ends <time>{date}</time>.",
-    "t": ""
+    "t": "Koniec: <time>{date}</time>."
   },
   "board.ended": {
     "en": "Ended <time>{date}</time>.",
-    "t": ""
+    "t": "Zakończony: <time>{date}</time>."
+  },
+  "board.players#few": {
+    "en": "{count} players.",
+    "t": "{count} gracze."
+  },
+  "board.players#many": {
+    "en": "{count} players.",
+    "t": "{count} graczy."
   },
   "board.players#one": {
     "en": "{count} player.",
-    "t": ""
+    "t": "{count} gracz."
   },
   "board.players#other": {
     "en": "{count} players.",
-    "t": ""
+    "t": "{count} gracza."
+  },
+  "board.top#few": {
+    "en": "Top {shown} of {count} players.",
+    "t": "Pierwszych {shown} z {count} graczy."
+  },
+  "board.top#many": {
+    "en": "Top {shown} of {count} players.",
+    "t": "Pierwszych {shown} z {count} graczy."
   },
   "board.top#one": {
     "en": "Top {shown} of {count} player.",
-    "t": ""
+    "t": "Pierwszych {shown} z {count} gracza."
   },
   "board.top#other": {
     "en": "Top {shown} of {count} players.",
-    "t": ""
+    "t": "Pierwszych {shown} z {count} gracza."
   },
   "board.points": {
     "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
-    "t": ""
+    "t": "Punkty za miejsce w każdej grze: {points} za pierwsze, aż do 1 za dziesiąte."
   },
   "board.rank": {
     "en": "Rank",
-    "t": ""
+    "t": "Miejsce"
   },
   "board.player": {
     "en": "Player",
-    "t": ""
+    "t": "Gracz"
   },
   "board.pointsColumn": {
     "en": "Points",
-    "t": ""
+    "t": "Punkty"
   },
   "board.places": {
     "en": "Places",
-    "t": ""
+    "t": "Miejsca"
   },
   "board.score": {
     "en": "Score",
-    "t": ""
+    "t": "Wynik"
   },
   "board.placing": {
     "en": "{place} in <g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>: {place}"
   },
   "board.place": {
     "en": "{rank}",
-    "t": ""
+    "t": "{rank}. miejsce"
   },
   "board.separator": {
     "en": ", ",
-    "t": ""
+    "t": "; "
   },
   "hide.title": {
     "en": "Your page",
-    "t": ""
+    "t": "Twoja strona"
   },
   "hide.label": {
     "en": "Hide my page",
-    "t": ""
+    "t": "Ukryj moją stronę"
   },
   "hide.signIn": {
     "en": "Sign in again, then try again.",
-    "t": ""
+    "t": "Zaloguj się ponownie i spróbuj jeszcze raz."
   },
   "hide.failed": {
     "en": "That did not save. Try again.",
-    "t": ""
+    "t": "Nie udało się zapisać. Spróbuj jeszcze raz."
   },
   "player.row": {
     "en": "<g>{game}</g>",
-    "t": ""
+    "t": "<g>{game}</g>"
   },
   "player.relaxedRow": {
     "en": "<g>{game}</g>, Relaxed pace",
-    "t": ""
+    "t": "<g>{game}</g>, spokojne tempo"
   }
 }

@@ -1,58 +1,58 @@
 {
   "meta.title": {
     "en": "Games",
-    "t": ""
+    "t": "Игры"
   },
   "title": {
     "en": "Games",
-    "t": ""
+    "t": "Игры"
   },
   "intro": {
     "en": "Games in the browser and on the desktop for blind and visually impaired players.",
-    "t": ""
+    "t": "Игры для браузера и компьютера для незрячих и слабовидящих игроков."
   },
   "card.play": {
     "en": "Play now: {game}",
-    "t": ""
+    "t": "Играть: {game}"
   },
   "card.preview": {
     "en": "Play preview: {game}",
-    "t": ""
+    "t": "Попробовать предварительную версию: {game}"
   },
   "card.downloads": {
     "en": "Downloads: {game}",
-    "t": ""
+    "t": "Загрузки: {game}"
   },
   "card.details": {
     "en": "View {game} details",
-    "t": ""
+    "t": "Подробнее об игре {game}"
   },
   "card.link": {
     "en": "{game}: {link}",
-    "t": ""
+    "t": "{game}: {link}"
   },
   "card.inEnglish": {
     "en": "The game is in English.",
-    "t": ""
+    "t": "Игра на английском языке."
   },
   "midnightSignal.summary": {
     "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
-    "t": ""
+    "t": "Аудио-рогалик с музыкальной викториной для незрячих и слабовидящих игроков, который вещает откуда-то дальше 99-го канала. Переживите раунды, верните мастер-плёнки и не дайте сигналу остыть. Играется прямо в браузере."
   },
   "spaceColony.summary": {
     "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
-    "t": ""
+    "t": "Аудиоигра, в которой смешаны игры в духе Space Invaders и игры про управление ресурсами."
   },
   "spaceColony.links.prototype": {
     "en": "Syngen prototype source",
-    "t": ""
+    "t": "Исходный код прототипа на Syngen"
   },
   "spaceColony.links.original": {
     "en": "Original project",
-    "t": ""
+    "t": "Исходный проект"
   },
   "spaceColony.links.syngen": {
     "en": "Syngen on GitHub",
-    "t": ""
+    "t": "Syngen на GitHub"
   }
 }
