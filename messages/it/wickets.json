@@ -1,0 +1,370 @@
+{
+  "meta.description": {
+    "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
+    "t": ""
+  },
+  "intro": {
+    "en": "A collection of audio games for blind and visually impaired players: action games, puzzles, relaxing activities, and table games for Windows, macOS, and Linux.",
+    "t": ""
+  },
+  "games": {
+    "en": "Wicket's is a collection of games that includes <g>Lantern Lake</g>, where you paddle to chiming lanterns; <g>Neon Rail: Black Sky Run</g>, a three-lane skimmer chase; <g>Belfry</g>, a bell-sequence puzzle; and <g>Rooftop Garden</g>, where you tend plants that play together.",
+    "t": ""
+  },
+  "story": {
+    "en": "Its optional parlor story follows a new keeper reopening a parlor that has been dark for twelve years. Play the suggested games to light the Long Hall and meet its regulars, or choose games directly from Play.",
+    "t": ""
+  },
+  "challenges": {
+    "en": "Daily, weekly, and monthly challenges add new goals to familiar games, while seasonal games add activities for holidays and special dates.",
+    "t": ""
+  },
+  "free": {
+    "en": "Wicket's is free for Windows, macOS on Apple Silicon, and Linux.",
+    "t": ""
+  },
+  "inEnglish": {
+    "en": "The games are in English.",
+    "t": ""
+  },
+  "download": {
+    "en": "Download Wicket's",
+    "t": ""
+  },
+  "leaderboards": {
+    "en": "Leaderboards",
+    "t": ""
+  },
+  "releases": {
+    "en": "Wicket's releases on GitHub",
+    "t": ""
+  },
+  "credits": {
+    "en": "Made by Orinks, with the assistance of an agentic coder; sound synthesis uses genny and Klang.",
+    "t": ""
+  },
+  "downloads.title": {
+    "en": "Wicket's Downloads",
+    "t": ""
+  },
+  "downloads.description": {
+    "en": "Download Wicket's for Windows, macOS on Apple Silicon, or Linux, with instructions for keeping your saves when updating.",
+    "t": ""
+  },
+  "downloads.intro": {
+    "en": "Releases of Wicket's for Windows, macOS and Linux.",
+    "t": ""
+  },
+  "downloads.unpack": {
+    "en": "Download the package for your system and unpack it. No installer is required.",
+    "t": ""
+  },
+  "downloads.windows": {
+    "en": "<b>Windows:</b> Unzip the download and run Wicket's.",
+    "t": ""
+  },
+  "downloads.mac": {
+    "en": "<b>macOS:</b> The build runs on Apple Silicon Macs. Unzip the download and open Wicket's.app.",
+    "t": ""
+  },
+  "downloads.linux": {
+    "en": "<b>Linux:</b> Unpack the tarball and run the wickets program inside.",
+    "t": ""
+  },
+  "downloads.updating": {
+    "en": "Updating and keeping your saves",
+    "t": ""
+  },
+  "downloads.saves": {
+    "en": "On Windows and Linux, settings and saves stay in the <code>saves</code> folder beside the game. Unpack the new version over the old copy, or move the old <code>saves</code> folder into the new copy before starting it.",
+    "t": ""
+  },
+  "downloads.macSaves": {
+    "en": "On macOS, replace the app. Your settings and saves stay in <code>~/Library/Application Support/Wickets</code>.",
+    "t": ""
+  },
+  "about": {
+    "en": "About Wicket's and its games",
+    "t": ""
+  },
+  "boards.title": {
+    "en": "Wicket's Leaderboards",
+    "t": ""
+  },
+  "boards.description": {
+    "en": "The daily, weekly and monthly challenge leaderboards for Wicket's.",
+    "t": ""
+  },
+  "boards.unavailable": {
+    "en": "The leaderboards are unavailable right now. Try again later.",
+    "t": ""
+  },
+  "boards.sample": {
+    "en": "Sample scores.",
+    "t": ""
+  },
+  "player.title": {
+    "en": "{name} in Wicket's",
+    "t": ""
+  },
+  "player.hidden": {
+    "en": "This player's page is hidden.",
+    "t": ""
+  },
+  "player.boards": {
+    "en": "Wicket's leaderboards",
+    "t": ""
+  },
+  "player.ranked": {
+    "en": "Ranked bests",
+    "t": ""
+  },
+  "player.noRanked": {
+    "en": "No ranked scores yet.",
+    "t": ""
+  },
+  "player.game": {
+    "en": "Game",
+    "t": ""
+  },
+  "player.daily": {
+    "en": "Daily",
+    "t": ""
+  },
+  "player.weekly": {
+    "en": "Weekly",
+    "t": ""
+  },
+  "player.monthly": {
+    "en": "Monthly",
+    "t": ""
+  },
+  "player.none": {
+    "en": "None",
+    "t": ""
+  },
+  "player.specials": {
+    "en": "Holiday specials beaten",
+    "t": ""
+  },
+  "player.fromGame": {
+    "en": "From the game",
+    "t": ""
+  },
+  "player.fromGameNote": {
+    "en": "Sent by the player's game, not checked.",
+    "t": ""
+  },
+  "player.best": {
+    "en": "Best",
+    "t": ""
+  },
+  "player.unlocks": {
+    "en": "Unlocks",
+    "t": ""
+  },
+  "board.game": {
+    "en": "Game",
+    "t": ""
+  },
+  "board.allGames": {
+    "en": "All games",
+    "t": ""
+  },
+  "board.group": {
+    "en": "Board",
+    "t": ""
+  },
+  "board.earlier": {
+    "en": "Earlier boards",
+    "t": ""
+  },
+  "board.pace": {
+    "en": "Pace",
+    "t": ""
+  },
+  "board.period.daily": {
+    "en": "Today",
+    "t": ""
+  },
+  "board.period.weekly": {
+    "en": "This week",
+    "t": ""
+  },
+  "board.period.monthly": {
+    "en": "This month",
+    "t": ""
+  },
+  "board.pace.main": {
+    "en": "Normal and Quick",
+    "t": ""
+  },
+  "board.pace.relaxed": {
+    "en": "Relaxed",
+    "t": ""
+  },
+  "board.previous.daily": {
+    "en": "Previous day",
+    "t": ""
+  },
+  "board.previous.weekly": {
+    "en": "Previous week",
+    "t": ""
+  },
+  "board.previous.monthly": {
+    "en": "Previous month",
+    "t": ""
+  },
+  "board.next.daily": {
+    "en": "Next day",
+    "t": ""
+  },
+  "board.next.weekly": {
+    "en": "Next week",
+    "t": ""
+  },
+  "board.next.monthly": {
+    "en": "Next month",
+    "t": ""
+  },
+  "board.title": {
+    "en": "<g>{game}</g>, {when}",
+    "t": ""
+  },
+  "board.titleRelaxed": {
+    "en": "<g>{game}</g>, {when}, Relaxed pace",
+    "t": ""
+  },
+  "board.titleAll": {
+    "en": "All games, {when}",
+    "t": ""
+  },
+  "board.when.daily.0": {
+    "en": "today",
+    "t": ""
+  },
+  "board.when.daily.1": {
+    "en": "yesterday",
+    "t": ""
+  },
+  "board.when.weekly.0": {
+    "en": "this week",
+    "t": ""
+  },
+  "board.when.weekly.1": {
+    "en": "last week",
+    "t": ""
+  },
+  "board.when.monthly.0": {
+    "en": "this month",
+    "t": ""
+  },
+  "board.when.monthly.1": {
+    "en": "last month",
+    "t": ""
+  },
+  "board.when.weekOf": {
+    "en": "week of {date}",
+    "t": ""
+  },
+  "board.failed": {
+    "en": "The scores could not be read. Try again later.",
+    "t": ""
+  },
+  "board.reading": {
+    "en": "Reading the scores…",
+    "t": ""
+  },
+  "board.noScores": {
+    "en": "No scores.",
+    "t": ""
+  },
+  "board.noScoresYet": {
+    "en": "No scores yet.",
+    "t": ""
+  },
+  "board.ends": {
+    "en": "Ends <time>{date}</time>.",
+    "t": ""
+  },
+  "board.ended": {
+    "en": "Ended <time>{date}</time>.",
+    "t": ""
+  },
+  "board.players#one": {
+    "en": "{count} player.",
+    "t": ""
+  },
+  "board.players#other": {
+    "en": "{count} players.",
+    "t": ""
+  },
+  "board.top#one": {
+    "en": "Top {shown} of {count} player.",
+    "t": ""
+  },
+  "board.top#other": {
+    "en": "Top {shown} of {count} players.",
+    "t": ""
+  },
+  "board.points": {
+    "en": "Points for each game's place: {points} for first, down to 1 for tenth.",
+    "t": ""
+  },
+  "board.rank": {
+    "en": "Rank",
+    "t": ""
+  },
+  "board.player": {
+    "en": "Player",
+    "t": ""
+  },
+  "board.pointsColumn": {
+    "en": "Points",
+    "t": ""
+  },
+  "board.places": {
+    "en": "Places",
+    "t": ""
+  },
+  "board.score": {
+    "en": "Score",
+    "t": ""
+  },
+  "board.placing": {
+    "en": "{place} in <g>{game}</g>",
+    "t": ""
+  },
+  "board.place": {
+    "en": "{rank}",
+    "t": ""
+  },
+  "board.separator": {
+    "en": ", ",
+    "t": ""
+  },
+  "hide.title": {
+    "en": "Your page",
+    "t": ""
+  },
+  "hide.label": {
+    "en": "Hide my page",
+    "t": ""
+  },
+  "hide.signIn": {
+    "en": "Sign in again, then try again.",
+    "t": ""
+  },
+  "hide.failed": {
+    "en": "That did not save. Try again.",
+    "t": ""
+  },
+  "player.row": {
+    "en": "<g>{game}</g>",
+    "t": ""
+  },
+  "player.relaxedRow": {
+    "en": "<g>{game}</g>, Relaxed pace",
+    "t": ""
+  }
+}

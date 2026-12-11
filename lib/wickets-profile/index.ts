@@ -13,6 +13,9 @@ export { WICKETS_GAME_NAMES } from "./games";
 export type RankedRow = {
   /** "Safecracker", or "Safecracker, Relaxed pace". */
   label: string;
+  /** The game's name, and whether this is its Relaxed pace board, for a translated label. */
+  game: string;
+  relaxed: boolean;
   daily: number | null;
   weekly: number | null;
   monthly: number | null;
@@ -46,6 +49,8 @@ export function pageFrom(
         found?.ranked.find((r) => r.game === game.id && r.period === period && r.relaxed === relaxed)?.score ?? null;
       const row = {
         label: relaxed ? `${game.name}, Relaxed pace` : game.name,
+        game: game.name,
+        relaxed,
         daily: score("daily"),
         weekly: score("weekly"),
         monthly: score("monthly"),

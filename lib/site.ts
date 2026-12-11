@@ -1,6 +1,9 @@
 import common from "@/messages/en/common.json";
+import dispatchText from "@/messages/en/dispatch.json";
 import freightFateText from "@/messages/en/freight-fate.json";
+import gamesText from "@/messages/en/games.json";
 import projectText from "@/messages/en/projects.json";
+import saltwakeText from "@/messages/en/saltwake.json";
 
 // English text that a translated page also shows lives in messages/en/, and
 // is read from there, so both versions share one source.
@@ -71,9 +74,16 @@ export type GameSummary = {
   href: string;
   title: string;
   summary: string;
+  /** The summary's key in `summaryNamespace`, for translated pages. */
+  summaryKey: string;
+  summaryNamespace: "games" | "freight-fate" | "dispatch" | "saltwake";
+  /** True for a game played on its card's page, in English (the Games page says so). */
+  playedInEnglish?: boolean;
   primaryHref: string;
   primaryLabel: string;
-  links: { href: string; label: string }[];
+  /** The button's text in the games namespace: "Downloads: {game}". */
+  primaryKey: "card.play" | "card.preview" | "card.downloads";
+  links: { href: string; label: string; key?: string }[];
 };
 
 export const freightFate: ProjectPage = {
@@ -94,36 +104,27 @@ export const freightFate: ProjectPage = {
 export const freightFateDispatch: ProjectPage = {
   href: "/freight-fate-dispatch",
   title: "Freight Fate: Dispatch",
-  tagline: "Run the desk at a trucking carrier. Every truck, every load, and every phone call is yours to handle.",
-  summary:
-    "Freight Fate: Dispatch is an audio management game for blind and visually impaired players, for Windows, macOS, and Linux. You run the desk at a new trucking carrier: decide who hauls what, keep your customers, keep your drivers, and keep the carrier out of the red.",
+  tagline: dispatchText.tagline,
+  summary: dispatchText.summary,
   downloadsHref: "/freight-fate-dispatch/downloads",
   links: [
-    { href: "/freight-fate", label: "Freight Fate, the driving game" },
-    { href: "https://github.com/orinks-games/freight-fate-dispatch", label: "GitHub repository" },
-    { href: "https://github.com/orinks-games/freight-fate-dispatch/issues", label: "Report an issue" },
+    { href: "/freight-fate", label: dispatchText["links.freightFate"], key: "links.freightFate" },
+    { href: "https://github.com/orinks-games/freight-fate-dispatch", label: dispatchText["links.github"], key: "links.github" },
+    { href: "https://github.com/orinks-games/freight-fate-dispatch/issues", label: dispatchText["links.issues"], key: "links.issues" },
   ],
 };
 
 export const saltwake: ProjectPage = {
   href: "/saltwake",
   title: "Saltwake",
-  tagline: "A watersports roguelite where the sea remembers.",
-  summary:
-    "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
-  status: "Stable releases and developer snapshots are available.",
-  features: [
-    "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
-    "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
-    "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
-    "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
-    "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
-    "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
-  ],
+  tagline: saltwakeText.tagline,
+  summary: saltwakeText.summary,
+  status: saltwakeText.status,
+  features: [1, 2, 3, 4, 5, 6].map((n) => saltwakeText[`features.${n}` as keyof typeof saltwakeText]),
   downloadsHref: "/saltwake/downloads",
   links: [
-    { href: "https://github.com/Orinks/saltwake", label: "GitHub repository" },
-    { href: "https://github.com/Orinks/saltwake/issues", label: "Report an issue" },
+    { href: "https://github.com/Orinks/saltwake", label: saltwakeText["links.github"], key: "links.github" },
+    { href: "https://github.com/Orinks/saltwake/issues", label: saltwakeText["links.issues"], key: "links.issues" },
   ],
 };
 
@@ -132,47 +133,62 @@ export const gameSummaries: GameSummary[] = [
   {
     href: "/midnight-signal",
     title: "The Midnight Signal",
-    summary:
-      "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    summary: gamesText["midnightSignal.summary"],
+    summaryKey: "midnightSignal.summary",
+    summaryNamespace: "games",
+    playedInEnglish: true,
     primaryHref: "/midnight-signal",
     primaryLabel: "Play now",
+    primaryKey: "card.play",
     links: [],
   },
   {
     href: "/games/space-colony-defense/index.html",
     title: "Space Colony Defense",
-    summary:
-      "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    summary: gamesText["spaceColony.summary"],
+    summaryKey: "spaceColony.summary",
+    summaryNamespace: "games",
+    playedInEnglish: true,
     primaryHref: "/games/space-colony-defense/game.html",
     primaryLabel: "Play preview",
+    primaryKey: "card.preview",
     links: [
-      { href: "https://github.com/Orinks/space-colony-syngen", label: "Syngen prototype source" },
-      { href: "https://github.com/Orinks/space-colony-defense", label: "Original project" },
-      { href: "https://github.com/nicross/syngen", label: "Syngen on GitHub" },
+      { href: "https://github.com/Orinks/space-colony-syngen", label: gamesText["spaceColony.links.prototype"], key: "spaceColony.links.prototype" },
+      { href: "https://github.com/Orinks/space-colony-defense", label: gamesText["spaceColony.links.original"], key: "spaceColony.links.original" },
+      { href: "https://github.com/nicross/syngen", label: gamesText["spaceColony.links.syngen"], key: "spaceColony.links.syngen" },
     ],
   },
   {
     href: freightFate.href,
     title: freightFate.title,
     summary: freightFate.summary,
+    summaryKey: "summary",
+    summaryNamespace: "freight-fate",
     primaryHref: freightFate.downloadsHref!,
     primaryLabel: "Downloads",
+    primaryKey: "card.downloads",
     links: freightFate.links,
   },
   {
     href: freightFateDispatch.href,
     title: freightFateDispatch.title,
     summary: freightFateDispatch.summary,
+    summaryKey: "summary",
+    summaryNamespace: "dispatch",
     primaryHref: freightFateDispatch.downloadsHref!,
     primaryLabel: "Downloads",
+    primaryKey: "card.downloads",
     links: freightFateDispatch.links.filter((link) => link.href.startsWith("https://")),
   },
   {
     href: saltwake.href,
     title: saltwake.title,
     summary: saltwake.summary,
+    summaryKey: "summary",
+    summaryNamespace: "saltwake",
     primaryHref: saltwake.downloadsHref!,
     primaryLabel: "Downloads",
+    primaryKey: "card.downloads",
     links: saltwake.links,
   },
 ];

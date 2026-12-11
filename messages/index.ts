@@ -89,6 +89,58 @@ import viFreightFate from "./vi/freight-fate.json";
 import viDownloads from "./vi/downloads.json";
 import viClerk from "./vi/clerk.json";
 
+import enGames from "./en/games.json";
+import esGames from "./es/games.json";
+import frGames from "./fr/games.json";
+import deGames from "./de/games.json";
+import ptBrGames from "./pt-br/games.json";
+import itGames from "./it/games.json";
+import ruGames from "./ru/games.json";
+import plGames from "./pl/games.json";
+import zhCnGames from "./zh-cn/games.json";
+import jaGames from "./ja/games.json";
+import trGames from "./tr/games.json";
+import viGames from "./vi/games.json";
+
+import enDispatch from "./en/dispatch.json";
+import esDispatch from "./es/dispatch.json";
+import frDispatch from "./fr/dispatch.json";
+import deDispatch from "./de/dispatch.json";
+import ptBrDispatch from "./pt-br/dispatch.json";
+import itDispatch from "./it/dispatch.json";
+import ruDispatch from "./ru/dispatch.json";
+import plDispatch from "./pl/dispatch.json";
+import zhCnDispatch from "./zh-cn/dispatch.json";
+import jaDispatch from "./ja/dispatch.json";
+import trDispatch from "./tr/dispatch.json";
+import viDispatch from "./vi/dispatch.json";
+
+import enSaltwake from "./en/saltwake.json";
+import esSaltwake from "./es/saltwake.json";
+import frSaltwake from "./fr/saltwake.json";
+import deSaltwake from "./de/saltwake.json";
+import ptBrSaltwake from "./pt-br/saltwake.json";
+import itSaltwake from "./it/saltwake.json";
+import ruSaltwake from "./ru/saltwake.json";
+import plSaltwake from "./pl/saltwake.json";
+import zhCnSaltwake from "./zh-cn/saltwake.json";
+import jaSaltwake from "./ja/saltwake.json";
+import trSaltwake from "./tr/saltwake.json";
+import viSaltwake from "./vi/saltwake.json";
+
+import enWickets from "./en/wickets.json";
+import esWickets from "./es/wickets.json";
+import frWickets from "./fr/wickets.json";
+import deWickets from "./de/wickets.json";
+import ptBrWickets from "./pt-br/wickets.json";
+import itWickets from "./it/wickets.json";
+import ruWickets from "./ru/wickets.json";
+import plWickets from "./pl/wickets.json";
+import zhCnWickets from "./zh-cn/wickets.json";
+import jaWickets from "./ja/wickets.json";
+import trWickets from "./tr/wickets.json";
+import viWickets from "./vi/wickets.json";
+
 export const english = {
   "common": enCommon,
   "client": enClient,
@@ -97,6 +149,10 @@ export const english = {
   "freight-fate": enFreightFate,
   "downloads": enDownloads,
   "clerk": enClerk,
+  "games": enGames,
+  "dispatch": enDispatch,
+  "saltwake": enSaltwake,
+  "wickets": enWickets,
 };
 
 export type Namespace = keyof typeof english;
@@ -113,6 +169,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": esFreightFate,
     "downloads": esDownloads,
     "clerk": esClerk,
+    "games": esGames,
+    "dispatch": esDispatch,
+    "saltwake": esSaltwake,
+    "wickets": esWickets,
   },
   "fr": {
     "common": frCommon,
@@ -122,6 +182,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": frFreightFate,
     "downloads": frDownloads,
     "clerk": frClerk,
+    "games": frGames,
+    "dispatch": frDispatch,
+    "saltwake": frSaltwake,
+    "wickets": frWickets,
   },
   "de": {
     "common": deCommon,
@@ -131,6 +195,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": deFreightFate,
     "downloads": deDownloads,
     "clerk": deClerk,
+    "games": deGames,
+    "dispatch": deDispatch,
+    "saltwake": deSaltwake,
+    "wickets": deWickets,
   },
   "pt-br": {
     "common": ptBrCommon,
@@ -140,6 +208,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ptBrFreightFate,
     "downloads": ptBrDownloads,
     "clerk": ptBrClerk,
+    "games": ptBrGames,
+    "dispatch": ptBrDispatch,
+    "saltwake": ptBrSaltwake,
+    "wickets": ptBrWickets,
   },
   "it": {
     "common": itCommon,
@@ -149,6 +221,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": itFreightFate,
     "downloads": itDownloads,
     "clerk": itClerk,
+    "games": itGames,
+    "dispatch": itDispatch,
+    "saltwake": itSaltwake,
+    "wickets": itWickets,
   },
   "ru": {
     "common": ruCommon,
@@ -158,6 +234,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": ruFreightFate,
     "downloads": ruDownloads,
     "clerk": ruClerk,
+    "games": ruGames,
+    "dispatch": ruDispatch,
+    "saltwake": ruSaltwake,
+    "wickets": ruWickets,
   },
   "pl": {
     "common": plCommon,
@@ -167,6 +247,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": plFreightFate,
     "downloads": plDownloads,
     "clerk": plClerk,
+    "games": plGames,
+    "dispatch": plDispatch,
+    "saltwake": plSaltwake,
+    "wickets": plWickets,
   },
   "zh-cn": {
     "common": zhCnCommon,
@@ -176,6 +260,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": zhCnFreightFate,
     "downloads": zhCnDownloads,
     "clerk": zhCnClerk,
+    "games": zhCnGames,
+    "dispatch": zhCnDispatch,
+    "saltwake": zhCnSaltwake,
+    "wickets": zhCnWickets,
   },
   "ja": {
     "common": jaCommon,
@@ -185,6 +273,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": jaFreightFate,
     "downloads": jaDownloads,
     "clerk": jaClerk,
+    "games": jaGames,
+    "dispatch": jaDispatch,
+    "saltwake": jaSaltwake,
+    "wickets": jaWickets,
   },
   "tr": {
     "common": trCommon,
@@ -194,6 +286,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": trFreightFate,
     "downloads": trDownloads,
     "clerk": trClerk,
+    "games": trGames,
+    "dispatch": trDispatch,
+    "saltwake": trSaltwake,
+    "wickets": trWickets,
   },
   "vi": {
     "common": viCommon,
@@ -203,5 +299,9 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "freight-fate": viFreightFate,
     "downloads": viDownloads,
     "clerk": viClerk,
+    "games": viGames,
+    "dispatch": viDispatch,
+    "saltwake": viSaltwake,
+    "wickets": viWickets,
   },
 };

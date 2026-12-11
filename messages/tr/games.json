@@ -1,0 +1,58 @@
+{
+  "meta.title": {
+    "en": "Games",
+    "t": ""
+  },
+  "title": {
+    "en": "Games",
+    "t": ""
+  },
+  "intro": {
+    "en": "Games in the browser and on the desktop for blind and visually impaired players.",
+    "t": ""
+  },
+  "card.play": {
+    "en": "Play now: {game}",
+    "t": ""
+  },
+  "card.preview": {
+    "en": "Play preview: {game}",
+    "t": ""
+  },
+  "card.downloads": {
+    "en": "Downloads: {game}",
+    "t": ""
+  },
+  "card.details": {
+    "en": "View {game} details",
+    "t": ""
+  },
+  "card.link": {
+    "en": "{game}: {link}",
+    "t": ""
+  },
+  "card.inEnglish": {
+    "en": "The game is in English.",
+    "t": ""
+  },
+  "midnightSignal.summary": {
+    "en": "An audio music trivia roguelite for blind and visually impaired players, broadcast from somewhere past channel 99. Survive the rounds, recover the master tapes, and keep the signal warm. Plays right in the browser.",
+    "t": ""
+  },
+  "spaceColony.summary": {
+    "en": "An audio game based around a mash-up of Space Invaders-style games and resource management games.",
+    "t": ""
+  },
+  "spaceColony.links.prototype": {
+    "en": "Syngen prototype source",
+    "t": ""
+  },
+  "spaceColony.links.original": {
+    "en": "Original project",
+    "t": ""
+  },
+  "spaceColony.links.syngen": {
+    "en": "Syngen on GitHub",
+    "t": ""
+  }
+}

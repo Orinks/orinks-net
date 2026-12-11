@@ -1,0 +1,86 @@
+{
+  "tagline": {
+    "en": "A watersports roguelite where the sea remembers.",
+    "t": ""
+  },
+  "summary": {
+    "en": "Saltwake is an audio watersports roguelite for blind and visually impaired players, for Windows, macOS, and Linux. You wash up at Greywater Quay with no memory and a habit of not drowning, then set out on tides: runs across open water full of boat races, jet ski slaloms, free dives, storm crossings, fishing, and rescues. Every run deepens a novel-scale story about a drowned town, a lost ferry, and the debt the sea is waiting for you to settle.",
+    "t": ""
+  },
+  "status": {
+    "en": "Stable releases and developer snapshots are available.",
+    "t": ""
+  },
+  "features.1": {
+    "en": "Six watersports contests driven by stereo-panned sound cues with spoken twins: racing, slalom, diving, storm runs, fishing, and rescue tows.",
+    "t": ""
+  },
+  "features.2": {
+    "en": "A roguelite structure that never wastes a run: branching sea charts, per-run boons, four regions with bosses, and a wreck that banks half your salvage while the story keeps everything.",
+    "t": ""
+  },
+  "features.3": {
+    "en": "A three-act mystery told across runs in over a hundred story scenes, with six characters whose arcs grow with your renown, your deeds, and your visits.",
+    "t": ""
+  },
+  "features.4": {
+    "en": "An eighteen-track soundtrack and every sound effect synthesized from code, so the audio is reproducible from source.",
+    "t": ""
+  },
+  "features.5": {
+    "en": "Meta progression: renown levels that open deeper water, six vessels, permanent gear, and post-victory difficulty marks.",
+    "t": ""
+  },
+  "features.6": {
+    "en": "Portable by design: saves live in the game's own folder. Unzip and run, no installer.",
+    "t": ""
+  },
+  "downloadsButton": {
+    "en": "Downloads",
+    "t": ""
+  },
+  "inEnglish": {
+    "en": "The game is in English.",
+    "t": ""
+  },
+  "highlights": {
+    "en": "Highlights",
+    "t": ""
+  },
+  "statusTitle": {
+    "en": "Status",
+    "t": ""
+  },
+  "links.title": {
+    "en": "Links",
+    "t": ""
+  },
+  "links.github": {
+    "en": "GitHub repository",
+    "t": ""
+  },
+  "links.issues": {
+    "en": "Report an issue",
+    "t": ""
+  },
+  "downloads.title": {
+    "en": "Saltwake Downloads",
+    "t": ""
+  },
+  "downloads.intro": {
+    "en": "Stable releases and developer snapshots for Saltwake.",
+    "t": ""
+  },
+  "downloads.body": {
+    "en": "Use the stable release for everyday tides, or choose a developer snapshot when you want the newest features and fixes before they reach a stable release. Windows and macOS builds are portable: unzip and run, no installer required.",
+    "t": ""
+  },
+  "downloads.linux": {
+    "en": "On Linux, choose the <b>Linux AppImage</b> download. It runs on any modern distribution, including Fedora, Ubuntu, Arch, and openSUSE. Mark the file executable, then run it. The game updates itself in place from inside the AppImage. The Linux tarball remains available if you prefer a folder you unzip yourself.",
+    "t": ""
+  },
+  "downloads.back": {
+    "en": "Back to Saltwake",
+    "t": ""
+  }
+}

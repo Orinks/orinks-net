@@ -1,9 +1,9 @@
-import { scorePhrase } from "@/lib/wickets-leaderboards";
-import { Ends } from "./board-table";
+import { Fragment } from "react";
+import { Ends, playersPhrase } from "./board-table";
+import { boardT, type BoardTranslator } from "./board-text";
 import {
   FIRST_PLACE_POINTS,
   TOP,
-  ordinal,
   type Overview,
 } from "@/lib/wickets-leaderboards/overview";
 
@@ -15,38 +15,31 @@ export function OverviewTable({
   ended,
   names,
   labelledBy,
+  bt = boardT(),
 }: {
   overview: Overview;
   endsAt: number;
   ended: boolean;
   names: Record<string, string>;
   labelledBy: string;
+  bt?: BoardTranslator;
 }) {
-  const ends = <Ends at={endsAt} ended={ended} />;
+  const ends = <Ends at={endsAt} bt={bt} ended={ended} />;
   if (overview.entries.length === 0) {
     return (
       <p>
-        {ended ? "No scores." : "No scores yet."} {ends}
+        {bt.t(ended ? "board.noScores" : "board.noScoresYet")} {ends}
       </p>
     );
   }
   const of = overview.entries.length;
   const shown = overview.entries.slice(0, TOP);
-  const players =
-    of > shown.length
-      ? `Top ${shown.length} of ${scorePhrase(of)} players`
-      : of === 1
-        ? "1 player"
-        : `${of} players`;
   return (
     <>
       <p>
-        {players}. {ends}
+        {playersPhrase(bt, shown.length, of)} {ends}
       </p>
-      <p>
-        Points for each game&apos;s place: {FIRST_PLACE_POINTS} for first, down
-        to 1 for tenth.
-      </p>
+      <p>{bt.t("board.points", { points: String(FIRST_PLACE_POINTS) })}</p>
       <table
         aria-labelledby={labelledBy}
         className="w-full max-w-3xl table-fixed border-collapse text-left"
@@ -54,16 +47,16 @@ export function OverviewTable({
         <thead>
           <tr className="border-b border-line-strong">
             <th className="w-16 py-2 pr-4" scope="col">
-              Rank
+              {bt.t("board.rank")}
             </th>
             <th className="py-2 pr-4" scope="col">
-              Player
+              {bt.t("board.player")}
             </th>
             <th className="w-20 py-2 pr-4 text-right" scope="col">
-              Points
+              {bt.t("board.pointsColumn")}
             </th>
             <th className="py-2" scope="col">
-              Places
+              {bt.t("board.places")}
             </th>
           </tr>
         </thead>
@@ -78,11 +71,12 @@ export function OverviewTable({
                 {entry.points}
               </td>
               <td className="break-words py-2">
-                {entry.placings
-                  .map(
-                    (p) => `${ordinal(p.rank)} in ${names[p.game] ?? p.game}`,
-                  )
-                  .join(", ")}
+                {entry.placings.map((p, i) => (
+                  <Fragment key={p.game}>
+                    {i > 0 ? bt.t("board.separator") : null}
+                    {bt.rich("board.placing", { place: bt.place(p.rank), game: names[p.game] ?? p.game })}
+                  </Fragment>
+                ))}
               </td>
             </tr>
           ))}

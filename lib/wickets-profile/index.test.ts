@@ -21,9 +21,9 @@ describe("a player's page", () => {
       NOW,
     );
     expect(page.ranked).toEqual([
-      { label: "Belfry", daily: null, weekly: null, monthly: 7 },
-      { label: "Safecracker", daily: null, weekly: 50, monthly: null },
-      { label: "Safecracker, Relaxed pace", daily: 9, weekly: null, monthly: null },
+      { label: "Belfry", game: "Belfry", relaxed: false, daily: null, weekly: null, monthly: 7 },
+      { label: "Safecracker", game: "Safecracker", relaxed: false, daily: null, weekly: 50, monthly: null },
+      { label: "Safecracker, Relaxed pace", game: "Safecracker", relaxed: true, daily: 9, weekly: null, monthly: null },
     ]);
     expect(page.specials).toEqual([]);
     expect(page.fromGame).toEqual([]);
