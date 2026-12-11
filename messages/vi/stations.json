@@ -1,0 +1,446 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "Đề xuất đài radio cho Freight Fate"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "Đề xuất đài radio"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "Gửi một đài cho nhóm Freight Fate xem xét."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Đang tải tài khoản của bạn…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "Bạn đã có tài xế? Hãy <setup>kết nối tài xế ở trang thiết lập trực tuyến</setup> trước."
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "Bạn đã có tài xế? Hãy đăng nhập bằng tài khoản của tài xế đó trước."
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "Đăng nhập để đề xuất đài"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "Dùng tài khoản mà tài xế của bạn đăng nhập."
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "Hãy thiết lập tài xế trước"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>Tạo tài xế ở trang thiết lập trực tuyến</setup>, rồi quay lại đây."
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "Đề xuất này chưa được gửi"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "Lỗi:"
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "(không bắt buộc)"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "Đài phát bằng cách nào?"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "Phát trên AM hoặc FM, và trực tuyến"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "Chỉ phát trực tuyến"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "Tên đài"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "Địa chỉ luồng phát"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "Mã hiệu đài"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "Bang hoặc tỉnh"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "Thành phố"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "Tần số"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "Thể loại phát"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "Điều gì khác chúng tôi nên biết"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "Đường dẫn trực tiếp tới luồng âm thanh, thường kết thúc bằng .mp3, .aac, .pls hoặc .m3u. Trang web của đài sẽ không dùng được."
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "Ví dụ WXYZ hoặc KABC-FM."
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "Ví dụ 101.5 hoặc 1090."
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "Ví dụ nhạc đồng quê cổ điển hoặc tin tức và trò chuyện."
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "Tối đa 280 ký tự."
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "Tìm địa chỉ luồng phát của một đài"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "Chọn bang hoặc tỉnh"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "Hoa Kỳ"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "Canada"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "Xác minh người thật"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "Không tải được bước xác minh người thật."
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "Không tải được bước xác minh người thật, nên không thể gửi nếu chưa đăng nhập."
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Đánh dấu ô kiểm để xác nhận bạn là người thật, rồi gửi lại."
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "Chọn ít nhất một đài."
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Không gửi được đề xuất của bạn, thường là do mất kết nối. Vui lòng thử lại."
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "Gửi đề xuất"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "Gửi các đài"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "Gửi {count} đài"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "Đang kiểm tra luồng phát..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "Đang kiểm tra luồng phát."
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "Đã gửi đề xuất"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "Đề xuất đài khác"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "Không có đài nào được gửi"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "Đã gửi {count} đài"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "Đã gửi {sent} trên {count} đài"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}: {outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "đã gửi"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "chưa gửi"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "đã có trong game"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "đã được đề xuất"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "đã bị từ chối"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "đã hết lượt trong ngày"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "đã hết lượt trong ngày"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "không tìm thấy tên đài"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "là trang web, không phải luồng phát"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "không phải âm thanh radio phát được"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "lại là một danh sách đài"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "không kiểm tra được"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "thử lại sau một lát"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "Chọn tối đa {limit} trong {count} đài"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "Không còn lượt nào"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "Còn {count}"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "Chọn tất cả"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "Nghe thử"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "Dừng"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} không phát được."
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} không phát được: {why}."
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "không có âm thanh nào tới"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "trình duyệt này không phát được loại luồng này"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "một phần luồng phát không tải được"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "một phần luồng phát không tải được (lỗi {code})"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "trình duyệt không giải mã được"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "máy chủ của đài trả về lỗi {code}"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "máy chủ của đài không phản hồi"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "không đọc được danh sách phát của đài"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "máy chủ của đài gửi {type} thay vì âm thanh"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "máy chủ của đài gửi thứ khác thay vì âm thanh"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "Chọn xem đài phát trên AM hoặc FM, hay chỉ phát trực tuyến."
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "Hãy nhập tên đài."
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "Tên đài tối đa 60 ký tự."
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "Thể loại phát tối đa 40 ký tự."
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "Thành phố tối đa 60 ký tự."
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "Ghi chú tối đa 280 ký tự."
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "Địa chỉ luồng phát phải bắt đầu bằng http hoặc https."
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "Đài AM hoặc FM cần mã hiệu đài, ví dụ WXYZ hoặc KABC-FM."
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "Tần số phải là một số trên mặt số AM hoặc FM, ví dụ 101.5 hoặc 1090."
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "Đài AM hoặc FM cần bang hoặc tỉnh nơi đài phát sóng."
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "Không thể kiểm tra địa chỉ luồng phát này từ đây."
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "Luồng phát này không phản hồi. Hãy kiểm tra địa chỉ rồi thử lại."
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "Địa chỉ này là trang web, không phải luồng phát. Hãy tìm đường dẫn trực tiếp tới luồng phát của đài."
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "Địa chỉ này có phản hồi, nhưng không phải âm thanh radio phát được."
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "Địa chỉ này là danh sách nhiều đài. Hãy đề xuất từng đài bằng địa chỉ luồng phát riêng."
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "Hôm nay không gửi được danh sách phát này vì bạn đã dùng hết 5 lượt đề xuất. Hãy thử lại vào ngày mai."
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "Hôm nay không gửi được danh sách phát này vì đã hết lượt đề xuất dành cho khách. Đăng nhập bằng một tài xế, bạn sẽ có 5 lượt riêng."
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "Không tìm thấy tên đài."
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "Đài này đã có trong game."
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "Đài này đã được đề xuất rồi."
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "Đài này đã được đề xuất và bị từ chối."
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "Hôm nay đã hết lượt đề xuất. Hãy thử lại vào ngày mai."
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "Hôm nay đã hết lượt đề xuất khi chưa đăng nhập. Hãy đăng nhập, hoặc thử lại vào ngày mai."
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "Đánh dấu ô kiểm để xác nhận bạn là người thật, rồi gửi lại."
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "Chờ một chút rồi thử lại."
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Tài xế của bạn chưa đăng nhập trên máy tính này."
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "Tài xế của bạn chưa đăng nhập trên máy tính này."
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "Hiện chưa thể đề xuất đài."
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "Cảm ơn bạn. Luồng phát đã qua kiểm tra, và đề xuất của bạn đang chờ xem xét."
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "Cảm ơn bạn. Chúng tôi không kết nối được tới luồng phát từ đây, nên luồng sẽ được kiểm tra thủ công khi xem xét."
+  }
+}

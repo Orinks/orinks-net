@@ -1,0 +1,446 @@
+{
+  "meta.title": {
+    "en": "Suggest a Radio Station for Freight Fate",
+    "t": "Freight Fate にラジオ局を提案"
+  },
+  "title": {
+    "en": "Suggest a Radio Station",
+    "t": "ラジオ局を提案"
+  },
+  "intro": {
+    "en": "Send a station to the Freight Fate team for review.",
+    "t": "Freight Fate チームに局を送って、確認してもらいます。"
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "アカウントを読み込んでいます…"
+  },
+  "driver.connectFirst": {
+    "en": "Have a driver? <setup>Connect it on the online setup page</setup> first.",
+    "t": "ドライバーをお持ちですか？先に<setup>オンライン設定ページで接続してください</setup>。"
+  },
+  "driver.signInFirst": {
+    "en": "Have a driver? Sign in with its account first.",
+    "t": "ドライバーをお持ちですか？先にそのアカウントでサインインしてください。"
+  },
+  "signIn.title": {
+    "en": "Sign in to suggest a station",
+    "t": "サインインして局を提案"
+  },
+  "signIn.body": {
+    "en": "Use the account your driver signs in with.",
+    "t": "ドライバーがサインインに使うアカウントを使ってください。"
+  },
+  "setup.title": {
+    "en": "Set up your driver first",
+    "t": "先にドライバーを設定してください"
+  },
+  "setup.body": {
+    "en": "<setup>Create your driver on the online setup page</setup>, then come back here.",
+    "t": "<setup>オンライン設定ページでドライバーを作成</setup>してから、ここに戻ってきてください。"
+  },
+  "form.notSent": {
+    "en": "This suggestion was not sent",
+    "t": "この提案は送信されませんでした"
+  },
+  "form.errorLabel": {
+    "en": "Error:",
+    "t": "エラー："
+  },
+  "form.optional": {
+    "en": "(optional)",
+    "t": "（任意）"
+  },
+  "kind.legend": {
+    "en": "How does it broadcast?",
+    "t": "放送の方法は？"
+  },
+  "kind.terrestrial": {
+    "en": "On AM or FM, and online",
+    "t": "AM か FM、それとオンライン"
+  },
+  "kind.web": {
+    "en": "Online only",
+    "t": "オンラインのみ"
+  },
+  "field.name": {
+    "en": "Station name",
+    "t": "局名"
+  },
+  "field.streamUrl": {
+    "en": "Stream address",
+    "t": "ストリームのアドレス"
+  },
+  "field.callSign": {
+    "en": "Call sign",
+    "t": "コールサイン"
+  },
+  "field.state": {
+    "en": "State or province",
+    "t": "州または準州"
+  },
+  "field.city": {
+    "en": "City",
+    "t": "都市"
+  },
+  "field.frequency": {
+    "en": "Frequency",
+    "t": "周波数"
+  },
+  "field.genre": {
+    "en": "Format",
+    "t": "フォーマット"
+  },
+  "field.note": {
+    "en": "Anything else we should know",
+    "t": "ほかに伝えたいこと"
+  },
+  "hint.streamUrl": {
+    "en": "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
+    "t": "音声ストリームへの直接のリンクです。末尾が .mp3、.aac、.pls、.m3u のことがよくあります。局のウェブページでは使えません。"
+  },
+  "hint.callSign": {
+    "en": "Like WXYZ or KABC-FM.",
+    "t": "例：WXYZ、KABC-FM。"
+  },
+  "hint.frequency": {
+    "en": "Like 101.5 or 1090.",
+    "t": "例：101.5、1090。"
+  },
+  "hint.genre": {
+    "en": "Like classic country or news talk.",
+    "t": "例：クラシック・カントリー、ニュース・トーク。"
+  },
+  "hint.note": {
+    "en": "Up to 280 characters.",
+    "t": "280 文字まで。"
+  },
+  "findStream": {
+    "en": "Find a station's stream address",
+    "t": "局のストリームのアドレスを探す"
+  },
+  "state.choose": {
+    "en": "Choose a state or province",
+    "t": "州または準州を選んでください"
+  },
+  "state.us": {
+    "en": "United States",
+    "t": "アメリカ"
+  },
+  "state.canada": {
+    "en": "Canada",
+    "t": "カナダ"
+  },
+  "humanCheck.label": {
+    "en": "Human check",
+    "t": "人間かどうかの確認"
+  },
+  "humanCheck.broken": {
+    "en": "The human check could not load.",
+    "t": "人間かどうかの確認を読み込めませんでした。"
+  },
+  "problem.humanCheckBroken": {
+    "en": "The human check could not load, so this can't be sent without signing in.",
+    "t": "人間かどうかの確認を読み込めなかったので、サインインしないと送信できません。"
+  },
+  "problem.humanCheck": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "チェックボックスで人間であることを確認してから、もう一度送信してください。"
+  },
+  "problem.choosePicks": {
+    "en": "Choose at least one station.",
+    "t": "局を1つ以上選んでください。"
+  },
+  "problem.unreachable": {
+    "en": "Your suggestion could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "提案を送信できませんでした。多くの場合、接続が切れたためです。もう一度お試しください。"
+  },
+  "button.send": {
+    "en": "Send suggestion",
+    "t": "提案を送信"
+  },
+  "button.sendStations": {
+    "en": "Send stations",
+    "t": "局を送信"
+  },
+  "button.sendCount#other": {
+    "en": "Send {count} stations",
+    "t": "{count} 局を送信"
+  },
+  "button.checking": {
+    "en": "Checking the stream...",
+    "t": "ストリームを確認しています..."
+  },
+  "status.checking": {
+    "en": "Checking the stream.",
+    "t": "ストリームを確認しています。"
+  },
+  "sent.title": {
+    "en": "Suggestion sent",
+    "t": "提案を送信しました"
+  },
+  "sent.another": {
+    "en": "Suggest another station",
+    "t": "別の局を提案"
+  },
+  "results.noneSent": {
+    "en": "No stations sent",
+    "t": "送信された局はありません"
+  },
+  "results.allSent#other": {
+    "en": "{count} stations sent",
+    "t": "{count} 局を送信しました"
+  },
+  "results.someSent#other": {
+    "en": "{sent} of {count} stations sent",
+    "t": "{count} 局中 {sent} 局を送信しました"
+  },
+  "results.line": {
+    "en": "{station}: {outcome}",
+    "t": "{station}：{outcome}"
+  },
+  "outcome.sent": {
+    "en": "sent",
+    "t": "送信済み"
+  },
+  "outcome.notSent": {
+    "en": "not sent",
+    "t": "未送信"
+  },
+  "outcome.duplicate_catalog": {
+    "en": "already on the dial",
+    "t": "ゲームにすでにあります"
+  },
+  "outcome.duplicate_suggestion": {
+    "en": "already suggested",
+    "t": "提案済み"
+  },
+  "outcome.already_declined": {
+    "en": "already turned down",
+    "t": "見送り済み"
+  },
+  "outcome.daily_limit": {
+    "en": "daily limit reached",
+    "t": "1日の上限に達しました"
+  },
+  "outcome.anonymous_limit": {
+    "en": "daily limit reached",
+    "t": "1日の上限に達しました"
+  },
+  "outcome.no_station_name": {
+    "en": "no station name found",
+    "t": "局名が見つかりません"
+  },
+  "outcome.stream_web_page": {
+    "en": "a web page, not a stream",
+    "t": "ストリームではなくウェブページです"
+  },
+  "outcome.stream_not_audio": {
+    "en": "not audio the radio can play",
+    "t": "ラジオで再生できる音声ではありません"
+  },
+  "outcome.stream_station_list": {
+    "en": "another list of stations",
+    "t": "別の局の一覧です"
+  },
+  "outcome.stream_address_blocked": {
+    "en": "can't be checked",
+    "t": "確認できません"
+  },
+  "outcome.rate_limited": {
+    "en": "try again in a moment",
+    "t": "少し待ってからお試しください"
+  },
+  "picker.heading#other": {
+    "en": "Choose up to {limit} of {count} stations",
+    "t": "{count} 局から {limit} 局まで選んでください"
+  },
+  "picker.noneLeft": {
+    "en": "None left",
+    "t": "残りはありません"
+  },
+  "picker.left#other": {
+    "en": "{count} left",
+    "t": "残り {count}"
+  },
+  "picker.selectAll": {
+    "en": "Select all",
+    "t": "すべて選択"
+  },
+  "picker.preview": {
+    "en": "Preview",
+    "t": "試聴"
+  },
+  "picker.stop": {
+    "en": "Stop",
+    "t": "停止"
+  },
+  "preview.failed": {
+    "en": "{station} didn't play.",
+    "t": "{station} は再生されませんでした。"
+  },
+  "preview.failedWhy": {
+    "en": "{station} didn't play: {why}.",
+    "t": "{station} は再生されませんでした：{why}。"
+  },
+  "preview.silent": {
+    "en": "nothing came through",
+    "t": "音が届きませんでした"
+  },
+  "preview.noHls": {
+    "en": "this browser can't play this kind of stream",
+    "t": "このブラウザーではこの種類のストリームを再生できません"
+  },
+  "preview.partFailed": {
+    "en": "part of the stream would not load",
+    "t": "ストリームの一部を読み込めませんでした"
+  },
+  "preview.partFailedCode": {
+    "en": "part of the stream would not load (error {code})",
+    "t": "ストリームの一部を読み込めませんでした（エラー {code}）"
+  },
+  "preview.noDecode": {
+    "en": "the browser could not decode it",
+    "t": "ブラウザーがデコードできませんでした"
+  },
+  "preview.serverError": {
+    "en": "the station's server answered with error {code}",
+    "t": "局のサーバーがエラー {code} を返しました"
+  },
+  "preview.serverSilent": {
+    "en": "the station's server did not answer",
+    "t": "局のサーバーが応答しませんでした"
+  },
+  "preview.playlistUnreadable": {
+    "en": "the station's playlist could not be read",
+    "t": "局のプレイリストを読めませんでした"
+  },
+  "preview.notAudio": {
+    "en": "the station's server sent {type} instead of audio",
+    "t": "局のサーバーが音声ではなく {type} を送ってきました"
+  },
+  "preview.notAudioUnknown": {
+    "en": "the station's server sent something instead of audio",
+    "t": "局のサーバーが音声以外のものを送ってきました"
+  },
+  "refusal.invalid_kind": {
+    "en": "Choose whether the station broadcasts on AM or FM, or plays only online.",
+    "t": "局が AM か FM で放送しているのか、オンラインだけなのかを選んでください。"
+  },
+  "refusal.invalid_name": {
+    "en": "Give the station's name.",
+    "t": "局名を入力してください。"
+  },
+  "refusal.name_too_long": {
+    "en": "The station name can be up to 60 characters.",
+    "t": "局名は 60 文字までです。"
+  },
+  "refusal.genre_too_long": {
+    "en": "The format can be up to 40 characters.",
+    "t": "フォーマットは 40 文字までです。"
+  },
+  "refusal.city_too_long": {
+    "en": "The city can be up to 60 characters.",
+    "t": "都市は 60 文字までです。"
+  },
+  "refusal.note_too_long": {
+    "en": "The note can be up to 280 characters.",
+    "t": "メモは 280 文字までです。"
+  },
+  "refusal.invalid_stream_url": {
+    "en": "The stream address should start with http or https.",
+    "t": "ストリームのアドレスは http か https で始まる必要があります。"
+  },
+  "refusal.invalid_call_sign": {
+    "en": "A broadcast station needs its call sign, like WXYZ or KABC-FM.",
+    "t": "AM や FM の局にはコールサインが必要です。例：WXYZ、KABC-FM。"
+  },
+  "refusal.invalid_frequency": {
+    "en": "The frequency should be a number on the AM or FM dial, like 101.5 or 1090.",
+    "t": "周波数は AM か FM のダイヤルの数字にしてください。例：101.5、1090。"
+  },
+  "refusal.invalid_state": {
+    "en": "A broadcast station needs the state or province it broadcasts from.",
+    "t": "AM や FM の局には、放送している州または準州が必要です。"
+  },
+  "refusal.stream_address_blocked": {
+    "en": "That stream address can't be checked from here.",
+    "t": "そのストリームのアドレスはここからは確認できません。"
+  },
+  "refusal.stream_unreachable": {
+    "en": "That stream didn't answer. Check the address and try again.",
+    "t": "そのストリームは応答しませんでした。アドレスを確かめて、もう一度お試しください。"
+  },
+  "refusal.stream_web_page": {
+    "en": "That address is a web page, not a stream. Look for the station's direct stream link.",
+    "t": "そのアドレスはストリームではなくウェブページです。局のストリームへの直接のリンクを探してください。"
+  },
+  "refusal.stream_not_audio": {
+    "en": "That address answered, but not with audio the radio can play.",
+    "t": "そのアドレスは応答しましたが、ラジオで再生できる音声ではありませんでした。"
+  },
+  "refusal.stream_station_list": {
+    "en": "That address is a list of several stations. Suggest each station with its own stream address.",
+    "t": "そのアドレスは複数の局の一覧です。局ごとに、それぞれのストリームのアドレスで提案してください。"
+  },
+  "refusal.station_list_used_up": {
+    "en": "This playlist can't be sent today; your 5 suggestions are used up. Try again tomorrow.",
+    "t": "このプレイリストは今日は送信できません。今日の提案 5 件を使い切りました。明日またお試しください。"
+  },
+  "refusal.station_list_used_up_anonymous": {
+    "en": "This playlist can't be sent today; suggestions from visitors are used up. Signing in with a driver gives you 5 of your own.",
+    "t": "このプレイリストは今日は送信できません。訪問者用の提案枠を使い切りました。ドライバーでサインインすれば、自分用に 5 件あります。"
+  },
+  "refusal.no_station_name": {
+    "en": "No station name found.",
+    "t": "局名が見つかりませんでした。"
+  },
+  "refusal.duplicate_catalog": {
+    "en": "That station is already on the dial.",
+    "t": "その局はすでにゲームにあります。"
+  },
+  "refusal.duplicate_suggestion": {
+    "en": "That station has already been suggested.",
+    "t": "その局はすでに提案されています。"
+  },
+  "refusal.already_declined": {
+    "en": "That station was already suggested and turned down.",
+    "t": "その局はすでに提案され、見送られました。"
+  },
+  "refusal.daily_limit": {
+    "en": "That's all the suggestions for today. Try again tomorrow.",
+    "t": "今日の提案はここまでです。明日またお試しください。"
+  },
+  "refusal.anonymous_limit": {
+    "en": "That's all the suggestions without signing in for today. Sign in, or try again tomorrow.",
+    "t": "サインインなしの今日の提案はここまでです。サインインするか、明日またお試しください。"
+  },
+  "refusal.human_check": {
+    "en": "Confirm you are human using the checkbox, then send again.",
+    "t": "チェックボックスで人間であることを確認してから、もう一度送信してください。"
+  },
+  "refusal.rate_limited": {
+    "en": "One moment, then try again.",
+    "t": "少し待ってから、もう一度お試しください。"
+  },
+  "refusal.unauthorized": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "このコンピューターでドライバーがサインインしていません。"
+  },
+  "refusal.driver_not_found": {
+    "en": "Your driver isn't signed in on this computer.",
+    "t": "このコンピューターでドライバーがサインインしていません。"
+  },
+  "refusal.not_configured": {
+    "en": "Station suggestions aren't available right now.",
+    "t": "今は局の提案を受け付けていません。"
+  },
+  "sent.checked": {
+    "en": "Thanks. The stream checked out, and your suggestion is waiting for review.",
+    "t": "ありがとうございます。ストリームの確認が済み、提案は審査待ちです。"
+  },
+  "sent.unheard": {
+    "en": "Thanks. We couldn't reach the stream from here, so it will be checked by hand during review.",
+    "t": "ありがとうございます。ここからはストリームにつながらなかったので、審査のときに手作業で確認します。"
+  }
+}

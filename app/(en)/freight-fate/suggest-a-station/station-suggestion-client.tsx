@@ -5,6 +5,7 @@ import { useAction, useQuery } from "convex/react";
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { AccountControls } from "@/components/AccountControls";
+import { useClientT } from "@/components/i18n/ClientMessages";
 import { loadTurnstileScript } from "@/components/turnstile";
 import { api } from "@/convex/_generated/api";
 import {
@@ -14,7 +15,9 @@ import {
   type ListedStation,
 } from "@/convex/freightFateStationRules";
 import type { ListedOutcome } from "@/convex/freightFateStationVetting";
+import { localeHref } from "@/lib/i18n/pages";
 import { StationListPicker, stationLabel } from "./station-list-picker";
+import { reasonText, sentText, useStationText, type StationText } from "./station-text";
 
 type Kind = "terrestrial" | "web";
 type Field = "kind" | "name" | "streamUrl" | "callSign" | "state" | "city" | "frequency" | "genre" | "note";
@@ -51,28 +54,29 @@ function fieldForReason(reason: string): Field | null {
 
 const TERRESTRIAL_FIELDS: Field[] = ["callSign", "state", "city", "frequency"];
 
-const LABELS: Record<Exclude<Field, "kind">, string> = {
-  name: "Station name",
-  streamUrl: "Stream address",
-  callSign: "Call sign",
-  state: "State or province",
-  city: "City",
-  frequency: "Frequency",
-  genre: "Format",
-  note: "Anything else we should know",
-};
+const LABELS = {
+  name: "field.name",
+  streamUrl: "field.streamUrl",
+  callSign: "field.callSign",
+  state: "field.state",
+  city: "field.city",
+  frequency: "field.frequency",
+  genre: "field.genre",
+  note: "field.note",
+} as const satisfies Record<Exclude<Field, "kind">, string>;
 
-const HINTS: Partial<Record<Field, string>> = {
-  streamUrl: "The direct link to the audio stream, often ending in .mp3, .aac, .pls or .m3u. A station's web page will not work.",
-  callSign: "Like WXYZ or KABC-FM.",
-  frequency: "Like 101.5 or 1090.",
-  genre: "Like classic country or news talk.",
-  note: "Up to 280 characters.",
-};
+const HINTS = {
+  streamUrl: "hint.streamUrl",
+  callSign: "hint.callSign",
+  frequency: "hint.frequency",
+  genre: "hint.genre",
+  note: "hint.note",
+} as const satisfies Partial<Record<Field, string>>;
 
 // Shown after the field, so Tab reaches the field before the link.
-const AFTER: Partial<Record<Field, React.ReactNode>> = {
-  streamUrl: (
+function afterField(field: Field, t: StationText) {
+  if (field !== "streamUrl") return null;
+  return (
     <p className="mt-2 text-sm text-slate-700">
       <a
         className="font-semibold text-action underline hover:no-underline"
@@ -80,39 +84,39 @@ const AFTER: Partial<Record<Field, React.ReactNode>> = {
         rel="noopener noreferrer"
         target="_blank"
       >
-        Find a station&apos;s stream address
+        {t("findStream")}
       </a>
     </p>
-  ),
-};
+  );
+}
 
 const OPTIONAL: Field[] = ["city", "frequency", "genre", "note"];
-
-// How a result line says why a picked station was not sent.
-const OUTCOMES: Record<string, string> = {
-  duplicate_catalog: "already on the dial",
-  duplicate_suggestion: "already suggested",
-  already_declined: "already turned down",
-  daily_limit: "daily limit reached",
-  anonymous_limit: "daily limit reached",
-  no_station_name: "no station name found",
-  stream_web_page: "a web page, not a stream",
-  stream_not_audio: "not audio the radio can play",
-  stream_station_list: "another list of stations",
-  stream_address_blocked: "can't be checked",
-  rate_limited: "try again in a moment",
-};
 
 const input =
   "mt-2 w-full rounded-md border bg-white px-3 py-3 text-ink focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2";
 
+/** The online setup page, in the page's language when it has one. */
+function useSetupLink() {
+  const shell = useClientT();
+  const target = localeHref(shell.locale, "/freight-fate/online/setup");
+  return function SetupLink(label: React.ReactNode) {
+    return (
+      <Link className="font-semibold text-action underline" href={target.href}>
+        {target.english && typeof label === "string" ? shell("inEnglish", { label }) : label}
+      </Link>
+    );
+  };
+}
+
 export function StationSuggestionClient({ siteKey }: { siteKey?: string }) {
+  const t = useStationText();
+  const setup = useSetupLink();
   const { isLoaded, isSignedIn } = useUser();
   const driver = useQuery(api.freightFate.getMyDriver, isSignedIn ? {} : "skip");
   const anonymousOpen = useQuery(api.freightFateStations.anonymousSuggestionsOpen, siteKey ? {} : "skip");
 
   if (!isLoaded || (isSignedIn && driver === undefined) || (siteKey && anonymousOpen === undefined)) {
-    return <p role="status">Loading your account…</p>;
+    return <p role="status">{t("loading")}</p>;
   }
   // Without a driver, the human check stands in for signing in.
   if (!driver && siteKey && anonymousOpen) {
@@ -120,16 +124,10 @@ export function StationSuggestionClient({ siteKey }: { siteKey?: string }) {
       <>
         <div className="mb-8 max-w-2xl space-y-3">
           {isSignedIn ? (
-            <p className="text-slate-700">
-              Have a driver?{" "}
-              <Link className="font-semibold text-action underline" href="/freight-fate/online/setup">
-                Connect it on the online setup page
-              </Link>{" "}
-              first.
-            </p>
+            <p className="text-slate-700">{t.rich("driver.connectFirst", { setup })}</p>
           ) : (
             <>
-              <p className="text-slate-700">Have a driver? Sign in with its account first.</p>
+              <p className="text-slate-700">{t("driver.signInFirst")}</p>
               <AccountControls />
             </>
           )}
@@ -141,8 +139,8 @@ export function StationSuggestionClient({ siteKey }: { siteKey?: string }) {
   if (!isSignedIn) {
     return (
       <div className="max-w-2xl space-y-4">
-        <h2 className="text-2xl font-bold text-ink">Sign in to suggest a station</h2>
-        <p className="text-slate-700">Use the account your driver signs in with.</p>
+        <h2 className="text-2xl font-bold text-ink">{t("signIn.title")}</h2>
+        <p className="text-slate-700">{t("signIn.body")}</p>
         <AccountControls />
       </div>
     );
@@ -150,13 +148,8 @@ export function StationSuggestionClient({ siteKey }: { siteKey?: string }) {
   if (!driver) {
     return (
       <div className="max-w-2xl space-y-4">
-        <h2 className="text-2xl font-bold text-ink">Set up your driver first</h2>
-        <p className="text-slate-700">
-          <Link className="font-semibold text-action underline" href="/freight-fate/online/setup">
-            Create your driver on the online setup page
-          </Link>
-          , then come back here.
-        </p>
+        <h2 className="text-2xl font-bold text-ink">{t("setup.title")}</h2>
+        <p className="text-slate-700">{t.rich("setup.body", { setup })}</p>
       </div>
     );
   }
@@ -164,11 +157,12 @@ export function StationSuggestionClient({ siteKey }: { siteKey?: string }) {
 }
 
 function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
+  const t = useStationText();
   const suggestSignedIn = useAction(api.freightFateStationVetting.suggestStationSignedIn);
   const suggestAnonymous = useAction(api.freightFateStationVetting.suggestStationAnonymous);
   const suggestListedSignedIn = useAction(api.freightFateStationVetting.suggestListedStationsSignedIn);
   const suggestListedAnonymous = useAction(api.freightFateStationVetting.suggestListedStationsAnonymous);
-  const captcha = useHumanCheck(siteKey);
+  const captcha = useHumanCheck(siteKey, t.lang);
   const [values, setValues] = useState<Values>(EMPTY);
   const [problem, setProblem] = useState<{ field: Target | null; message: string } | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -205,8 +199,10 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     }
   }
 
+  // A refusal from the server or the shared rules carries its reason; the
+  // page says it in its own language.
   function fail(reason: string, message: string) {
-    setProblem({ field: fieldForReason(reason), message });
+    setProblem({ field: fieldForReason(reason), message: reasonText(t, "refusal", reason, message) });
     setAttempt((count) => count + 1);
     requestAnimationFrame(() => summaryRef.current?.focus());
   }
@@ -214,7 +210,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
   async function sendPicks() {
     if (!list) return;
     if (picked.length === 0) {
-      setProblem({ field: "picks", message: "Choose at least one station." });
+      setProblem({ field: "picks", message: t("problem.choosePicks") });
       setAttempt((count) => count + 1);
       requestAnimationFrame(() => summaryRef.current?.focus());
       return;
@@ -222,9 +218,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     if (siteKey && !captcha.token) {
       fail(
         "human_check",
-        captcha.broken
-          ? "The human check could not load, so this can't be sent without signing in."
-          : "Confirm you are human using the checkbox, then send again.",
+        captcha.broken ? t("problem.humanCheckBroken") : t("problem.humanCheck"),
       );
       return;
     }
@@ -247,7 +241,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     } catch {
       setStatus("idle");
       captcha.reset();
-      fail("unreachable", "Your suggestion could not be sent, which usually means the connection dropped. Please try again.");
+      fail("unreachable", t("problem.unreachable"));
     }
   }
 
@@ -271,9 +265,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     if (siteKey && !captcha.token) {
       fail(
         "human_check",
-        captcha.broken
-          ? "The human check could not load, so this can't be sent without signing in."
-          : "Confirm you are human using the checkbox, then send again.",
+        captcha.broken ? t("problem.humanCheckBroken") : t("problem.humanCheck"),
       );
       return;
     }
@@ -284,7 +276,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         ? await suggestAnonymous({ ...(form as Record<string, string>), turnstileToken: captcha.token })
         : await suggestSignedIn(form as Record<string, string>);
       if (result.ok) {
-        setSentMessage(result.message);
+        setSentMessage(sentText(t, result.message));
         setStatus("sent");
         return;
       }
@@ -302,7 +294,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     } catch {
       setStatus("idle");
       captcha.reset();
-      fail("unreachable", "Your suggestion could not be sent, which usually means the connection dropped. Please try again.");
+      fail("unreachable", t("problem.unreachable"));
     }
   }
 
@@ -316,10 +308,10 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
       >
         <h2 className="text-2xl font-bold text-ink">
           {sent === 0
-            ? "No stations sent"
+            ? t("results.noneSent")
             : sent === results.length
-              ? `${sent} ${sent === 1 ? "station" : "stations"} sent`
-              : `${sent} of ${results.length} stations sent`}
+              ? t.plural("results.allSent", sent)
+              : t.plural("results.someSent", results.length, { sent })}
         </h2>
         <ul className="mt-3 list-disc space-y-1 pl-6 text-slate-700">
           {results.map((outcome) => (
@@ -327,13 +319,18 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
               {/* With every one sent, the heading already says so. */}
               {sent === results.length
                 ? stationLabel(outcome)
-                : `${stationLabel(outcome)}: ${outcome.ok ? "sent" : (OUTCOMES[outcome.reason ?? ""] ?? "not sent")}`}
+                : t("results.line", {
+                    station: stationLabel(outcome),
+                    outcome: outcome.ok
+                      ? t("outcome.sent")
+                      : reasonText(t, "outcome", outcome.reason ?? "", t("outcome.notSent")),
+                  })}
             </li>
           ))}
         </ul>
         <p className="mt-3">
           <a className="font-semibold text-action underline hover:no-underline" href="/freight-fate/suggest-a-station">
-            Suggest another station
+            {t("sent.another")}
           </a>
         </p>
       </div>
@@ -348,11 +345,11 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         role="status"
         tabIndex={-1}
       >
-        <h2 className="text-2xl font-bold text-ink">Suggestion sent</h2>
+        <h2 className="text-2xl font-bold text-ink">{t("sent.title")}</h2>
         <p className="mt-3 text-slate-700">{sentMessage}</p>
         <p className="mt-3">
           <a className="font-semibold text-action underline hover:no-underline" href="/freight-fate/suggest-a-station">
-            Suggest another station
+            {t("sent.another")}
           </a>
         </p>
       </div>
@@ -361,7 +358,8 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
 
   const textField = (field: Exclude<Field, "kind" | "state">, multiline = false) => {
     const invalid = problem?.field === field;
-    const hint = HINTS[field];
+    const hintKey = HINTS[field as keyof typeof HINTS] as (typeof HINTS)[keyof typeof HINTS] | undefined;
+    const hint = hintKey ? t(hintKey) : undefined;
     const describedBy = [hint ? `${fieldId(field)}-hint` : null, invalid ? `${fieldId(field)}-error` : null]
       .filter(Boolean)
       .join(" ");
@@ -378,8 +376,8 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     return (
       <div>
         <label className="block font-semibold text-ink" htmlFor={fieldId(field)}>
-          {LABELS[field]}
-          {OPTIONAL.includes(field) ? <span className="font-normal text-slate-700"> (optional)</span> : null}
+          {t(LABELS[field])}
+          {OPTIONAL.includes(field) ? <span className="font-normal text-slate-700"> {t("form.optional")}</span> : null}
         </label>
         {hint ? (
           <p className="mt-1 text-sm text-slate-700" id={`${fieldId(field)}-hint`}>
@@ -393,11 +391,11 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         )}
         {invalid ? (
           <p className="mt-2 font-semibold text-red-900" id={`${fieldId(field)}-error`}>
-            <span className="sr-only">Error: </span>
+            <span className="sr-only">{t("form.errorLabel")} </span>
             {problem.message}
           </p>
         ) : null}
-        {AFTER[field]}
+        {afterField(field, t)}
       </div>
     );
   };
@@ -416,7 +414,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
       >
         {problem ? (
           <div className="rounded-lg border-2 border-red-700 bg-red-50 p-5" key={attempt} role="alert">
-            <h2 className="text-xl font-bold text-red-900">This suggestion was not sent</h2>
+            <h2 className="text-xl font-bold text-red-900">{t("form.notSent")}</h2>
             <p className="mt-2">
               {problem.field === null ? (
                 <span className="font-semibold text-red-900">{problem.message}</span>
@@ -443,11 +441,11 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
           id={fieldId("kind")}
           tabIndex={-1}
         >
-          <legend className="font-semibold text-ink">How does it broadcast?</legend>
+          <legend className="font-semibold text-ink">{t("kind.legend")}</legend>
           {(
             [
-              ["terrestrial", "On AM or FM, and online"],
-              ["web", "Online only"],
+              ["terrestrial", t("kind.terrestrial")],
+              ["web", t("kind.web")],
             ] as const
           ).map(([kind, label]) => (
             <label className="mt-3 flex items-center gap-3" key={kind}>
@@ -466,7 +464,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
           ))}
           {kindInvalid ? (
             <p className="mt-2 font-semibold text-red-900" id={`${fieldId("kind")}-error`}>
-              <span className="sr-only">Error: </span>
+              <span className="sr-only">{t("form.errorLabel")} </span>
               {problem.message}
             </p>
           ) : null}
@@ -495,7 +493,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
             {textField("callSign")}
             <div>
               <label className="block font-semibold text-ink" htmlFor={fieldId("state")}>
-                {LABELS.state}
+                {t(LABELS.state)}
               </label>
               <select
                 aria-describedby={stateInvalid ? `${fieldId("state")}-error` : undefined}
@@ -507,15 +505,15 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
                 required
                 value={values.state}
               >
-                <option value="">Choose a state or province</option>
-                <optgroup label="United States">
+                <option value="">{t("state.choose")}</option>
+                <optgroup label={t("state.us")}>
                   {STATE_OPTIONS.map((option) => (
                     <option key={option.code} value={option.code}>
                       {option.name}
                     </option>
                   ))}
                 </optgroup>
-                <optgroup label="Canada">
+                <optgroup label={t("state.canada")}>
                   {PROVINCE_OPTIONS.map((option) => (
                     <option key={option.code} value={option.code}>
                       {option.name}
@@ -525,7 +523,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
               </select>
               {stateInvalid ? (
                 <p className="mt-2 font-semibold text-red-900" id={`${fieldId("state")}-error`}>
-                  <span className="sr-only">Error: </span>
+                  <span className="sr-only">{t("form.errorLabel")} </span>
                   {problem.message}
                 </p>
               ) : null}
@@ -541,10 +539,10 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         {siteKey ? (
           // The widget labels itself; the group gives the error summary
           // something to name when it is the thing to fix.
-          <div aria-label="Human check" id={`${baseId}-human`} role="group" tabIndex={-1}>
+          <div aria-label={t("humanCheck.label")} id={`${baseId}-human`} role="group" tabIndex={-1}>
             <div className="overflow-x-auto" ref={captcha.containerRef} />
             {captcha.broken ? (
-              <p className="mt-3 font-semibold text-red-900">The human check could not load.</p>
+              <p className="mt-3 font-semibold text-red-900">{t("humanCheck.broken")}</p>
             ) : null}
           </div>
         ) : null}
@@ -556,25 +554,25 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
             type="submit"
           >
             {status === "checking"
-              ? "Checking the stream..."
+              ? t("button.checking")
               : list
                 ? picked.length === 0
-                  ? "Send stations"
-                  : `Send ${picked.length} ${picked.length === 1 ? "station" : "stations"}`
-                : "Send suggestion"}
+                  ? t("button.sendStations")
+                  : t.plural("button.sendCount", picked.length)
+                : t("button.send")}
           </button>
         </div>
       </div>
 
       <p aria-live="polite" className="sr-only" role="status">
-        {status === "checking" ? "Checking the stream." : ""}
+        {status === "checking" ? t("status.checking") : ""}
       </p>
     </form>
   );
 }
 
 /** Cloudflare's checkbox, for a visitor with no driver to sign in with. */
-function useHumanCheck(siteKey: string | undefined) {
+function useHumanCheck(siteKey: string | undefined, language: string) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetRef = useRef<string | null>(null);
   const [token, setToken] = useState("");
@@ -597,6 +595,9 @@ function useHumanCheck(siteKey: string | undefined) {
             setBroken(true);
           },
           "expired-callback": () => setToken(""),
+          // On a translated page the checkbox's own words follow the page.
+          // English pages keep Turnstile's default, the browser's language.
+          ...(language === "en" ? {} : { language: language.toLowerCase() }),
           sitekey: siteKey,
           size: "compact",
         });
@@ -607,7 +608,7 @@ function useHumanCheck(siteKey: string | undefined) {
     return () => {
       cancelled = true;
     };
-  }, [siteKey]);
+  }, [siteKey, language]);
 
   // Every send spends the token, so the checkbox starts over after a refusal.
   const reset = useCallback(() => {

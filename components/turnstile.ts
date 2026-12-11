@@ -10,6 +10,8 @@ export type TurnstileApi = {
       callback: (token: string) => void;
       "error-callback": (code?: string) => void;
       "expired-callback": () => void;
+      /** A Turnstile language code ("es", "pt-br"); left out, the browser's. */
+      language?: string;
       sitekey: string;
       size: "compact" | "flexible" | "normal";
     },

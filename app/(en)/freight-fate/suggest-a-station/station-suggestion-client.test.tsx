@@ -27,6 +27,10 @@ vi.mock("convex/react", async () => {
 vi.mock("@/components/AccountControls", () => ({ AccountControls: () => <button type="button">Sign in</button> }));
 vi.mock("@/components/turnstile", () => ({ loadTurnstileScript: () => new Promise(() => {}) }));
 
+import { PageMessagesProvider } from "@/components/i18n/PageMessages";
+import { REFUSALS, SUGGESTION_RECEIVED, SUGGESTION_RECEIVED_UNHEARD } from "@/convex/freightFateStationRules";
+import { getMessages } from "@/lib/i18n/messages";
+import englishStations from "@/messages/en/stations.json";
 import { StationSuggestionClient } from "./station-suggestion-client";
 
 beforeEach(() => {
@@ -138,4 +142,40 @@ test("a playlist of several stations opens a picker held to the day's allowance"
   expect(screen.getByText("Jazz FM: sent")).toBeInTheDocument();
   expect(screen.getByText("http://a.example/talk: already on the dial")).toBeInTheDocument();
   await waitFor(() => expect(screen.getByRole("heading", { name: "1 of 2 stations sent" }).parentElement).toHaveFocus());
+});
+
+test("the page's English copy of every server message matches what the server sends", () => {
+  for (const [reason, message] of Object.entries(REFUSALS)) {
+    expect(englishStations[`refusal.${reason}` as keyof typeof englishStations], reason).toBe(message);
+  }
+  expect(englishStations["sent.checked"]).toBe(SUGGESTION_RECEIVED);
+  expect(englishStations["sent.unheard"]).toBe(SUGGESTION_RECEIVED_UNHEARD);
+});
+
+test("on a translated page, a refusal and the picker speak the page's language", async () => {
+  state.signedIn = true;
+  state.driver = { driverId: "road-star-1234" };
+  let reply: unknown = { ok: false, reason: "duplicate_catalog", message: REFUSALS.duplicate_catalog };
+  state.actions = { "freightFateStationVetting:suggestStationSignedIn": async () => reply };
+  render(
+    <PageMessagesProvider lang="ru" locale="ru" namespaces={{ stations: getMessages("ru", "stations") }}>
+      <StationSuggestionClient siteKey="site-key" />
+    </PageMessagesProvider>,
+  );
+  fireEvent.click(screen.getByRole("radio", { name: "Только в интернете" }));
+  fireEvent.change(screen.getByLabelText("Название станции"), { target: { value: "Jazz FM" } });
+  fireEvent.change(screen.getByLabelText("Адрес потока"), { target: { value: "http://a.example/jazz" } });
+  fireEvent.click(screen.getByRole("button", { name: "Отправить предложение" }));
+  expect(await screen.findByRole("link", { name: "Эта станция уже есть в игре." })).toBeInTheDocument();
+
+  reply = {
+    ok: false,
+    reason: "stream_station_list",
+    message: REFUSALS.stream_station_list,
+    stations: Array.from({ length: 5 }, (_, index) => ({ name: `FM ${index}`, streamUrl: `http://a.example/${index}` })),
+    remaining: 5,
+  };
+  fireEvent.click(screen.getByRole("button", { name: "Отправить предложение" }));
+  // Five takes Russian's "many" form, which English has no key for.
+  expect(await screen.findByRole("heading", { name: "Выберите до 5 из 5 станций" })).toBeInTheDocument();
 });
