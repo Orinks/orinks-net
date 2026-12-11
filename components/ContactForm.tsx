@@ -2,39 +2,74 @@
 
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import {
+  CONTACT_EMAIL,
   CONTACT_FIELDS,
   CONTACT_LIMITS,
-  type ContactErrors,
+  contactErrorText,
+  contactServerText,
+  type ContactErrorCodes,
   type ContactField,
+  type ContactSay,
+  type ContactServerCode,
   type ContactValues,
   validateContactSubmission,
 } from "@/lib/contact";
+import { usePageT } from "@/components/i18n/PageMessages";
 import { loadTurnstileScript } from "@/components/turnstile";
+import { pluralKey } from "@/lib/i18n/format";
+import type { Locale } from "@/lib/i18n/locales";
+import { localeHref } from "@/lib/i18n/pages";
+import englishContact from "@/messages/en/contact.json";
 
 type Status = "idle" | "submitting" | "sent";
 
-const CAPTCHA_REQUIRED_MESSAGE = "Confirm you are human using the checkbox below, then send again.";
+/**
+ * What the summary says besides the field errors: a message key of the
+ * `contact` namespace, or a refusal code from the route.
+ */
+type FormError = { key: string } | { server: ContactServerCode } | null;
 
-const FIELD_LABELS: Record<ContactField, string> = {
-  name: "Your name",
-  email: "Your email address",
-  subject: "Subject",
-  message: "Message",
-};
+const CAPTCHA_REQUIRED: FormError = { key: "captcha.required" };
 
-const FIELD_HINTS: Record<ContactField, string> = {
-  name: "What should you be called in the reply?",
-  email: "Only used to reply to you.",
-  subject: "A few words about what this is regarding.",
-  message: `Up to ${CONTACT_LIMITS.message.toLocaleString("en-US")} characters.`,
-};
+const SERVER_CODES: readonly ContactServerCode[] = [
+  "unreadable",
+  "fields",
+  "captchaMissing",
+  "unconfigured",
+  "captchaExpired",
+  "captchaFailed",
+  "sendFailed",
+];
 
 const EMPTY_VALUES: ContactValues = { name: "", email: "", subject: "", message: "" };
 
+/**
+ * Turnstile's code for each translated language. English is left out on
+ * purpose: the English page has always let Turnstile follow the browser.
+ */
+const CAPTCHA_LANGUAGE: Partial<Record<Locale, string>> = {
+  es: "es-es",
+  fr: "fr-fr",
+  de: "de-de",
+  "pt-br": "pt-br",
+  it: "it-it",
+  ru: "ru-ru",
+  pl: "pl-pl",
+  "zh-cn": "zh-cn",
+  ja: "ja-jp",
+  tr: "tr-tr",
+  vi: "vi-vn",
+};
+
 export function ContactForm({ siteKey }: { siteKey: string }) {
+  const t = usePageT("contact", englishContact);
+  // Keys built from a field name or a code; the message files hold them all.
+  const m = t as unknown as ContactSay;
+  const lang = t.lang;
+  const captchaLanguage = CAPTCHA_LANGUAGE[t.locale];
   const [values, setValues] = useState<ContactValues>(EMPTY_VALUES);
-  const [errors, setErrors] = useState<ContactErrors>({});
-  const [formError, setFormError] = useState("");
+  const [errors, setErrors] = useState<ContactErrorCodes>({});
+  const [formError, setFormError] = useState<FormError>(null);
   const [status, setStatus] = useState<Status>("idle");
   // Until the first submit, typing must never raise an error underneath the
   // cursor. Afterwards, errors clear as they are fixed.
@@ -79,7 +114,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
             setCaptchaBroken(false);
             // Retract "tick the box" the moment they tick the box, or the
             // summary sits there telling them to do what they just did.
-            setFormError((current) => (current === CAPTCHA_REQUIRED_MESSAGE ? "" : current));
+            setFormError((current) => (current === CAPTCHA_REQUIRED ? null : current));
           },
           "error-callback": (code?: string) => {
             setCaptchaToken("");
@@ -89,6 +124,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
           },
           // Tokens die after five minutes, which a long message can outlast.
           "expired-callback": () => setCaptchaToken(""),
+          ...(captchaLanguage ? { language: captchaLanguage } : {}),
           sitekey: siteKey,
           // `normal` is a fixed 300px wide and overflows a 320px viewport once
           // the page padding and this panel's own padding are taken out.
@@ -104,7 +140,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
     return () => {
       cancelled = true;
     };
-  }, [siteKey]);
+  }, [siteKey, captchaLanguage]);
 
   /** Every send spends the token, so the widget has to start over each time. */
   const resetCaptcha = useCallback(() => {
@@ -142,9 +178,9 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
 
     setHasSubmitted(true);
     setAttempt((count) => count + 1);
-    setFormError("");
+    setFormError(null);
 
-    const { errors: found } = validateContactSubmission(values);
+    const { codes: found } = validateContactSubmission(values);
     setErrors(found);
 
     if (Object.keys(found).length > 0) {
@@ -155,11 +191,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
     }
 
     if (!captchaToken) {
-      setFormError(
-        captchaBroken
-          ? "The human check could not load, so the form cannot send. Please email orin8722@gmail.com instead."
-          : CAPTCHA_REQUIRED_MESSAGE,
-      );
+      setFormError(captchaBroken ? { key: "captcha.brokenCannotSend" } : CAPTCHA_REQUIRED);
       requestAnimationFrame(() => summaryRef.current?.focus());
       return;
     }
@@ -173,8 +205,8 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
         method: "POST",
       });
       const payload = (await response.json().catch(() => ({}))) as {
-        error?: string;
-        fieldErrors?: ContactErrors;
+        code?: string;
+        fieldCodes?: ContactErrorCodes;
         ok?: boolean;
       };
 
@@ -187,18 +219,17 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
       setStatus("idle");
       resetCaptcha();
 
-      if (payload.fieldErrors) {
-        setErrors(payload.fieldErrors);
+      if (payload.fieldCodes) {
+        setErrors(payload.fieldCodes);
       }
 
-      setFormError(payload.error ?? "Your message could not be sent. Please try again.");
+      const code = SERVER_CODES.find((known) => known === payload.code);
+      setFormError(code ? { server: code } : { key: "send.failed" });
       requestAnimationFrame(() => summaryRef.current?.focus());
     } catch {
       setStatus("idle");
       resetCaptcha();
-      setFormError(
-        "Your message could not be sent, which usually means the connection dropped. Please try again.",
-      );
+      setFormError({ key: "send.dropped" });
       requestAnimationFrame(() => summaryRef.current?.focus());
     }
   }
@@ -213,13 +244,11 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
         role="status"
         tabIndex={-1}
       >
-        <h2 className="text-2xl font-bold text-ink">Your message was sent</h2>
-        <p className="mt-3 text-slate-700">
-          Thank you for writing. A reply will go to the address you gave.
-        </p>
+        <h2 className="text-2xl font-bold text-ink">{m("sent.heading")}</h2>
+        <p className="mt-3 text-slate-700">{m("sent.body")}</p>
         <p className="mt-3">
-          <a className="font-semibold text-action underline hover:no-underline" href="/contact">
-            Send another message
+          <a className="font-semibold text-action underline hover:no-underline" href={localeHref(t.locale, "/contact").href}>
+            {m("sent.another")}
           </a>
         </p>
       </div>
@@ -228,15 +257,24 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
 
   // Captcha trouble is presented exactly like a field problem: counted in the
   // heading, and a link that lands you on the thing to fix.
-  const captchaProblem = formError === CAPTCHA_REQUIRED_MESSAGE;
+  const captchaProblem = formError === CAPTCHA_REQUIRED;
+  const errorText = (field: ContactField) => {
+    const code = errors[field];
+    return code ? contactErrorText(code, m, lang) : "";
+  };
+  const formErrorText = !formError
+    ? ""
+    : "server" in formError
+      ? contactServerText(formError.server, m)
+      : m(formError.key, { email: CONTACT_EMAIL });
   const problems = [
     ...CONTACT_FIELDS.filter((field) => errors[field]).map((field) => ({
       key: field as string,
-      message: errors[field] as string,
+      message: errorText(field),
       targetId: fieldId(field),
     })),
     ...(captchaProblem
-      ? [{ key: "captcha", message: CAPTCHA_REQUIRED_MESSAGE, targetId: captchaGroupId }]
+      ? [{ key: "captcha", message: formErrorText, targetId: captchaGroupId }]
       : []),
   ];
   const showSummary = problems.length > 0 || Boolean(formError);
@@ -265,10 +303,10 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
           >
             <h2 className="text-xl font-bold text-red-900">
               {problems.length > 0
-                ? `There ${problems.length === 1 ? "is 1 problem" : `are ${problems.length} problems`} with this form`
-                : "This message could not be sent"}
+                ? m(pluralKey("summary.problems", problems.length, lang), { count: problems.length })
+                : m("summary.notSent")}
             </h2>
-            {formError && !captchaProblem ? <p className="mt-2 text-red-900">{formError}</p> : null}
+            {formError && !captchaProblem ? <p className="mt-2 text-red-900">{formErrorText}</p> : null}
             {problems.length > 0 ? (
               <ul className="mt-3 list-disc space-y-1 pl-5">
                 {problems.map((problem) => (
@@ -316,13 +354,13 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
           return (
             <div key={field}>
               <label className="block font-semibold text-ink" htmlFor={fieldId(field)}>
-                {FIELD_LABELS[field]}
+                {m(`field.${field}.label`)}
               </label>
               <p className="mt-1 text-sm text-slate-700" id={hintId(field)}>
                 {/* Visible for sighted users, hidden from the description:
                     the native required state already says this out loud. */}
-                <span aria-hidden="true">Required. </span>
-                {FIELD_HINTS[field]}
+                <span aria-hidden="true">{`${m("field.required")} `}</span>
+                {m(`field.${field}.hint`, field === "message" ? { limit: CONTACT_LIMITS.message } : undefined)}
               </p>
               {field === "message" ? (
                 <textarea {...shared} rows={8} />
@@ -337,8 +375,8 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
                 <p className="mt-2 font-semibold text-red-900" id={errorId(field)}>
                   {/* Seam between the hint and the problem, which otherwise
                       run together as one sentence. */}
-                  <span className="sr-only">Error: </span>
-                  {errors[field]}
+                  <span className="sr-only">{`${m("field.errorPrefix")} `}</span>
+                  {errorText(field)}
                 </p>
               ) : null}
             </div>
@@ -349,12 +387,12 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
             The role and label exist only so the error summary has a focus
             target that announces something when it jumps here — aria-label on
             a role-less div is not reliably exposed. */}
-        <div aria-label="Human check" id={captchaGroupId} role="group" tabIndex={-1}>
+        <div aria-label={m("captcha.label")} id={captchaGroupId} role="group" tabIndex={-1}>
           <div className="overflow-x-auto" ref={captchaRef} />
           {captchaBroken ? (
             <p className="mt-3 font-semibold text-red-900">
-              The human check could not load. Please email orin8722@gmail.com instead.
-              {captchaErrorCode ? ` (Cloudflare error ${captchaErrorCode}.)` : null}
+              {m("captcha.broken", { email: CONTACT_EMAIL })}
+              {captchaErrorCode ? ` ${m("captcha.errorCode", { code: captchaErrorCode })}` : null}
             </p>
           ) : null}
         </div>
@@ -365,7 +403,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
             className="rounded-md bg-action px-5 py-3 font-semibold text-white hover:bg-action-dark focus:outline-none focus:ring-4 focus:ring-sky-600 focus:ring-offset-2 aria-disabled:cursor-not-allowed aria-disabled:bg-slate-500"
             type="submit"
           >
-            {status === "submitting" ? "Sending..." : "Send message"}
+            {status === "submitting" ? m("button.sending") : m("button.send")}
           </button>
         </div>
       </div>
@@ -373,7 +411,7 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
       {/* Only the in-flight state lives here. The finished states move focus
           instead, so nothing is announced twice. */}
       <p aria-live="polite" className="sr-only" role="status">
-        {status === "submitting" ? "Sending your message." : ""}
+        {status === "submitting" ? m("status.sending") : ""}
       </p>
     </form>
   );

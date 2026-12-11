@@ -1,0 +1,186 @@
+{
+  "meta.title": {
+    "en": "Contact",
+    "t": "Liên hệ"
+  },
+  "heading": {
+    "en": "Contact",
+    "t": "Liên hệ"
+  },
+  "notSwitchedOn": {
+    "en": "The contact form is not switched on yet. In the meantime, email <mail>{email}</mail>.",
+    "t": "Biểu mẫu liên hệ chưa được bật. Trong lúc chờ, bạn hãy gửi email đến <mail>{email}</mail>."
+  },
+  "field.name.label": {
+    "en": "Your name",
+    "t": "Tên của bạn"
+  },
+  "field.name.hint": {
+    "en": "What should you be called in the reply?",
+    "t": "Trong thư trả lời nên gọi bạn là gì?"
+  },
+  "field.email.label": {
+    "en": "Your email address",
+    "t": "Địa chỉ email của bạn"
+  },
+  "field.email.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Chỉ dùng để trả lời bạn."
+  },
+  "field.subject.label": {
+    "en": "Subject",
+    "t": "Tiêu đề"
+  },
+  "field.subject.hint": {
+    "en": "A few words about what this is regarding.",
+    "t": "Vài chữ về nội dung bạn muốn hỏi."
+  },
+  "field.message.label": {
+    "en": "Message",
+    "t": "Nội dung"
+  },
+  "field.message.hint": {
+    "en": "Up to {limit} characters.",
+    "t": "Tối đa {limit} ký tự."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Bắt buộc."
+  },
+  "field.errorPrefix": {
+    "en": "Error:",
+    "t": "Lỗi:"
+  },
+  "error.name.missing": {
+    "en": "Enter your name.",
+    "t": "Hãy nhập tên của bạn."
+  },
+  "error.name.long": {
+    "en": "Your name is too long. Use {limit} characters or fewer.",
+    "t": "Tên quá dài. Hãy dùng tối đa {limit} ký tự."
+  },
+  "error.name.breaks": {
+    "en": "Your name cannot contain line breaks.",
+    "t": "Tên không được có dấu xuống dòng."
+  },
+  "error.email.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Hãy nhập địa chỉ email để thư trả lời đến được với bạn."
+  },
+  "error.email.long": {
+    "en": "That email address is too long. Use {limit} characters or fewer.",
+    "t": "Địa chỉ email này quá dài. Hãy dùng tối đa {limit} ký tự."
+  },
+  "error.email.shape": {
+    "en": "Enter a complete email address, for example name@example.com.",
+    "t": "Hãy nhập đầy đủ địa chỉ email, ví dụ ten@example.com."
+  },
+  "error.subject.missing": {
+    "en": "Enter a subject.",
+    "t": "Hãy nhập tiêu đề."
+  },
+  "error.subject.long": {
+    "en": "Your subject is too long. Use {limit} characters or fewer.",
+    "t": "Tiêu đề quá dài. Hãy dùng tối đa {limit} ký tự."
+  },
+  "error.subject.breaks": {
+    "en": "Your subject cannot contain line breaks.",
+    "t": "Tiêu đề không được có dấu xuống dòng."
+  },
+  "error.message.missing": {
+    "en": "Enter your message.",
+    "t": "Hãy nhập nội dung."
+  },
+  "error.message.long": {
+    "en": "Your message is too long. Use {limit} characters or fewer.",
+    "t": "Nội dung quá dài. Hãy dùng tối đa {limit} ký tự."
+  },
+  "captcha.label": {
+    "en": "Human check",
+    "t": "Xác minh con người"
+  },
+  "captcha.required": {
+    "en": "Confirm you are human using the checkbox below, then send again.",
+    "t": "Hãy đánh dấu ô bên dưới để xác nhận bạn là người thật, rồi gửi lại."
+  },
+  "captcha.brokenCannotSend": {
+    "en": "The human check could not load, so the form cannot send. Please email {email} instead.",
+    "t": "Không tải được phần xác minh con người, nên biểu mẫu không gửi được. Bạn hãy gửi email đến {email}."
+  },
+  "captcha.broken": {
+    "en": "The human check could not load. Please email {email} instead.",
+    "t": "Không tải được phần xác minh con người. Bạn hãy gửi email đến {email}."
+  },
+  "captcha.errorCode": {
+    "en": "(Cloudflare error {code}.)",
+    "t": "(Lỗi Cloudflare {code}.)"
+  },
+  "server.unreadable": {
+    "en": "That request could not be read.",
+    "t": "Không đọc được yêu cầu này."
+  },
+  "server.fields": {
+    "en": "Some details need fixing before this can send.",
+    "t": "Cần sửa một vài thông tin trước khi gửi."
+  },
+  "server.captchaMissing": {
+    "en": "Confirm you are human, then send again.",
+    "t": "Hãy xác nhận bạn là người thật, rồi gửi lại."
+  },
+  "server.unconfigured": {
+    "en": "The contact form is not configured yet. Please email {email} instead.",
+    "t": "Biểu mẫu liên hệ chưa được thiết lập. Bạn hãy gửi email đến {email}."
+  },
+  "server.captchaExpired": {
+    "en": "That human check expired. Confirm you are human again, then send.",
+    "t": "Phần xác minh con người đã hết hạn. Hãy xác nhận lại bạn là người thật, rồi gửi."
+  },
+  "server.captchaFailed": {
+    "en": "That human check could not be confirmed. Please try again.",
+    "t": "Không xác nhận được phần xác minh con người. Hãy thử lại."
+  },
+  "server.sendFailed": {
+    "en": "Your message could not be sent just now. Please try again in a moment.",
+    "t": "Lúc này chưa gửi được tin nhắn của bạn. Hãy thử lại sau ít phút."
+  },
+  "send.failed": {
+    "en": "Your message could not be sent. Please try again.",
+    "t": "Không gửi được tin nhắn của bạn. Hãy thử lại."
+  },
+  "send.dropped": {
+    "en": "Your message could not be sent, which usually means the connection dropped. Please try again.",
+    "t": "Không gửi được tin nhắn của bạn, thường là do mất kết nối. Hãy thử lại."
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "Biểu mẫu này có {count} lỗi"
+  },
+  "summary.notSent": {
+    "en": "This message could not be sent",
+    "t": "Không gửi được tin nhắn này"
+  },
+  "button.send": {
+    "en": "Send message",
+    "t": "Gửi tin nhắn"
+  },
+  "button.sending": {
+    "en": "Sending...",
+    "t": "Đang gửi..."
+  },
+  "status.sending": {
+    "en": "Sending your message.",
+    "t": "Đang gửi tin nhắn của bạn."
+  },
+  "sent.heading": {
+    "en": "Your message was sent",
+    "t": "Tin nhắn của bạn đã được gửi"
+  },
+  "sent.body": {
+    "en": "Thank you for writing. A reply will go to the address you gave.",
+    "t": "Cảm ơn bạn đã viết. Thư trả lời sẽ được gửi đến địa chỉ bạn đã nhập."
+  },
+  "sent.another": {
+    "en": "Send another message",
+    "t": "Gửi tin nhắn khác"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "meta.title": {
+    "en": "Report a problem",
+    "t": "Сообщить о проблеме"
+  },
+  "heading": {
+    "en": "Report a problem",
+    "t": "Сообщить о проблеме"
+  },
+  "headingApp": {
+    "en": "Report a problem with {app}",
+    "t": "Сообщить о проблеме в {app}"
+  },
+  "expired": {
+    "en": "This link has expired, or the report was already sent. To send a new one, choose Report a problem in the game again, or <contact>write through the contact form</contact>.",
+    "t": "Срок действия ссылки истёк, или отчёт уже отправлен. Чтобы отправить новый, снова выберите в игре «Сообщить о проблеме» или <contact>напишите через форму обратной связи</contact>."
+  },
+  "version": {
+    "en": "Version {version}.",
+    "t": "Версия {version}."
+  },
+  "versionCrashed": {
+    "en": "Version {version}, which closed unexpectedly the last time it ran.",
+    "t": "Версия {version}. В прошлый раз игра неожиданно закрылась."
+  },
+  "field.description.label": {
+    "en": "What happened",
+    "t": "Что случилось"
+  },
+  "field.description.hint": {
+    "en": "What did you do, and what did you expect instead?",
+    "t": "Что вы сделали и чего ожидали вместо этого?"
+  },
+  "field.description.hintCrashed": {
+    "en": "What were you doing when it closed?",
+    "t": "Что вы делали, когда игра закрылась?"
+  },
+  "field.replyTo.label": {
+    "en": "Your email address",
+    "t": "Ваш адрес электронной почты"
+  },
+  "field.replyTo.hint": {
+    "en": "Only used to reply to you.",
+    "t": "Нужен только для ответа вам."
+  },
+  "field.required": {
+    "en": "Required.",
+    "t": "Обязательное поле."
+  },
+  "logs.legend": {
+    "en": "Logs to send with the report",
+    "t": "Журналы, которые отправятся с отчётом"
+  },
+  "error.description.missing": {
+    "en": "Say what happened.",
+    "t": "Опишите, что случилось."
+  },
+  "error.description.long": {
+    "en": "Shorten what happened to {limit} characters or fewer. It is {count} now.",
+    "t": "Сократите описание до {limit} символов. Сейчас их {count}."
+  },
+  "error.replyTo.missing": {
+    "en": "Enter your email address so a reply can reach you.",
+    "t": "Введите адрес электронной почты, чтобы ответ до вас дошёл."
+  },
+  "error.replyTo.invalid": {
+    "en": "Enter an email address like name@example.com.",
+    "t": "Введите адрес электронной почты вида name@example.com."
+  },
+  "error.replyTo.undeliverable": {
+    "en": "Email cannot be delivered to that address. Check it.",
+    "t": "На этот адрес нельзя доставить почту. Проверьте его."
+  },
+  "error.tryAgain": {
+    "en": "Please try again in a moment.",
+    "t": "Попробуйте ещё раз чуть позже."
+  },
+  "error.dropped": {
+    "en": "The connection probably dropped. Please try again.",
+    "t": "Скорее всего, прервалось соединение. Попробуйте ещё раз."
+  },
+  "summary.problems#one": {
+    "en": "There is {count} problem with this report",
+    "t": "В отчёте {count} ошибка"
+  },
+  "summary.problems#few": {
+    "en": "There are {count} problems with this report",
+    "t": "В отчёте {count} ошибки"
+  },
+  "summary.problems#many": {
+    "en": "There are {count} problems with this report",
+    "t": "В отчёте {count} ошибок"
+  },
+  "summary.problems#other": {
+    "en": "There are {count} problems with this report",
+    "t": "В отчёте {count} ошибки"
+  },
+  "summary.notSent": {
+    "en": "This report could not be sent",
+    "t": "Не удалось отправить отчёт"
+  },
+  "button.send": {
+    "en": "Send report",
+    "t": "Отправить отчёт"
+  },
+  "status.sending": {
+    "en": "Sending your report.",
+    "t": "Отчёт отправляется."
+  },
+  "sent.heading": {
+    "en": "Your report was sent",
+    "t": "Отчёт отправлен"
+  },
+  "sent.body": {
+    "en": "Any reply will go to {address}. You can close this tab.",
+    "t": "Ответ, если он будет, придёт на {address}. Эту вкладку можно закрыть."
+  }
+}

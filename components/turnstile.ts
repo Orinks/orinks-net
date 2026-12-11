@@ -10,6 +10,8 @@ export type TurnstileApi = {
       callback: (token: string) => void;
       "error-callback": (code?: string) => void;
       "expired-callback": () => void;
+      /** The widget's language, such as `es-es`; Turnstile follows the browser when it is left out. */
+      language?: string;
       sitekey: string;
       size: "compact" | "flexible" | "normal";
     },
