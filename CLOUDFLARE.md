@@ -116,6 +116,19 @@ reads it for `robots.txt` and the visit counter. `VERCEL_GIT_COMMIT_REF` does
 not exist on Workers, so `VISITOR_COUNTER_ENV` is set explicitly. The Convex
 deploy key stays a CI secret; it is never a Worker value.
 
+## Workers AI (`AI`)
+
+Both Workers carry a Workers AI binding named `AI`. It is for The Mile
+Marker's writers. Only `POST /api/freight-fate/news/write` uses it, and that
+endpoint answers only requests signed with `GAMES_SERVER_SECRET`
+(`lib/freight-fate-paper-writer-sign.ts`). The preview Worker has no secret,
+so its endpoint answers 503.
+
+Local and test runs must never call the model. Workers AI has no local copy:
+a call from `vite dev` or a test would run on Cloudflare and use the real
+account's daily allowance. The binding is declared without `dev.remote`, so a
+local call fails instead, and the tests pass a fake binding.
+
 ## Code changes needed for Workers
 
 - `vite.config.ts`, `cloudflare.config.ts` (new): the vinext and Cloudflare
