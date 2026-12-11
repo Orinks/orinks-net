@@ -306,3 +306,64 @@ describe("POST /api/problem-reports/<code>", () => {
     expect((await send(submit({ description: "x", reply_to: "me@example.com", omit: [] }), code)).status).toBe(404);
   });
 });
+
+describe("translated problem reports", () => {
+  it("puts the English above the player's own words and leaves the logs alone", async () => {
+    const seen: string[] = [];
+    const d = deps({
+      translate: async (description) => {
+        seen.push(description);
+        return { kind: "translated", language: "Russian", subject: "", message: "The dock menu is empty." };
+      },
+    });
+    const response = await createHandler(d)(post({ ...report, description: "Меню погрузки пустое." }));
+    expect(response.status).toBe(202);
+    expect(seen).toEqual(["Меню погрузки пустое."]);
+    const mail = d.sent[0];
+    expect(mail.subject).toBe("[Freight Fate 1.9.6] The dock menu is empty.");
+    expect(mail.text).toBe(
+      [
+        "Translated from Russian by AI. The original follows the translation.",
+        "",
+        "What happened:",
+        "The dock menu is empty.",
+        "",
+        "Original, in Russian:",
+        "Меню погрузки пустое.",
+        "",
+        "App: Freight Fate 1.9.6",
+        "System: windows x86_64",
+        "Crashed on its last run: no",
+        "Reply to: driver@example.com",
+        "",
+      ].join("\n"),
+    );
+    expect(mail.attachments).toEqual([
+      { filename: "session.log", content: Buffer.from("12:00 INFO started\n").toString("base64") },
+    ]);
+  });
+
+  it("sends an English report as before, and an untranslated one with a note", async () => {
+    const plain = deps();
+    await createHandler(plain)(post(report));
+    const english = deps({ translate: async () => ({ kind: "english" }) });
+    await createHandler(english)(post(report));
+    expect(english.sent[0]).toEqual(plain.sent[0]);
+
+    const failed = deps({ translate: async () => ({ kind: "unavailable" }) });
+    await createHandler(failed)(post(report));
+    expect(failed.sent[0].subject).toBe(plain.sent[0].subject);
+    expect(failed.sent[0].text).toBe(
+      `The AI translation was not available, so this is the report as it was sent.\n\n${plain.sent[0].text}`,
+    );
+  });
+
+  it("still emails the report when the translator throws", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    const d = deps({ translate: async () => { throw new Error("boom"); } });
+    const response = await createHandler(d)(post(report));
+    expect(response.status).toBe(202);
+    expect(d.sent[0].text).toContain("The dock menu is empty.");
+    vi.restoreAllMocks();
+  });
+});

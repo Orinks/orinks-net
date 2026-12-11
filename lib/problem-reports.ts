@@ -8,6 +8,8 @@
  * dependency-free so the route and its tests share one set of rules.
  */
 
+import type { Translation } from "@/lib/message-translate";
+
 /** The games whose reports are taken, by the name they send, lowercased. */
 export const REPORT_APPS: readonly string[] = ["freight fate", "wicket's", "hello hearken"];
 
@@ -252,24 +254,46 @@ export function takesApp(app: string): boolean {
 /**
  * The subject line: `[Freight Fate 1.9.6] crash: The window closed`, or
  * `[Wicket's 1.6.0, Tightrope] The rope swayed` when the report says where
- * the player was.
+ * the player was. A translated report's summary is the English.
  */
-export function subjectOf(report: ProblemReport): string {
-  const first = report.description.split("\n").map((l) => l.trim()).find((l) => l !== "") ?? "";
+export function subjectOf(report: ProblemReport, translation?: Translation): string {
+  const description = translation?.kind === "translated" ? translation.message : report.description;
+  const first = description.split("\n").map((l) => l.trim()).find((l) => l !== "") ?? "";
   const summary = [...first].slice(0, 80).join("");
   const headline = report.details?.[0]?.value;
   const where = headline ? `, ${headline}` : "";
   return `[${report.app} ${report.version}${where}] ${report.crashed ? "crash: " : ""}${summary}`;
 }
 
+/** The line above a report whose translation did not come back. */
+export const REPORT_TRANSLATION_UNAVAILABLE_NOTICE =
+  "The AI translation was not available, so this is the report as it was sent.";
+
 /**
  * The email body: what the player wrote, under a heading so it reads as the
  * report and not as a repeat of the subject, then the game and system details.
+ * A translated report gives the English first and the player's own words
+ * below it; the logs and details are never translated.
  */
-export function bodyOf(report: ProblemReport): string {
+export function bodyOf(report: ProblemReport, translation?: Translation): string {
+  const written =
+    translation?.kind === "translated"
+      ? [
+          `Translated from ${translation.language} by AI. The original follows the translation.`,
+          "",
+          "What happened:",
+          translation.message.trim(),
+          "",
+          `Original, in ${translation.language}:`,
+          report.description.trim(),
+        ]
+      : [
+          ...(translation?.kind === "unavailable" ? [REPORT_TRANSLATION_UNAVAILABLE_NOTICE, ""] : []),
+          "What happened:",
+          report.description.trim(),
+        ];
   const lines = [
-    "What happened:",
-    report.description.trim(),
+    ...written,
     "",
     `App: ${report.app} ${report.version}${report.commit ? ` (commit ${report.commit})` : ""}`,
     ...(report.details ?? []).map((d) => `${d.name}: ${d.value}`),
@@ -288,10 +312,10 @@ export type Email = {
 };
 
 /** The email for `report`, its logs attached as text files (Base64 for Resend). */
-export function composeEmail(report: ProblemReport): Email {
+export function composeEmail(report: ProblemReport, translation?: Translation): Email {
   return {
-    subject: subjectOf(report),
-    text: bodyOf(report),
+    subject: subjectOf(report, translation),
+    text: bodyOf(report, translation),
     ...(report.reply_to ? { reply_to: report.reply_to } : {}),
     attachments: report.attachments.map((a) => ({
       filename: a.name,

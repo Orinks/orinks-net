@@ -3,6 +3,7 @@ import { gunzipSync } from "node:zlib";
 import { anyApi } from "convex/server";
 import { clientIp } from "@/lib/client-ip";
 import { getConvexClient } from "@/lib/convex";
+import { translateMessage, workersAiBinding, type Translation } from "@/lib/message-translate";
 import { gamesServerSecret } from "@/lib/games/stores";
 import {
   composeEmail,
@@ -56,6 +57,12 @@ export type Deps = {
   read(code: string): Promise<StoredDraft | null>;
   /** Drops the draft once its report was emailed. */
   discard(code: string): Promise<void>;
+  /**
+   * What the player wrote, in English when it was written in another
+   * language; undefined where there is no model. Leave it out and reports
+   * go out as written.
+   */
+  translate?(description: string): Promise<Translation | undefined>;
 };
 
 /**
@@ -154,6 +161,12 @@ async function discardOnConvex(code: string): Promise<void> {
   await d.client.mutation(anyApi.problemReports.discard, { secret: d.secret, code });
 }
 
+/** Workers AI on Cloudflare; off Workers there is no model and nothing changes. */
+async function translateOnWorkers(description: string): Promise<Translation | undefined> {
+  const ai = await workersAiBinding();
+  return ai ? translateMessage(ai, { subject: "", message: description }) : undefined;
+}
+
 export const liveDeps: Deps = {
   allow: convexOrMemoryLimiter(),
   takesMail: mxTakesMail,
@@ -169,6 +182,7 @@ export const liveDeps: Deps = {
   stage: stageOnConvex,
   read: readFromConvex,
   discard: discardOnConvex,
+  translate: translateOnWorkers,
 };
 
 function refuse(status: number, error: string) {
@@ -268,7 +282,15 @@ async function deliver(deps: Deps, report: ProblemReport, env: { from: string; t
       return refuse(422, "the reply address's domain does not take email");
     }
   }
-  const mail = composeEmail(report);
+  // The logs and attached files are never translated, only the player's words.
+  let translation: Translation | undefined;
+  try {
+    translation = deps.translate ? await deps.translate(report.description) : undefined;
+  } catch (error) {
+    console.error("Problem reports: the translation failed", error);
+    translation = { kind: "unavailable" };
+  }
+  const mail = composeEmail(report, translation);
   let response: Response;
   try {
     response = await deps.sendMail({
