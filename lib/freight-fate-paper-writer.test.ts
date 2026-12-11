@@ -485,20 +485,24 @@ describe("parseWriterText", () => {
     expect(parseWriterText(raw)).toEqual(["Troopers wrote 23 citations this week.", "The brake pedal's the wide one."]);
   });
 
-  it("keeps a first line that is not a byline", () => {
-    expect(parseWriterText("Bystanders were few.")).toEqual(["Bystanders were few."]);
-    expect(parseWriterText("By Friday the rain had moved east.\n\nTroopers wrote 23 citations.")).toEqual([
-      "By Friday the rain had moved east.",
-      "Troopers wrote 23 citations.",
-    ]);
-    expect(parseWriterText("By December 6 the roads were dry.")).toEqual(["By December 6 the roads were dry."]);
-    expect(parseWriterText("By Ruth Calloway. Troopers wrote citations.")).toEqual([
-      "By Ruth Calloway. Troopers wrote citations.",
-    ]);
+  it("drops a writer's byline, with or without a title or a period", () => {
+    for (const byline of ["By Ruth Calloway", "By Ruth Calloway.", "By Ruth Calloway, editor", "By Gus Bracken, the Blotter."]) {
+      expect(parseWriterText(`${byline}\nTroopers wrote 23 citations.`)).toEqual(["Troopers wrote 23 citations."]);
+    }
   });
 
-  it("drops a byline with a title", () => {
-    expect(parseWriterText("By Ruth Calloway, editor\nTroopers wrote 23 citations.")).toEqual(["Troopers wrote 23 citations."]);
+  it("keeps a first line that is not a byline", () => {
+    for (const line of [
+      "By noon it rained.",
+      "By Ruth's count it rained.",
+      "By Friday the rain had moved east.",
+      "By Ruth Calloway. Troopers wrote citations.",
+      "By Ruth Calloway, the Blotter",
+      "By Somebody Else",
+      "Bystanders were few.",
+    ]) {
+      expect(parseWriterText(`${line}\n\nTroopers wrote 23 citations.`)).toEqual([line, "Troopers wrote 23 citations."]);
+    }
   });
 });
 

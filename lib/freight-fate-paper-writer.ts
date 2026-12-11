@@ -267,20 +267,22 @@ function straightQuotes(value: string): string {
 }
 
 /**
- * A byline: "By " and at most six words, no digit, and no sentence after it.
- * "By Friday the rain had moved east." is a real opening and stays.
+ * A byline: "By " and a writer's name from the writers file, then at most a
+ * comma and that writer's title, and a period. "By noon it rained." stays.
  */
-function isByline(line: string): boolean {
-  const trimmed = line.trim();
-  if (!trimmed.startsWith("By ")) return false;
-  if (trimmed.split(/\s+/).length > 6 || /\d/.test(trimmed)) return false;
-  return !/[.?!]["']?\s+\S/.test(trimmed);
+function isByline(line: string, writers: PaperWriters): boolean {
+  const trimmed = line.trim().replace(/\.$/, "");
+  return Object.values(writers.writers).some((w) => {
+    const name = `By ${w.name}`;
+    if (trimmed === name) return true;
+    return trimmed.toLowerCase() === `${name}, ${w.title}`.toLowerCase();
+  });
 }
 
 /** The model's answer as paragraphs. */
-export function parseWriterText(raw: string): string[] {
+export function parseWriterText(raw: string, writers: PaperWriters = PAPER_WRITERS): string[] {
   const lines = raw.trim().replace(/[‘’ʼ]/g, "'").split(/\r?\n/);
-  if (lines.length > 0 && isByline(lines[0])) lines.shift();
+  if (lines.length > 0 && isByline(lines[0], writers)) lines.shift();
   return lines
     .join("\n")
     .split(/\n\s*\n/)
