@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "Conectar un juego"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "Conectar un juego"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "Escribe el código que dice tu juego para conectarlo a tu cuenta de orinks.net."
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "No se pueden conectar juegos"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "Vuelve a intentarlo más tarde."
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "No reconocemos ese código o ya caducó. Los códigos duran diez minutos. Vuelve a empezar la conexión en el juego para oír un código nuevo."
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Inicia sesión primero y vuelve a escribir el código."
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "Elige un nombre de jugador y vuelve a escribir el código."
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Demasiados intentos. Espera un minuto y vuelve a intentarlo."
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Algo salió mal. Vuelve a intentarlo en un momento."
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "Escribe un nombre de jugador de 3 a 48 caracteres."
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "El nombre de jugador debe tener al menos tres letras."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "Ese nombre no está permitido. Elige otro."
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "Ese nombre de jugador ya está en uso. Elige otro."
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "Conectando…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "Crear jugador y conectar"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "Conectar"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "{game} conectado"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "Juego conectado"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "Ya puedes volver a {game}."
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "Ya puedes volver al juego."
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "Elige un nombre de jugador"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "Comprueba tu código"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "Escribe tu código"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "Tu juego envió {code}."
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "Código"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "Ocho letras y números, por ejemplo WKQR-3468. El guion es opcional y da igual si usas mayúsculas o minúsculas."
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "Nombre de jugador"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "De 3 a 48 caracteres, con al menos tres letras. Los juegos pueden mostrarlo a otros jugadores."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Cargando tu cuenta…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "Tienes que iniciar sesión."
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "Comprobando tu cuenta…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Inicia sesión para continuar"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "Conexión del juego"
+  }
+}

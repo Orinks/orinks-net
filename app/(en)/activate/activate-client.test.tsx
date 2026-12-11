@@ -629,7 +629,7 @@ describe("ActivateClient — three-field shape (needsDriver)", () => {
     render(<ActivateClient claim={claim} initialCode="WKQR-3468" needsDriver prefillName="" />);
     expect(screen.queryByRole("checkbox")).toBeNull();
     // The hint text legitimately mentions profile sharing (reused verbatim
-    // from NAME_HINT_SUFFIX, per requirement 11) -- what must not exist is
+    // from the name.hint message, per requirement 11) -- what must not exist is
     // the setup page's own checkbox and its "Profile sharing" legend.
     expect(document.querySelector("legend")).toBeNull();
     expect(document.querySelector("fieldset")).toBeNull();

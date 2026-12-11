@@ -6,19 +6,21 @@ import { ConvexError } from "convex/values";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AccountControls } from "@/components/AccountControls";
+import { useClientT } from "@/components/i18n/ClientMessages";
+import { usePageT } from "@/components/i18n/PageMessages";
 import { Section } from "@/components/Section";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import {
-  NAME_HINT_PREFIX,
-  NAME_HINT_SUFFIX,
   NAME_RULES_HREF,
-  NAME_RULES_LINK_TEXT,
   TAKEN_ERROR,
   nameRejectionForReason,
   validateDriverName,
   type NameError,
 } from "@/lib/freight-fate-driver-name";
+import { formatMessage, type MessageValues } from "@/lib/i18n/format";
+import { localeHref } from "@/lib/i18n/pages";
+import english from "@/messages/en/online.json";
 
 export function shouldAnnounceDriverReady(alreadyAnnounced: boolean, driver: unknown | undefined) {
   return !alreadyAnnounced && driver !== undefined;
@@ -31,19 +33,33 @@ type DriverVisibility = "public" | "unlisted" | "private";
 // values are copied here. Reused verbatim everywhere the page used to point
 // at the removed copy-paste panel, so the instruction reads the same way
 // every time (a screen reader user should not have to re-parse a reworded
-// synonym for the same step) -- which is why this is one function and not a
-// sentence each call site assembles for itself.
+// synonym for the same step) -- which is why every sentence that carries it
+// is filled in here. Each is a whole sentence in messages/en/online.json,
+// since word order differs by language.
 //
 // Only the activate address varies by deployment. The quoted words are the
 // game's OWN menu item, and that item is the literal "Set up this computer
 // with orinks.net" in every build, including ones pointed at a preview --
 // interpolating the host there would name a menu item that does not exist,
-// which is unfindable for someone arrowing the menu by its spoken label.
-export function connectInstructions(activateHost: string) {
-  return (
-    'open Freight Fate, choose "Set up this computer with orinks.net," and ' +
-    `enter the code it gives you at ${activateHost}/activate`
-  );
+// which is unfindable for someone arrowing the menu by its spoken label. On
+// a translated page it is the game's own translation of that item
+// (`menuItem`, from the game's lang/<code>.po).
+type OnlineKey = keyof typeof english;
+type OnlineT = (key: OnlineKey, values?: MessageValues) => string;
+type ConnectSentence =
+  | "setup.addComputer"
+  | "setup.createIntro"
+  | "setup.createdSharingOn"
+  | "setup.createdSharingOff"
+  | "setup.rotatedAll";
+const englishT: OnlineT = (key, values) => formatMessage(english[key], values, "en");
+
+export function connectInstructions(
+  activateHost: string,
+  sentence: ConnectSentence = "setup.addComputer",
+  t: OnlineT = englishT,
+) {
+  return t(sentence, { host: activateHost, menuItem: t("menuItem") });
 }
 
 // What the server render and the first client render both say, so hydration
@@ -91,10 +107,11 @@ function useAnnouncer() {
 }
 
 export function FreightFateSetupClient() {
+  const t = usePageT("online", english);
   const { isLoaded, isSignedIn } = useUser();
   const setupRef = useRef<HTMLDivElement>(null);
   const previousSignedIn = useRef(isSignedIn);
-  const accountStatus = !isLoaded ? "Loading your account…" : isSignedIn ? "" : "Sign in required.";
+  const accountStatus = !isLoaded ? t("account.loading") : isSignedIn ? "" : t("account.signInRequired");
 
   useEffect(() => {
     const justSignedIn = isSignedIn === true && previousSignedIn.current === false;
@@ -106,19 +123,18 @@ export function FreightFateSetupClient() {
   return <>
     <div aria-atomic="true" className="sr-only" role="status">{accountStatus}</div>
     {!isLoaded ? (
-      <Section title="Your driver">
-        <p>Loading your account…</p>
+      <Section title={t("setup.yourDriver")}>
+        <p>{t("account.loading")}</p>
       </Section>
     ) : !isSignedIn ? (
-      <Section title="Sign in to continue">
+      <Section title={t("account.signInTitle")}>
         <p>
-          Freight Fate drivers are linked to orinks.net accounts. Sign in — or create an account — to
-          set up your driver identity, then connect Freight Fate to it from the game.
+          {t("setup.signInBody")}
         </p>
         <AccountControls />
       </Section>
     ) : (
-      <div aria-label="Freight Fate driver setup" ref={setupRef} role="region" tabIndex={-1}>
+      <div aria-label={t("setup.regionLabel")} ref={setupRef} role="region" tabIndex={-1}>
         <DriverSetup />
       </div>
     )}
@@ -128,8 +144,8 @@ export function FreightFateSetupClient() {
 // Owner-facing dates on the computer list. Absolute dates ("July 13, 2026")
 // read consistently under a screen reader on a later visit; relative ones
 // ("2 days ago") go stale as static text.
-function computerDate(ms: number) {
-  return new Date(ms).toLocaleDateString("en-US", {
+function computerDate(ms: number, lang: string) {
+  return new Date(ms).toLocaleDateString(lang, {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -147,6 +163,9 @@ type ComputerRow = {
 };
 
 function DriverSetup() {
+  const t = usePageT("online", english);
+  const shellT = useClientT();
+  const nameMessage = (rejection: NameError) => t(`name.${rejection.kind}` as const);
   const { user } = useUser();
   const myDriver = useQuery(api.freightFate.getMyDriver, {});
   const myComputers = useQuery(api.freightFate.getMyComputers, {});
@@ -176,7 +195,7 @@ function DriverSetup() {
   useEffect(() => {
     setActivateHost(window.location.host);
   }, []);
-  const connectHelp = connectInstructions(activateHost);
+  const connect = (sentence: ConnectSentence) => connectInstructions(activateHost, sentence, t);
   const driverReadyAnnounced = useRef(false);
   // Set right before a provision call that mints a brand-new driver (never
   // for an edit of an existing one). The reactive getMyDriver query lags the
@@ -207,19 +226,19 @@ function DriverSetup() {
     const onOutsidePress = (event: PointerEvent) => {
       if (!armedButton || !armedButton.contains(event.target as Node)) {
         setArmedId(null);
-        announcePolite(`Sign out of ${armedLabelRef.current} canceled.`);
+        announcePolite(t("setup.signOutCanceled", { computer: armedLabelRef.current }));
       }
     };
     document.addEventListener("pointerdown", onOutsidePress);
     return () => document.removeEventListener("pointerdown", onOutsidePress);
-  }, [armedId, announcePolite]);
+  }, [armedId, announcePolite, t]);
 
   useEffect(() => {
     if (shouldAnnounceDriverReady(driverReadyAnnounced.current, myDriver)) {
       driverReadyAnnounced.current = true;
-      announcePolite("Driver settings ready.");
+      announcePolite(t("setup.driverReady"));
     }
-  }, [announcePolite, myDriver]);
+  }, [announcePolite, myDriver, t]);
 
   const nameRef = useRef<HTMLInputElement>(null);
 
@@ -265,7 +284,7 @@ function DriverSetup() {
     function showNameError(rejection: NameError) {
       setNameError(rejection);
       if (document.activeElement === nameRef.current) {
-        announceError(rejection.message);
+        announceError(nameMessage(rejection));
       } else {
         requestAnimationFrame(() => nameRef.current?.focus());
       }
@@ -284,7 +303,7 @@ function DriverSetup() {
     setNameError(null);
     setSaveError("");
     setPendingAction("save");
-    announcePolite(editing ? "Saving changes." : "Setting up your driver.");
+    announcePolite(editing ? t("setup.saving") : t("setup.settingUp"));
 
     try {
       await provision({
@@ -306,13 +325,9 @@ function DriverSetup() {
       // sighted reviewer would never notice.
       if (!editing) {
         justCreatedDriverRef.current = true;
-        announcePolite(
-          `Driver ready. Profile sharing is ${profileSharing ? "on" : "off"}. To connect Freight Fate, ${connectHelp}.`,
-        );
+        announcePolite(connect(profileSharing ? "setup.createdSharingOn" : "setup.createdSharingOff"));
       } else {
-        announcePolite(
-          `Changes saved. Profile sharing is ${profileSharing ? "on" : "off"}.`,
-        );
+        announcePolite(profileSharing ? t("setup.savedSharingOn") : t("setup.savedSharingOff"));
       }
     } catch (error) {
       // A name rejection (taken or moderated) is field feedback, not a save
@@ -325,7 +340,7 @@ function DriverSetup() {
         setProfileSharing(myDriver?.sharingEnabled === true);
         setProfileVisibility(myDriver?.visibility ?? "private");
         setSharingControlDirty(false);
-        const message = "Save failed. Your changes were not applied. Please try again.";
+        const message = t("setup.saveFailed");
         setSaveError(message);
         announceError(message);
       }
@@ -340,7 +355,7 @@ function DriverSetup() {
   // node swapped), the second executes. Blur and Escape disarm audibly.
   function disarm(spokenLabel: string) {
     setArmedId(null);
-    announcePolite(`Sign out of ${spokenLabel} canceled.`);
+    announcePolite(t("setup.signOutCanceled", { computer: spokenLabel }));
   }
 
   function armedBlur(id: string, spokenLabel: string) {
@@ -363,14 +378,14 @@ function DriverSetup() {
     }
     if (armedId !== "rotate-all") {
       setArmedId("rotate-all");
-      armedLabelRef.current = "every computer";
-      announcePolite("Press again to confirm signing out every computer.");
+      armedLabelRef.current = t("setup.everyComputer");
+      announcePolite(t("setup.confirmRotateAll"));
       return;
     }
     setArmedId(null);
     setRotateError("");
     setPendingAction("rotate");
-    announcePolite("Signing out all computers.");
+    announcePolite(t("setup.rotatingAll"));
     try {
       // Revokes every token this driver has -- device rows and the legacy
       // single token alike -- and issues none in their place. The driver is
@@ -383,11 +398,9 @@ function DriverSetup() {
         rotateToken: true,
         now: Date.now(),
       });
-      announcePolite(
-        `Done. Every computer is signed out. Each one needs activating again: ${connectHelp}.`,
-      );
+      announcePolite(connect("setup.rotatedAll"));
     } catch {
-      const message = "Signing out all computers failed. Nothing changed. Please try again.";
+      const message = t("setup.rotateAllFailed");
       setRotateError(message);
       announceError(message);
     } finally {
@@ -396,7 +409,7 @@ function DriverSetup() {
   }
 
   async function handleSignOut(row: ComputerRow, rows: ComputerRow[]) {
-    const spokenLabel = row.legacy ? "the original token" : row.label;
+    const spokenLabel = row.legacy ? t("setup.originalToken") : row.label;
     if (signingOutId === row.id) {
       return;
     }
@@ -406,11 +419,11 @@ function DriverSetup() {
     if (armedId !== row.id) {
       setArmedId(row.id);
       armedLabelRef.current = spokenLabel;
-      announcePolite(`Press again to confirm signing out ${spokenLabel}.`);
+      announcePolite(t("setup.confirmSignOut", { computer: spokenLabel }));
       return;
     }
     if (signingOutId !== null) {
-      announcePolite("Still signing out another computer. Try again in a moment.");
+      announcePolite(t("setup.stillSigningOut"));
       return;
     }
     // Pick the focus target before the row unmounts: the next row's button,
@@ -426,9 +439,7 @@ function DriverSetup() {
         now: Date.now(),
       });
       announcePolite(
-        row.legacy
-          ? "Original token signed out. Any computer still using it will need a new token."
-          : `${row.label} signed out. That computer will need a new token to post again.`,
+        row.legacy ? t("setup.legacySignedOut") : t("setup.computerSignedOut", { computer: row.label }),
       );
       if (neighbor) {
         rowButtonRefs.current.get(neighbor.id)?.focus();
@@ -436,11 +447,16 @@ function DriverSetup() {
         computersHeadingRef.current?.focus();
       }
     } catch {
-      announceError(`Signing out ${spokenLabel} failed. Nothing changed. Please try again.`);
+      announceError(t("setup.signOutFailed", { computer: spokenLabel }));
     } finally {
       setSigningOutId(null);
     }
   }
+
+  // The driver profile may not exist in the page's language yet; then the
+  // link goes to the English page and says so, like every such link.
+  const profileLink = localeHref(t.locale, `/freight-fate/drivers/${myDriver?.driverId ?? ""}`);
+  const profileLabel = myDriver?.visibility === "unlisted" ? t("setup.viewUnlisted") : t("setup.viewPublic");
 
   const nameDescribedBy =
     [nameError ? "displayName-error" : null, "displayName-hint"].filter(Boolean).join(" ") ||
@@ -454,6 +470,7 @@ function DriverSetup() {
     // Passed in, not computed here: this function must stay hook-free (see
     // the call site), and the host it depends on lives in DriverSetup state.
     connectHelp: string;
+    lang: string;
     myComputers: MyComputers;
     onArmedBlur: (id: string, spokenLabel: string) => void;
     onArmedKeyDown: (event: React.KeyboardEvent, id: string, spokenLabel: string) => void;
@@ -481,7 +498,7 @@ function DriverSetup() {
               ? [
                   {
                     id: "legacy",
-                    label: "Original token (from before this computer list)",
+                    label: t("setup.legacyLabel"),
                     createdAt: null,
                     lastUsedAt: null,
                     legacy: true,
@@ -498,23 +515,22 @@ function DriverSetup() {
           ref={props.computersHeadingRef}
           tabIndex={-1}
         >
-          Your computers
+          {t("setup.computersTitle")}
         </h3>
         <p className="text-sm text-slate-700">
-          Each computer you play on gets its own token. Connecting a new one never signs out the
-          others, so your desktop keeps working when you set up a laptop.
+          {t("setup.computersIntro")}
         </p>
 
         {computers === undefined ? (
-          <p className="text-slate-700">Loading your computers…</p>
+          <p className="text-slate-700">{t("setup.loadingComputers")}</p>
         ) : rows.length === 0 ? (
-          <p className="text-slate-700">No computers are connected yet.</p>
+          <p className="text-slate-700">{t("setup.noComputers")}</p>
         ) : (
           // Tailwind's list-style reset strips list semantics in some
           // readers; the explicit role keeps "list, N items" announced.
           <ul className="space-y-3" role="list">
             {rows.map((row) => {
-              const spokenLabel = row.legacy ? "the original token" : row.label;
+              const spokenLabel = row.legacy ? t("setup.originalToken") : row.label;
               const armed = props.armedId === row.id;
               const busy = props.signingOutId === row.id;
               return (
@@ -525,22 +541,24 @@ function DriverSetup() {
                   <div>
                     <span className="font-semibold text-ink">{row.label}</span>
                     <p className="text-sm text-slate-600">
-                      {row.createdAt !== null ? `Added ${computerDate(row.createdAt)}. ` : ""}
+                      {row.createdAt !== null
+                        ? `${t("setup.added", { date: computerDate(row.createdAt, props.lang) })} `
+                        : ""}
                       {row.legacy
-                        ? "Still works anywhere it was pasted; sign it out once every computer has its own token."
+                        ? t("setup.legacyNote")
                         : row.lastUsedAt !== null
-                          ? `Last played ${computerDate(row.lastUsedAt)}.`
-                          : "Not used yet."}
+                          ? t("setup.lastPlayed", { date: computerDate(row.lastUsedAt, props.lang) })
+                          : t("setup.notUsed")}
                     </p>
                   </div>
                   <button
                     aria-disabled={busy || undefined}
                     aria-label={
                       busy
-                        ? `Signing out ${spokenLabel}`
+                        ? t("setup.signingOutLabel", { computer: spokenLabel })
                         : armed
-                          ? `Confirm sign out of ${spokenLabel}`
-                          : `Sign out ${spokenLabel}`
+                          ? t("setup.confirmSignOutLabel", { computer: spokenLabel })
+                          : t("setup.signOutLabel", { computer: spokenLabel })
                     }
                     className={`shrink-0 rounded border border-line px-4 py-2 font-semibold text-ink hover:bg-slate-50 aria-disabled:cursor-not-allowed aria-disabled:opacity-60 ${focusRing}`}
                     disabled={busy}
@@ -552,7 +570,11 @@ function DriverSetup() {
                     }}
                     type="button"
                   >
-                    {busy ? "Signing out…" : armed ? "Confirm sign out" : "Sign out"}
+                    {busy
+                      ? t("setup.signingOut")
+                      : armed
+                        ? t("setup.confirmSignOutButton")
+                        : t("setup.signOutButton")}
                   </button>
                 </li>
               );
@@ -561,22 +583,21 @@ function DriverSetup() {
         )}
 
         <p className="text-sm text-slate-700">
-          To add a computer, {props.connectHelp}.
+          {props.connectHelp}
         </p>
 
         <div className="space-y-2 border-t border-line pt-3">
           <p className="text-sm text-slate-600">
-            If a token may have leaked, sign out everything at once: every computer stops posting,
-            and each one — including this one — will need activating again.
+            {t("setup.rotateHelp")}
           </p>
           <button
             aria-describedby={props.rotateError ? "rotate-token-error" : undefined}
             aria-disabled={props.actionsPending || undefined}
             className={`rounded border border-line px-4 py-2 font-semibold text-ink hover:bg-slate-50 aria-disabled:cursor-not-allowed aria-disabled:opacity-60 ${focusRing}`}
             disabled={props.actionsPending}
-            onBlur={() => props.onArmedBlur("rotate-all", "every computer")}
+            onBlur={() => props.onArmedBlur("rotate-all", t("setup.everyComputer"))}
             onClick={props.onRotateAll}
-            onKeyDown={(event) => props.onArmedKeyDown(event, "rotate-all", "every computer")}
+            onKeyDown={(event) => props.onArmedKeyDown(event, "rotate-all", t("setup.everyComputer"))}
             ref={(element) => {
               // Registered under its armed id so the outside-press disarm
               // can tell presses on this button from presses elsewhere.
@@ -585,10 +606,10 @@ function DriverSetup() {
             type="button"
           >
             {props.rotatePending
-              ? "Signing out…"
+              ? t("setup.signingOut")
               : props.armedId === "rotate-all"
-                ? "Confirm: sign out all computers"
-                : "Sign out all computers"}
+                ? t("setup.rotateConfirmButton")
+                : t("setup.rotateButton")}
           </button>
           {props.rotateError ? (
             <p className="text-sm text-red-700" id="rotate-token-error">
@@ -611,15 +632,14 @@ function DriverSetup() {
       </div>
 
       {myDriver === undefined ? (
-        <Section title="Your driver">
-          <p>Loading your driver…</p>
+        <Section title={t("setup.yourDriver")}>
+          <p>{t("setup.loadingDriver")}</p>
         </Section>
       ) : (
-        <Section title={myDriver ? "Your driver" : "Set up your driver"}>
+        <Section title={myDriver ? t("setup.yourDriver") : t("setup.setUpDriver")}>
           {myDriver?.needsRename ? (
             <p className="max-w-xl rounded border border-red-300 bg-red-50 p-4 text-slate-800">
-              A moderator reset your driver name because it broke the driver naming rules. Choose a
-              new name below and save your changes.
+              {t("setup.renameNotice")}
             </p>
           ) : null}
           <form
@@ -628,15 +648,13 @@ function DriverSetup() {
             onSubmit={handleSubmit}
           >
             <p className="text-slate-800">
-              {myDriver
-                ? "Update your driver name or profile sharing. Tokens for each of your computers are managed below."
-                : `Create your driver identity. Then, to connect Freight Fate to it, ${connectHelp}.`}
+              {myDriver ? t("setup.editIntro") : connect("setup.createIntro")}
             </p>
-            <p className="text-sm text-slate-600">Fields marked with * are required.</p>
+            <p className="text-sm text-slate-600">{t("setup.required")}</p>
 
             <div className="space-y-2">
               <label className="block font-semibold text-ink" htmlFor="displayName">
-                Driver name{" "}
+                {t("name.label")}{" "}
                 <span aria-hidden="true" className="text-red-700">
                   *
                 </span>
@@ -664,20 +682,22 @@ function DriverSetup() {
               {nameError ? (
                 <p className="text-sm text-red-700" id="displayName-error">
                   <span aria-hidden="true">⚠ </span>
-                  {nameError.message}
+                  {nameMessage(nameError)}
                 </p>
               ) : null}
               <p className="text-sm text-slate-600" id="displayName-hint">
-                {NAME_HINT_PREFIX}{" "}
-                <Link className={focusRing} href={NAME_RULES_HREF}>
-                  {NAME_RULES_LINK_TEXT}
-                </Link>
-                {NAME_HINT_SUFFIX}
+                {t.rich("name.hint", {
+                  rules: (chunks) => (
+                    <Link className={focusRing} href={localeHref(t.locale, NAME_RULES_HREF).href}>
+                      {chunks}
+                    </Link>
+                  ),
+                })}
               </p>
             </div>
 
             <fieldset className="space-y-4 rounded border border-line-strong p-4">
-              <legend className="px-1 font-semibold text-ink">Profile sharing</legend>
+              <legend className="px-1 font-semibold text-ink">{t("setup.sharingLegend")}</legend>
               <div className="space-y-2">
                 <div className="flex items-start gap-3">
                   <input
@@ -696,14 +716,15 @@ function DriverSetup() {
                     type="checkbox"
                   />
                   <label className="font-semibold text-ink" htmlFor="profileSharing">
-                    Profile sharing
+                    {t("setup.sharingLabel")}
                   </label>
                 </div>
                 <p className="text-sm text-slate-700" id="profile-sharing-help">
-                  Shows your driver profile, board status, road-journal posts, and achievements on
-                  orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes
-                  them from public pages. {" "}
-                  <Link href="/freight-fate/online/privacy">Profile sharing and Cloud Backup details</Link>.
+                  {t("setup.sharingHelp")}{" "}
+                  <Link href={localeHref(t.locale, "/freight-fate/online/privacy").href}>
+                    {t("setup.sharingDetailsLink")}
+                  </Link>
+                  .
                 </p>
               </div>
             </fieldset>
@@ -716,11 +737,11 @@ function DriverSetup() {
             >
               {pendingAction === "save"
                 ? myDriver
-                  ? "Saving…"
-                  : "Setting up…"
+                  ? t("setup.savingButton")
+                  : t("setup.settingUpButton")
                 : myDriver
-                  ? "Save changes"
-                  : "Set up driver"}
+                  ? t("setup.saveButton")
+                  : t("setup.setUpButton")}
             </button>
             {saveError ? (
               <p className="text-sm text-red-700" id="setup-save-error">
@@ -732,13 +753,13 @@ function DriverSetup() {
           {myDriver ? (
             <div className="mt-6 space-y-4 rounded border border-line bg-white p-5">
               {!myDriver.sharingEnabled ? (
-                <p className="text-slate-700">Profile sharing is off.</p>
+                <p className="text-slate-700">{t("setup.sharingOff")}</p>
               ) : (
                 <p>
-                  <Link href={`/freight-fate/drivers/${myDriver.driverId}`}>
-                    {myDriver.visibility === "unlisted"
-                      ? "View your shared-by-link driver profile"
-                      : "View your public driver profile"}
+                  <Link href={profileLink.href}>
+                    {profileLink.english
+                      ? shellT("inEnglish", { label: profileLabel })
+                      : profileLabel}
                   </Link>
                   .
                 </p>
@@ -753,7 +774,8 @@ function DriverSetup() {
               {ComputerList({
                 armedId,
                 computersHeadingRef,
-                connectHelp,
+                connectHelp: connect("setup.addComputer"),
+                lang: t.lang,
                 myComputers,
                 onArmedBlur: armedBlur,
                 onArmedKeyDown: armedKeyDown,

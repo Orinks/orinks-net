@@ -4,8 +4,10 @@ import { useUser } from "@clerk/nextjs";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { AccountControls } from "@/components/AccountControls";
+import { usePageT } from "@/components/i18n/PageMessages";
 import { Section } from "@/components/Section";
 import { api } from "@/convex/_generated/api";
+import english from "@/messages/en/connect.json";
 import { PLAYER_NAME_ERRORS, validatePlayerName, type PlayerNameError } from "./names";
 
 type ClaimResult =
@@ -15,11 +17,12 @@ type ClaimResult =
 
 export type ClaimFn = (input: { userCode: string; displayName?: string }) => Promise<ClaimResult>;
 
-const MESSAGES: Record<string, string> = {
-  unknown_code: "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
-  not_signed_in: "Sign in first, then enter your code again.",
-  no_player: "Choose a player name, then enter your code again.",
-  rate_limited: "Too many attempts. Wait a minute, then try again.",
+// The text of each is in messages/en/connect.json, under these keys.
+const MESSAGES: Record<string, keyof typeof english> = {
+  unknown_code: "error.unknownCode",
+  not_signed_in: "error.notSignedIn",
+  no_player: "error.noPlayer",
+  rate_limited: "error.rateLimited",
 };
 
 const focusRing =
@@ -42,6 +45,8 @@ export default function ConnectClient({
   prefillName?: string;
   titles?: Record<string, string>;
 }) {
+  const t = usePageT("connect", english);
+  const nameMessage = (rejection: PlayerNameError) => t(`name.${rejection.kind}` as const);
   const codeId = useId();
   const hintId = useId();
   const errorId = useId();
@@ -73,7 +78,7 @@ export default function ConnectClient({
   function showNameError(rejection: PlayerNameError) {
     setNameError(rejection);
     if (document.activeElement === nameRef.current) {
-      setError(rejection.message);
+      setError(nameMessage(rejection));
     } else {
       requestAnimationFrame(() => nameRef.current?.focus());
     }
@@ -113,7 +118,7 @@ export default function ConnectClient({
         showNameError(result.reason === "needs_letters" ? PLAYER_NAME_ERRORS.letters : PLAYER_NAME_ERRORS.blocked);
         return;
       }
-      setError(MESSAGES[result.code] ?? "Something went wrong. Try again in a moment.");
+      setError(t(MESSAGES[result.code] ?? "error.generic"));
       if (result.code === "unknown_code") {
         setInvalidCode(true);
         requestAnimationFrame(() => codeRef.current?.focus());
@@ -121,7 +126,7 @@ export default function ConnectClient({
         requestAnimationFrame(() => errorRef.current?.focus());
       }
     } catch {
-      setError("Something went wrong. Try again in a moment.");
+      setError(t("error.generic"));
       requestAnimationFrame(() => errorRef.current?.focus());
     } finally {
       setBusy(false);
@@ -131,8 +136,8 @@ export default function ConnectClient({
   const showHint = !initialCode;
   const describedBy = [errorId, showHint ? hintId : null].filter(Boolean).join(" ");
   const nameDescribedBy = [nameError ? nameErrorId : null, nameHintId].filter(Boolean).join(" ");
-  const busyLabel = "Connecting…";
-  const idleLabel = needsName ? "Create player and connect" : "Connect";
+  const busyLabel = t("busy");
+  const idleLabel = needsName ? t("submitCreate") : t("submit");
 
   return (
     <>
@@ -154,23 +159,25 @@ export default function ConnectClient({
       {connected !== null ? (
         <div className="max-w-xl space-y-3 rounded border border-line bg-white p-5" role="status">
           <h2 className={`text-2xl font-bold text-ink ${focusRing}`} ref={successRef} tabIndex={-1}>
-            {connected ? `${connected} connected` : "Game connected"}
+            {connected ? t("doneTitleGame", { game: connected }) : t("doneTitle")}
           </h2>
-          <p className="text-slate-800">You can return to {connected || "the game"}.</p>
+          <p className="text-slate-800">
+            {connected ? t("doneBodyGame", { game: connected }) : t("doneBody")}
+          </p>
         </div>
       ) : (
         <form className="max-w-xl space-y-5 rounded border border-line bg-white p-5" noValidate onSubmit={onSubmit}>
           <h2 className="text-2xl font-bold text-ink">
-            {needsName ? "Choose a player name" : initialCode ? "Check your code" : "Enter your code"}
+            {needsName ? t("formTitleName") : initialCode ? t("formTitleCheck") : t("formTitleEnter")}
           </h2>
 
           {initialCode ? (
-            <p className="text-slate-800">Your game sent {initialCode}.</p>
+            <p className="text-slate-800">{t("receivedCode", { code: initialCode })}</p>
           ) : null}
 
           <div className="space-y-2">
             <label className="block font-semibold text-ink" htmlFor={codeId}>
-              Code
+              {t("codeLabel")}
             </label>
             <input
               aria-describedby={describedBy}
@@ -194,7 +201,7 @@ export default function ConnectClient({
             />
             {showHint ? (
               <p className="text-sm text-slate-600" id={hintId}>
-                Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.
+                {t("codeHint")}
               </p>
             ) : null}
           </div>
@@ -202,7 +209,7 @@ export default function ConnectClient({
           {needsName ? (
             <div className="space-y-2">
               <label className="block font-semibold text-ink" htmlFor={nameId}>
-                Player name{" "}
+                {t("nameLabel")}{" "}
                 <span aria-hidden="true" className="text-red-700">
                   *
                 </span>
@@ -232,11 +239,11 @@ export default function ConnectClient({
               {nameError ? (
                 <p className="text-sm text-red-700" id={nameErrorId}>
                   <span aria-hidden="true">⚠ </span>
-                  {nameError.message}
+                  {nameMessage(nameError)}
                 </p>
               ) : null}
               <p className="text-sm text-slate-600" id={nameHintId}>
-                3 to 48 characters, including at least three letters. Games may show it to other players.
+                {t("nameHint")}
               </p>
             </div>
           ) : null}
@@ -256,6 +263,7 @@ export default function ConnectClient({
 
 // The real wiring: a Clerk session, the account's player, and the mutation.
 export function ConnectGate({ initialCode, titles }: { initialCode: string; titles: Record<string, string> }) {
+  const t = usePageT("connect", english);
   const { isLoaded, isSignedIn, user } = useUser();
   // Wait for Convex to hold the Clerk token before asking for the player, so
   // a signed-in account never briefly looks like one with no player.
@@ -271,11 +279,11 @@ export function ConnectGate({ initialCode, titles }: { initialCode: string; titl
   const regionRef = useRef<HTMLDivElement>(null);
   const previousSignedIn = useRef(isSignedIn);
   const accountStatus = !isLoaded
-    ? "Loading your account…"
+    ? t("loading")
     : !isSignedIn
-      ? "Sign in required."
+      ? t("signInRequired")
       : !resolved
-        ? "Checking your account…"
+        ? t("checking")
         : "";
 
   useEffect(() => {
@@ -298,7 +306,7 @@ export function ConnectGate({ initialCode, titles }: { initialCode: string; titl
     return (
       <>
         {statusDiv}
-        <p>Loading your account…</p>
+        <p>{t("loading")}</p>
       </>
     );
   }
@@ -306,17 +314,17 @@ export function ConnectGate({ initialCode, titles }: { initialCode: string; titl
     return (
       <>
         {statusDiv}
-        <Section title="Sign in to continue">
+        <Section title={t("signInTitle")}>
           <AccountControls />
         </Section>
       </>
     );
   }
   return (
-    <div aria-label="Game connection" ref={regionRef} role="region" tabIndex={-1}>
+    <div aria-label={t("regionLabel")} ref={regionRef} role="region" tabIndex={-1}>
       {statusDiv}
       {!resolved ? (
-        <p className="text-slate-800">Checking your account…</p>
+        <p className="text-slate-800">{t("checking")}</p>
       ) : (
         <ConnectClient
           claim={claim}

@@ -4,7 +4,9 @@ import { useClerk, useReverification, useSession, useUser } from "@clerk/nextjs"
 import { isReverificationCancelledError } from "@clerk/nextjs/errors";
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
-import { signInHref } from "@/lib/account-hrefs";
+import { usePageT } from "@/components/i18n/PageMessages";
+import { accountPath, signInHref } from "@/lib/account-hrefs";
+import english from "@/messages/en/account.json";
 import { userDisplayName } from "@/lib/user-name";
 
 type AccountUser = NonNullable<ReturnType<typeof useUser>["user"]>;
@@ -18,6 +20,7 @@ function DeleteAccountForm({
   sessionId: string;
   onDeleted: () => void;
 }) {
+  const t = usePageT("account", english);
   const clerk = useClerk();
   const [confirmed, setConfirmed] = useState(false);
   const [pending, setPending] = useState(false);
@@ -45,11 +48,7 @@ function DeleteAccountForm({
       }
       onDeleted();
     } catch (error) {
-      setError(
-        isReverificationCancelledError(error)
-          ? "Verification canceled. Your account was not deleted."
-          : "Could not confirm deletion. If you are still signed in, try again.",
-      );
+      setError(isReverificationCancelledError(error) ? t("delete.canceled") : t("delete.failed"));
     } finally {
       inFlight.current = false;
       setPending(false);
@@ -59,16 +58,14 @@ function DeleteAccountForm({
   const name = userDisplayName(user, "");
   const email = user.primaryEmailAddress?.emailAddress;
   const identifier = name && email
-    ? `${name} (${email})`
+    ? t("delete.identifier", { name, email })
     : name || email || user.primaryPhoneNumber?.phoneNumber || user.id;
 
   return (
     <>
-      <p>Signed in as <strong>{identifier}</strong>.</p>
+      <p>{t.rich("delete.signedInAs", { strong: (chunks) => <strong>{chunks}</strong> }, { identifier })}</p>
       <p>
-        Deletion is permanent. It removes your orinks.net account, your Freight Fate driver profile,
-        cloud backups, and online records, as well as saved games and scores tied to this account on
-        orinks.net. Careers saved on your devices stay there.
+        {t("delete.explain")}
       </p>
       <form className="space-y-4" onSubmit={submit}>
         <label className="flex min-h-11 items-center gap-3">
@@ -79,16 +76,16 @@ function DeleteAccountForm({
             disabled={pending}
             onChange={(event) => setConfirmed(event.target.checked)}
           />
-          I want to permanently delete this account.
+          {t("delete.confirm")}
         </label>
         <button
           type="submit"
           aria-disabled={!confirmed || pending}
           className="min-h-11 rounded-md bg-red-800 px-4 py-2 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 aria-disabled:opacity-60"
         >
-          Delete account
+          {t("delete.button")}
         </button>
-        <p role="status">{pending ? "Deleting your account…" : ""}</p>
+        <p role="status">{pending ? t("delete.deleting") : ""}</p>
         <p role="alert">{error}</p>
       </form>
     </>
@@ -96,19 +93,20 @@ function DeleteAccountForm({
 }
 
 export function DeleteAccountClient() {
+  const t = usePageT("account", english);
   const { isLoaded, user } = useUser();
   const { isLoaded: sessionLoaded, session } = useSession();
   const [deleted, setDeleted] = useState(false);
 
   return (
-    <section aria-label="Account deletion" className="max-w-2xl space-y-4">
+    <section aria-label={t("delete.regionLabel")} className="max-w-2xl space-y-4">
       {deleted ? (
-        <p tabIndex={-1} ref={(element) => { element?.focus(); }}>Your account was deleted.</p>
+        <p tabIndex={-1} ref={(element) => { element?.focus(); }}>{t("delete.done")}</p>
       ) : !isLoaded || !sessionLoaded ? (
-        <p>Loading account…</p>
+        <p>{t("delete.loading")}</p>
       ) : !user || !session ? (
-        <Link className="font-semibold text-action underline" href={signInHref("/account/delete")}>
-          Sign in to delete your account
+        <Link className="font-semibold text-action underline" href={signInHref(accountPath(t.locale, "/account/delete"))}>
+          {t("delete.signIn")}
         </Link>
       ) : (
         <DeleteAccountForm

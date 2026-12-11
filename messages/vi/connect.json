@@ -1,0 +1,138 @@
+{
+  "meta.title": {
+    "en": "Connect a game",
+    "t": "Liên kết trò chơi"
+  },
+  "title": {
+    "en": "Connect a game",
+    "t": "Liên kết trò chơi"
+  },
+  "intro": {
+    "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
+    "t": "Nhập mã mà trò chơi đọc cho bạn để liên kết nó với tài khoản orinks.net."
+  },
+  "unavailable.title": {
+    "en": "Connecting games is unavailable",
+    "t": "Không dùng được liên kết trò chơi"
+  },
+  "unavailable.body": {
+    "en": "Try again later.",
+    "t": "Hãy thử lại sau."
+  },
+  "error.unknownCode": {
+    "en": "That code was not recognised, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
+    "t": "Mã này không được nhận ra hoặc đã hết hạn. Mã có hiệu lực trong mười phút. Hãy bắt đầu liên kết lại trong trò chơi để nghe mã mới."
+  },
+  "error.notSignedIn": {
+    "en": "Sign in first, then enter your code again.",
+    "t": "Hãy đăng nhập trước, rồi nhập lại mã."
+  },
+  "error.noPlayer": {
+    "en": "Choose a player name, then enter your code again.",
+    "t": "Hãy chọn tên người chơi, rồi nhập lại mã."
+  },
+  "error.rateLimited": {
+    "en": "Too many attempts. Wait a minute, then try again.",
+    "t": "Quá nhiều lần thử. Hãy đợi một phút rồi thử lại."
+  },
+  "error.generic": {
+    "en": "Something went wrong. Try again in a moment.",
+    "t": "Đã xảy ra lỗi. Hãy thử lại sau giây lát."
+  },
+  "name.length": {
+    "en": "Enter a player name of 3 to 48 characters.",
+    "t": "Nhập tên người chơi dài từ 3 đến 48 ký tự."
+  },
+  "name.letters": {
+    "en": "Player names must include at least three letters.",
+    "t": "Tên người chơi cần có ít nhất ba chữ cái."
+  },
+  "name.blocked": {
+    "en": "That name isn't allowed. Choose a different name.",
+    "t": "Tên này không được phép. Hãy chọn tên khác."
+  },
+  "name.taken": {
+    "en": "That player name is already taken. Choose a different name.",
+    "t": "Tên người chơi này đã có người dùng. Hãy chọn tên khác."
+  },
+  "busy": {
+    "en": "Connecting…",
+    "t": "Đang liên kết…"
+  },
+  "submitCreate": {
+    "en": "Create player and connect",
+    "t": "Tạo người chơi và liên kết"
+  },
+  "submit": {
+    "en": "Connect",
+    "t": "Liên kết"
+  },
+  "doneTitleGame": {
+    "en": "{game} connected",
+    "t": "Đã liên kết {game}"
+  },
+  "doneTitle": {
+    "en": "Game connected",
+    "t": "Đã liên kết trò chơi"
+  },
+  "doneBodyGame": {
+    "en": "You can return to {game}.",
+    "t": "Bạn có thể quay lại {game}."
+  },
+  "doneBody": {
+    "en": "You can return to the game.",
+    "t": "Bạn có thể quay lại trò chơi."
+  },
+  "formTitleName": {
+    "en": "Choose a player name",
+    "t": "Chọn tên người chơi"
+  },
+  "formTitleCheck": {
+    "en": "Check your code",
+    "t": "Kiểm tra mã"
+  },
+  "formTitleEnter": {
+    "en": "Enter your code",
+    "t": "Nhập mã"
+  },
+  "receivedCode": {
+    "en": "Your game sent {code}.",
+    "t": "Trò chơi của bạn đã gửi mã {code}."
+  },
+  "codeLabel": {
+    "en": "Code",
+    "t": "Mã"
+  },
+  "codeHint": {
+    "en": "Eight letters and numbers, for example WKQR-3468. The dash is optional, and case does not matter.",
+    "t": "Tám chữ cái và chữ số, ví dụ WKQR-3468. Dấu gạch ngang không bắt buộc, chữ hoa hay chữ thường đều được."
+  },
+  "nameLabel": {
+    "en": "Player name",
+    "t": "Tên người chơi"
+  },
+  "nameHint": {
+    "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
+    "t": "Từ 3 đến 48 ký tự, trong đó ít nhất ba chữ cái. Trò chơi có thể hiển thị tên này cho người chơi khác."
+  },
+  "loading": {
+    "en": "Loading your account…",
+    "t": "Đang tải tài khoản của bạn…"
+  },
+  "signInRequired": {
+    "en": "Sign in required.",
+    "t": "Bạn cần đăng nhập."
+  },
+  "checking": {
+    "en": "Checking your account…",
+    "t": "Đang kiểm tra tài khoản của bạn…"
+  },
+  "signInTitle": {
+    "en": "Sign in to continue",
+    "t": "Đăng nhập để tiếp tục"
+  },
+  "regionLabel": {
+    "en": "Game connection",
+    "t": "Liên kết trò chơi"
+  }
+}

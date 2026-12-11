@@ -13,6 +13,10 @@ import enClerk from "./en/clerk.json";
 import enFfDrivers from "./en/ff-drivers.json";
 import enFfBoard from "./en/ff-board.json";
 import enFfGameWords from "./en/ff-game-words.json";
+import enOnline from "./en/online.json";
+import enOnlineTerms from "./en/online-terms.json";
+import enConnect from "./en/connect.json";
+import enAccount from "./en/account.json";
 import enCarriers from "./en/carriers.json";
 import enCarrierWords from "./en/carrier-words.json";
 import enStations from "./en/stations.json";
@@ -30,6 +34,10 @@ import esClerk from "./es/clerk.json";
 import esFfDrivers from "./es/ff-drivers.json";
 import esFfBoard from "./es/ff-board.json";
 import esFfGameWords from "./es/ff-game-words.json";
+import esOnline from "./es/online.json";
+import esOnlineTerms from "./es/online-terms.json";
+import esConnect from "./es/connect.json";
+import esAccount from "./es/account.json";
 import esCarriers from "./es/carriers.json";
 import esCarrierWords from "./es/carrier-words.json";
 import esStations from "./es/stations.json";
@@ -46,6 +54,10 @@ import frClerk from "./fr/clerk.json";
 import frFfDrivers from "./fr/ff-drivers.json";
 import frFfBoard from "./fr/ff-board.json";
 import frFfGameWords from "./fr/ff-game-words.json";
+import frOnline from "./fr/online.json";
+import frOnlineTerms from "./fr/online-terms.json";
+import frConnect from "./fr/connect.json";
+import frAccount from "./fr/account.json";
 import frCarriers from "./fr/carriers.json";
 import frCarrierWords from "./fr/carrier-words.json";
 import frStations from "./fr/stations.json";
@@ -62,6 +74,10 @@ import deClerk from "./de/clerk.json";
 import deFfDrivers from "./de/ff-drivers.json";
 import deFfBoard from "./de/ff-board.json";
 import deFfGameWords from "./de/ff-game-words.json";
+import deOnline from "./de/online.json";
+import deOnlineTerms from "./de/online-terms.json";
+import deConnect from "./de/connect.json";
+import deAccount from "./de/account.json";
 import deCarriers from "./de/carriers.json";
 import deCarrierWords from "./de/carrier-words.json";
 import deStations from "./de/stations.json";
@@ -78,6 +94,10 @@ import ptBrClerk from "./pt-br/clerk.json";
 import ptBrFfDrivers from "./pt-br/ff-drivers.json";
 import ptBrFfBoard from "./pt-br/ff-board.json";
 import ptBrFfGameWords from "./pt-br/ff-game-words.json";
+import ptBrOnline from "./pt-br/online.json";
+import ptBrOnlineTerms from "./pt-br/online-terms.json";
+import ptBrConnect from "./pt-br/connect.json";
+import ptBrAccount from "./pt-br/account.json";
 import ptBrCarriers from "./pt-br/carriers.json";
 import ptBrCarrierWords from "./pt-br/carrier-words.json";
 import ptBrStations from "./pt-br/stations.json";
@@ -94,6 +114,10 @@ import itClerk from "./it/clerk.json";
 import itFfDrivers from "./it/ff-drivers.json";
 import itFfBoard from "./it/ff-board.json";
 import itFfGameWords from "./it/ff-game-words.json";
+import itOnline from "./it/online.json";
+import itOnlineTerms from "./it/online-terms.json";
+import itConnect from "./it/connect.json";
+import itAccount from "./it/account.json";
 import itCarriers from "./it/carriers.json";
 import itCarrierWords from "./it/carrier-words.json";
 import itStations from "./it/stations.json";
@@ -110,6 +134,10 @@ import ruClerk from "./ru/clerk.json";
 import ruFfDrivers from "./ru/ff-drivers.json";
 import ruFfBoard from "./ru/ff-board.json";
 import ruFfGameWords from "./ru/ff-game-words.json";
+import ruOnline from "./ru/online.json";
+import ruOnlineTerms from "./ru/online-terms.json";
+import ruConnect from "./ru/connect.json";
+import ruAccount from "./ru/account.json";
 import ruCarriers from "./ru/carriers.json";
 import ruCarrierWords from "./ru/carrier-words.json";
 import ruStations from "./ru/stations.json";
@@ -126,6 +154,10 @@ import plClerk from "./pl/clerk.json";
 import plFfDrivers from "./pl/ff-drivers.json";
 import plFfBoard from "./pl/ff-board.json";
 import plFfGameWords from "./pl/ff-game-words.json";
+import plOnline from "./pl/online.json";
+import plOnlineTerms from "./pl/online-terms.json";
+import plConnect from "./pl/connect.json";
+import plAccount from "./pl/account.json";
 import plCarriers from "./pl/carriers.json";
 import plCarrierWords from "./pl/carrier-words.json";
 import plStations from "./pl/stations.json";
@@ -142,6 +174,10 @@ import zhCnClerk from "./zh-cn/clerk.json";
 import zhCnFfDrivers from "./zh-cn/ff-drivers.json";
 import zhCnFfBoard from "./zh-cn/ff-board.json";
 import zhCnFfGameWords from "./zh-cn/ff-game-words.json";
+import zhCnOnline from "./zh-cn/online.json";
+import zhCnOnlineTerms from "./zh-cn/online-terms.json";
+import zhCnConnect from "./zh-cn/connect.json";
+import zhCnAccount from "./zh-cn/account.json";
 import zhCnCarriers from "./zh-cn/carriers.json";
 import zhCnCarrierWords from "./zh-cn/carrier-words.json";
 import zhCnStations from "./zh-cn/stations.json";
@@ -158,6 +194,10 @@ import jaClerk from "./ja/clerk.json";
 import jaFfDrivers from "./ja/ff-drivers.json";
 import jaFfBoard from "./ja/ff-board.json";
 import jaFfGameWords from "./ja/ff-game-words.json";
+import jaOnline from "./ja/online.json";
+import jaOnlineTerms from "./ja/online-terms.json";
+import jaConnect from "./ja/connect.json";
+import jaAccount from "./ja/account.json";
 import jaCarriers from "./ja/carriers.json";
 import jaCarrierWords from "./ja/carrier-words.json";
 import jaStations from "./ja/stations.json";
@@ -174,6 +214,10 @@ import trClerk from "./tr/clerk.json";
 import trFfDrivers from "./tr/ff-drivers.json";
 import trFfBoard from "./tr/ff-board.json";
 import trFfGameWords from "./tr/ff-game-words.json";
+import trOnline from "./tr/online.json";
+import trOnlineTerms from "./tr/online-terms.json";
+import trConnect from "./tr/connect.json";
+import trAccount from "./tr/account.json";
 import trCarriers from "./tr/carriers.json";
 import trCarrierWords from "./tr/carrier-words.json";
 import trStations from "./tr/stations.json";
@@ -190,6 +234,10 @@ import viClerk from "./vi/clerk.json";
 import viFfDrivers from "./vi/ff-drivers.json";
 import viFfBoard from "./vi/ff-board.json";
 import viFfGameWords from "./vi/ff-game-words.json";
+import viOnline from "./vi/online.json";
+import viOnlineTerms from "./vi/online-terms.json";
+import viConnect from "./vi/connect.json";
+import viAccount from "./vi/account.json";
 import viCarriers from "./vi/carriers.json";
 import viCarrierWords from "./vi/carrier-words.json";
 import viStations from "./vi/stations.json";
@@ -260,6 +308,10 @@ export const english = {
   "ff-drivers": enFfDrivers,
   "ff-board": enFfBoard,
   "ff-game-words": enFfGameWords,
+  "online": enOnline,
+  "online-terms": enOnlineTerms,
+  "connect": enConnect,
+  "account": enAccount,
   "carriers": enCarriers,
   "carrier-words": enCarrierWords,
   "stations": enStations,
@@ -289,6 +341,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": esFfDrivers,
     "ff-board": esFfBoard,
     "ff-game-words": esFfGameWords,
+    "online": esOnline,
+    "online-terms": esOnlineTerms,
+    "connect": esConnect,
+    "account": esAccount,
     "carriers": esCarriers,
     "carrier-words": esCarrierWords,
     "stations": esStations,
@@ -311,6 +367,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": frFfDrivers,
     "ff-board": frFfBoard,
     "ff-game-words": frFfGameWords,
+    "online": frOnline,
+    "online-terms": frOnlineTerms,
+    "connect": frConnect,
+    "account": frAccount,
     "carriers": frCarriers,
     "carrier-words": frCarrierWords,
     "stations": frStations,
@@ -333,6 +393,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": deFfDrivers,
     "ff-board": deFfBoard,
     "ff-game-words": deFfGameWords,
+    "online": deOnline,
+    "online-terms": deOnlineTerms,
+    "connect": deConnect,
+    "account": deAccount,
     "carriers": deCarriers,
     "carrier-words": deCarrierWords,
     "stations": deStations,
@@ -355,6 +419,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": ptBrFfDrivers,
     "ff-board": ptBrFfBoard,
     "ff-game-words": ptBrFfGameWords,
+    "online": ptBrOnline,
+    "online-terms": ptBrOnlineTerms,
+    "connect": ptBrConnect,
+    "account": ptBrAccount,
     "carriers": ptBrCarriers,
     "carrier-words": ptBrCarrierWords,
     "stations": ptBrStations,
@@ -377,6 +445,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": itFfDrivers,
     "ff-board": itFfBoard,
     "ff-game-words": itFfGameWords,
+    "online": itOnline,
+    "online-terms": itOnlineTerms,
+    "connect": itConnect,
+    "account": itAccount,
     "carriers": itCarriers,
     "carrier-words": itCarrierWords,
     "stations": itStations,
@@ -399,6 +471,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": ruFfDrivers,
     "ff-board": ruFfBoard,
     "ff-game-words": ruFfGameWords,
+    "online": ruOnline,
+    "online-terms": ruOnlineTerms,
+    "connect": ruConnect,
+    "account": ruAccount,
     "carriers": ruCarriers,
     "carrier-words": ruCarrierWords,
     "stations": ruStations,
@@ -421,6 +497,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": plFfDrivers,
     "ff-board": plFfBoard,
     "ff-game-words": plFfGameWords,
+    "online": plOnline,
+    "online-terms": plOnlineTerms,
+    "connect": plConnect,
+    "account": plAccount,
     "carriers": plCarriers,
     "carrier-words": plCarrierWords,
     "stations": plStations,
@@ -443,6 +523,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": zhCnFfDrivers,
     "ff-board": zhCnFfBoard,
     "ff-game-words": zhCnFfGameWords,
+    "online": zhCnOnline,
+    "online-terms": zhCnOnlineTerms,
+    "connect": zhCnConnect,
+    "account": zhCnAccount,
     "carriers": zhCnCarriers,
     "carrier-words": zhCnCarrierWords,
     "stations": zhCnStations,
@@ -465,6 +549,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": jaFfDrivers,
     "ff-board": jaFfBoard,
     "ff-game-words": jaFfGameWords,
+    "online": jaOnline,
+    "online-terms": jaOnlineTerms,
+    "connect": jaConnect,
+    "account": jaAccount,
     "carriers": jaCarriers,
     "carrier-words": jaCarrierWords,
     "stations": jaStations,
@@ -487,6 +575,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": trFfDrivers,
     "ff-board": trFfBoard,
     "ff-game-words": trFfGameWords,
+    "online": trOnline,
+    "online-terms": trOnlineTerms,
+    "connect": trConnect,
+    "account": trAccount,
     "carriers": trCarriers,
     "carrier-words": trCarrierWords,
     "stations": trStations,
@@ -509,6 +601,10 @@ export const translations: Record<TranslatedLocale, Record<Namespace, Record<str
     "ff-drivers": viFfDrivers,
     "ff-board": viFfBoard,
     "ff-game-words": viFfGameWords,
+    "online": viOnline,
+    "online-terms": viOnlineTerms,
+    "connect": viConnect,
+    "account": viAccount,
     "carriers": viCarriers,
     "carrier-words": viCarrierWords,
     "stations": viStations,

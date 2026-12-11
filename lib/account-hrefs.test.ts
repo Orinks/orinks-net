@@ -3,6 +3,7 @@ import {
   FORGOT_PASSWORD_PATH,
   SIGN_IN_PATH,
   SIGN_UP_PATH,
+  accountPath,
   forgotPasswordHref,
   redirectUrlFrom,
   safeReturnPath,
@@ -45,6 +46,20 @@ describe("account hrefs", () => {
     expect(forgotPasswordHref("/sign-in?redirect_url=%2Factivate%3Fcode%3DABCD-1234")).toBe(
       "/forgot-password?redirect_url=%2Factivate%3Fcode%3DABCD-1234",
     );
+  });
+
+  test("go to the account page in the language of the page the visitor is on", () => {
+    expect(signInHref("/es/activate?code=ABCD-1234")).toBe("/es/sign-in?redirect_url=%2Fes%2Factivate%3Fcode%3DABCD-1234");
+    expect(signUpHref("/ja")).toBe("/ja/sign-up?redirect_url=%2Fja");
+    expect(forgotPasswordHref("/pt-br/sign-in?redirect_url=%2Fpt-br%2Fgames%2Fconnect")).toBe(
+      "/pt-br/forgot-password?redirect_url=%2Fpt-br%2Fgames%2Fconnect",
+    );
+    expect(signInHref("/de/sign-in/factor-one")).toBe("/de/sign-in");
+    expect(signInHref("/de/forgot-password")).toBe("/de/sign-in");
+    expect(redirectUrlFrom("/fr/forgot-password?redirect_url=%2Ffr%2Factivate", "/fr")).toBe("/fr/activate");
+    expect(redirectUrlFrom("/fr/forgot-password", "/fr")).toBe("/fr");
+    expect(accountPath("en", "/sign-in")).toBe("/sign-in");
+    expect(accountPath("zh-cn", "/sign-up")).toBe("/zh-cn/sign-up");
   });
 
   test("reject unsafe redirect_url values", () => {

@@ -1,0 +1,114 @@
+{
+  "governing": {
+    "en": "This is a translation. If it differs from the <english>English version</english>, the English version applies.",
+    "t": "Esto es una traducción. Si no coincide con la <english>versión en inglés</english>, vale la versión en inglés."
+  },
+  "privacy.metaTitle": {
+    "en": "Freight Fate Online Features",
+    "t": "Funciones en línea de Freight Fate"
+  },
+  "privacy.title": {
+    "en": "Freight Fate Online Features",
+    "t": "Funciones en línea de Freight Fate"
+  },
+  "privacy.sharingTitle": {
+    "en": "Profile sharing",
+    "t": "Compartir perfil"
+  },
+  "privacy.sharing1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. The weekly driver newspaper on orinks.net can write about your career by name, including the cargo type and the cities of deliveries you finished, loads you ran under a chain law, and what goes on your driving record: citations, serious violations, major offenses, out-of-service orders, crashes, cargo claims, being let go by a carrier and a truck taken back by a lender. Turning Profile sharing off removes all of this from public pages, the newspaper's past issues included. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Publica en orinks.net tu nombre de conductor, tu carrera actual verificada y tu currículum, los logros de toda tu cuenta, tu estado de servicio y tus entradas del diario de ruta. El periódico semanal de conductores de orinks.net puede escribir sobre tu carrera con tu nombre, incluido el tipo de carga y las ciudades de las entregas que completaste, las cargas que llevaste con obligación de cadenas y lo que entra en tu historial de conducción: multas, infracciones graves, delitos de tráfico, órdenes de inmovilización, accidentes, reclamaciones por la carga, un despido de una empresa de transporte y un camión embargado por un prestamista. Si desactivas Compartir perfil, todo esto desaparece de las páginas públicas, también de los números anteriores del periódico. Los datos ya recibidos pueden seguir guardados y volver a aparecer si activas de nuevo Compartir perfil."
+  },
+  "privacy.sharing2": {
+    "en": "Meaningful play selects your current career. Accepting a job, starting a drive, completing a delivery, or changing equipment or business status marks that career as current. Browsing, opening, or loading a career does not switch it.",
+    "t": "Lo que haces de verdad en el juego decide cuál es tu carrera actual. Aceptar un trabajo, empezar un viaje, completar una entrega o cambiar de equipo o de estado del negocio marca esa carrera como la actual. Navegar, abrir o cargar una carrera no la cambia."
+  },
+  "privacy.sharing3": {
+    "en": "Current cash, available credit, precise location, the cargo and destination of a load you are still hauling, customer, cargo value, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Siguen siendo privados el dinero que tienes, el crédito disponible, tu ubicación exacta, la carga y el destino de un trabajo que todavía estás llevando, el cliente, el valor de la carga, el cansancio, el estado exacto de tus horas de servicio y tu relación con despacho."
+  },
+  "privacy.sharingBefore1": {
+    "en": "Publishes your driver name, current verified career and resume, account-wide achievements, board status, and road-journal posts on orinks.net. Turning Profile sharing off removes them from public pages. Previously received data may remain stored and can reappear if you turn sharing on again.",
+    "t": "Publica en orinks.net tu nombre de conductor, tu carrera actual verificada y tu currículum, los logros de toda tu cuenta, tu estado de servicio y tus entradas del diario de ruta. Si desactivas Compartir perfil, desaparecen de las páginas públicas. Los datos ya recibidos pueden seguir guardados y volver a aparecer si activas de nuevo Compartir perfil."
+  },
+  "privacy.sharingBefore3": {
+    "en": "Current cash, available credit, precise location, exact cargo, customer, cargo value, destination, fatigue, exact hours-of-service state, and dispatcher standing remain private.",
+    "t": "Siguen siendo privados el dinero que tienes, el crédito disponible, tu ubicación exacta, la carga exacta, el cliente, el valor de la carga, el destino, el cansancio, el estado exacto de tus horas de servicio y tu relación con despacho."
+  },
+  "privacy.backupTitle": {
+    "en": "Cloud Backup",
+    "t": "Copia de seguridad en la nube"
+  },
+  "privacy.backup1": {
+    "en": "Cloud Backup remains private and is separate from Profile sharing. It automatically keeps up to ten careers for restore, removing the oldest inactive cloud career when space is needed.",
+    "t": "La copia de seguridad en la nube es privada y va aparte de Compartir perfil. Guarda automáticamente hasta diez carreras para restaurarlas y, cuando hace falta espacio, quita la carrera en la nube que lleva más tiempo sin usarse."
+  },
+  "privacy.backup2": {
+    "en": "Cloud retention only changes the backups stored online. It never deletes a career stored on your computer, including when you restore an older cloud backup.",
+    "t": "Ese límite solo afecta a las copias guardadas en línea. Nunca borra una carrera guardada en tu ordenador, ni siquiera cuando restauras una copia más antigua de la nube."
+  },
+  "privacy.deleteTitle": {
+    "en": "Deleting your orinks.net account",
+    "t": "Borrar tu cuenta de orinks.net"
+  },
+  "privacy.delete1": {
+    "en": "Your driver, cloud backups, road journal, and achievements are removed from the site. Careers stored on your computer are untouched.",
+    "t": "Tu conductor, tus copias de seguridad en la nube, tu diario de ruta y tus logros se quitan del sitio. Las carreras guardadas en tu ordenador no se tocan."
+  },
+  "privacy.back": {
+    "en": "<setup>Back to Freight Fate online setup</setup>.",
+    "t": "<setup>Volver a la configuración en línea de Freight Fate</setup>."
+  },
+  "rules.metaTitle": {
+    "en": "Freight Fate Online Rules",
+    "t": "Normas en línea de Freight Fate"
+  },
+  "rules.title": {
+    "en": "Freight Fate Online Rules",
+    "t": "Normas en línea de Freight Fate"
+  },
+  "rules.namingTitle": {
+    "en": "Naming rules",
+    "t": "Normas para nombres"
+  },
+  "rules.rule1": {
+    "en": "No slurs or hate speech.",
+    "t": "Nada de insultos ni discursos de odio."
+  },
+  "rules.rule2": {
+    "en": "No names of hate figures, and no hate symbols or their number codes.",
+    "t": "Nada de nombres de figuras del odio, ni símbolos de odio ni sus códigos numéricos."
+  },
+  "rules.rule3": {
+    "en": "No profanity or sexual content.",
+    "t": "Nada de palabrotas ni contenido sexual."
+  },
+  "rules.rule4": {
+    "en": "No impersonating real people, other players, or Freight Fate staff. A famous name on its own is fine, but a driver can't claim to be that person or use the name to mislead anyone.",
+    "t": "No te hagas pasar por personas reales, otros jugadores ni el equipo de Freight Fate. Un nombre famoso por sí solo está bien, pero un conductor no puede decir que es esa persona ni usar el nombre para engañar a nadie."
+  },
+  "rules.rule5": {
+    "en": "No harassment or targeting of other players.",
+    "t": "Nada de acoso ni de atacar a otros jugadores."
+  },
+  "rules.rule6": {
+    "en": "Names must include at least three letters.",
+    "t": "Los nombres deben tener al menos tres letras."
+  },
+  "rules.meaning": {
+    "en": "The rules cover the plain meaning of a name, not just its exact spelling — swapping in numbers or symbols to sneak a banned word past the filter still breaks the rules.",
+    "t": "Las normas valen para lo que un nombre quiere decir, no solo para cómo se escribe: cambiar letras por números o símbolos para colar una palabra prohibida por el filtro también incumple las normas."
+  },
+  "rules.breakTitle": {
+    "en": "What happens if a name breaks the rules",
+    "t": "Qué pasa si un nombre incumple las normas"
+  },
+  "rules.break1": {
+    "en": "Names are screened when you save them, so a name that breaks these rules is rejected on the spot and never appears publicly. We may also rename or disable any driver whose name we consider abusive, at our discretion and without notice. If a moderator resets your name, the setup page will ask you to choose a new one before your driver appears publicly again.",
+    "t": "Los nombres se revisan al guardarlos, así que un nombre que incumple estas normas se rechaza en el momento y nunca aparece en público. También podemos cambiar el nombre o desactivar cualquier conductor cuyo nombre consideremos ofensivo, a nuestro criterio y sin aviso. Si un moderador restablece tu nombre, la página de configuración te pedirá uno nuevo antes de que tu conductor vuelva a aparecer en público."
+  },
+  "rules.report": {
+    "en": "To report a name, including one that impersonates you or someone else, use the <contact>contact page</contact>. A reported name may be changed or removed.",
+    "t": "Para denunciar un nombre, también uno que se haga pasar por ti o por otra persona, usa la <contact>página de contacto</contact>. Un nombre denunciado se puede cambiar o quitar."
+  }
+}

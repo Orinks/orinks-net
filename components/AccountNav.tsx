@@ -24,9 +24,6 @@ const itemClass =
  */
 export function AccountNav() {
   const t = useClientT();
-  // The account pages are English until they are translated; on a
-  // translated page their links say so, like every link to an English page.
-  const english = (label: string) => (t.locale === "en" ? label : t("inEnglish", { label }));
   const { user, isLoaded, isSignedIn } = useUser();
   const clerk = useClerk();
   const returnPath = useReturnPath();
@@ -91,13 +88,13 @@ export function AccountNav() {
           <>
             <Show when="signed-out">
               <Link className={itemClass} href={signInHref(returnPath)}>
-                {english(t("account.signIn"))}
+                {t("account.signIn")}
               </Link>
               <Link className={itemClass} href={signUpHref(returnPath)}>
-                {english(t("account.createAccount"))}
+                {t("account.createAccount")}
               </Link>
               <Link className={itemClass} href={forgotPasswordHref(returnPath)}>
-                {english(t("account.forgotPassword"))}
+                {t("account.forgotPassword")}
               </Link>
             </Show>
             <Show when="signed-in">
