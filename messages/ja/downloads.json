@@ -56,8 +56,8 @@
     "t": "Insert と J を押して JAWS のウィンドウを開きます。ラップトップ配列では CapsLock と J です。"
   },
   "jaws.step3": {
-    "en": "Open the Utilities menu, choose Explore Utilities Folder, then choose Explore My Settings. A folder opens in File Explorer.",
-    "t": "Utilities メニューを開き、Explore Utilities Folder、続いて Explore My Settings を選びます。エクスプローラーでフォルダーが開きます。"
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "<name>Utilities</name> メニューを開き、<name>Explore Utilities Folder</name>、続いて <name>Explore My Settings</name> を選びます。エクスプローラーでフォルダーが開きます。"
   },
   "jaws.step4": {
     "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",

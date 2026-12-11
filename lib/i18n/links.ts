@@ -5,6 +5,8 @@ import type { Locale } from "@/lib/i18n/locales";
 export type LocalizedLinkProps = {
   href: string;
   label: string;
+  /** True when the link leaves a translated page for an English one. */
+  english: boolean;
 };
 
 /**
@@ -17,7 +19,7 @@ export type LocalizedLinkProps = {
  */
 export function linkTo(locale: Locale, href: string, label: string): LocalizedLinkProps {
   const target = localeHref(locale, href);
-  if (!target.english) return { href: target.href, label };
+  if (!target.english) return { href: target.href, label, english: false };
   const t = getTranslator(locale, "common");
-  return { href: target.href, label: t("inEnglish", { label }) };
+  return { href: target.href, label: t("inEnglish", { label }), english: true };
 }

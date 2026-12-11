@@ -56,8 +56,8 @@
     "t": "按 Insert 加 J 打开 JAWS 窗口；笔记本键盘布局下按 CapsLock 加 J。"
   },
   "jaws.step3": {
-    "en": "Open the Utilities menu, choose Explore Utilities Folder, then choose Explore My Settings. A folder opens in File Explorer.",
-    "t": "打开 Utilities 菜单，选择 Explore Utilities Folder，再选择 Explore My Settings。文件资源管理器中会打开一个文件夹。"
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "打开 <name>Utilities</name> 菜单，选择 <name>Explore Utilities Folder</name>，再选择 <name>Explore My Settings</name>。文件资源管理器中会打开一个文件夹。"
   },
   "jaws.step4": {
     "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",

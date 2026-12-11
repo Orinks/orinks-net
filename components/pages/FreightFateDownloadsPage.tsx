@@ -42,7 +42,12 @@ export function FreightFateDownloadsPage({ locale = "en" }: { locale?: Locale })
         <ol>
           <li>{t("jaws.step1")}</li>
           <li>{t("jaws.step2")}</li>
-          <li>{t("jaws.step3")}</li>
+          <li>
+            {/* JAWS names these menu items in English, so translated pages mark them. */}
+            {locale === "en"
+              ? t("jaws.step3").replace(/<\/?name>/g, "")
+              : t.rich("jaws.step3", { name: (inner) => <span lang="en">{inner}</span> })}
+          </li>
           <li>{t("jaws.step4")}</li>
           <li>{t("jaws.step5")}</li>
         </ol>

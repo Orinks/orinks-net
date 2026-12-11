@@ -56,8 +56,8 @@
     "t": "Otwórz okno JAWS klawiszami Insert plus J albo CapsLock plus J w układzie laptopa."
   },
   "jaws.step3": {
-    "en": "Open the Utilities menu, choose Explore Utilities Folder, then choose Explore My Settings. A folder opens in File Explorer.",
-    "t": "Otwórz menu Utilities, wybierz Explore Utilities Folder, a potem Explore My Settings. W Eksploratorze plików otworzy się folder."
+    "en": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
+    "t": "Otwórz menu <name>Utilities</name>, wybierz <name>Explore Utilities Folder</name>, a potem <name>Explore My Settings</name>. W Eksploratorze plików otworzy się folder."
   },
   "jaws.step4": {
     "en": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",

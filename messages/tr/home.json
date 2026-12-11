@@ -98,5 +98,9 @@
   "updates.posted": {
     "en": "Posted {date}",
     "t": "Paylaşım: {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "{project} sayfası"
   }
 }

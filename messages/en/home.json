@@ -23,5 +23,6 @@
   "updates.kind.post": "Post",
   "updates.scrobbled": "Scrobbled {date}",
   "updates.added": "Added {date}",
-  "updates.posted": "Posted {date}"
+  "updates.posted": "Posted {date}",
+  "projectPage": "{project} page"
 }

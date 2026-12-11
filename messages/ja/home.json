@@ -98,5 +98,9 @@
   "updates.posted": {
     "en": "Posted {date}",
     "t": "{date} に投稿"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "{project} のページ"
   }
 }

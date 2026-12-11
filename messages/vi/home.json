@@ -98,5 +98,9 @@
   "updates.posted": {
     "en": "Posted {date}",
     "t": "Đã đăng lúc {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "Trang {project}"
   }
 }

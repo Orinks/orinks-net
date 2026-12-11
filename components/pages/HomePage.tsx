@@ -56,6 +56,27 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
             .slice(0, 4)
             .map((project) => {
               const link = linkTo(locale, project.href, project.title);
+              const tagline = (
+                <p className="mt-2 leading-7 text-slate-700">
+                  {taglines[`${project.href.slice(1)}.tagline`] ?? project.tagline}
+                </p>
+              );
+              if (link.english) {
+                // A heading that ends in "(in English)" would be read on every
+                // move by heading; the note goes on a link of its own instead.
+                const pageLink = linkTo(locale, project.href, t("projectPage", { project: project.title }));
+                return (
+                  <article className="rounded-lg border border-line bg-white p-5" key={project.href}>
+                    <h3 className="text-xl font-bold">{project.title}</h3>
+                    {tagline}
+                    <p className="mt-3">
+                      <Link className="font-semibold text-action hover:text-action-dark" href={pageLink.href}>
+                        {pageLink.label}
+                      </Link>
+                    </p>
+                  </article>
+                );
+              }
               return (
                 <article className="rounded-lg border border-line bg-white p-5" key={project.href}>
                   <h3 className="text-xl font-bold">
@@ -63,9 +84,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
                       {link.label}
                     </Link>
                   </h3>
-                  <p className="mt-2 leading-7 text-slate-700">
-                    {taglines[`${project.href.slice(1)}.tagline`] ?? project.tagline}
-                  </p>
+                  {tagline}
                 </article>
               );
             })}

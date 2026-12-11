@@ -98,5 +98,9 @@
   "updates.posted": {
     "en": "Posted {date}",
     "t": "发布于 {date}"
+  },
+  "projectPage": {
+    "en": "{project} page",
+    "t": "{project} 页面"
   }
 }

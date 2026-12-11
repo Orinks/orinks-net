@@ -13,7 +13,7 @@
   "jaws.install": "To install it:",
   "jaws.step1": "Download FreightFate.jkm with the link above.",
   "jaws.step2": "Open the JAWS window by pressing Insert plus J, or CapsLock plus J on the laptop keyboard layout.",
-  "jaws.step3": "Open the Utilities menu, choose Explore Utilities Folder, then choose Explore My Settings. A folder opens in File Explorer.",
+  "jaws.step3": "Open the <name>Utilities</name> menu, choose <name>Explore Utilities Folder</name>, then choose <name>Explore My Settings</name>. A folder opens in File Explorer.",
   "jaws.step4": "Copy FreightFate.jkm from your Downloads folder into that settings folder.",
   "jaws.step5": "Start Freight Fate. The driving keys now reach the game.",
   "release.download": "Download {product}",
