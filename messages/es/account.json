@@ -139,6 +139,62 @@
     "en": "Could not reset the password.",
     "t": "No se pudo restablecer la contraseña."
   },
+  "forgot.problems#one": {
+    "en": "There is {count} problem with this form",
+    "t": "Hay {count} problema en este formulario"
+  },
+  "forgot.problems#many": {
+    "en": "There are {count} problems with this form",
+    "t": "Hay {count} problemas en este formulario"
+  },
+  "forgot.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "Hay {count} problemas en este formulario"
+  },
+  "forgot.error.codeIncorrect": {
+    "en": "That code is not right. Check it and try again.",
+    "t": "Ese código no es correcto. Revísalo y vuelve a intentarlo."
+  },
+  "forgot.error.codeExpired": {
+    "en": "That code has expired. Send a new code.",
+    "t": "Ese código ha caducado. Pide un código nuevo."
+  },
+  "forgot.error.tooManyCodes": {
+    "en": "Too many wrong codes. Send a new code.",
+    "t": "Demasiados códigos incorrectos. Pide un código nuevo."
+  },
+  "forgot.error.tooManyRequests": {
+    "en": "Too many tries. Wait a few minutes, then try again.",
+    "t": "Demasiados intentos. Espera unos minutos y vuelve a intentarlo."
+  },
+  "forgot.error.noAccount": {
+    "en": "No account uses that email.",
+    "t": "Ninguna cuenta usa ese correo electrónico."
+  },
+  "forgot.error.emailInvalid": {
+    "en": "Enter a valid email address.",
+    "t": "Escribe un correo electrónico válido."
+  },
+  "forgot.error.passwordShort": {
+    "en": "That password is too short. Use at least {min} characters.",
+    "t": "Esa contraseña es demasiado corta. Usa al menos {min} caracteres."
+  },
+  "forgot.error.passwordShortPlain": {
+    "en": "That password is too short.",
+    "t": "Esa contraseña es demasiado corta."
+  },
+  "forgot.error.passwordLong": {
+    "en": "That password is too long. Use fewer characters.",
+    "t": "Esa contraseña es demasiado larga. Usa menos caracteres."
+  },
+  "forgot.error.passwordWeak": {
+    "en": "That password is too easy to guess. Try a longer one.",
+    "t": "Esa contraseña es demasiado fácil de adivinar. Prueba con una más larga."
+  },
+  "forgot.error.passwordSame": {
+    "en": "That is your current password. Choose a new one.",
+    "t": "Esa es tu contraseña actual. Elige una nueva."
+  },
   "delete.metaTitle": {
     "en": "Delete your account",
     "t": "Borrar tu cuenta"

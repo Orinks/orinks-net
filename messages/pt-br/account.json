@@ -139,6 +139,62 @@
     "en": "Could not reset the password.",
     "t": "Não foi possível redefinir a senha."
   },
+  "forgot.problems#one": {
+    "en": "There is {count} problem with this form",
+    "t": "Há {count} problema neste formulário"
+  },
+  "forgot.problems#many": {
+    "en": "There are {count} problems with this form",
+    "t": "Há {count} problemas neste formulário"
+  },
+  "forgot.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "Há {count} problemas neste formulário"
+  },
+  "forgot.error.codeIncorrect": {
+    "en": "That code is not right. Check it and try again.",
+    "t": "Esse código não está certo. Confira e tente de novo."
+  },
+  "forgot.error.codeExpired": {
+    "en": "That code has expired. Send a new code.",
+    "t": "Esse código expirou. Peça um código novo."
+  },
+  "forgot.error.tooManyCodes": {
+    "en": "Too many wrong codes. Send a new code.",
+    "t": "Muitos códigos errados. Peça um código novo."
+  },
+  "forgot.error.tooManyRequests": {
+    "en": "Too many tries. Wait a few minutes, then try again.",
+    "t": "Tentativas demais. Espere alguns minutos e tente de novo."
+  },
+  "forgot.error.noAccount": {
+    "en": "No account uses that email.",
+    "t": "Nenhuma conta usa esse e-mail."
+  },
+  "forgot.error.emailInvalid": {
+    "en": "Enter a valid email address.",
+    "t": "Digite um e-mail válido."
+  },
+  "forgot.error.passwordShort": {
+    "en": "That password is too short. Use at least {min} characters.",
+    "t": "Essa senha é curta demais. Use pelo menos {min} caracteres."
+  },
+  "forgot.error.passwordShortPlain": {
+    "en": "That password is too short.",
+    "t": "Essa senha é curta demais."
+  },
+  "forgot.error.passwordLong": {
+    "en": "That password is too long. Use fewer characters.",
+    "t": "Essa senha é longa demais. Use menos caracteres."
+  },
+  "forgot.error.passwordWeak": {
+    "en": "That password is too easy to guess. Try a longer one.",
+    "t": "Essa senha é fácil demais de adivinhar. Tente uma mais longa."
+  },
+  "forgot.error.passwordSame": {
+    "en": "That is your current password. Choose a new one.",
+    "t": "Essa é a sua senha atual. Escolha uma nova."
+  },
   "delete.metaTitle": {
     "en": "Delete your account",
     "t": "Excluir sua conta"

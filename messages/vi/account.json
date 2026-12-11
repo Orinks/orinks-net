@@ -139,6 +139,54 @@
     "en": "Could not reset the password.",
     "t": "Không đặt lại được mật khẩu."
   },
+  "forgot.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "Biểu mẫu này có {count} lỗi"
+  },
+  "forgot.error.codeIncorrect": {
+    "en": "That code is not right. Check it and try again.",
+    "t": "Mã này không đúng. Hãy kiểm tra rồi thử lại."
+  },
+  "forgot.error.codeExpired": {
+    "en": "That code has expired. Send a new code.",
+    "t": "Mã này đã hết hạn. Hãy yêu cầu mã mới."
+  },
+  "forgot.error.tooManyCodes": {
+    "en": "Too many wrong codes. Send a new code.",
+    "t": "Nhập sai mã quá nhiều lần. Hãy yêu cầu mã mới."
+  },
+  "forgot.error.tooManyRequests": {
+    "en": "Too many tries. Wait a few minutes, then try again.",
+    "t": "Thử quá nhiều lần. Hãy đợi vài phút rồi thử lại."
+  },
+  "forgot.error.noAccount": {
+    "en": "No account uses that email.",
+    "t": "Không có tài khoản nào dùng email này."
+  },
+  "forgot.error.emailInvalid": {
+    "en": "Enter a valid email address.",
+    "t": "Nhập một địa chỉ email hợp lệ."
+  },
+  "forgot.error.passwordShort": {
+    "en": "That password is too short. Use at least {min} characters.",
+    "t": "Mật khẩu này quá ngắn. Hãy dùng ít nhất {min} ký tự."
+  },
+  "forgot.error.passwordShortPlain": {
+    "en": "That password is too short.",
+    "t": "Mật khẩu này quá ngắn."
+  },
+  "forgot.error.passwordLong": {
+    "en": "That password is too long. Use fewer characters.",
+    "t": "Mật khẩu này quá dài. Hãy dùng ít ký tự hơn."
+  },
+  "forgot.error.passwordWeak": {
+    "en": "That password is too easy to guess. Try a longer one.",
+    "t": "Mật khẩu này quá dễ đoán. Hãy thử một mật khẩu dài hơn."
+  },
+  "forgot.error.passwordSame": {
+    "en": "That is your current password. Choose a new one.",
+    "t": "Đây là mật khẩu hiện tại của bạn. Hãy chọn mật khẩu mới."
+  },
   "delete.metaTitle": {
     "en": "Delete your account",
     "t": "Xóa tài khoản"

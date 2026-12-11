@@ -371,12 +371,12 @@ export function ContactForm({ siteKey }: { siteKey: string }) {
             a role-less div is not reliably exposed. */}
         <div aria-label={m("captcha.label")} id={captchaGroupId} role="group" tabIndex={-1}>
           <div className="overflow-x-auto" ref={captchaRef} />
-          {captchaBroken ? (
-            <p className="mt-3 font-semibold text-red-900">
-              {m("captcha.broken", { email: CONTACT_EMAIL })}
-              {captchaErrorCode ? ` ${m("captcha.errorCode", { code: captchaErrorCode })}` : null}
-            </p>
-          ) : null}
+          {/* Present from the start, so the line is announced once when the
+              check fails to load. */}
+          <p className={captchaBroken ? "mt-3 font-semibold text-red-900" : "sr-only"} role="status">
+            {captchaBroken ? m("captcha.broken", { email: CONTACT_EMAIL }) : null}
+            {captchaBroken && captchaErrorCode ? ` ${m("captcha.errorCode", { code: captchaErrorCode })}` : null}
+          </p>
         </div>
 
         <div>

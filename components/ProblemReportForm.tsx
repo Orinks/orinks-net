@@ -134,6 +134,7 @@ export function ProblemReportForm({ code, version, crashed, details, logs }: Pro
       <div
         className="max-w-2xl rounded-lg border border-line bg-soft-green p-6 focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-action"
         ref={successRef}
+        role="status"
         tabIndex={-1}
       >
         <h2 className="text-2xl font-bold text-ink">{m("sent.heading")}</h2>

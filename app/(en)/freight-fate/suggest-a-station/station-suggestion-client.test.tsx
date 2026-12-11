@@ -8,6 +8,7 @@ const state = vi.hoisted(() => ({
   driver: null as unknown,
   open: true as boolean | undefined,
   actions: {} as Record<string, (args: unknown) => Promise<unknown>>,
+  turnstile: () => new Promise<void>(() => {}),
 }));
 
 vi.mock("@clerk/nextjs", () => ({
@@ -27,7 +28,7 @@ vi.mock("convex/react", async () => {
 vi.mock("@/components/AccountControls", () => ({ AccountControls: () => <button type="button">Sign in</button> }));
 vi.mock("@/components/turnstile", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@/components/turnstile")>()),
-  loadTurnstileScript: () => new Promise(() => {}),
+  loadTurnstileScript: () => state.turnstile(),
 }));
 
 import { PageMessagesProvider } from "@/components/i18n/PageMessages";
@@ -41,6 +42,7 @@ beforeEach(() => {
   state.driver = null;
   state.open = true;
   state.actions = {};
+  state.turnstile = () => new Promise<void>(() => {});
 });
 
 afterEach(cleanup);
@@ -181,4 +183,45 @@ test("on a translated page, a refusal and the picker speak the page's language",
   fireEvent.click(screen.getByRole("button", { name: "Отправить предложение" }));
   // Five takes Russian's "many" form, which English has no key for.
   expect(await screen.findByRole("heading", { name: "Выберите до 5 из 5 станций" })).toBeInTheDocument();
+});
+
+test("when the human check cannot load, the form says so once, and a send says why it cannot go", async () => {
+  state.turnstile = () => Promise.reject(new Error("blocked"));
+  const send = vi.fn();
+  state.actions = { "freightFateStationVetting:suggestStationAnonymous": send };
+  render(<StationSuggestionClient siteKey="site-key" />);
+  // A status region that is there from the start, so the line is announced.
+  const notice = await screen.findByText(englishStations["humanCheck.broken"]);
+  expect(notice).toHaveAttribute("role", "status");
+
+  fireEvent.click(screen.getByRole("radio", { name: "Online only" }));
+  fireEvent.change(screen.getByLabelText("Station name"), { target: { value: "Jazz FM" } });
+  fireEvent.change(screen.getByLabelText("Stream address"), { target: { value: "http://a.example/jazz" } });
+  fireEvent.click(screen.getByRole("button", { name: "Send suggestion" }));
+  const alert = await screen.findByRole("alert");
+  expect(alert).toHaveTextContent(englishStations["problem.humanCheckBroken"]);
+  expect(alert).not.toHaveTextContent("checkbox");
+  expect(send).not.toHaveBeenCalled();
+});
+
+test("a server reason the page has no line for is shown in English, marked as English", async () => {
+  state.signedIn = true;
+  state.driver = { driverId: "road-star-1234" };
+  state.actions = {
+    "freightFateStationVetting:suggestStationSignedIn": async () => ({
+      ok: false,
+      reason: "something_new",
+      message: "A reason added on the server later.",
+    }),
+  };
+  render(
+    <PageMessagesProvider lang="ru" locale="ru" namespaces={{ stations: getMessages("ru", "stations") }}>
+      <StationSuggestionClient />
+    </PageMessagesProvider>,
+  );
+  fireEvent.click(screen.getByRole("radio", { name: "Только в интернете" }));
+  fireEvent.change(screen.getByLabelText("Название станции"), { target: { value: "Jazz FM" } });
+  fireEvent.change(screen.getByLabelText("Адрес потока"), { target: { value: "http://a.example/jazz" } });
+  fireEvent.click(screen.getByRole("button", { name: "Отправить предложение" }));
+  expect(await screen.findByText("A reason added on the server later.")).toHaveAttribute("lang", "en");
 });

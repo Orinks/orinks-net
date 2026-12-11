@@ -34,6 +34,45 @@ export function clerkMessage(
   return (error.longMessage || error.message || "").trim();
 }
 
+type AccountKey = keyof typeof english & string;
+
+// The reset's own errors, in the site's words in every language. Clerk's
+// language packs cover these codes unevenly, and some of their lines need
+// values the error does not carry, which left a visitor with only "Could not
+// reset the password."
+const RESET_ERRORS: Record<string, AccountKey> = {
+  form_code_incorrect: "forgot.error.codeIncorrect",
+  verification_expired: "forgot.error.codeExpired",
+  verification_failed: "forgot.error.tooManyCodes",
+  too_many_requests: "forgot.error.tooManyRequests",
+  form_identifier_not_found: "forgot.error.noAccount",
+  form_param_format_invalid__email_address: "forgot.error.emailInvalid",
+  form_password_length_too_long: "forgot.error.passwordLong",
+  form_password_size_in_bytes_exceeded: "forgot.error.passwordLong",
+  form_password_not_strong_enough: "forgot.error.passwordWeak",
+  form_new_password_matches_current: "forgot.error.passwordSame",
+};
+
+/**
+ * A reset error in the page's own words, or null for a code the page has no
+ * line for. The shortest length comes from Clerk's English ("Passwords must
+ * be 8 characters or more."), the only place the error carries it.
+ */
+export function resetErrorText(
+  error: ClerkError | null | undefined,
+  t: (key: AccountKey, values?: Record<string, string | number>) => string,
+): string | null {
+  if (!error?.code) {
+    return null;
+  }
+  if (error.code === "form_password_length_too_short") {
+    const min = /\b(\d+)\b/.exec(error.longMessage || error.message || "")?.[1];
+    return min ? t("forgot.error.passwordShort", { min: Number(min) }) : t("forgot.error.passwordShortPlain");
+  }
+  const key = RESET_ERRORS[error.code];
+  return key ? t(key) : null;
+}
+
 type Step = "email" | "reset" | "secondFactor" | "success";
 type SecondFactorStrategy = "totp" | "email_code" | "phone_code" | "backup_code";
 
@@ -101,11 +140,15 @@ export function ForgotPasswordForm({
     verifying: t("forgot.verifying"),
     couldNotReset: t("forgot.couldNotReset"),
   };
-  const clerkText = (error: ClerkError | null | undefined) => clerkMessage(error, clerkErrors, COPY.couldNotReset);
+  // English pages show Clerk's own English; translated pages show the
+  // page's line for the code, then Clerk's translation, then the plain line.
+  const clerkText = (error: ClerkError | null | undefined) =>
+    (clerkErrors && resetErrorText(error, t)) || clerkMessage(error, clerkErrors, COPY.couldNotReset);
   const { signIn, errors, fetchStatus } = useSignIn();
   const returnPath = useReturnPath();
   const afterReset = redirectUrlFrom(returnPath, home);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const summaryRef = useRef<HTMLDivElement>(null);
   const skipInitialFocus = useRef(true);
   const ids = {
     email: useId(),
@@ -136,6 +179,8 @@ export function ForgotPasswordForm({
     mfa?: string;
   }>({});
   const [errorKey, setErrorKey] = useState(0);
+  // Counts errors shown; each one moves focus to the summary.
+  const [summaryFocus, setSummaryFocus] = useState(0);
 
   const busy = fetchStatus === "fetching";
 
@@ -147,11 +192,18 @@ export function ForgotPasswordForm({
     headingRef.current?.focus();
   }, [step]);
 
+  useEffect(() => {
+    if (summaryFocus > 0) {
+      summaryRef.current?.focus();
+    }
+  }, [summaryFocus]);
+
   function showError(message: string, fields: typeof fieldErrors = {}) {
     setStatusMessage("");
     setFormError(message);
     setFieldErrors(fields);
     setErrorKey((key) => key + 1);
+    setSummaryFocus((count) => count + 1);
   }
 
   function clerkField(name: "identifier" | "code" | "password"): string {
@@ -322,7 +374,29 @@ export function ForgotPasswordForm({
   const passwordError = fieldErrors.password || clerkField("password");
   const confirmError = fieldErrors.confirm;
   const mfaError = fieldErrors.mfa;
-  const alertText = formError;
+
+  // One summary for every error, as the contact form has: a heading, then a
+  // link to each field to fix. A form-wide line that only repeats a field's
+  // own message, or the heading, is left out.
+  const fieldProblems = (
+    step === "email"
+      ? [{ message: identifierError, target: ids.email }]
+      : step === "reset"
+        ? [
+            { message: codeError, target: ids.code },
+            { message: passwordError, target: ids.password },
+            { message: confirmError, target: ids.confirm },
+          ]
+        : step === "secondFactor"
+          ? [{ message: mfaError, target: ids.mfa }]
+          : []
+  ).filter((problem): problem is { message: string; target: string } => Boolean(problem.message));
+  const summaryHeading = fieldProblems.length > 0 ? t.plural("forgot.problems", fieldProblems.length) : COPY.couldNotReset;
+  const formLine =
+    formError && formError !== summaryHeading && !fieldProblems.some((problem) => problem.message === formError)
+      ? formError
+      : "";
+  const showSummary = Boolean(formError) || fieldProblems.length > 0;
 
   return (
     <>
@@ -333,11 +407,44 @@ export function ForgotPasswordForm({
         </h1>
       </header>
       <section className="py-8">
-        {alertText ? (
-          <p className="mb-6 text-red-800" key={errorKey} role="alert">
-            {alertText}
-          </p>
-        ) : statusMessage ? (
+        {/* The outer element is only the focus target, with no role or name,
+            so a screen reader reads the alert inside it rather than stopping
+            at a label (the contact form's pattern). */}
+        <div
+          className={
+            showSummary
+              ? "mb-8 max-w-md rounded-lg focus:outline-none focus:ring-4 focus:ring-red-700 focus:ring-offset-2"
+              : "sr-only"
+          }
+          ref={summaryRef}
+          tabIndex={-1}
+        >
+          {showSummary ? (
+            <div className="rounded-lg border-2 border-red-700 bg-red-50 p-5" key={errorKey} role="alert">
+              <h2 className="text-xl font-bold text-red-900">{summaryHeading}</h2>
+              {formLine ? <p className="mt-2 text-red-900">{formLine}</p> : null}
+              {fieldProblems.length > 0 ? (
+                <ul className="mt-3 list-disc space-y-1 pl-5">
+                  {fieldProblems.map((problem) => (
+                    <li key={problem.target}>
+                      <a
+                        className="inline-block py-1 font-semibold text-red-900 underline hover:no-underline focus:outline-none focus:ring-4 focus:ring-red-700 focus:ring-offset-2"
+                        href={`#${problem.target}`}
+                        onClick={(event) => {
+                          event.preventDefault();
+                          document.getElementById(problem.target)?.focus();
+                        }}
+                      >
+                        {problem.message}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </div>
+          ) : null}
+        </div>
+        {!showSummary && statusMessage ? (
           <p className="mb-6 text-slate-700" key={errorKey} role="status">
             {statusMessage}
           </p>
@@ -491,7 +598,7 @@ function Field({
         value={value}
       />
       {error ? (
-        <p className="mt-2 text-red-800" id={errorId} role="alert">
+        <p className="mt-2 text-red-800" id={errorId}>
           {error}
         </p>
       ) : null}
