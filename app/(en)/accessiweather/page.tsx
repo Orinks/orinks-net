@@ -1,10 +1,11 @@
-import { ProjectLanding } from "@/components/ProjectLanding";
-import { getProject } from "@/lib/site";
+import { AppLanding } from "@/components/pages/AppPages";
+import { languageAlternates } from "@/lib/i18n/pages";
 
 export const metadata = {
   title: "AccessiWeather",
+  alternates: languageAlternates("/accessiweather"),
 };
 
-export default function AccessiWeatherPage() {
-  return <ProjectLanding project={getProject("/accessiweather")!} />;
+export default function Page() {
+  return <AppLanding href="/accessiweather" />;
 }
