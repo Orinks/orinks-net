@@ -34,6 +34,13 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
   return (
     <header className="border-b border-line bg-white">
       <div className="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-5 sm:px-6 lg:px-8">
+        {/* First in the header, before the site name and the navigation
+            (owner rule, 2026-12-11): a visitor who does not read this
+            page's language reaches the list without sitting through a menu
+            in the wrong voice. Empty on a page with no translations. */}
+        <div className="flex justify-end empty:hidden">
+          <LanguageList />
+        </div>
         <div className="flex items-center gap-4">
           <Image
             alt="Joshua Tubbs"
@@ -86,7 +93,6 @@ export function Header({ locale = "en" }: { locale?: Locale }) {
           })}
           <AccountNav />
         </nav>
-        <LanguageList />
       </div>
     </header>
   );

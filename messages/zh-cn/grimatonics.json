@@ -80,16 +80,16 @@
     "t": "英格兰"
   },
   "baa-baa-black-sheep.tune": {
-    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
-    "t": "《小星星》的曲调“Ah! vous dirai-je, maman”（1761），c 小调，应用的广告歌用大调。"
+    "en": "The Twinkle Twinkle tune, \"<fr>Ah! vous dirai-je, maman</fr>\" (1761), in C minor, with the app's jingle in major.",
+    "t": "《小星星》的曲调“<fr>Ah! vous dirai-je, maman</fr>”（1761），c 小调，应用的广告歌用大调。"
   },
   "baa-baa-black-sheep.onRecord": {
-    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
-    "t": "1744 年首次在伦敦印行，那时三袋羊毛都送了人。约 1765 年出现了新的结尾：“可在小巷里哭泣的小男孩一袋也没有”，上面印着一句教训：“坏习惯今天比明天更容易克服。”"
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"<q>But none for the little boy who cries in the lane</q>\", printed above a moral: \"<q>Bad habits are easier conquered to-day than to-morrow.</q>\"",
+    "t": "1744 年首次在伦敦印行，那时三袋羊毛都送了人。约 1765 年出现了新的结尾：“<q>可在小巷里哭泣的小男孩一袋也没有</q>”，上面印着一句教训：“<q>坏习惯今天比明天更容易克服。</q>”"
   },
   "baa-baa-black-sheep.folklore": {
-    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
-    "t": "三袋羊毛是中世纪羊毛税、国王和教会各拿三分之一的说法，始于 1930 年，没有证据。真正的羊毛出口税始于 1275 年，但那是按袋收取的固定费用。1980 年代这首童谣被“禁”，基本上是小报编造的。"
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"<q>ban</q>\" on the rhyme was largely a tabloid invention.",
+    "t": "三袋羊毛是中世纪羊毛税、国王和教会各拿三分之一的说法，始于 1930 年，没有证据。真正的羊毛出口税始于 1275 年，但那是按袋收取的固定费用。1980 年代这首童谣被“<q>禁</q>”，基本上是小报编造的。"
   },
   "baa-baa-black-sheep.modern": {
     "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
@@ -104,8 +104,8 @@
     "t": "已知最早的电脑音乐录音，是曼彻斯特的 Ferranti Mark 1 演奏这首曲调，由 BBC 在 1951 年录下。"
   },
   "baa-baa-black-sheep.trivia.2": {
-    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
-    "t": "至少从 1910 年起，“Yes sir, yes sir, three bags full, sir”就用来形容卑躬屈膝的下属。"
+    "en": "\"<q>Yes sir, yes sir, three bags full, sir</q>\" has meant a grovelling underling since at least 1910.",
+    "t": "至少从 1910 年起，“<q>Yes sir, yes sir, three bags full, sir</q>”就用来形容卑躬屈膝的下属。"
   },
   "pop-goes-the-weasel.tagline": {
     "en": "Pawn it on Monday, buy it back on payday.",
@@ -120,12 +120,12 @@
     "t": "1850 年代的舞曲，c 小调，6/8 拍。"
   },
   "pop-goes-the-weasel.onRecord": {
-    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
-    "t": "1850 年代伦敦流行一时的舞曲；关于 City Road 的那段歌词在 1856 年已经印行。The Eagle 是 City Road 上一家真实的酒馆，1825 年改建成音乐厅，而“pop”是俚语，意思是把东西拿去当掉。"
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"<q>pop</q>\" was slang for pawning something.",
+    "t": "1850 年代伦敦流行一时的舞曲；关于 City Road 的那段歌词在 1856 年已经印行。The Eagle 是 City Road 上一家真实的酒馆，1825 年改建成音乐厅，而“<q>pop</q>”是俚语，意思是把东西拿去当掉。"
   },
   "pop-goes-the-weasel.folklore": {
-    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
-    "t": "没人知道“黄鼠狼”是什么。常见的猜测是裁缝的熨斗，以及指外套的押韵俚语（“weasel and stoat”）。"
+    "en": "Nobody knows what the \"<q>weasel</q>\" was. A tailor's iron and rhyming slang for a coat (\"<q>weasel and stoat</q>\") are the usual guesses.",
+    "t": "没人知道“<q>黄鼠狼</q>”是什么。常见的猜测是裁缝的熨斗，以及指外套的押韵俚语（“<q>weasel and stoat</q>”）。"
   },
   "pop-goes-the-weasel.modern": {
     "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
@@ -156,8 +156,8 @@
     "t": "这座石桥自 1209 年起立在 19 个拱上，桥上建有房屋。1269 年，亨利三世把桥的收入给了埃莉诺王后；1281 年冬，冰冲走了五个拱，1282 年伦敦城设立信托，用过桥费支付修缮。从 1305 年到 1661 年，叛徒的头颅被煮过、涂上焦油，插在桥门上方。"
   },
   "london-bridge.folklore": {
-    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
-    "t": "“美丽的夫人”是埃莉诺王后（最早的 1744 年歌词是“Dance over my Lady Lee”）、有孩子被砌进地基（从未发现遗骸）、童谣记述了 1014 年的维京人袭击（是 1844 年一位译者借用了这句童谣），这些说法都没有依据。"
+    "en": "Nothing backs the stories that the \"<q>fair lady</q>\" is Queen Eleanor (the oldest text, from 1744, says \"<q>Dance over my Lady Lee</q>\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "“<q>美丽的夫人</q>”是埃莉诺王后（最早的 1744 年歌词是“<q>Dance over my Lady Lee</q>”）、有孩子被砌进地基（从未发现遗骸）、童谣记述了 1014 年的维京人袭击（是 1844 年一位译者借用了这句童谣），这些说法都没有依据。"
   },
   "london-bridge.modern": {
     "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
@@ -172,8 +172,8 @@
     "t": "1968 年，1831 年建成的那座桥卖给了罗伯特·麦卡洛克，在亚利桑那州的哈瓦苏湖城重建。说他以为自己买的是塔桥，那是假的。"
   },
   "london-bridge.trivia.2": {
-    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
-    "t": "“London Bridge is down”是伊丽莎白二世去世的暗语。"
+    "en": "\"<q>London Bridge is down</q>\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "“<q>London Bridge is down</q>”是伊丽莎白二世去世的暗语。"
   },
   "wee-willie-winkie.tagline": {
     "en": "Always at the window.",
@@ -188,12 +188,12 @@
     "t": "A 多利亚调式的新曲调，在人声演唱的风笛持续音上，配苏格兰式的短长节奏。"
   },
   "wee-willie-winkie.onRecord": {
-    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
-    "t": "格拉斯哥的木工车匠威廉·米勒在 1841 年用苏格兰语发表了它：威利穿着睡衣跑遍全镇，“敲着窗户，在锁眼前喊”。第一段更早，约 1820 年。米勒 1872 年在贫困中去世，葬在无名墓里；后来的一座纪念碑称他为“育儿室的桂冠诗人”。"
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"<q>tirlin' at the window, cryin' at the lock</q>\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"<q>The Laureate of the Nursery</q>\".",
+    "t": "格拉斯哥的木工车匠威廉·米勒在 1841 年用苏格兰语发表了它：威利穿着睡衣跑遍全镇，“<q>敲着窗户，在锁眼前喊</q>”。第一段更早，约 1820 年。米勒 1872 年在贫困中去世，葬在无名墓里；后来的一座纪念碑称他为“<q>育儿室的桂冠诗人</q>”。"
   },
   "wee-willie-winkie.folklore": {
-    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
-    "t": "“Willie Winkie”曾是国王威廉三世的绰号，但没有任何东西把这首童谣和他联系起来。"
+    "en": "\"<q>Willie Winkie</q>\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "“<q>Willie Winkie</q>”曾是国王威廉三世的绰号，但没有任何东西把这首童谣和他联系起来。"
   },
   "wee-willie-winkie.modern": {
     "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
@@ -220,8 +220,8 @@
     "t": "传统的英国曲调，以 F 调理发店四重唱演唱。"
   },
   "sing-a-song-of-sixpence.onRecord": {
-    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
-    "t": "1744 年的首个印本把“二十四个淘气男孩”烤进了馅饼；约 1780 年换成了黑鸟。在最早的完整歌词里，女仆的鼻子被一只喜鹊啄掉了。活鸟馅饼确有其事：1598 年用英文印行的一本食谱，讲了怎样做一个切开时鸟会飞出来的馅饼。"
+    "en": "The first printing, in 1744, bakes \"<q>four and twenty naughty boys</q>\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "1744 年的首个印本把“<q>二十四个淘气男孩</q>”烤进了馅饼；约 1780 年换成了黑鸟。在最早的完整歌词里，女仆的鼻子被一只喜鹊啄掉了。活鸟馅饼确有其事：1598 年用英文印行的一本食谱，讲了怎样做一个切开时鸟会飞出来的馅饼。"
   },
   "sing-a-song-of-sixpence.folklore": {
     "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
@@ -256,12 +256,12 @@
     "t": "d 小调的新曲调，用单声道演唱：所有声音都在中间，挤在一间屋里。"
   },
   "the-old-woman-who-lived-in-a-shoe.onRecord": {
-    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
-    "t": "约 1784 年首次印行。1797 年的一个版本里，她用借来的木槌敲孩子们的头，还订了棺材；1843 年印行的苏格兰版本里，孩子们“全都死了躺着”，接着又“全都笑着躺着”。"
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"<q>a' lying dead</q>\", then \"<q>a' lying laughing</q>\".",
+    "t": "约 1784 年首次印行。1797 年的一个版本里，她用借来的木槌敲孩子们的头，还订了棺材；1843 年印行的苏格兰版本里，孩子们“<q>全都死了躺着</q>”，接着又“<q>全都笑着躺着</q>”。"
   },
   "the-old-woman-who-lived-in-a-shoe.folklore": {
-    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
-    "t": "没人证明过她是卡罗琳王后或乔治二世，也没人证明鞋子是求子的护身符。说“鹅妈妈”是波士顿一位真实的女人，是 1864 年的故事。"
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"<q>Mother Goose</q>\" as a real woman in Boston is a story from 1864.",
+    "t": "没人证明过她是卡罗琳王后或乔治二世，也没人证明鞋子是求子的护身符。说“<q>鹅妈妈</q>”是波士顿一位真实的女人，是 1864 年的故事。"
   },
   "the-old-woman-who-lived-in-a-shoe.modern": {
     "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
@@ -288,8 +288,8 @@
     "t": "熟悉的游戏场童谣，D 调。"
   },
   "ring-a-ring-o-roses.onRecord": {
-    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
-    "t": "它最古老的亲戚是德国的，来自 1796 年：三个孩子坐在接骨木丛下，一起喊“husch”。到 1883 年，打喷嚏已经是游戏里的声音，而“倒下”是行屈膝礼。"
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"<de>husch</de>\". By 1883 the sneeze was already a game noise, and the \"<q>fall</q>\" was a curtsy.",
+    "t": "它最古老的亲戚是德国的，来自 1796 年：三个孩子坐在接骨木丛下，一起喊“<de>husch</de>”。到 1883 年，打喷嚏已经是游戏里的声音，而“<q>倒下</q>”是行屈膝礼。"
   },
   "ring-a-ring-o-roses.folklore": {
     "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
@@ -304,8 +304,8 @@
     "t": "大家齐唱；每唱完一段就走掉两个声音，直到只剩 Robert 一个。"
   },
   "ring-a-ring-o-roses.trivia.1": {
-    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
-    "t": "1949 年的一首仿作唱道：“A pocket full of uranium, Hiro, shima, all fall down!”"
+    "en": "A 1949 parody ran \"<q>A pocket full of uranium, Hiro, shima, all fall down!</q>\"",
+    "t": "1949 年的一首仿作唱道：“<q>A pocket full of uranium, Hiro, shima, all fall down!</q>”"
   },
   "ring-a-ring-o-roses.trivia.2": {
     "en": "In 2020 it was suggested as a hand-washing song.",
@@ -320,12 +320,12 @@
     "t": "英格兰"
   },
   "ladybird-ladybird.tune": {
-    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
-    "t": "用德国摇篮曲“Schlaf, Kindlein, schlaf”（1781）的曲调演唱；每唱一段，调就升高半音。"
+    "en": "Sung to \"<de>Schlaf, Kindlein, schlaf</de>\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "用德国摇篮曲“<de>Schlaf, Kindlein, schlaf</de>”（1781）的曲调演唱；每唱一段，调就升高半音。"
   },
   "ladybird-ladybird.onRecord": {
-    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
-    "t": "1744 年的首个印本以“你的孩子们会被烧死”结尾；约 1780 年，一位印刷商把它改温和了，变成“已经走了”。约 1840 年一个较长的版本救下了小安妮，她躲在暖床炉下面。“Lady”指的是圣母，即圣母玛利亚。"
+    "en": "The first printing, in 1744, ends \"<q>Your Children will burn</q>\"; around 1780 a printer softened it to \"<q>are gone</q>\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"<q>Lady</q>\" is Our Lady, the Virgin Mary.",
+    "t": "1744 年的首个印本以“<q>你的孩子们会被烧死</q>”结尾；约 1780 年，一位印刷商把它改温和了，变成“<q>已经走了</q>”。约 1840 年一个较长的版本救下了小安妮，她躲在暖床炉下面。“<q>Lady</q>”指的是圣母，即圣母玛利亚。"
   },
   "ladybird-ladybird.folklore": {
     "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
@@ -344,8 +344,8 @@
     "t": "艾欧娜·奥佩和彼得·奥佩夫妇中有一人对着一只瓢虫念了这首童谣，之后他们开始了毕生的童谣研究。"
   },
   "ladybird-ladybird.trivia.2": {
-    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
-    "t": "它的德国孪生兄弟“Maikäfer, flieg!”用同一首摇篮曲演唱：“爸爸在打仗，波美拉尼亚烧光了。”"
+    "en": "Its German twin, \"<de>Maikäfer, flieg!</de>\", is sung to the same lullaby: \"<q>Father's at war, Pomerania's burned down.</q>\"",
+    "t": "它的德国孪生兄弟“<de>Maikäfer, flieg!</de>”用同一首摇篮曲演唱：“<q>爸爸在打仗，波美拉尼亚烧光了。</q>”"
   },
   "malbrough.tagline": {
     "en": "He'll never come back.",
@@ -356,12 +356,12 @@
     "t": "法国和西班牙"
   },
   "malbrough.tune": {
-    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
-    "t": "“For He's a Jolly Good Fellow”的曲调，F 调，作为进行曲。"
+    "en": "The tune of \"<q>For He's a Jolly Good Fellow</q>\", in F, as a march.",
+    "t": "“<q>For He's a Jolly Good Fellow</q>”的曲调，F 调，作为进行曲。"
   },
   "malbrough.onRecord": {
-    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
-    "t": "马尔布鲁就是马尔伯勒公爵。这首歌出现在 1760 年代：他上了战场，他的夫人登上塔楼，一个身穿黑衣的侍童带来他下葬的消息，然后大家都去睡觉，“有的和妻子一起，有的独自一人”。1781 年玛丽·安托瓦内特听到后，它风靡一时。"
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"<q>some with their wives, and others alone</q>\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "马尔布鲁就是马尔伯勒公爵。这首歌出现在 1760 年代：他上了战场，他的夫人登上塔楼，一个身穿黑衣的侍童带来他下葬的消息，然后大家都去睡觉，“<q>有的和妻子一起，有的独自一人</q>”。1781 年玛丽·安托瓦内特听到后，它风靡一时。"
   },
   "malbrough.folklore": {
     "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
@@ -380,8 +380,8 @@
     "t": "贝多芬在《威灵顿的胜利》（1813）中用这首曲调代表法国军队。"
   },
   "malbrough.trivia.2": {
-    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
-    "t": "在美国，同一首曲调变成了“The Bear Went Over the Mountain”。"
+    "en": "In America the same tune became \"<q>The Bear Went Over the Mountain</q>\".",
+    "t": "在美国，同一首曲调变成了“<q>The Bear Went Over the Mountain</q>”。"
   },
   "brahms-lullaby.tagline": {
     "en": "If God wills, you'll wake again.",
@@ -396,12 +396,12 @@
     "t": "勃拉姆斯本人的曲调（1868），降 E 调。"
   },
   "brahms-lullaby.onRecord": {
-    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
-    "t": "歌词是 1808 年印行的一首民谣：“明天早上，如果上帝愿意，你会被再次唤醒。”勃拉姆斯在朋友贝尔塔·法伯的第二个儿子出生时为它谱曲，并在钢琴声部里藏进了一首她过去常唱给他听的歌。大多数人唱的英文歌词在 1886 年前印行，删掉了“如果上帝愿意”。"
+    "en": "The words are a folk rhyme printed in 1808: \"<q>tomorrow morning, if God wills, you will be woken again.</q>\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"<q>if God wills</q>\".",
+    "t": "歌词是 1808 年印行的一首民谣：“<q>明天早上，如果上帝愿意，你会被再次唤醒。</q>”勃拉姆斯在朋友贝尔塔·法伯的第二个儿子出生时为它谱曲，并在钢琴声部里藏进了一首她过去常唱给他听的歌。大多数人唱的英文歌词在 1886 年前印行，删掉了“<q>如果上帝愿意</q>”。"
   },
   "brahms-lullaby.folklore": {
-    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
-    "t": "认为这句歌词说的是夜里夭折的婴儿，是现代的说法。在德语里，这只是一句普通的“若蒙上帝允许”。"
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"<q>God willing</q>\".",
+    "t": "认为这句歌词说的是夜里夭折的婴儿，是现代的说法。在德语里，这只是一句普通的“<q>若蒙上帝允许</q>”。"
   },
   "brahms-lullaby.modern": {
     "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
@@ -428,12 +428,12 @@
     "t": "1881 年的曲调，D 调，以轮唱结束。"
   },
   "row-row-row-your-boat.onRecord": {
-    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
-    "t": "歌词最早出现在 1852 年，是黑脸滑稽剧舞台上的一首歌，配的是另一个曲调；它的副歌唱道：“过去的都已过去，你知道，未来不过是一场梦。”现在的曲调和“人生不过是一场梦”最早出现在 1881 年，写成了轮唱。"
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"<q>All that's past is gone, you know, the future's but a dream.</q>\" The tune and \"<q>Life is but a dream</q>\" first appear in 1881, set as a round.",
+    "t": "歌词最早出现在 1852 年，是黑脸滑稽剧舞台上的一首歌，配的是另一个曲调；它的副歌唱道：“<q>过去的都已过去，你知道，未来不过是一场梦。</q>”现在的曲调和“<q>人生不过是一场梦</q>”最早出现在 1881 年，写成了轮唱。"
   },
   "row-row-row-your-boat.folklore": {
-    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
-    "t": "说小船是亡者的渡船，或这首歌是佛教教诲，都是现代的说法。网上流传的“寒冷冰凉的河”那几段，属于另一首歌“Michael, Row the Boat Ashore”。"
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"<q>river chilly and cold</q>\" verses online belong to a different song, \"<q>Michael, Row the Boat Ashore</q>\".",
+    "t": "说小船是亡者的渡船，或这首歌是佛教教诲，都是现代的说法。网上流传的“<q>寒冷冰凉的河</q>”那几段，属于另一首歌“<q>Michael, Row the Boat Ashore</q>”。"
   },
   "row-row-row-your-boat.modern": {
     "en": "Small boats set out with too many aboard, and some never reach the shore.",
@@ -448,8 +448,8 @@
     "t": "1881 年的曲调署名 E. O. 莱特，而他在 1852 年只有十岁。"
   },
   "row-row-row-your-boat.trivia.2": {
-    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
-    "t": "路易斯·卡罗尔 1871 年的诗“顺流而下”漂荡，并问道：“人生，不是一场梦又是什么？”"
+    "en": "Lewis Carroll's 1871 poem drifts \"<q>down the stream</q>\" and asks \"<q>Life, what is it but a dream?</q>\"",
+    "t": "路易斯·卡罗尔 1871 年的诗“<q>顺流而下</q>”漂荡，并问道：“<q>人生，不是一场梦又是什么？</q>”"
   },
   "oranges-and-lemons.tagline": {
     "en": "The bells call in the debts.",
@@ -500,8 +500,8 @@
     "t": "b 小调的新曲调。"
   },
   "who-killed-cock-robin.onRecord": {
-    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
-    "t": "前四段在 1744 年印行，整个葬礼约在 1770 年印行。一个片段“我看见一只麻雀射出一支箭”从 15 世纪流传下来。19 世纪初的一本小册子让麻雀受审，结尾是：“其余的都逃脱了。”"
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"<q>I saw a sparrow shoot an arrow</q>\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"<q>The rest got away.</q>\"",
+    "t": "前四段在 1744 年印行，整个葬礼约在 1770 年印行。一个片段“<q>我看见一只麻雀射出一支箭</q>”从 15 世纪流传下来。19 世纪初的一本小册子让麻雀受审，结尾是：“<q>其余的都逃脱了。</q>”"
   },
   "who-killed-cock-robin.folklore": {
     "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",

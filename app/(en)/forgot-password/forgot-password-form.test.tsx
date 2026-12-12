@@ -46,8 +46,10 @@ vi.mock("@/lib/use-return-path", () => ({
   useReturnPath: () => returnPath.current,
 }));
 
+import { PageMessagesProvider } from "@/components/i18n/PageMessages";
+import { getMessages } from "@/lib/i18n/messages";
 import english from "@/messages/en/account.json";
-import { ForgotPasswordForm, clerkMessage } from "./forgot-password-form";
+import { ForgotPasswordForm, clerkMessage, resetErrorText } from "./forgot-password-form";
 
 // The page's English, from its message file.
 const FORGOT_PASSWORD_COPY = {
@@ -139,6 +141,41 @@ describe("clerkMessage", () => {
       "No se pudo.",
     );
     expect(clerkMessage({ code: "something_new", message: "English" }, translated, "No se pudo.")).toBe("No se pudo.");
+  });
+});
+
+describe("resetErrorText", () => {
+  const t = (key: string, values?: Record<string, string | number>) =>
+    `${key}${values ? JSON.stringify(values) : ""}`;
+
+  test("names the reset's password and code errors, with the length from Clerk's English", () => {
+    expect(resetErrorText({ code: "form_code_incorrect" }, t)).toBe("forgot.error.codeIncorrect");
+    expect(
+      resetErrorText({ code: "form_password_length_too_short", message: "Passwords must be 8 characters or more." }, t),
+    ).toBe('forgot.error.passwordShort{"min":8}');
+    expect(resetErrorText({ code: "form_password_length_too_short", message: "Too short." }, t)).toBe(
+      "forgot.error.passwordShortPlain",
+    );
+    expect(resetErrorText({ code: "something_new" }, t)).toBeNull();
+    expect(resetErrorText(null, t)).toBeNull();
+  });
+
+  test("reads the code inside Clerk's response error, the shape a failed call hands back", () => {
+    const failed = (code: string, message = "English") => ({
+      code: "api_response_error",
+      message,
+      errors: [{ code, message, longMessage: message }],
+    });
+    expect(resetErrorText(failed("verification_expired"), t)).toBe("forgot.error.codeExpired");
+    expect(resetErrorText(failed("too_many_requests"), t)).toBe("forgot.error.tooManyRequests");
+    expect(resetErrorText(failed("form_password_length_too_short", "Passwords must be 8 characters or more."), t)).toBe(
+      'forgot.error.passwordShort{"min":8}',
+    );
+    expect(resetErrorText(failed("something_new"), t)).toBeNull();
+    expect(resetErrorText({ code: "api_response_error", errors: [] }, t)).toBeNull();
+    expect(clerkMessage(failed("form_code_incorrect"), { form_code_incorrect: "Código incorrecto." }, "No se pudo.")).toBe(
+      "Código incorrecto.",
+    );
   });
 });
 
@@ -247,11 +284,48 @@ describe("ForgotPasswordForm", () => {
     render(<ForgotPasswordForm />);
     await submitEmail();
     fireEvent.click(screen.getByRole("button", { name: FORGOT_PASSWORD_COPY.setPassword }));
-    const alerts = await screen.findAllByRole("alert");
-    expect(alerts.map((node) => node.textContent)).toEqual([
-      FORGOT_PASSWORD_COPY.enterCode,
-      FORGOT_PASSWORD_COPY.enterPassword,
-    ]);
+    // One alert, a summary that takes focus and links to each field.
+    const alert = await screen.findByRole("alert");
+    expect(screen.getAllByRole("alert")).toHaveLength(1);
+    expect(alert).toHaveTextContent("There are 2 problems with this form");
+    expect(screen.getByRole("link", { name: FORGOT_PASSWORD_COPY.enterCode })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: FORGOT_PASSWORD_COPY.enterPassword })).toBeInTheDocument();
+    await waitFor(() => expect(alert.parentElement).toHaveFocus());
+    expect(screen.getByLabelText(FORGOT_PASSWORD_COPY.codeLabel)).toHaveAccessibleDescription(FORGOT_PASSWORD_COPY.enterCode);
     expect(signIn.resetPasswordEmailCode.verifyCode).not.toHaveBeenCalled();
+  });
+
+  test("a Clerk error that a field repeats is said once", async () => {
+    hookState.errors.fields.identifier = { message: "No account found." };
+    signIn.create.mockResolvedValue(fail("No account found."));
+    render(<ForgotPasswordForm />);
+    fill(FORGOT_PASSWORD_COPY.emailLabel, "pat@example.com");
+    fireEvent.click(screen.getByRole("button", { name: FORGOT_PASSWORD_COPY.sendCode }));
+    const alert = await screen.findByRole("alert");
+    expect(alert.textContent).toBe("There is 1 problem with this formNo account found.");
+  });
+
+  test("on a translated page, a code error keeps its reason in the page's language", async () => {
+    render(
+      <PageMessagesProvider lang="ru" locale="ru" namespaces={{ account: getMessages("ru", "account") }}>
+        <ForgotPasswordForm clerkErrors={{}} />
+      </PageMessagesProvider>,
+    );
+    const ru = getMessages("ru", "account");
+    signIn.resetPasswordEmailCode.verifyCode.mockResolvedValue({
+      error: {
+        code: "api_response_error",
+        message: "Incorrect code",
+        errors: [{ code: "form_code_incorrect", message: "Incorrect code", longMessage: "Incorrect code" }],
+      },
+    });
+    fill(ru["forgot.emailLabel"], "pat@example.com");
+    fireEvent.click(screen.getByRole("button", { name: ru["forgot.sendCode"] }));
+    await screen.findByLabelText(ru["forgot.codeLabel"]);
+    fill(ru["forgot.codeLabel"], "000000");
+    fill(ru["forgot.passwordLabel"], "new-password-ok");
+    fill(ru["forgot.confirmLabel"], "new-password-ok");
+    fireEvent.click(screen.getByRole("button", { name: ru["forgot.setPassword"] }));
+    expect(await screen.findByRole("alert")).toHaveTextContent(ru["forgot.error.codeIncorrect"]);
   });
 });

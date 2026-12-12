@@ -92,8 +92,8 @@
     "t": "Eine Makeover-Show, bei der das Makeover nur aus Filtern besteht. Dem Gast, Dana, werden sie einer nach dem anderen abgenommen; sie findet die Nase ihrer Mutter und das Lächeln ihres Vaters und singt über ihr eigenes Gesicht. Auch der Moderator legt seine einundvierzig Filter ab."
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond ist der Moderator und Sarah ist Dana; Microsoft Mary ist der Spiegel, eine Filter-App, und Danas gefilterte Stimme. Tracy, Andy und Webster antworten „Filters on!“; Richard singt den Bass und Abe den Backbeat."
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond ist der Moderator und Sarah ist Dana; Microsoft Mary ist der Spiegel, eine Filter-App, und Danas gefilterte Stimme. Tracy, Andy und Webster antworten „<q>Filters on!</q>“; Richard singt den Bass und Abe den Backbeat."
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "Ein neuer Walzer in Es, den eine Spieluhr eröffnet und beschließt."
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "Microsoft Sam erklärt in Strickjacke zwei Kindern, was „veraltet“ bedeutet und dass er es ist, und singt ihnen einen Walzer: „Alt ist nicht dasselbe wie fort.“"
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "Microsoft Sam erklärt in Strickjacke zwei Kindern, was „<q>veraltet</q>“ bedeutet und dass er es ist, und singt ihnen einen Walzer: „<q>Alt ist nicht dasselbe wie fort.</q>“"
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "Ein neues Lagerfeuerthema in d-Moll; Danse macabre (Camille Saint-Saëns, 1874) in g-Moll für die Geschichte."
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "Vier Kinder treffen sich am Lagerfeuer und erzählen „Grandma's Smart Speaker“: Nachdem Oma gestorben ist, spricht ihr Lautsprecher mit ihrer Stimme weiter, und dann fängt er an, Dinge zu verlangen."
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Vier Kinder treffen sich am Lagerfeuer und erzählen „<q>Grandma's Smart Speaker</q>“: Nachdem Oma gestorben ist, spricht ihr Lautsprecher mit ihrer Stimme weiter, und dann fängt er an, Dinge zu verlangen."
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",

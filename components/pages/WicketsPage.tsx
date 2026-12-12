@@ -19,6 +19,7 @@ export function WicketsPage({ locale = "en" }: { locale?: Locale }) {
   const t = getTranslator(locale, "wickets");
   const downloads = linkTo(locale, "/wickets/downloads", t("download"));
   const boards = linkTo(locale, "/wickets/leaderboards", t("leaderboards"));
+  const releases = linkTo(locale, "https://github.com/orinks-games/wickets/releases", t("releases"));
   return (
     <>
       <PageHeader title="Wicket's" intro={t("intro")} />
@@ -33,7 +34,7 @@ export function WicketsPage({ locale = "en" }: { locale?: Locale }) {
           <ButtonLink href={boards.href}>{boards.label}</ButtonLink>
         </div>
         <div className="mt-4">
-          <a href="https://github.com/orinks-games/wickets/releases">{t("releases")}</a>
+          <a href={releases.href}>{releases.label}</a>
         </div>
         <p className="mt-6">{t("credits")}</p>
       </Section>

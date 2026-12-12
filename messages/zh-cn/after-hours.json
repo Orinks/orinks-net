@@ -92,8 +92,8 @@
     "t": "一档改造全靠滤镜的改造节目。嘉宾 Dana 的滤镜被一个个摘掉，她找到了妈妈的鼻子和爸爸的笑容，唱起了自己的脸。主持人也摘掉了他的四十一个滤镜。"
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond 演主持人，Sarah 演 Dana；Microsoft Mary 演滤镜应用“镜子”，也是 Dana 加了滤镜的声音。Tracy、Andy 和 Webster 应答“Filters on!”；Richard 唱低音，Abe 唱节拍。"
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond 演主持人，Sarah 演 Dana；Microsoft Mary 演滤镜应用“镜子”，也是 Dana 加了滤镜的声音。Tracy、Andy 和 Webster 应答“<q>Filters on!</q>”；Richard 唱低音，Abe 唱节拍。"
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "一首降 E 调的新华尔兹，由八音盒开场和收尾。"
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "穿着开襟毛衣的 Microsoft Sam 给两个孩子解释“过时”是什么意思，说自己就过时了，然后给他们唱一首华尔兹：“老了，不等于没了。”"
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "穿着开襟毛衣的 Microsoft Sam 给两个孩子解释“<q>过时</q>”是什么意思，说自己就过时了，然后给他们唱一首华尔兹：“<q>老了，不等于没了。</q>”"
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "d 小调的新篝火主题曲；故事部分用《骷髅之舞》（圣-桑，1874），g 小调。"
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "四个孩子围着篝火，讲起《Grandma's Smart Speaker》：奶奶去世后，她的音箱继续用她的声音说话，然后开始要东西。"
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "四个孩子围着篝火，讲起《<q>Grandma's Smart Speaker</q>》：奶奶去世后，她的音箱继续用她的声音说话，然后开始要东西。"
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",

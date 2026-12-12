@@ -10,8 +10,14 @@ import {
   selectedDownloadAssets,
   type GitHubRelease,
 } from "@/lib/github";
+import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
 import { getTranslator, type Translator } from "@/lib/i18n/messages";
+
+/** A link label for a GitHub page, which is English: says so on a translated page. */
+function onGitHub(t: Translator<"downloads">, label: string) {
+  return linkTo(t.locale, "https://github.com/", label).label;
+}
 
 /** What a product calls its pre-release builds. */
 export type PrereleaseKind = "nightly" | "beta" | "preview";
@@ -63,7 +69,7 @@ function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT })
   if (assets.length === 0) {
     return (
       <p>
-        <a href={release.html_url}>{t("release.assetsOnGitHub")}</a>
+        <a href={release.html_url}>{onGitHub(t, t("release.assetsOnGitHub"))}</a>
       </p>
     );
   }
@@ -133,7 +139,7 @@ function Notes({
       <p className="mt-5 text-sm leading-6 text-slate-700">
         {t("release.notesFailed")}{" "}
         <a className="font-semibold text-action underline" href={release.html_url}>
-          {t("release.notesOnGitHub", { title })}
+          {onGitHub(t, t("release.notesOnGitHub", { title }))}
         </a>
         .
       </p>
@@ -202,7 +208,7 @@ export async function ReleaseDownloads({
             </div>
             <div className="mt-4">
               <ButtonLink href={stable.html_url} variant="secondary">
-                {t("release.viewFull")}
+                {onGitHub(t, t("release.viewFull"))}
               </ButtonLink>
             </div>
             <Notes headingLevel={heading ? 4 : 3} release={stable} t={t} title={releaseTitle(stable)} />
@@ -228,7 +234,7 @@ export async function ReleaseDownloads({
                   </div>
                   <p className="mt-4">
                     <a href={release.html_url}>
-                      {t(`release.full.${prerelease}`, { title: prereleaseTitle(release, prerelease) })}
+                      {onGitHub(t, t(`release.full.${prerelease}`, { title: prereleaseTitle(release, prerelease) }))}
                     </a>
                   </p>
                   <Notes
@@ -257,7 +263,7 @@ export async function ReleaseDownloads({
         <h2 className="text-xl font-bold text-ink">{t("release.unavailable.title")}</h2>
         <p className="mt-2 text-slate-800">{t("release.unavailable.body", { product: productName })}</p>
         <p className="mt-4">
-          <a href={`https://github.com/${repoSlug(repo)}/releases`}>{t("release.unavailable.link")}</a>
+          <a href={`https://github.com/${repoSlug(repo)}/releases`}>{onGitHub(t, t("release.unavailable.link"))}</a>
         </p>
       </section>
     );

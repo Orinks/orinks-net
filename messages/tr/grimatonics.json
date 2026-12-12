@@ -80,16 +80,16 @@
     "t": "İngiltere"
   },
   "baa-baa-black-sheep.tune": {
-    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
-    "t": "Twinkle Twinkle ezgisi, \"Ah! vous dirai-je, maman\" (1761), Do minörde; uygulamanın jingle'ı majörde."
+    "en": "The Twinkle Twinkle tune, \"<fr>Ah! vous dirai-je, maman</fr>\" (1761), in C minor, with the app's jingle in major.",
+    "t": "Twinkle Twinkle ezgisi, \"<fr>Ah! vous dirai-je, maman</fr>\" (1761), Do minörde; uygulamanın jingle'ı majörde."
   },
   "baa-baa-black-sheep.onRecord": {
-    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
-    "t": "İlk kez 1744'te Londra'da basıldı; orada üç çuvalın üçü de verilir. 1765 dolaylarında yeni bir son ortaya çıkar: \"Ama sokakta ağlayan küçük çocuğa hiç yok\"; üstünde de bir ders yazar: \"Kötü alışkanlıklar yarın değil, bugün daha kolay yenilir.\""
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"<q>But none for the little boy who cries in the lane</q>\", printed above a moral: \"<q>Bad habits are easier conquered to-day than to-morrow.</q>\"",
+    "t": "İlk kez 1744'te Londra'da basıldı; orada üç çuvalın üçü de verilir. 1765 dolaylarında yeni bir son ortaya çıkar: \"<q>Ama sokakta ağlayan küçük çocuğa hiç yok</q>\"; üstünde de bir ders yazar: \"<q>Kötü alışkanlıklar yarın değil, bugün daha kolay yenilir.</q>\""
   },
   "baa-baa-black-sheep.folklore": {
-    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
-    "t": "Üç çuvalın ortaçağdan kalma bir yün vergisi olduğu, üçte birinin krala, üçte birinin kiliseye gittiği iddiası 1930'dan kalmadır ve hiçbir kanıtı yoktur. Gerçek bir yün ihracat vergisi 1275'te başladı, ama çuval başına sabit bir ücretti. Tekerlemenin 1980'lerdeki \"yasaklanması\" büyük ölçüde magazin basınının uydurmasıydı."
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"<q>ban</q>\" on the rhyme was largely a tabloid invention.",
+    "t": "Üç çuvalın ortaçağdan kalma bir yün vergisi olduğu, üçte birinin krala, üçte birinin kiliseye gittiği iddiası 1930'dan kalmadır ve hiçbir kanıtı yoktur. Gerçek bir yün ihracat vergisi 1275'te başladı, ama çuval başına sabit bir ücretti. Tekerlemenin 1980'lerdeki \"<q>yasaklanması</q>\" büyük ölçüde magazin basınının uydurmasıydı."
   },
   "baa-baa-black-sheep.modern": {
     "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
@@ -104,8 +104,8 @@
     "t": "Bilinen en eski bilgisayar müziği kaydı, Manchester'daki bir Ferranti Mark 1'in bu ezgiyi çalmasıdır; BBC 1951'de kaydetmiştir."
   },
   "baa-baa-black-sheep.trivia.2": {
-    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
-    "t": "\"Yes sir, yes sir, three bags full, sir\" en az 1910'dan beri dalkavuk bir astı anlatır."
+    "en": "\"<q>Yes sir, yes sir, three bags full, sir</q>\" has meant a grovelling underling since at least 1910.",
+    "t": "\"<q>Yes sir, yes sir, three bags full, sir</q>\" en az 1910'dan beri dalkavuk bir astı anlatır."
   },
   "pop-goes-the-weasel.tagline": {
     "en": "Pawn it on Monday, buy it back on payday.",
@@ -120,12 +120,12 @@
     "t": "1850'lerin dans ezgisi, Do minörde, 6/8."
   },
   "pop-goes-the-weasel.onRecord": {
-    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
-    "t": "1850'ler Londra'sında moda olan bir dans ezgisi; City Road kıtası 1856'da basılmıştı. The Eagle, City Road'da gerçek bir birahaneydi ve 1825'te müzikhol olarak yeniden yapıldı; \"pop\" da argoda bir şeyi rehine vermek demekti."
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"<q>pop</q>\" was slang for pawning something.",
+    "t": "1850'ler Londra'sında moda olan bir dans ezgisi; City Road kıtası 1856'da basılmıştı. The Eagle, City Road'da gerçek bir birahaneydi ve 1825'te müzikhol olarak yeniden yapıldı; \"<q>pop</q>\" da argoda bir şeyi rehine vermek demekti."
   },
   "pop-goes-the-weasel.folklore": {
-    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
-    "t": "\"Gelincik\"in ne olduğunu kimse bilmiyor. Bilinen tahminler bir terzi ütüsü ve palto için kafiyeli argo (\"weasel and stoat\")."
+    "en": "Nobody knows what the \"<q>weasel</q>\" was. A tailor's iron and rhyming slang for a coat (\"<q>weasel and stoat</q>\") are the usual guesses.",
+    "t": "\"<q>Gelincik</q>\"in ne olduğunu kimse bilmiyor. Bilinen tahminler bir terzi ütüsü ve palto için kafiyeli argo (\"<q>weasel and stoat</q>\")."
   },
   "pop-goes-the-weasel.modern": {
     "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
@@ -156,8 +156,8 @@
     "t": "Taş köprü 1209'dan itibaren üzerinde evlerle 19 kemer üzerinde durdu. 1269'da III. Henry köprünün gelirini Kraliçe Eleanor'a verdi; 1281 kışında buz beş kemeri yıktı, 1282'de de City, geçiş ücretleri onarımları karşılasın diye bir vakıf kurdu. 1305'ten 1661'e kadar hainlerin başları haşlanıp katranlanarak kapısının üstüne dikildi."
   },
   "london-bridge.folklore": {
-    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
-    "t": "\"Güzel hanım\"ın Kraliçe Eleanor olduğu (1744 tarihli en eski metinde \"Dance over my Lady Lee\" yazar), temellere bir çocuğun gömüldüğü (hiç kalıntı bulunmadı) ya da tekerlemenin 1014'teki bir Viking saldırısını anlattığı (bir çevirmen 1844'te tekerleme dizesini ödünç aldı) hikâyelerini destekleyen hiçbir şey yok."
+    "en": "Nothing backs the stories that the \"<q>fair lady</q>\" is Queen Eleanor (the oldest text, from 1744, says \"<q>Dance over my Lady Lee</q>\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "\"<q>Güzel hanım</q>\"ın Kraliçe Eleanor olduğu (1744 tarihli en eski metinde \"<q>Dance over my Lady Lee</q>\" yazar), temellere bir çocuğun gömüldüğü (hiç kalıntı bulunmadı) ya da tekerlemenin 1014'teki bir Viking saldırısını anlattığı (bir çevirmen 1844'te tekerleme dizesini ödünç aldı) hikâyelerini destekleyen hiçbir şey yok."
   },
   "london-bridge.modern": {
     "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
@@ -172,8 +172,8 @@
     "t": "1968'de 1831 tarihli köprü Robert McCulloch'a satıldı ve Arizona'daki Lake Havasu City'de yeniden kuruldu. Tower Bridge'i aldığını sandığı hikâyesi doğru değildir."
   },
   "london-bridge.trivia.2": {
-    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
-    "t": "\"London Bridge is down\", Kraliçe II. Elizabeth'in ölümü için kullanılan şifreli sözdü."
+    "en": "\"<q>London Bridge is down</q>\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "\"<q>London Bridge is down</q>\", Kraliçe II. Elizabeth'in ölümü için kullanılan şifreli sözdü."
   },
   "wee-willie-winkie.tagline": {
     "en": "Always at the window.",
@@ -188,12 +188,12 @@
     "t": "La Dor makamında yeni bir ezgi; sesle söylenen bir gayda deminin üzerinde İskoç tarzı kısa-uzun ritimler."
   },
   "wee-willie-winkie.onRecord": {
-    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
-    "t": "Glasgow'lu bir tornacı olan William Miller, onu 1841'de İskoçça yayımladı: Willie geceliğiyle kasabada koşar, \"pencereye vurur, kilitte bağırır\". İlk kıta daha eskidir, 1820 dolaylarından. Miller 1872'de yoksul öldü ve isimsiz bir mezara gömüldü; sonradan dikilen bir anıt ona \"Çocuk Odasının Ünlü Şairi\" dedi."
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"<q>tirlin' at the window, cryin' at the lock</q>\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"<q>The Laureate of the Nursery</q>\".",
+    "t": "Glasgow'lu bir tornacı olan William Miller, onu 1841'de İskoçça yayımladı: Willie geceliğiyle kasabada koşar, \"<q>pencereye vurur, kilitte bağırır</q>\". İlk kıta daha eskidir, 1820 dolaylarından. Miller 1872'de yoksul öldü ve isimsiz bir mezara gömüldü; sonradan dikilen bir anıt ona \"<q>Çocuk Odasının Ünlü Şairi</q>\" dedi."
   },
   "wee-willie-winkie.folklore": {
-    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
-    "t": "\"Willie Winkie\", Kral III. William'ın lakabıydı, ama tekerlemeyi ona bağlayan hiçbir şey yok."
+    "en": "\"<q>Willie Winkie</q>\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "\"<q>Willie Winkie</q>\", Kral III. William'ın lakabıydı, ama tekerlemeyi ona bağlayan hiçbir şey yok."
   },
   "wee-willie-winkie.modern": {
     "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
@@ -220,8 +220,8 @@
     "t": "Geleneksel İngiliz ezgisi, Fa'da barbershop dörtlüsü olarak söylenir."
   },
   "sing-a-song-of-sixpence.onRecord": {
-    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
-    "t": "1744'teki ilk baskı turtanın içine \"yirmi dört yaramaz oğlan\" koyar; 1780 dolaylarında yerlerini karatavuklar alır. En eski tam metinde hizmetçinin burnunu bir saksağan koparır. Canlı kuşlu turtalar gerçekti: 1598'de İngilizce basılan bir yemek kitabı, kesildiğinde kuşlar uçup çıksın diye böyle bir turtanın nasıl yapılacağını anlatır."
+    "en": "The first printing, in 1744, bakes \"<q>four and twenty naughty boys</q>\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "1744'teki ilk baskı turtanın içine \"<q>yirmi dört yaramaz oğlan</q>\" koyar; 1780 dolaylarında yerlerini karatavuklar alır. En eski tam metinde hizmetçinin burnunu bir saksağan koparır. Canlı kuşlu turtalar gerçekti: 1598'de İngilizce basılan bir yemek kitabı, kesildiğinde kuşlar uçup çıksın diye böyle bir turtanın nasıl yapılacağını anlatır."
   },
   "sing-a-song-of-sixpence.folklore": {
     "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
@@ -256,12 +256,12 @@
     "t": "Re minörde yeni bir ezgi, mono söylenir: bütün sesler ortada, tek bir odada."
   },
   "the-old-woman-who-lived-in-a-shoe.onRecord": {
-    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
-    "t": "İlk kez 1784 dolaylarında basıldı. 1797 tarihli bir sürümde kadın ödünç aldığı bir tokmakla çocukların kafasına vurur ve tabut ısmarlar; 1843'te basılan bir İskoç sürümü onları \"hepsi ölü yatarken\", sonra \"hepsi gülerek yatarken\" bulur."
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"<q>a' lying dead</q>\", then \"<q>a' lying laughing</q>\".",
+    "t": "İlk kez 1784 dolaylarında basıldı. 1797 tarihli bir sürümde kadın ödünç aldığı bir tokmakla çocukların kafasına vurur ve tabut ısmarlar; 1843'te basılan bir İskoç sürümü onları \"<q>hepsi ölü yatarken</q>\", sonra \"<q>hepsi gülerek yatarken</q>\" bulur."
   },
   "the-old-woman-who-lived-in-a-shoe.folklore": {
-    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
-    "t": "Kadının Kraliçe Caroline ya da II. George olduğunu veya ayakkabının bir bereket tılsımı olduğunu kimse göstermedi. \"Mother Goose\"un Boston'da yaşamış gerçek bir kadın olduğu, 1864'ten kalma bir hikâyedir."
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"<q>Mother Goose</q>\" as a real woman in Boston is a story from 1864.",
+    "t": "Kadının Kraliçe Caroline ya da II. George olduğunu veya ayakkabının bir bereket tılsımı olduğunu kimse göstermedi. \"<q>Mother Goose</q>\"un Boston'da yaşamış gerçek bir kadın olduğu, 1864'ten kalma bir hikâyedir."
   },
   "the-old-woman-who-lived-in-a-shoe.modern": {
     "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
@@ -288,8 +288,8 @@
     "t": "Bilinen oyun alanı tekerlemesi, Re'de."
   },
   "ring-a-ring-o-roses.onRecord": {
-    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
-    "t": "En eski akrabası Almandır, 1796'dan: üç çocuk bir mürver çalısının altına oturur ve hep birlikte \"husch\" der. 1883'te hapşırık zaten bir oyun sesiydi, \"düşmek\" de bir reverans."
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"<de>husch</de>\". By 1883 the sneeze was already a game noise, and the \"<q>fall</q>\" was a curtsy.",
+    "t": "En eski akrabası Almandır, 1796'dan: üç çocuk bir mürver çalısının altına oturur ve hep birlikte \"<de>husch</de>\" der. 1883'te hapşırık zaten bir oyun sesiydi, \"<q>düşmek</q>\" de bir reverans."
   },
   "ring-a-ring-o-roses.folklore": {
     "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
@@ -304,8 +304,8 @@
     "t": "Herkes bir ağızdan söyler; her kıtadan sonra iki ses ayrılır, sonunda Robert tek başına kalır."
   },
   "ring-a-ring-o-roses.trivia.1": {
-    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
-    "t": "1949 tarihli bir parodi şöyleydi: \"A pocket full of uranium, Hiro, shima, all fall down!\""
+    "en": "A 1949 parody ran \"<q>A pocket full of uranium, Hiro, shima, all fall down!</q>\"",
+    "t": "1949 tarihli bir parodi şöyleydi: \"<q>A pocket full of uranium, Hiro, shima, all fall down!</q>\""
   },
   "ring-a-ring-o-roses.trivia.2": {
     "en": "In 2020 it was suggested as a hand-washing song.",
@@ -320,12 +320,12 @@
     "t": "İngiltere"
   },
   "ladybird-ladybird.tune": {
-    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
-    "t": "Alman ninnisi \"Schlaf, Kindlein, schlaf\" (1781) ezgisiyle söylenir; ton her kıtada yarım ses yükselir."
+    "en": "Sung to \"<de>Schlaf, Kindlein, schlaf</de>\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "Alman ninnisi \"<de>Schlaf, Kindlein, schlaf</de>\" (1781) ezgisiyle söylenir; ton her kıtada yarım ses yükselir."
   },
   "ladybird-ladybird.onRecord": {
-    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
-    "t": "1744'teki ilk baskı \"Çocukların yanacak\" diye biter; 1780 dolaylarında bir matbaacı bunu \"gittiler\" diye yumuşattı. 1840 dolaylarından daha uzun bir sürüm, yatak ısıtıcısının altına saklanan küçük Ann'i kurtarır. \"Lady\", Meryem Ana'dır."
+    "en": "The first printing, in 1744, ends \"<q>Your Children will burn</q>\"; around 1780 a printer softened it to \"<q>are gone</q>\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"<q>Lady</q>\" is Our Lady, the Virgin Mary.",
+    "t": "1744'teki ilk baskı \"<q>Çocukların yanacak</q>\" diye biter; 1780 dolaylarında bir matbaacı bunu \"<q>gittiler</q>\" diye yumuşattı. 1840 dolaylarından daha uzun bir sürüm, yatak ısıtıcısının altına saklanan küçük Ann'i kurtarır. \"<q>Lady</q>\", Meryem Ana'dır."
   },
   "ladybird-ladybird.folklore": {
     "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
@@ -344,8 +344,8 @@
     "t": "Iona ve Peter Opie, ikisinden biri bu tekerlemeyi bir uğur böceğine söyledikten sonra çocuk tekerlemeleri üzerine ömür boyu sürecek çalışmalarına başladı."
   },
   "ladybird-ladybird.trivia.2": {
-    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
-    "t": "Alman ikizi \"Maikäfer, flieg!\" aynı ninniyle söylenir: \"Baba savaşta, Pomeranya yandı.\""
+    "en": "Its German twin, \"<de>Maikäfer, flieg!</de>\", is sung to the same lullaby: \"<q>Father's at war, Pomerania's burned down.</q>\"",
+    "t": "Alman ikizi \"<de>Maikäfer, flieg!</de>\" aynı ninniyle söylenir: \"<q>Baba savaşta, Pomeranya yandı.</q>\""
   },
   "malbrough.tagline": {
     "en": "He'll never come back.",
@@ -356,12 +356,12 @@
     "t": "Fransa ve İspanya"
   },
   "malbrough.tune": {
-    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
-    "t": "\"For He's a Jolly Good Fellow\" ezgisi, Fa'da, marş olarak."
+    "en": "The tune of \"<q>For He's a Jolly Good Fellow</q>\", in F, as a march.",
+    "t": "\"<q>For He's a Jolly Good Fellow</q>\" ezgisi, Fa'da, marş olarak."
   },
   "malbrough.onRecord": {
-    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
-    "t": "Malbrough, Marlborough Dükü'dür. Şarkı 1760'larda ortaya çıkar: savaşa gider, hanımı kulesine çıkar, siyahlar giymiş bir uşak onun gömüldüğü haberini getirir ve herkes yatmaya gider, \"kimi karısıyla, kimi yalnız\". 1781'de Marie Antoinette'in onu duymasından sonra çok moda oldu."
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"<q>some with their wives, and others alone</q>\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "Malbrough, Marlborough Dükü'dür. Şarkı 1760'larda ortaya çıkar: savaşa gider, hanımı kulesine çıkar, siyahlar giymiş bir uşak onun gömüldüğü haberini getirir ve herkes yatmaya gider, \"<q>kimi karısıyla, kimi yalnız</q>\". 1781'de Marie Antoinette'in onu duymasından sonra çok moda oldu."
   },
   "malbrough.folklore": {
     "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
@@ -380,8 +380,8 @@
     "t": "Beethoven bu ezgiyi Wellington'ın Zaferi'nde (1813) Fransız ordusu için kullandı."
   },
   "malbrough.trivia.2": {
-    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
-    "t": "Amerika'da aynı ezgi \"The Bear Went Over the Mountain\" oldu."
+    "en": "In America the same tune became \"<q>The Bear Went Over the Mountain</q>\".",
+    "t": "Amerika'da aynı ezgi \"<q>The Bear Went Over the Mountain</q>\" oldu."
   },
   "brahms-lullaby.tagline": {
     "en": "If God wills, you'll wake again.",
@@ -396,12 +396,12 @@
     "t": "Brahms'ın kendi ezgisi (1868), Mi bemolde."
   },
   "brahms-lullaby.onRecord": {
-    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
-    "t": "Sözler 1808'de basılmış bir halk tekerlemesidir: \"yarın sabah, Tanrı izin verirse, yine uyandırılacaksın.\" Brahms bunu, arkadaşı Bertha Faber'in ikinci oğlu doğduğunda onun için besteledi ve piyano partisine, kadının eskiden ona söylediği bir şarkıyı gizledi. Çoğu insanın söylediği, 1886'ya kadar basılmış İngilizce metin \"Tanrı izin verirse\" kısmını çıkarır."
+    "en": "The words are a folk rhyme printed in 1808: \"<q>tomorrow morning, if God wills, you will be woken again.</q>\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"<q>if God wills</q>\".",
+    "t": "Sözler 1808'de basılmış bir halk tekerlemesidir: \"<q>yarın sabah, Tanrı izin verirse, yine uyandırılacaksın.</q>\" Brahms bunu, arkadaşı Bertha Faber'in ikinci oğlu doğduğunda onun için besteledi ve piyano partisine, kadının eskiden ona söylediği bir şarkıyı gizledi. Çoğu insanın söylediği, 1886'ya kadar basılmış İngilizce metin \"<q>Tanrı izin verirse</q>\" kısmını çıkarır."
   },
   "brahms-lullaby.folklore": {
-    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
-    "t": "Dizenin gece ölen bebekler hakkında olduğu fikri yenidir. Almancada sıradan bir \"inşallah\"tır."
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"<q>God willing</q>\".",
+    "t": "Dizenin gece ölen bebekler hakkında olduğu fikri yenidir. Almancada sıradan bir \"<q>inşallah</q>\"tır."
   },
   "brahms-lullaby.modern": {
     "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
@@ -428,12 +428,12 @@
     "t": "1881 ezgisi, Re'de, bir kanonla biter."
   },
   "row-row-row-your-boat.onRecord": {
-    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
-    "t": "Sözler ilk kez 1852'de, yüzleri siyaha boyanmış minstrel sahnesinden bir şarkıda, başka bir ezgiyle görülür; nakaratı şöyleydi: \"Geçmiş olan gitti, bilirsin, gelecek de bir rüyadan ibaret.\" Bugünkü ezgi ve \"Hayat bir rüyadan ibaret\" ilk kez 1881'de, kanon olarak görülür."
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"<q>All that's past is gone, you know, the future's but a dream.</q>\" The tune and \"<q>Life is but a dream</q>\" first appear in 1881, set as a round.",
+    "t": "Sözler ilk kez 1852'de, yüzleri siyaha boyanmış minstrel sahnesinden bir şarkıda, başka bir ezgiyle görülür; nakaratı şöyleydi: \"<q>Geçmiş olan gitti, bilirsin, gelecek de bir rüyadan ibaret.</q>\" Bugünkü ezgi ve \"<q>Hayat bir rüyadan ibaret</q>\" ilk kez 1881'de, kanon olarak görülür."
   },
   "row-row-row-your-boat.folklore": {
-    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
-    "t": "Kayığın ölülerin kayığı ya da şarkının bir Budist öğretisi olduğu fikri yenidir. İnternetteki \"soğuk, buz gibi nehir\" kıtaları başka bir şarkıya, \"Michael, Row the Boat Ashore\"a aittir."
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"<q>river chilly and cold</q>\" verses online belong to a different song, \"<q>Michael, Row the Boat Ashore</q>\".",
+    "t": "Kayığın ölülerin kayığı ya da şarkının bir Budist öğretisi olduğu fikri yenidir. İnternetteki \"<q>soğuk, buz gibi nehir</q>\" kıtaları başka bir şarkıya, \"<q>Michael, Row the Boat Ashore</q>\"a aittir."
   },
   "row-row-row-your-boat.modern": {
     "en": "Small boats set out with too many aboard, and some never reach the shore.",
@@ -448,8 +448,8 @@
     "t": "1881 ezgisi, 1852'de on yaşında olan E. O. Lyte'a atfedilir."
   },
   "row-row-row-your-boat.trivia.2": {
-    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
-    "t": "Lewis Carroll'ın 1871 tarihli şiiri \"akıntıyla aşağı\" süzülür ve sorar: \"Hayat, rüyadan başka nedir ki?\""
+    "en": "Lewis Carroll's 1871 poem drifts \"<q>down the stream</q>\" and asks \"<q>Life, what is it but a dream?</q>\"",
+    "t": "Lewis Carroll'ın 1871 tarihli şiiri \"<q>akıntıyla aşağı</q>\" süzülür ve sorar: \"<q>Hayat, rüyadan başka nedir ki?</q>\""
   },
   "oranges-and-lemons.tagline": {
     "en": "The bells call in the debts.",
@@ -500,8 +500,8 @@
     "t": "Si minörde yeni bir ezgi."
   },
   "who-killed-cock-robin.onRecord": {
-    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
-    "t": "İlk dört kıta 1744'te, cenazenin tamamı 1770 dolaylarında basıldı. \"Bir serçenin ok attığını gördüm\" diye bir parça 1400'lerden kalmıştır. 1800'lerin başından bir halk kitapçığı Serçe'yi yargılar ve şöyle biter: \"Ötekiler sıyrıldı.\""
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"<q>I saw a sparrow shoot an arrow</q>\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"<q>The rest got away.</q>\"",
+    "t": "İlk dört kıta 1744'te, cenazenin tamamı 1770 dolaylarında basıldı. \"<q>Bir serçenin ok attığını gördüm</q>\" diye bir parça 1400'lerden kalmıştır. 1800'lerin başından bir halk kitapçığı Serçe'yi yargılar ve şöyle biter: \"<q>Ötekiler sıyrıldı.</q>\""
   },
   "who-killed-cock-robin.folklore": {
     "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",

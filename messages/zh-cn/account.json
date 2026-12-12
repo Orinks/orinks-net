@@ -139,6 +139,54 @@
     "en": "Could not reset the password.",
     "t": "无法重置密码。"
   },
+  "forgot.problems#other": {
+    "en": "There are {count} problems with this form",
+    "t": "这个表单有 {count} 个问题"
+  },
+  "forgot.error.codeIncorrect": {
+    "en": "That code is not right. Check it and try again.",
+    "t": "验证码不正确。请检查后重试。"
+  },
+  "forgot.error.codeExpired": {
+    "en": "That code has expired. Send a new code.",
+    "t": "验证码已过期。请重新发送验证码。"
+  },
+  "forgot.error.tooManyCodes": {
+    "en": "Too many wrong codes. Send a new code.",
+    "t": "错误的验证码次数过多。请重新发送验证码。"
+  },
+  "forgot.error.tooManyRequests": {
+    "en": "Too many tries. Wait a few minutes, then try again.",
+    "t": "尝试次数过多。请等几分钟后再试。"
+  },
+  "forgot.error.noAccount": {
+    "en": "No account uses that email.",
+    "t": "没有账户使用这个电子邮箱。"
+  },
+  "forgot.error.emailInvalid": {
+    "en": "Enter a valid email address.",
+    "t": "请输入有效的电子邮箱。"
+  },
+  "forgot.error.passwordShort": {
+    "en": "That password is too short. Use at least {min} characters.",
+    "t": "密码太短。请至少使用 {min} 个字符。"
+  },
+  "forgot.error.passwordShortPlain": {
+    "en": "That password is too short.",
+    "t": "密码太短。"
+  },
+  "forgot.error.passwordLong": {
+    "en": "That password is too long. Use fewer characters.",
+    "t": "密码太长。请减少字符数。"
+  },
+  "forgot.error.passwordWeak": {
+    "en": "That password is too easy to guess. Try a longer one.",
+    "t": "这个密码太容易被猜到。请试试更长的密码。"
+  },
+  "forgot.error.passwordSame": {
+    "en": "That is your current password. Choose a new one.",
+    "t": "这是你当前的密码。请换一个新密码。"
+  },
   "delete.metaTitle": {
     "en": "Delete your account",
     "t": "删除你的账号"

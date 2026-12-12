@@ -80,16 +80,16 @@
     "t": "England"
   },
   "baa-baa-black-sheep.tune": {
-    "en": "The Twinkle Twinkle tune, \"Ah! vous dirai-je, maman\" (1761), in C minor, with the app's jingle in major.",
-    "t": "Die Melodie von Twinkle Twinkle, „Ah! vous dirai-je, maman“ (1761), in c-Moll, mit dem Jingle der App in Dur."
+    "en": "The Twinkle Twinkle tune, \"<fr>Ah! vous dirai-je, maman</fr>\" (1761), in C minor, with the app's jingle in major.",
+    "t": "Die Melodie von Twinkle Twinkle, „<fr>Ah! vous dirai-je, maman</fr>“ (1761), in c-Moll, mit dem Jingle der App in Dur."
   },
   "baa-baa-black-sheep.onRecord": {
-    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"But none for the little boy who cries in the lane\", printed above a moral: \"Bad habits are easier conquered to-day than to-morrow.\"",
-    "t": "Zuerst 1744 in London gedruckt, wo alle drei Säcke verschenkt werden. Um 1765 taucht ein neues Ende auf: „Aber keinen für den kleinen Jungen, der in der Gasse weint“, gedruckt über einer Moral: „Schlechte Gewohnheiten besiegt man heute leichter als morgen.“"
+    "en": "First printed in London in 1744, where all three bags are given away. By about 1765 a new ending appears: \"<q>But none for the little boy who cries in the lane</q>\", printed above a moral: \"<q>Bad habits are easier conquered to-day than to-morrow.</q>\"",
+    "t": "Zuerst 1744 in London gedruckt, wo alle drei Säcke verschenkt werden. Um 1765 taucht ein neues Ende auf: „<q>Aber keinen für den kleinen Jungen, der in der Gasse weint</q>“, gedruckt über einer Moral: „<q>Schlechte Gewohnheiten besiegt man heute leichter als morgen.</q>“"
   },
   "baa-baa-black-sheep.folklore": {
-    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"ban\" on the rhyme was largely a tabloid invention.",
-    "t": "Dass die drei Säcke eine mittelalterliche Wollsteuer sind, je ein Drittel für König und Kirche, stammt von 1930 und ist nicht belegt. Eine echte Wollausfuhrsteuer begann 1275, aber sie war ein fester Betrag pro Sack. Das „Verbot“ des Reims in den 1980ern war weitgehend eine Erfindung der Boulevardpresse."
+    "en": "That the three bags are a medieval wool tax, a third each to king and church, dates from 1930 and has no evidence. A real wool export tax began in 1275, but it was a flat fee per sack. The 1980s \"<q>ban</q>\" on the rhyme was largely a tabloid invention.",
+    "t": "Dass die drei Säcke eine mittelalterliche Wollsteuer sind, je ein Drittel für König und Kirche, stammt von 1930 und ist nicht belegt. Eine echte Wollausfuhrsteuer begann 1275, aber sie war ein fester Betrag pro Sack. Das „<q>Verbot</q>“ des Reims in den 1980ern war weitgehend eine Erfindung der Boulevardpresse."
   },
   "baa-baa-black-sheep.modern": {
     "en": "The sheep is the gig worker: a bag for the app, a bag for the algorithm, five stars, and less each year for the one who did the shearing.",
@@ -104,8 +104,8 @@
     "t": "Die älteste bekannte Aufnahme von Computermusik ist ein Ferranti Mark 1 in Manchester, der diese Melodie spielt, 1951 von der BBC aufgenommen."
   },
   "baa-baa-black-sheep.trivia.2": {
-    "en": "\"Yes sir, yes sir, three bags full, sir\" has meant a grovelling underling since at least 1910.",
-    "t": "„Yes sir, yes sir, three bags full, sir“ steht spätestens seit 1910 für einen kriecherischen Untergebenen."
+    "en": "\"<q>Yes sir, yes sir, three bags full, sir</q>\" has meant a grovelling underling since at least 1910.",
+    "t": "„<q>Yes sir, yes sir, three bags full, sir</q>“ steht spätestens seit 1910 für einen kriecherischen Untergebenen."
   },
   "pop-goes-the-weasel.tagline": {
     "en": "Pawn it on Monday, buy it back on payday.",
@@ -120,12 +120,12 @@
     "t": "Die Tanzmelodie aus den 1850ern, in c-Moll, im 6/8-Takt."
   },
   "pop-goes-the-weasel.onRecord": {
-    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"pop\" was slang for pawning something.",
-    "t": "Eine Tanzmelodie-Mode im London der 1850er; die Strophe über die City Road war 1856 im Druck. The Eagle war ein echter Pub an der City Road, 1825 als Varieté neu gebaut, und „pop“ war Slang für etwas verpfänden."
+    "en": "A dance-tune craze in 1850s London; the City Road verse was in print by 1856. The Eagle was a real pub on City Road, rebuilt as a music hall in 1825, and \"<q>pop</q>\" was slang for pawning something.",
+    "t": "Eine Tanzmelodie-Mode im London der 1850er; die Strophe über die City Road war 1856 im Druck. The Eagle war ein echter Pub an der City Road, 1825 als Varieté neu gebaut, und „<q>pop</q>“ war Slang für etwas verpfänden."
   },
   "pop-goes-the-weasel.folklore": {
-    "en": "Nobody knows what the \"weasel\" was. A tailor's iron and rhyming slang for a coat (\"weasel and stoat\") are the usual guesses.",
-    "t": "Niemand weiß, was das „Wiesel“ war. Ein Schneiderbügeleisen und Reimslang für einen Mantel („weasel and stoat“) sind die üblichen Vermutungen."
+    "en": "Nobody knows what the \"<q>weasel</q>\" was. A tailor's iron and rhyming slang for a coat (\"<q>weasel and stoat</q>\") are the usual guesses.",
+    "t": "Niemand weiß, was das „<q>Wiesel</q>“ war. Ein Schneiderbügeleisen und Reimslang für einen Mantel („<q>weasel and stoat</q>“) sind die üblichen Vermutungen."
   },
   "pop-goes-the-weasel.modern": {
     "en": "The weekly pawn-and-redeem cycle never went away: it is the payday loan and the buy-now-pay-later app.",
@@ -156,8 +156,8 @@
     "t": "Die Steinbrücke stand ab 1209 auf 19 Bögen, mit Häusern darauf. 1269 gab Heinrich III. ihre Einnahmen Königin Eleonore; im Winter 1281 riss Eis fünf Bögen weg, und 1282 richtete die City eine Stiftung ein, damit die Brückenzölle die Reparaturen bezahlten. Die Köpfe von Verrätern wurden von 1305 bis 1661 gekocht, geteert und über ihrem Tor aufgesteckt."
   },
   "london-bridge.folklore": {
-    "en": "Nothing backs the stories that the \"fair lady\" is Queen Eleanor (the oldest text, from 1744, says \"Dance over my Lady Lee\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
-    "t": "Nichts stützt die Geschichten, dass die „schöne Dame“ Königin Eleonore ist (der älteste Text von 1744 sagt „Dance over my Lady Lee“), dass ein Kind in die Fundamente eingemauert wurde (es wurden nie Überreste gefunden) oder dass der Reim an einen Wikingerangriff von 1014 erinnert (ein Übersetzer lieh sich 1844 die Kinderreimzeile)."
+    "en": "Nothing backs the stories that the \"<q>fair lady</q>\" is Queen Eleanor (the oldest text, from 1744, says \"<q>Dance over my Lady Lee</q>\"), that a child was walled into the foundations (no remains were ever found), or that the rhyme recalls a Viking attack in 1014 (a translator borrowed the nursery line in 1844).",
+    "t": "Nichts stützt die Geschichten, dass die „<q>schöne Dame</q>“ Königin Eleonore ist (der älteste Text von 1744 sagt „<q>Dance over my Lady Lee</q>“), dass ein Kind in die Fundamente eingemauert wurde (es wurden nie Überreste gefunden) oder dass der Reim an einen Wikingerangriff von 1014 erinnert (ein Übersetzer lieh sich 1844 die Kinderreimzeile)."
   },
   "london-bridge.modern": {
     "en": "Shareholders take the toll, the dividends go up and up, and nobody pays when the concrete cracks.",
@@ -172,8 +172,8 @@
     "t": "1968 wurde die Brücke von 1831 an Robert McCulloch verkauft und in Lake Havasu City, Arizona, wieder aufgebaut. Die Geschichte, er habe geglaubt, die Tower Bridge zu kaufen, ist falsch."
   },
   "london-bridge.trivia.2": {
-    "en": "\"London Bridge is down\" was the code phrase for the death of Queen Elizabeth II.",
-    "t": "„London Bridge is down“ war das Codewort für den Tod von Königin Elisabeth II."
+    "en": "\"<q>London Bridge is down</q>\" was the code phrase for the death of Queen Elizabeth II.",
+    "t": "„<q>London Bridge is down</q>“ war das Codewort für den Tod von Königin Elisabeth II."
   },
   "wee-willie-winkie.tagline": {
     "en": "Always at the window.",
@@ -188,12 +188,12 @@
     "t": "Eine neue Melodie in A-Dorisch, mit schottischen Kurz-lang-Rhythmen über einem gesungenen Dudelsack-Bordun."
   },
   "wee-willie-winkie.onRecord": {
-    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"tirlin' at the window, cryin' at the lock\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"The Laureate of the Nursery\".",
-    "t": "William Miller, ein Drechsler aus Glasgow, veröffentlichte ihn 1841 auf Scots: Willie rennt im Nachthemd durch die Stadt, „klopft ans Fenster, ruft am Schloss“. Die erste Strophe ist älter, um 1820. Miller starb 1872 arm, in einem namenlosen Grab; ein späteres Denkmal nannte ihn „den Hofdichter der Kinderstube“."
+    "en": "William Miller, a Glasgow woodturner, published it in Scots in 1841: Willie runs through the town in his nightgown, \"<q>tirlin' at the window, cryin' at the lock</q>\". The first verse is older, from about 1820. Miller died poor in 1872, in an unmarked grave; a later monument called him \"<q>The Laureate of the Nursery</q>\".",
+    "t": "William Miller, ein Drechsler aus Glasgow, veröffentlichte ihn 1841 auf Scots: Willie rennt im Nachthemd durch die Stadt, „<q>klopft ans Fenster, ruft am Schloss</q>“. Die erste Strophe ist älter, um 1820. Miller starb 1872 arm, in einem namenlosen Grab; ein späteres Denkmal nannte ihn „<q>den Hofdichter der Kinderstube</q>“."
   },
   "wee-willie-winkie.folklore": {
-    "en": "\"Willie Winkie\" was a nickname for King William III, but nothing ties the rhyme to him.",
-    "t": "„Willie Winkie“ war ein Spitzname für König Wilhelm III., aber nichts verbindet den Reim mit ihm."
+    "en": "\"<q>Willie Winkie</q>\" was a nickname for King William III, but nothing ties the rhyme to him.",
+    "t": "„<q>Willie Winkie</q>“ war ein Spitzname für König Wilhelm III., aber nichts verbindet den Reim mit ihm."
   },
   "wee-willie-winkie.modern": {
     "en": "The watcher at the window is now a doorbell camera or a glass eye in the night-light, and a stranger's voice comes through the speaker.",
@@ -220,8 +220,8 @@
     "t": "Die traditionelle britische Melodie, als Barbershop-Quartett in F gesungen."
   },
   "sing-a-song-of-sixpence.onRecord": {
-    "en": "The first printing, in 1744, bakes \"four and twenty naughty boys\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
-    "t": "Der erste Druck von 1744 backt „vierundzwanzig unartige Jungen“ in die Pastete; um 1780 ersetzen Amseln sie. Im ältesten vollständigen Text beißt eine Elster der Magd die Nase ab. Pasteten mit lebenden Vögeln gab es wirklich: Ein 1598 auf Englisch gedrucktes Kochbuch erklärt, wie man eine macht, damit die Vögel beim Anschneiden herausfliegen."
+    "en": "The first printing, in 1744, bakes \"<q>four and twenty naughty boys</q>\" in the pie; blackbirds replace them by about 1780. In the oldest full text the maid's nose is bitten off by a magpie. Pies of live birds were real: a cookbook printed in English in 1598 explains how to make one so the birds fly out when it is cut.",
+    "t": "Der erste Druck von 1744 backt „<q>vierundzwanzig unartige Jungen</q>“ in die Pastete; um 1780 ersetzen Amseln sie. Im ältesten vollständigen Text beißt eine Elster der Magd die Nase ab. Pasteten mit lebenden Vögeln gab es wirklich: Ein 1598 auf Englisch gedrucktes Kochbuch erklärt, wie man eine macht, damit die Vögel beim Anschneiden herausfliegen."
   },
   "sing-a-song-of-sixpence.folklore": {
     "en": "No evidence links it to Henry VIII and his wives, the 24 hours of the day, or a code for printing the Bible. The story that Blackbeard used the rhyme to recruit pirates was a hoax Snopes planted in 1999.",
@@ -256,12 +256,12 @@
     "t": "Eine neue Melodie in d-Moll, in Mono gesungen: alle Stimmen in der Mitte, in einem Zimmer."
   },
   "the-old-woman-who-lived-in-a-shoe.onRecord": {
-    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"a' lying dead\", then \"a' lying laughing\".",
-    "t": "Zuerst um 1784 gedruckt. In einer Fassung von 1797 schlägt sie den Kindern mit einem geliehenen Holzhammer auf den Kopf und bestellt Särge; eine schottische Fassung, 1843 gedruckt, findet sie „alle tot daliegend“, dann „alle lachend daliegend“."
+    "en": "First printed in about 1784. A 1797 version has her knock the children on the head with a borrowed mallet and order coffins; a Scots version printed in 1843 finds them \"<q>a' lying dead</q>\", then \"<q>a' lying laughing</q>\".",
+    "t": "Zuerst um 1784 gedruckt. In einer Fassung von 1797 schlägt sie den Kindern mit einem geliehenen Holzhammer auf den Kopf und bestellt Särge; eine schottische Fassung, 1843 gedruckt, findet sie „<q>alle tot daliegend</q>“, dann „<q>alle lachend daliegend</q>“."
   },
   "the-old-woman-who-lived-in-a-shoe.folklore": {
-    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"Mother Goose\" as a real woman in Boston is a story from 1864.",
-    "t": "Niemand hat gezeigt, dass sie Königin Caroline oder Georg II. ist oder dass der Schuh ein Fruchtbarkeitszauber ist. „Mother Goose“ als echte Frau in Boston ist eine Geschichte von 1864."
+    "en": "Nobody has shown that she is Queen Caroline or George II, or that the shoe is a fertility charm. \"<q>Mother Goose</q>\" as a real woman in Boston is a story from 1864.",
+    "t": "Niemand hat gezeigt, dass sie Königin Caroline oder Georg II. ist oder dass der Schuh ein Fruchtbarkeitszauber ist. „<q>Mother Goose</q>“ als echte Frau in Boston ist eine Geschichte von 1864."
   },
   "the-old-woman-who-lived-in-a-shoe.modern": {
     "en": "Families live in single rooms and wait for cots that never come, and six weeks turn into a year.",
@@ -288,8 +288,8 @@
     "t": "Der bekannte Spielplatz-Singsang, in D."
   },
   "ring-a-ring-o-roses.onRecord": {
-    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"husch\". By 1883 the sneeze was already a game noise, and the \"fall\" was a curtsy.",
-    "t": "Sein ältester Verwandter ist deutsch, von 1796: Drei Kinder sitzen unter einem Holunderbusch und machen alle „husch“. 1883 war das Niesen schon ein Spielgeräusch und das „Hinfallen“ ein Knicks."
+    "en": "Its oldest relative is German, from 1796: three children sit under an elder bush and all go \"<de>husch</de>\". By 1883 the sneeze was already a game noise, and the \"<q>fall</q>\" was a curtsy.",
+    "t": "Sein ältester Verwandter ist deutsch, von 1796: Drei Kinder sitzen unter einem Holunderbusch und machen alle „<de>husch</de>“. 1883 war das Niesen schon ein Spielgeräusch und das „<q>Hinfallen</q>“ ein Knicks."
   },
   "ring-a-ring-o-roses.folklore": {
     "en": "The plague reading is folklore about folklore: nobody linked the rhyme to the plague in print until after the Second World War, and its symptoms don't match.",
@@ -304,8 +304,8 @@
     "t": "Alle singen einstimmig; nach jeder Strophe gehen zwei Stimmen, bis Robert allein ist."
   },
   "ring-a-ring-o-roses.trivia.1": {
-    "en": "A 1949 parody ran \"A pocket full of uranium, Hiro, shima, all fall down!\"",
-    "t": "Eine Parodie von 1949 lautete: „A pocket full of uranium, Hiro, shima, all fall down!“"
+    "en": "A 1949 parody ran \"<q>A pocket full of uranium, Hiro, shima, all fall down!</q>\"",
+    "t": "Eine Parodie von 1949 lautete: „<q>A pocket full of uranium, Hiro, shima, all fall down!</q>“"
   },
   "ring-a-ring-o-roses.trivia.2": {
     "en": "In 2020 it was suggested as a hand-washing song.",
@@ -320,12 +320,12 @@
     "t": "England"
   },
   "ladybird-ladybird.tune": {
-    "en": "Sung to \"Schlaf, Kindlein, schlaf\", the German lullaby (1781); the key climbs a half step every verse.",
-    "t": "Gesungen auf „Schlaf, Kindlein, schlaf“, das deutsche Wiegenlied (1781); die Tonart steigt in jeder Strophe um einen Halbton."
+    "en": "Sung to \"<de>Schlaf, Kindlein, schlaf</de>\", the German lullaby (1781); the key climbs a half step every verse.",
+    "t": "Gesungen auf „<de>Schlaf, Kindlein, schlaf</de>“, das deutsche Wiegenlied (1781); die Tonart steigt in jeder Strophe um einen Halbton."
   },
   "ladybird-ladybird.onRecord": {
-    "en": "The first printing, in 1744, ends \"Your Children will burn\"; around 1780 a printer softened it to \"are gone\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"Lady\" is Our Lady, the Virgin Mary.",
-    "t": "Der erste Druck von 1744 endet mit „Deine Kinder werden verbrennen“; um 1780 milderte ein Drucker es zu „sind fort“. Eine längere Fassung von etwa 1840 rettet die kleine Ann, die sich unter der Bettpfanne versteckt. Die „Lady“ ist Unsere Liebe Frau, die Jungfrau Maria."
+    "en": "The first printing, in 1744, ends \"<q>Your Children will burn</q>\"; around 1780 a printer softened it to \"<q>are gone</q>\". A longer version from about 1840 saves little Ann, who hides under the warming-pan. The \"<q>Lady</q>\" is Our Lady, the Virgin Mary.",
+    "t": "Der erste Druck von 1744 endet mit „<q>Deine Kinder werden verbrennen</q>“; um 1780 milderte ein Drucker es zu „<q>sind fort</q>“. Eine längere Fassung von etwa 1840 rettet die kleine Ann, die sich unter der Bettpfanne versteckt. Die „<q>Lady</q>“ ist Unsere Liebe Frau, die Jungfrau Maria."
   },
   "ladybird-ladybird.folklore": {
     "en": "There is no early evidence for farmers burning the hop fields with the ladybirds on them, or for Catholics hunted in Protestant England.",
@@ -344,8 +344,8 @@
     "t": "Iona und Peter Opie begannen ihr Lebenswerk über Kinderreime, nachdem einer von ihnen diesen Reim zu einem Marienkäfer gesagt hatte."
   },
   "ladybird-ladybird.trivia.2": {
-    "en": "Its German twin, \"Maikäfer, flieg!\", is sung to the same lullaby: \"Father's at war, Pomerania's burned down.\"",
-    "t": "Sein deutscher Zwilling, „Maikäfer, flieg!“, wird auf dasselbe Wiegenlied gesungen: „Der Vater ist im Krieg, Pommerland ist abgebrannt.“"
+    "en": "Its German twin, \"<de>Maikäfer, flieg!</de>\", is sung to the same lullaby: \"<q>Father's at war, Pomerania's burned down.</q>\"",
+    "t": "Sein deutscher Zwilling, „<de>Maikäfer, flieg!</de>“, wird auf dasselbe Wiegenlied gesungen: „<q>Der Vater ist im Krieg, Pommerland ist abgebrannt.</q>“"
   },
   "malbrough.tagline": {
     "en": "He'll never come back.",
@@ -356,12 +356,12 @@
     "t": "Frankreich und Spanien"
   },
   "malbrough.tune": {
-    "en": "The tune of \"For He's a Jolly Good Fellow\", in F, as a march.",
-    "t": "Die Melodie von „For He's a Jolly Good Fellow“, in F, als Marsch."
+    "en": "The tune of \"<q>For He's a Jolly Good Fellow</q>\", in F, as a march.",
+    "t": "Die Melodie von „<q>For He's a Jolly Good Fellow</q>“, in F, als Marsch."
   },
   "malbrough.onRecord": {
-    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"some with their wives, and others alone\". It became a craze after Marie Antoinette heard it in 1781.",
-    "t": "Malbrough ist der Herzog von Marlborough. Das Lied taucht in den 1760ern auf: Er zieht in den Krieg, seine Dame steigt auf ihren Turm, ein Page in Schwarz bringt die Nachricht von seinem Begräbnis, und alle gehen zu Bett, „manche mit ihren Frauen und andere allein“. Es wurde zur Mode, nachdem Marie Antoinette es 1781 gehört hatte."
+    "en": "Malbrough is the Duke of Marlborough. The song surfaces in the 1760s: he goes to war, his lady climbs her tower, a page in black brings news of his burial, and everyone goes to bed, \"<q>some with their wives, and others alone</q>\". It became a craze after Marie Antoinette heard it in 1781.",
+    "t": "Malbrough ist der Herzog von Marlborough. Das Lied taucht in den 1760ern auf: Er zieht in den Krieg, seine Dame steigt auf ihren Turm, ein Page in Schwarz bringt die Nachricht von seinem Begräbnis, und alle gehen zu Bett, „<q>manche mit ihren Frauen und andere allein</q>“. Es wurde zur Mode, nachdem Marie Antoinette es 1781 gehört hatte."
   },
   "malbrough.folklore": {
     "en": "Two stories of how it began have no support: that a soldier made it up in 1709 when Marlborough was falsely reported dead, and that the tune came from the Crusades.",
@@ -380,8 +380,8 @@
     "t": "Beethoven verwendete die Melodie für die französische Armee in Wellingtons Sieg (1813)."
   },
   "malbrough.trivia.2": {
-    "en": "In America the same tune became \"The Bear Went Over the Mountain\".",
-    "t": "In Amerika wurde dieselbe Melodie zu „The Bear Went Over the Mountain“."
+    "en": "In America the same tune became \"<q>The Bear Went Over the Mountain</q>\".",
+    "t": "In Amerika wurde dieselbe Melodie zu „<q>The Bear Went Over the Mountain</q>“."
   },
   "brahms-lullaby.tagline": {
     "en": "If God wills, you'll wake again.",
@@ -396,12 +396,12 @@
     "t": "Brahms' eigene Melodie (1868), in Es."
   },
   "brahms-lullaby.onRecord": {
-    "en": "The words are a folk rhyme printed in 1808: \"tomorrow morning, if God wills, you will be woken again.\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"if God wills\".",
-    "t": "Der Text ist ein Volksreim, 1808 gedruckt: „Morgen früh, wenn Gott will, wirst du wieder geweckt.“ Brahms vertonte ihn für eine Freundin, Bertha Faber, als ihr zweiter Sohn geboren wurde, und versteckte in der Klavierstimme ein Lied, das sie ihm früher vorgesungen hatte. Der englische Text, den die meisten singen, um 1886 gedruckt, lässt „wenn Gott will“ weg."
+    "en": "The words are a folk rhyme printed in 1808: \"<q>tomorrow morning, if God wills, you will be woken again.</q>\" Brahms set it for a friend, Bertha Faber, when her second son was born, and hid in the piano part a song she used to sing to him. The English most people sing, printed by 1886, drops \"<q>if God wills</q>\".",
+    "t": "Der Text ist ein Volksreim, 1808 gedruckt: „<q>Morgen früh, wenn Gott will, wirst du wieder geweckt.</q>“ Brahms vertonte ihn für eine Freundin, Bertha Faber, als ihr zweiter Sohn geboren wurde, und versteckte in der Klavierstimme ein Lied, das sie ihm früher vorgesungen hatte. Der englische Text, den die meisten singen, um 1886 gedruckt, lässt „<q>wenn Gott will</q>“ weg."
   },
   "brahms-lullaby.folklore": {
-    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"God willing\".",
-    "t": "Die Vorstellung, die Zeile handle von Babys, die in der Nacht starben, ist modern. Auf Deutsch ist es ein ganz gewöhnliches „so Gott will“."
+    "en": "The idea that the line is about babies who died in the night is modern. In German it is an ordinary \"<q>God willing</q>\".",
+    "t": "Die Vorstellung, die Zeile handle von Babys, die in der Nacht starben, ist modern. Auf Deutsch ist es ein ganz gewöhnliches „<q>so Gott will</q>“."
   },
   "brahms-lullaby.modern": {
     "en": "Children are put to bed in hallways and bathrooms while the sirens sound, under a sky where machines pick the targets.",
@@ -428,12 +428,12 @@
     "t": "Die Melodie von 1881, in D, endet als Kanon."
   },
   "row-row-row-your-boat.onRecord": {
-    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"All that's past is gone, you know, the future's but a dream.\" The tune and \"Life is but a dream\" first appear in 1881, set as a round.",
-    "t": "Der Text erscheint zuerst 1852 in einem Lied der Blackface-Minstrel-Bühne, auf eine andere Melodie; sein Refrain lautete „Was vergangen ist, ist fort, weißt du, die Zukunft ist nur ein Traum“. Die Melodie und „Das Leben ist nur ein Traum“ erscheinen zuerst 1881, als Kanon gesetzt."
+    "en": "The words first appear in 1852, in a song from the blackface minstrel stage, to a different tune; its chorus went \"<q>All that's past is gone, you know, the future's but a dream.</q>\" The tune and \"<q>Life is but a dream</q>\" first appear in 1881, set as a round.",
+    "t": "Der Text erscheint zuerst 1852 in einem Lied der Blackface-Minstrel-Bühne, auf eine andere Melodie; sein Refrain lautete „<q>Was vergangen ist, ist fort, weißt du, die Zukunft ist nur ein Traum</q>“. Die Melodie und „<q>Das Leben ist nur ein Traum</q>“ erscheinen zuerst 1881, als Kanon gesetzt."
   },
   "row-row-row-your-boat.folklore": {
-    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"river chilly and cold\" verses online belong to a different song, \"Michael, Row the Boat Ashore\".",
-    "t": "Dass das Boot die Fähre der Toten ist oder das Lied eine buddhistische Lehre, ist modern. Die Strophen vom „kalten, kühlen Fluss“ im Netz gehören zu einem anderen Lied, „Michael, Row the Boat Ashore“."
+    "en": "That the boat is the ferry of the dead, or the song a Buddhist teaching, is modern. The \"<q>river chilly and cold</q>\" verses online belong to a different song, \"<q>Michael, Row the Boat Ashore</q>\".",
+    "t": "Dass das Boot die Fähre der Toten ist oder das Lied eine buddhistische Lehre, ist modern. Die Strophen vom „<q>kalten, kühlen Fluss</q>“ im Netz gehören zu einem anderen Lied, „<q>Michael, Row the Boat Ashore</q>“."
   },
   "row-row-row-your-boat.modern": {
     "en": "Small boats set out with too many aboard, and some never reach the shore.",
@@ -448,8 +448,8 @@
     "t": "Die Melodie von 1881 wird E. O. Lyte zugeschrieben, der 1852 zehn Jahre alt war."
   },
   "row-row-row-your-boat.trivia.2": {
-    "en": "Lewis Carroll's 1871 poem drifts \"down the stream\" and asks \"Life, what is it but a dream?\"",
-    "t": "Lewis Carrolls Gedicht von 1871 treibt „den Fluss hinab“ und fragt: „Leben, was ist es anderes als ein Traum?“"
+    "en": "Lewis Carroll's 1871 poem drifts \"<q>down the stream</q>\" and asks \"<q>Life, what is it but a dream?</q>\"",
+    "t": "Lewis Carrolls Gedicht von 1871 treibt „<q>den Fluss hinab</q>“ und fragt: „<q>Leben, was ist es anderes als ein Traum?</q>“"
   },
   "oranges-and-lemons.tagline": {
     "en": "The bells call in the debts.",
@@ -500,8 +500,8 @@
     "t": "Eine neue Melodie in h-Moll."
   },
   "who-killed-cock-robin.onRecord": {
-    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"I saw a sparrow shoot an arrow\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"The rest got away.\"",
-    "t": "Die ersten vier Strophen wurden 1744 gedruckt, das ganze Begräbnis um 1770. Ein Bruchstück, „Ich sah einen Spatz einen Pfeil schießen“, ist aus dem 15. Jahrhundert erhalten. Ein Volksbüchlein aus dem frühen 19. Jahrhundert stellt den Spatz vor Gericht und endet: „Die anderen kamen davon.“"
+    "en": "The first four verses were printed in 1744, and the whole funeral by about 1770. A fragment, \"<q>I saw a sparrow shoot an arrow</q>\", survives from the 1400s. An early-1800s chapbook puts the Sparrow on trial and ends: \"<q>The rest got away.</q>\"",
+    "t": "Die ersten vier Strophen wurden 1744 gedruckt, das ganze Begräbnis um 1770. Ein Bruchstück, „<q>Ich sah einen Spatz einen Pfeil schießen</q>“, ist aus dem 15. Jahrhundert erhalten. Ein Volksbüchlein aus dem frühen 19. Jahrhundert stellt den Spatz vor Gericht und endet: „<q>Die anderen kamen davon.</q>“"
   },
   "who-killed-cock-robin.folklore": {
     "en": "Readings about the fall of Robert Walpole in 1742, the Norse god Baldr or Robin Hood have no evidence behind them, and the rhyme is centuries older than Walpole.",

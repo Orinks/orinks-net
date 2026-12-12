@@ -92,8 +92,8 @@
     "t": "Шоу преображений, где всё преображение — это фильтры. С гостьи, Даны, снимают их один за другим; она находит мамин нос и папину улыбку и поёт о своём собственном лице. Ведущий тоже снимает свои сорок один фильтр."
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond — ведущий, Sarah — Дана; Microsoft Mary — Зеркало, приложение с фильтрами, и отфильтрованный голос Даны. Tracy, Andy и Webster отвечают «Filters on!»; Richard поёт бас, Abe — бэкбит."
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond — ведущий, Sarah — Дана; Microsoft Mary — Зеркало, приложение с фильтрами, и отфильтрованный голос Даны. Tracy, Andy и Webster отвечают «<q>Filters on!</q>»; Richard поёт бас, Abe — бэкбит."
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "Новый вальс в ми-бемоль, который открывает и закрывает музыкальная шкатулка."
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "Microsoft Sam в кардигане объясняет двум детям, что значит «устаревший» и что он сам устарел, и поёт им вальс: «Старый — не значит ушедший»."
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "Microsoft Sam в кардигане объясняет двум детям, что значит «<q>устаревший</q>» и что он сам устарел, и поёт им вальс: «<q>Старый — не значит ушедший</q>»."
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "Новая тема у костра в ре миноре; Пляска смерти (Камиль Сен-Санс, 1874) в соль миноре для самой истории."
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "Четверо детей собираются у костра и рассказывают «Grandma's Smart Speaker»: после смерти бабушки её колонка продолжает говорить её голосом, а потом начинает что-то требовать."
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Четверо детей собираются у костра и рассказывают «<q>Grandma's Smart Speaker</q>»: после смерти бабушки её колонка продолжает говорить её голосом, а потом начинает что-то требовать."
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",

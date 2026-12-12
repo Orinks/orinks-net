@@ -165,7 +165,9 @@ describe("on the live site", () => {
     await page({ game: "sonar-dive" });
     expect(document.body.textContent).toContain("No scores yet. Ends Saturday, November 14, 00:00 UTC.");
     fireEvent.click(screen.getByRole("button", { name: "Relaxed" }));
-    expect(await screen.findByText("The scores could not be read. Try again later.")).toBeInTheDocument();
+    // On the page, and once in the status line.
+    expect(await screen.findAllByText("The scores could not be read. Try again later.")).toHaveLength(2);
+    expect(screen.getByRole("status")).toHaveTextContent("The scores could not be read. Try again later.");
   });
 });
 
@@ -328,7 +330,10 @@ describe("on the preview", () => {
 
   test("the buttons and the picker change the board in place, and the address follows", async () => {
     await page({ game: "safecracker" });
+    // Quiet on load; each change says the board's title and who is on it.
+    expect(screen.getByRole("status")).toHaveTextContent("");
     fireEvent.click(screen.getByRole("button", { name: "This week" }));
+    expect(screen.getByRole("status").textContent).toMatch(/^Safecracker, this week(Top \d+ of \d+ players\.|\d+ players?\.)$/);
     expect(pressed("Board")).toEqual(["This week"]);
     expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Safecracker, this week");
     fireEvent.click(screen.getByRole("button", { name: "Relaxed" }));

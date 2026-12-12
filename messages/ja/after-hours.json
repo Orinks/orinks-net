@@ -92,8 +92,8 @@
     "t": "変身といってもフィルターだけの変身番組。ゲストの Dana はフィルターをひとつずつ外され、母の鼻と父の笑顔を見つけ、自分の顔を歌います。司会者も 41 枚のフィルターを外します。"
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond が司会者、Sarah が Dana。Microsoft Mary がフィルターアプリの「鏡」と、フィルターのかかった Dana の声。Tracy、Andy、Webster が「Filters on!」と応え、Richard がベース、Abe がバックビートを歌います。"
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond が司会者、Sarah が Dana。Microsoft Mary がフィルターアプリの「鏡」と、フィルターのかかった Dana の声。Tracy、Andy、Webster が「<q>Filters on!</q>」と応え、Richard がベース、Abe がバックビートを歌います。"
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "変ホ長調の新しいワルツ。オルゴールで始まり、オルゴールで終わります。"
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "カーディガン姿の Microsoft Sam が、二人の子どもに「時代遅れ」の意味と、自分がそうだということを説明し、ワルツを歌います。「古いことは、いなくなることとは違う」。"
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "カーディガン姿の Microsoft Sam が、二人の子どもに「<q>時代遅れ</q>」の意味と、自分がそうだということを説明し、ワルツを歌います。「<q>古いことは、いなくなることとは違う</q>」。"
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "ニ短調の新しいキャンプファイヤー・テーマ。物語には死の舞踏 (カミーユ・サン＝サーンス、1874 年) をト短調で。"
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "四人の子どもがキャンプファイヤーを囲んで「Grandma's Smart Speaker」を語ります。おばあちゃんが亡くなったあとも、そのスピーカーはおばあちゃんの声で話し続け、やがて何かを求め始めます。"
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "四人の子どもがキャンプファイヤーを囲んで「<q>Grandma's Smart Speaker</q>」を語ります。おばあちゃんが亡くなったあとも、そのスピーカーはおばあちゃんの声で話し続け、やがて何かを求め始めます。"
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",

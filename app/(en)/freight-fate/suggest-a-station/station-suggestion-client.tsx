@@ -164,10 +164,10 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
   const suggestListedAnonymous = useAction(api.freightFateStationVetting.suggestListedStationsAnonymous);
   const captcha = useHumanCheck(siteKey, TURNSTILE_LANGUAGE[t.locale]);
   const [values, setValues] = useState<Values>(EMPTY);
-  const [problem, setProblem] = useState<{ field: Target | null; message: string } | null>(null);
+  const [problem, setProblem] = useState<{ field: Target | null; message: React.ReactNode } | null>(null);
   const [attempt, setAttempt] = useState(0);
   const [status, setStatus] = useState<"idle" | "checking" | "sent">("idle");
-  const [sentMessage, setSentMessage] = useState("");
+  const [sentMessage, setSentMessage] = useState<React.ReactNode>("");
   // A playlist of several stations: what it lists, how many may go today,
   // which are ticked, and how each picked one fared once sent.
   const [list, setList] = useState<{ stations: ListedStation[]; limit: number } | null>(null);
@@ -199,27 +199,32 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     }
   }
 
-  // A refusal from the server or the shared rules carries its reason; the
-  // page says it in its own language.
-  function fail(reason: string, message: string) {
-    setProblem({ field: fieldForReason(reason), message: reasonText(t, "refusal", reason, message) });
+  function showProblem(field: Target | null, message: React.ReactNode) {
+    setProblem({ field, message });
     setAttempt((count) => count + 1);
     requestAnimationFrame(() => summaryRef.current?.focus());
+  }
+
+  // A refusal from the server or the shared rules carries its reason; the
+  // page says it in its own language, or in the server's marked English.
+  function fail(reason: string, message: string) {
+    showProblem(fieldForReason(reason), reasonText(t, "refusal", reason) ?? <span lang="en">{message}</span>);
+  }
+
+  // The page's own human-check lines. They skip the server's reason: its
+  // line asks for a checkbox that, when the check could not load, is not there.
+  function humanCheckMissing() {
+    showProblem(null, captcha.broken ? t("problem.humanCheckBroken") : t("problem.humanCheck"));
   }
 
   async function sendPicks() {
     if (!list) return;
     if (picked.length === 0) {
-      setProblem({ field: "picks", message: t("problem.choosePicks") });
-      setAttempt((count) => count + 1);
-      requestAnimationFrame(() => summaryRef.current?.focus());
+      showProblem("picks", t("problem.choosePicks"));
       return;
     }
     if (siteKey && !captcha.token) {
-      fail(
-        "human_check",
-        captcha.broken ? t("problem.humanCheckBroken") : t("problem.humanCheck"),
-      );
+      humanCheckMissing();
       return;
     }
     setProblem(null);
@@ -263,10 +268,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
       return;
     }
     if (siteKey && !captcha.token) {
-      fail(
-        "human_check",
-        captcha.broken ? t("problem.humanCheckBroken") : t("problem.humanCheck"),
-      );
+      humanCheckMissing();
       return;
     }
     setProblem(null);
@@ -276,7 +278,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         ? await suggestAnonymous({ ...(form as Record<string, string>), turnstileToken: captcha.token })
         : await suggestSignedIn(form as Record<string, string>);
       if (result.ok) {
-        setSentMessage(sentText(t, result.message));
+        setSentMessage(sentText(t, result.message) ?? <span lang="en">{result.message}</span>);
         setStatus("sent");
         return;
       }
@@ -298,12 +300,16 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
     }
   }
 
+  // The form again, from the start, in this page's language.
+  const another = localeHref(t.locale, "/freight-fate/suggest-a-station").href;
+
   if (status === "sent" && results) {
     const sent = results.filter((outcome) => outcome.ok).length;
     return (
       <div
         className="max-w-2xl rounded-lg border border-line bg-soft-green p-6 focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-action"
         ref={successRef}
+        role="status"
         tabIndex={-1}
       >
         <h2 className="text-2xl font-bold text-ink">
@@ -323,13 +329,13 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
                     station: stationLabel(outcome),
                     outcome: outcome.ok
                       ? t("outcome.sent")
-                      : reasonText(t, "outcome", outcome.reason ?? "", t("outcome.notSent")),
+                      : (reasonText(t, "outcome", outcome.reason ?? "") ?? t("outcome.notSent")),
                   })}
             </li>
           ))}
         </ul>
         <p className="mt-3">
-          <a className="font-semibold text-action underline hover:no-underline" href="/freight-fate/suggest-a-station">
+          <a className="font-semibold text-action underline hover:no-underline" href={another}>
             {t("sent.another")}
           </a>
         </p>
@@ -348,7 +354,7 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
         <h2 className="text-2xl font-bold text-ink">{t("sent.title")}</h2>
         <p className="mt-3 text-slate-700">{sentMessage}</p>
         <p className="mt-3">
-          <a className="font-semibold text-action underline hover:no-underline" href="/freight-fate/suggest-a-station">
+          <a className="font-semibold text-action underline hover:no-underline" href={another}>
             {t("sent.another")}
           </a>
         </p>
@@ -541,9 +547,11 @@ function StationSuggestionForm({ siteKey }: { siteKey?: string }) {
           // something to name when it is the thing to fix.
           <div aria-label={t("humanCheck.label")} id={`${baseId}-human`} role="group" tabIndex={-1}>
             <div className="overflow-x-auto" ref={captcha.containerRef} />
-            {captcha.broken ? (
-              <p className="mt-3 font-semibold text-red-900">{t("humanCheck.broken")}</p>
-            ) : null}
+            {/* Present from the start, so the line is announced once when the
+                check fails to load. */}
+            <p className={captcha.broken ? "mt-3 font-semibold text-red-900" : "sr-only"} role="status">
+              {captcha.broken ? t("humanCheck.broken") : ""}
+            </p>
           </div>
         ) : null}
 

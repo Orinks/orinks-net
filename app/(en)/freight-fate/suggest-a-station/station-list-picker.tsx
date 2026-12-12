@@ -30,7 +30,7 @@ export function StationListPicker({
   /** The id of station i's checkbox, so the error summary can link the first. */
   checkboxId: (index: number) => string;
   /** "Choose at least one station." after a send with none ticked. */
-  error?: string;
+  error?: React.ReactNode;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   limit: number;
   onChange: (picked: number[]) => void;
@@ -116,7 +116,7 @@ export function StationListPicker({
       </ul>
       {error ? (
         <p className="mt-2 font-semibold text-red-900" id={errorId}>
-          <span className="sr-only">Error: </span>
+          <span className="sr-only">{t("form.errorLabel")} </span>
           {error}
         </p>
       ) : null}
@@ -183,6 +183,7 @@ export function usePreview() {
       const problem = await fetch(piece, { method: "HEAD" })
         .then((response) => (response.ok ? null : response.headers.get("x-preview-problem")))
         .catch(() => null);
+      // A reason the route gave that the page has no words for is left out.
       const why = problem ? previewProblem(t, problem) : fallback;
       const name = stationLabel(station);
       setFailed(why ? t("preview.failedWhy", { station: name, why }) : t("preview.failed", { station: name }));

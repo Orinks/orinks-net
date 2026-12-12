@@ -375,9 +375,9 @@
     "en": "Shows your driver profile, board status, road-journal posts, and achievements on orinks.net. Career statistics come from an accepted Cloud Backup. Turning it off removes them from public pages.",
     "t": "Mostra no orinks.net seu perfil do motorista, seu status de serviço, as postagens do seu diário de estrada e suas conquistas. As estatísticas da carreira vêm de um backup na nuvem aceito. Desligar tira tudo isso das páginas públicas."
   },
-  "setup.sharingDetailsLink": {
-    "en": "Profile sharing and Cloud Backup details",
-    "t": "Detalhes do compartilhamento do perfil e do backup na nuvem"
+  "setup.sharingDetails": {
+    "en": "<link>Profile sharing and Cloud Backup details</link>.",
+    "t": "<link>Detalhes do compartilhamento do perfil e do backup na nuvem</link>."
   },
   "setup.savingButton": {
     "en": "Saving…",
@@ -399,12 +399,12 @@
     "en": "Profile sharing is off.",
     "t": "O compartilhamento do perfil está desligado."
   },
-  "setup.viewUnlisted": {
-    "en": "View your shared-by-link driver profile",
-    "t": "Ver seu perfil do motorista compartilhado por link"
+  "setup.viewUnlistedLink": {
+    "en": "<link>View your shared-by-link driver profile</link>.",
+    "t": "<link>Ver seu perfil do motorista compartilhado por link</link>."
   },
-  "setup.viewPublic": {
-    "en": "View your public driver profile",
-    "t": "Ver seu perfil público do motorista"
+  "setup.viewPublicLink": {
+    "en": "<link>View your public driver profile</link>.",
+    "t": "<link>Ver seu perfil público do motorista</link>."
   }
 }

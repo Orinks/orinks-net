@@ -92,8 +92,8 @@
     "t": "Une émission de relooking où le relooking n'est fait que de filtres. On les retire un à un à l'invitée, Dana ; elle retrouve le nez de sa mère et le sourire de son père, et chante son propre visage. L'animateur retire lui aussi ses quarante et un filtres."
   },
   "puttin-on-the-filters.cast": {
-    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"Filters on!\"; Richard sings the bass and Abe the backbeat.",
-    "t": "Desmond est l'animateur et Sarah est Dana ; Microsoft Mary est le Miroir, une appli de filtres, et la voix filtrée de Dana. Tracy, Andy et Webster répondent « Filters on! » ; Richard chante la basse et Abe le contretemps."
+    "en": "Desmond is the host and Sarah is Dana; Microsoft Mary is the Mirror, a filter app, and Dana's filtered voice. Tracy, Andy and Webster answer \"<q>Filters on!</q>\"; Richard sings the bass and Abe the backbeat.",
+    "t": "Desmond est l'animateur et Sarah est Dana ; Microsoft Mary est le Miroir, une appli de filtres, et la voix filtrée de Dana. Tracy, Andy et Webster répondent « <q>Filters on!</q> » ; Richard chante la basse et Abe le contretemps."
   },
   "commercials.tv": {
     "en": "Three ads",
@@ -152,8 +152,8 @@
     "t": "Une nouvelle valse en mi bémol, ouverte et fermée par une boîte à musique."
   },
   "mister-sams-corner.story": {
-    "en": "Microsoft Sam, in a cardigan, explains to two children what \"obsolete\" means, and that he is, and sings them a waltz: \"Old is not the same as gone.\"",
-    "t": "Microsoft Sam, en gilet, explique à deux enfants ce que veut dire « obsolète », et qu'il l'est lui-même, puis leur chante une valse : « Vieux, ce n'est pas la même chose que disparu. »"
+    "en": "Microsoft Sam, in a cardigan, explains to two children what \"<q>obsolete</q>\" means, and that he is, and sings them a waltz: \"<q>Old is not the same as gone.</q>\"",
+    "t": "Microsoft Sam, en gilet, explique à deux enfants ce que veut dire « <q>obsolète</q> », et qu'il l'est lui-même, puis leur chante une valse : « <q>Vieux, ce n'est pas la même chose que disparu.</q> »"
   },
   "mister-sams-corner.cast": {
     "en": "Microsoft Sam is Mister Sam; the SSI-263 Child and DECtalk Kit are the children. Tracy, Andy and Webster hum, and Richard sings the bass.",
@@ -216,8 +216,8 @@
     "t": "Un nouveau générique de feu de camp en ré mineur ; Danse macabre (Camille Saint-Saëns, 1874) en sol mineur pour l'histoire."
   },
   "are-you-afraid-of-the-data.story": {
-    "en": "Four kids meet around a campfire and tell \"Grandma's Smart Speaker\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
-    "t": "Quatre enfants se retrouvent autour d'un feu de camp et racontent « Grandma's Smart Speaker » : après la mort de grand-mère, son enceinte continue de parler avec sa voix, puis elle commence à réclamer des choses."
+    "en": "Four kids meet around a campfire and tell \"<q>Grandma's Smart Speaker</q>\": after Grandma dies, her speaker goes on talking in her voice, and then it starts asking for things.",
+    "t": "Quatre enfants se retrouvent autour d'un feu de camp et racontent « <q>Grandma's Smart Speaker</q> » : après la mort de grand-mère, son enceinte continue de parler avec sa voix, puis elle commence à réclamer des choses."
   },
   "are-you-afraid-of-the-data.cast": {
     "en": "Robert tells the story; Sarah, DECtalk Kit and the SSI-263 Child are the club. Microsoft Mary is Grandma's voice in the speaker and in every device in the house; Microsoft Mike is the television. DECtalk Wendy whispers the title.",
