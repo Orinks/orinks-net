@@ -2,6 +2,32 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-16-primeplay-tv",
+      "date": "2026-12-16",
+      "project": "PrimePlay TV",
+      "title": "PrimePlay TV brings eight channels to Spawn",
+      "body": [
+        "Join Clyde for a warm-up question, then pick from 38 games. Coach a runner on Trackside or take on Rose at the card table in Hearts Under Glass."
+      ],
+      "link": {
+        "href": "/primeplay-tv",
+        "label": "Preview PrimePlay TV"
+      }
+    },
+    {
+      "id": "2026-12-16-saltwake-web",
+      "date": "2026-12-16",
+      "project": "Saltwake",
+      "title": "Saltwake is now playable in your browser",
+      "body": [
+        "Wash ashore at Greywater Quay, take a boat out across four reaches and find out what happened to the missing ferry. The web edition saves your voyage on Spawn."
+      ],
+      "link": {
+        "href": "/saltwake/web",
+        "label": "Preview Saltwake on the web"
+      }
+    },
+    {
       "id": "2026-12-11-site-in-eleven-more-languages",
       "date": "2026-12-11",
       "project": "Site",

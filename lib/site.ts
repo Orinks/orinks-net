@@ -42,7 +42,9 @@ export const gamesNav = [
   { href: "/freight-fate", label: "Freight Fate" },
   { href: "/freight-fate-dispatch", label: "Freight Fate: Dispatch" },
   { href: "/midnight-signal", label: "The Midnight Signal" },
+  { href: "/primeplay-tv", label: "PrimePlay TV" },
   { href: "/saltwake", label: "Saltwake" },
+  { href: "/saltwake/web", label: "Saltwake on the web" },
   { href: "/wickets", label: "Wicket's" },
 ];
 

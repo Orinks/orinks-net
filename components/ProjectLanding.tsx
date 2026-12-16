@@ -20,6 +20,7 @@ type ProjectLandingProps = {
 export function ProjectLanding({ project, locale = "en", englishOnly = true }: ProjectLandingProps) {
   const t = getTranslator(locale, "projects");
   const downloads = project.downloadsHref ? linkTo(locale, project.downloadsHref, t("landing.downloads")) : null;
+  const web = project.href === "/saltwake" ? linkTo(locale, "/saltwake/web", "Saltwake on Spawn") : null;
   const manual = project.manualHref ? linkTo(locale, project.manualHref, t("landing.manual")) : null;
 
   return (
@@ -32,6 +33,7 @@ export function ProjectLanding({ project, locale = "en", englishOnly = true }: P
         {locale !== "en" && englishOnly ? <p>{t("landing.englishOnly", { project: project.title })}</p> : null}
         <div className="mt-6 flex flex-wrap gap-3">
           {downloads ? <ButtonLink href={downloads.href}>{downloads.label}</ButtonLink> : null}
+          {web && <ButtonLink href={web.href} variant="secondary">{web.label}</ButtonLink>}
           {manual ? (
             <ButtonLink href={manual.href} variant="secondary">
               {manual.label}

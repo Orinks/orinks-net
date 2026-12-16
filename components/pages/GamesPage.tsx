@@ -1,3 +1,4 @@
+import { GameSpotlights } from "@/components/GameFeature";
 import { ButtonLink } from "@/components/ButtonLink";
 import { PageHeader } from "@/components/PageHeader";
 import { linkTo } from "@/lib/i18n/links";
@@ -18,6 +19,7 @@ export function GamesPage({ locale = "en" }: { locale?: Locale }) {
   return (
     <>
       <PageHeader title={t("title")} intro={t("intro")} />
+      <GameSpotlights locale={locale} />
       <div className="grid gap-4 py-8 md:grid-cols-2">
         {gameSummaries.map((game) => {
           const primary = linkTo(locale, game.primaryHref, t(game.primaryKey, { game: game.title }));
