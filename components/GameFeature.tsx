@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { PreviewAudio } from "@/components/PreviewAudio";
+import { GameTrailer } from "@/components/GameTrailer";
 import type { Locale } from "@/lib/i18n/locales";
 import { linkTo } from "@/lib/i18n/links";
 
@@ -14,9 +14,6 @@ const games = {
     action: "bg-[#ffcf4a] hover:bg-[#ffe597]",
     hook: "Eight channels, 38 games. On Channel 8, you’re up against Kit and Bo. One click over, a phone rings. A ferry captain whispers, “Don’t trust the light.”",
     teaser: "Answer a midnight call, coach a runner or take the quiz podium. Eight channels, 38 games.",
-    clip: "Clyde’s warm-up question",
-    duration: 20,
-    transcript: "A studio audience cheers over a swing band. Clyde says, “Welcome to PrimePlay TV! I’m Clyde. Here, you play the shows. Which one do you use to change channels? One, a remote. Two, a toaster.” A bass note slides down. “The toaster makes breakfast. We need the remote!”",
     heading: "Tonight’s lineup",
     items: [
       ["08 · Studio games", "Take on Kit and Bo or team up. Vote for the next show, keep the sponsors happy and make it to the midnight question."],
@@ -34,9 +31,6 @@ const games = {
     action: "bg-[#7ce8d9] hover:bg-[#acf9ef]",
     hook: "You wash up at Greywater Quay with a brass key and no memory. The woman who finds you has already paid for your funeral flowers.",
     teaser: "A brass key in your pocket. A town under water. Race, dive and tow survivors home across four reaches.",
-    clip: "the opening scene",
-    duration: 24,
-    transcript: "Music plays softly. The narrator says, “You wake with your cheek on wet shingle and the tide combing your hair. Below a sea wall the colour of old knives. Gulls are discussing you. Somewhere above, a winch complains. A bell knocks twice against a mast. And a woman’s voice says, not unkindly…” A woman replies, “That one’s breathing. Shame. I just paid for the funeral flowers.”",
     heading: "How far do you push this tide?",
     items: [
       ["Pick a heading", "Race from buoy to buoy, dive a wreck or tow a stranger home. A beacon up ahead means a chance to repair your hull."],
@@ -93,16 +87,7 @@ export function GameFeature({ id }: { id: Game }) {
         <Image alt="" src={`/game-previews/${id}.svg`} width={480} height={380} priority
           className="mx-auto w-full max-w-[13rem] md:max-w-md" />
       </div>
-      <section className="my-6 grid items-start gap-3 rounded-xl border border-line bg-white p-5 md:grid-cols-2">
-        <h2 id="preview" className="text-xl font-bold">Preview {game.clip} ({game.duration} seconds)</h2>
-        <div className="min-w-0">
-          <PreviewAudio src={`/game-previews/${id}.mp3`} />
-          <details className="mt-3">
-            <summary className="w-fit cursor-pointer py-1 font-semibold text-sky-800 underline">Preview transcript</summary>
-            <p className="mt-2 leading-7">{game.transcript}</p>
-          </details>
-        </div>
-      </section>
+      <GameTrailer id={id} />
       <h2 className="mb-4 mt-9 text-3xl font-bold">{game.heading}</h2>
       <ul className="grid gap-6 md:grid-cols-3">
         {game.items.map(([title, body]) => (
