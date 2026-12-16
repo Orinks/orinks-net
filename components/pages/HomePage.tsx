@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GameSpotlights } from "@/components/GameFeature";
 import { ButtonLink } from "@/components/ButtonLink";
 import { PageHeader } from "@/components/PageHeader";
 import { RecentUpdates } from "@/components/RecentUpdates";
@@ -43,6 +44,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
         </div>
       </Section>
 
+      <GameSpotlights locale={locale} />
       <RecentUpdates locale={locale} />
 
       <section className="py-8" aria-labelledby="featured-projects">

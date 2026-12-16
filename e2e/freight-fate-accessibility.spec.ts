@@ -2,6 +2,8 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 for (const path of [
+  "/primeplay-tv",
+  "/saltwake/web",
   "/freight-fate",
   "/freight-fate/updates",
   "/freight-fate/drivers/missing-driver-1234",
