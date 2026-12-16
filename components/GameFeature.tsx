@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { PreviewAudio } from "@/components/PreviewAudio";
 import type { Locale } from "@/lib/i18n/locales";
 import { linkTo } from "@/lib/i18n/links";
 
@@ -95,7 +96,7 @@ export function GameFeature({ id }: { id: Game }) {
       <section className="my-6 grid items-start gap-3 rounded-xl border border-line bg-white p-5 md:grid-cols-2">
         <h2 id="preview" className="text-xl font-bold">Preview {game.clip} ({game.duration} seconds)</h2>
         <div className="min-w-0">
-          <audio controls preload="metadata" aria-labelledby="preview" className="w-full" src={`/game-previews/${id}.mp3`} />
+          <PreviewAudio src={`/game-previews/${id}.mp3`} />
           <details className="mt-3">
             <summary className="w-fit cursor-pointer py-1 font-semibold text-sky-800 underline">Preview transcript</summary>
             <p className="mt-2 leading-7">{game.transcript}</p>
