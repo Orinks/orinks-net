@@ -43,9 +43,20 @@ const PRERELEASE_NAME: Record<PrereleaseKind, string> = {
   preview: "Preview snapshot",
 };
 
-function assetLabel(t: DownloadsT, assetName: string) {
+function assetLabel(t: DownloadsT, assetName: string, releaseLabel: string) {
   const kind = downloadAssetKind(assetName);
-  return kind ? t(`asset.${kind.kind}`, { arch: kind.architecture }) : assetName;
+  if (!kind) return assetName;
+
+  const label = t(`asset.${kind.kind}`, { arch: kind.architecture });
+  if (kind.kind !== "androidApk") return label;
+
+  // In a screen reader's list of links, the release heading isn't read.
+  return (
+    <>
+      {label}
+      <span className="sr-only"> ({releaseLabel})</span>
+    </>
+  );
 }
 
 // The page's language; English keeps the "en-US" it always had.
@@ -60,7 +71,15 @@ function formatDate(t: DownloadsT, date: string | null) {
   }).format(new Date(date));
 }
 
-function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT }) {
+function DownloadList({
+  release,
+  releaseLabel,
+  t,
+}: {
+  release: GitHubRelease;
+  releaseLabel: string;
+  t: DownloadsT;
+}) {
   const downloadable = selectedDownloadAssets(release.assets);
   const assets = listedDownloadAssets(downloadable);
   // The hidden updater copy's downloads are real installs, so they still count.
@@ -83,7 +102,7 @@ function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT })
               className="block rounded-md border border-line bg-white px-4 py-3 font-semibold text-action hover:border-action hover:bg-sky-50 focus:outline-none focus:ring-4 focus:ring-sky-600"
               href={asset.browser_download_url}
             >
-              {assetLabel(t, asset.name)}
+              {assetLabel(t, asset.name, releaseLabel)}
             </a>
           </li>
         ))}
@@ -204,7 +223,7 @@ export async function ReleaseDownloads({
               {t("release.published", { date: formatDate(t, stable.published_at) })}
             </p>
             <div className="mt-4">
-              <DownloadList release={stable} t={t} />
+              <DownloadList release={stable} releaseLabel={t("release.stable")} t={t} />
             </div>
             <div className="mt-4">
               <ButtonLink href={stable.html_url} variant="secondary">
@@ -230,7 +249,7 @@ export async function ReleaseDownloads({
                     {t("release.published", { date: formatDate(t, release.published_at) })}
                   </p>
                   <div className="mt-4">
-                    <DownloadList release={release} t={t} />
+                    <DownloadList release={release} releaseLabel={t(`release.latest.${prerelease}`)} t={t} />
                   </div>
                   <p className="mt-4">
                     <a href={release.html_url}>

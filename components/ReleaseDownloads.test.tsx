@@ -18,6 +18,7 @@ vi.mock("@/lib/github", async (importOriginal) => {
   };
 });
 
+import type { GitHubRelease } from "@/lib/github";
 import { ReleaseDownloads } from "./ReleaseDownloads";
 
 describe("ReleaseDownloads", () => {
@@ -78,6 +79,84 @@ describe("ReleaseDownloads", () => {
 
     expect(markup).toContain("<h4>Stable changes</h4><h5>Details</h5>");
     expect(markup).toContain("<h5>Preview changes</h5><h6>Details</h6>");
+  });
+
+  test("links the published Android APK only in its own preview and counts it once", async () => {
+    const root = "https://github.com/orinks-games/Freight-Fate/releases";
+    const tag = "1.9-tester-20261217";
+    const apk = `FreightFate-${tag}-android-arm64.apk`;
+    const asset = (version: string, name: string, download_count: number) => ({
+      name,
+      download_count,
+      browser_download_url: `${root}/download/${version}/${name}`,
+    });
+    getReleaseGroupsMock.mockResolvedValue({
+      stable: {
+        assets: [asset("v1.9.8", "FreightFate-v1.9.8-windows-portable.zip", 2)],
+        html_url: `${root}/tag/v1.9.8`,
+        body: null,
+        name: "Freight Fate 1.9.8",
+        tag_name: "v1.9.8",
+        prerelease: false,
+        published_at: "2026-12-16T03:21:54Z",
+      },
+      nightlies: [{
+        assets: [
+          asset(tag, apk, 7),
+          asset(tag, `${apk}.sha256`, 4),
+          asset(tag, "game.aab", 1),
+          asset(tag, `FreightFate-${tag}-windows-portable.zip`, 5),
+        ],
+        html_url: `${root}/tag/${tag}`,
+        body: null,
+        name: "Freight Fate Beta 2026-12-17",
+        tag_name: tag,
+        prerelease: true,
+        published_at: "2026-12-17T15:36:25Z",
+      }],
+    });
+
+    const markup = renderToStaticMarkup(
+      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate", prerelease: "preview" }),
+    );
+    const [stable, preview] = markup.split("</article>");
+    expect(stable).not.toContain(".apk");
+    expect(stable).toContain("Total downloads: 2");
+    expect(preview).toContain(`href="${root}/download/${tag}/${apk}"`);
+    expect(preview.match(/Android ARM64 APK/g)).toHaveLength(1);
+    expect(preview).toContain("Total downloads: 12");
+    expect(preview).not.toContain(".sha256");
+    expect(preview).not.toContain(".aab");
+  });
+
+  test("distinguishes stable and preview APKs in a translated links list", async () => {
+    const release = (tag: string, prerelease: boolean): GitHubRelease => ({
+      html_url: `https://github.com/orinks-games/Freight-Fate/releases/tag/${tag}`,
+      body: null,
+      tag_name: tag,
+      name: tag,
+      published_at: "2026-12-17T00:00:00Z",
+      prerelease,
+      assets: [{
+        name: `FreightFate-${tag}-android-arm64.apk`,
+        browser_download_url: `https://github.com/orinks-games/Freight-Fate/releases/download/${tag}/FreightFate-${tag}-android-arm64.apk`,
+        download_count: 1,
+      }],
+    });
+    getReleaseGroupsMock.mockResolvedValue({
+      stable: release("v2.0.1", false),
+      nightlies: [release("2.0-tester-20261218", true)],
+    });
+    const markup = renderToStaticMarkup(
+      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate", prerelease: "preview", locale: "es" }),
+    );
+    const links = Array.from(markup.matchAll(/<a [^>]*href="[^"]+\.apk"[^>]*>(.*?)<\/a>/g), (m) =>
+      m[1].replace(/<[^>]+>/g, ""),
+    );
+    expect(links).toEqual([
+      "APK para Android ARM64 (Versión estable)",
+      "APK para Android ARM64 (Última instantánea de prueba)",
+    ]);
   });
 
   test("lists the Apple Silicon zip once and still counts the updater copy's downloads", async () => {

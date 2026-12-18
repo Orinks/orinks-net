@@ -2,6 +2,19 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-17-freight-fate-android-download",
+      "date": "2026-12-17",
+      "project": "Freight Fate",
+      "title": "Download Freight Fate for Android",
+      "body": [
+        "On Android devices with an ARM64 processor, use the APK listed under the release you want. Back up your careers before trying a preview."
+      ],
+      "link": {
+        "href": "/freight-fate/downloads",
+        "label": "Download Freight Fate for Android"
+      }
+    },
+    {
       "id": "2026-12-16-primeplay-tv",
       "date": "2026-12-16",
       "project": "PrimePlay TV",

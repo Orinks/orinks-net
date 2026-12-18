@@ -44,6 +44,12 @@ import {
 } from "./github";
 
 describe("download labels", () => {
+  test("names Android APKs using the architecture in the release asset", () => {
+    expect(downloadAssetLabel("FreightFate-1.9-tester-20261217-android-arm64.apk")).toBe("Android ARM64 APK");
+    expect(downloadAssetLabel("FreightFate-v2.0.1-android-aarch64.APK")).toBe("Android ARM64 APK");
+    expect(downloadAssetLabel("app.apk")).toBe("Android APK");
+  });
+
   test("names the platform on every Wicket's package", () => {
     expect(downloadAssetLabel("wickets-1.1.0-windows-x64.zip")).toBe("Windows ZIP archive x64");
     expect(downloadAssetLabel("wickets-1.1.0-macos-arm64.zip")).toBe("macOS ZIP archive ARM64");

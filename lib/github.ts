@@ -421,7 +421,7 @@ export function releaseTitle(release: GitHubRelease) {
 }
 
 export function selectedDownloadAssets(assets: GitHubAsset[]) {
-  return assets.filter((asset) => /\.(exe|msi|zip|dmg|pkg|appimage|deb|rpm|tar\.gz|tgz)$/i.test(asset.name));
+  return assets.filter((asset) => /\.(apk|exe|msi|zip|dmg|pkg|appimage|deb|rpm|tar\.gz|tgz)$/i.test(asset.name));
 }
 
 // Freight Fate releases carry the Apple Silicon zip twice: once as
@@ -454,6 +454,7 @@ function channelCopyOfListedAsset(name: string, names: Set<string>) {
 }
 
 export type DownloadAssetKind =
+  | "androidApk"
   | "macosDiskImage"
   | "macosPackage"
   | "macosZip"
@@ -485,6 +486,10 @@ export function downloadAssetKind(assetName: string): { kind: DownloadAssetKind;
       : normalized.includes("x64") || normalized.includes("x86_64")
         ? " x64"
         : "";
+
+  if (normalized.endsWith(".apk")) {
+    return { kind: "androidApk", architecture };
+  }
 
   if (normalized.endsWith(".dmg")) {
     return { kind: "macosDiskImage", architecture };

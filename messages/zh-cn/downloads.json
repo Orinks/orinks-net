@@ -12,8 +12,8 @@
     "t": "Freight Fate 的稳定版和预览版。"
   },
   "platforms": {
-    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
-    "t": "Freight Fate 可在 Windows、Apple 芯片的 Mac，以及 x64 或 ARM64 的 Linux 上运行。Linux 版提供压缩包或 AppImage。预览版（如果有的话）可能还不够完善，试用前请先备份你的职业存档。"
+    "en": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",
+    "t": "Freight Fate 可在 Windows、搭载 Apple 芯片的 Mac 和 Linux（x64 或 ARM64）上运行。Linux 版提供压缩包和 AppImage。部分版本还提供适用于 ARM64 架构 Android 设备的 APK 安装包。试用预览版前，请先备份你的职业存档。"
   },
   "manualLink": {
     "en": "Read the Freight Fate player manual",
@@ -162,6 +162,10 @@
   "release.unavailable.link": {
     "en": "Open GitHub releases",
     "t": "打开 GitHub 版本发布页"
+  },
+  "asset.androidApk": {
+    "en": "Android{arch} APK",
+    "t": "Android{arch} 安装包（APK）"
   },
   "asset.macosDiskImage": {
     "en": "macOS disk image{arch}",

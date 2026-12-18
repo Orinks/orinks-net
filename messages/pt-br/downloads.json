@@ -12,8 +12,8 @@
     "t": "Versões estáveis e prévias do Freight Fate."
   },
   "platforms": {
-    "en": "Freight Fate runs on Windows, Apple Silicon Macs, and Linux on x64 or ARM64; Linux comes as an archive or an AppImage. A preview snapshot, when there is one, can have rough edges, so back up your careers before you try it.",
-    "t": "O Freight Fate roda no Windows, em Macs com Apple Silicon e no Linux em x64 ou ARM64. No Linux, ele vem em um arquivo compactado ou em AppImage. Uma prévia, quando houver, pode ter problemas, então faça backup das suas carreiras antes de testar."
+    "en": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",
+    "t": "O Freight Fate roda no Windows, em Macs com Apple Silicon e no Linux (x64 ou ARM64). Para Linux, há um arquivo compactado ou uma AppImage. Algumas versões também incluem um APK para dispositivos Android com processador ARM64. Faça backup das suas carreiras antes de testar uma prévia."
   },
   "manualLink": {
     "en": "Read the Freight Fate player manual",
@@ -162,6 +162,10 @@
   "release.unavailable.link": {
     "en": "Open GitHub releases",
     "t": "Abrir as versões no GitHub"
+  },
+  "asset.androidApk": {
+    "en": "Android{arch} APK",
+    "t": "APK para Android{arch}"
   },
   "asset.macosDiskImage": {
     "en": "macOS disk image{arch}",
