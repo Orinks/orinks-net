@@ -164,8 +164,8 @@
     "t": "Otwórz wydania na GitHubie"
   },
   "asset.androidApk": {
-    "en": "Android{arch} APK",
-    "t": "APK na Androida{arch}"
+    "en": "Android APK",
+    "t": "APK na Androida"
   },
   "asset.macosDiskImage": {
     "en": "macOS disk image{arch}",

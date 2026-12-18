@@ -164,8 +164,8 @@
     "t": "打开 GitHub 版本发布页"
   },
   "asset.androidApk": {
-    "en": "Android{arch} APK",
-    "t": "Android{arch} 安装包（APK）"
+    "en": "Android APK",
+    "t": "Android 安装包（APK）"
   },
   "asset.macosDiskImage": {
     "en": "macOS disk image{arch}",

@@ -40,7 +40,7 @@
   "release.unavailable.title": "Downloads are temporarily unavailable",
   "release.unavailable.body": "Please try again in a few minutes. You can also download {product} from GitHub releases.",
   "release.unavailable.link": "Open GitHub releases",
-  "asset.androidApk": "Android{arch} APK",
+  "asset.androidApk": "Android APK",
   "asset.macosDiskImage": "macOS disk image{arch}",
   "asset.macosPackage": "macOS installer package{arch}",
   "asset.macosZip": "macOS ZIP archive{arch}",

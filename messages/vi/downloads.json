@@ -164,8 +164,8 @@
     "t": "Mở trang phát hành trên GitHub"
   },
   "asset.androidApk": {
-    "en": "Android{arch} APK",
-    "t": "Tệp APK cho Android{arch}"
+    "en": "Android APK",
+    "t": "Tệp APK cho Android"
   },
   "asset.macosDiskImage": {
     "en": "macOS disk image{arch}",

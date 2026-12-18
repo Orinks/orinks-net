@@ -123,13 +123,14 @@ describe("ReleaseDownloads", () => {
     expect(stable).not.toContain(".apk");
     expect(stable).toContain("Total downloads: 2");
     expect(preview).toContain(`href="${root}/download/${tag}/${apk}"`);
-    expect(preview.match(/Android ARM64 APK/g)).toHaveLength(1);
+    expect(preview.match(/>Android APK<\/a>/g)).toHaveLength(1);
+    expect(preview).not.toContain("Android ARM64 APK");
     expect(preview).toContain("Total downloads: 12");
     expect(preview).not.toContain(".sha256");
     expect(preview).not.toContain(".aab");
   });
 
-  test("distinguishes stable and preview APKs in a translated links list", async () => {
+  test("keeps translated APK links short in both release sections", async () => {
     const release = (tag: string, prerelease: boolean): GitHubRelease => ({
       html_url: `https://github.com/orinks-games/Freight-Fate/releases/tag/${tag}`,
       body: null,
@@ -153,10 +154,7 @@ describe("ReleaseDownloads", () => {
     const links = Array.from(markup.matchAll(/<a [^>]*href="[^"]+\.apk"[^>]*>(.*?)<\/a>/g), (m) =>
       m[1].replace(/<[^>]+>/g, ""),
     );
-    expect(links).toEqual([
-      "APK para Android ARM64 (Versión estable)",
-      "APK para Android ARM64 (Última instantánea de prueba)",
-    ]);
+    expect(links).toEqual(["APK para Android", "APK para Android"]);
   });
 
   test("lists the Apple Silicon zip once and still counts the updater copy's downloads", async () => {

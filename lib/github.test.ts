@@ -44,9 +44,9 @@ import {
 } from "./github";
 
 describe("download labels", () => {
-  test("names Android APKs using the architecture in the release asset", () => {
-    expect(downloadAssetLabel("FreightFate-1.9-tester-20261217-android-arm64.apk")).toBe("Android ARM64 APK");
-    expect(downloadAssetLabel("FreightFate-v2.0.1-android-aarch64.APK")).toBe("Android ARM64 APK");
+  test("keeps the Android APK label short regardless of the filename", () => {
+    expect(downloadAssetLabel("FreightFate-1.9-tester-20261217-android-arm64.apk")).toBe("Android APK");
+    expect(downloadAssetLabel("FreightFate-v2.0.1-android-aarch64.APK")).toBe("Android APK");
     expect(downloadAssetLabel("app.apk")).toBe("Android APK");
   });
 
