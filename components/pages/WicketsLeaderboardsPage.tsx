@@ -11,6 +11,7 @@ import {
   type BoardPace,
 } from "@/lib/wickets-leaderboards";
 import { liveBoards } from "@/lib/wickets-leaderboards/live";
+import { boardsOpen } from "@/lib/wickets-leaderboards/seasons";
 import { ALL_GAMES, boardId, boardTime, choiceFrom } from "@/lib/wickets-leaderboards/choice";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
@@ -43,8 +44,10 @@ export async function WicketsLeaderboardsPage({ search, locale = "en" }: { searc
     );
   }
 
+  // A holiday special out of season has no boards on the live site.
+  const ranked = live ? WICKETS_RANKED_GAMES.filter((game) => boardsOpen(game.id, now)) : WICKETS_RANKED_GAMES;
   const games: PickerGame[] = await Promise.all(
-    WICKETS_RANKED_GAMES.map(async (game) => {
+    ranked.map(async (game) => {
       // The preview's sample boards: each period's open board and the one
       // before, and whichever the address asks for.
       const wanted = live

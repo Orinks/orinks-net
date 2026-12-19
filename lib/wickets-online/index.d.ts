@@ -24,6 +24,8 @@ export interface Boards {
 }
 
 export const GAMES: Record<string, unknown>;
+/** The kinds a game posts, as of `ms`: none for a holiday out of season. */
+export function kindsOf(id: string, game: unknown, ms: number): { kind: string }[];
 /** The room kinds: matches between players, by kind. */
 export const ROOM_KINDS: Record<string, unknown>;
 export const GRACE_MS: number;

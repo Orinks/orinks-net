@@ -100,7 +100,16 @@ export function BoardPicker({
       // key, as the service names it then.
       const [kind, key] = at.split("/");
       fetch(`/api/games/wickets/${kind}/top${past ? `/${key}` : ""}`)
-        .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
+        .then((response) =>
+          // "Not found": a board that is closed now, such as a holiday
+          // special's once its season ends. It has no scores, so one closed
+          // board never hides the rest.
+          response.status === 404
+            ? { key, entries: [], of: 0 }
+            : response.ok
+              ? response.json()
+              : Promise.reject(new Error(String(response.status))),
+        )
         .then((answer: { key: string; entries: WicketsBoard["entries"]; of: number }) => {
           if (gone) return;
           setRead((r) => ({ ...r, [at]: { board: { key: answer.key, endsAt, entries: answer.entries, of: answer.of } } }));

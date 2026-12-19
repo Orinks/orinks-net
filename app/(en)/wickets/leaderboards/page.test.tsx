@@ -127,8 +127,6 @@ describe("on the live site", () => {
       "dustfall-daily-main",
       "fireside-patience-daily-main",
       "freewheel-daily-main",
-      "grandmas-grudge-daily-main",
-      "graveyard-shuffle-daily-main",
       "liberty-lights-daily-main",
       "neon-rail-daily-main",
       "order-up-daily-main",
@@ -138,9 +136,6 @@ describe("on the live site", () => {
       "riverboat-dice-daily-main",
       "safecracker-daily-main",
       "signal-box-daily-main",
-      "sleigh-night-daily-main",
-      "more-snow-daily-main",
-      "snowfall-skate-daily-main",
       "soft-landing-daily-main",
       "sonar-dive-daily-main",
       "the-echo-daily-main",
@@ -153,6 +148,50 @@ describe("on the live site", () => {
       "2Copper Fox 12101st in Safecracker",
     ]);
     expect(document.body.textContent).toContain("2 players. Ends Saturday, November 14, 00:00 UTC.");
+  });
+
+  test("leaves out a holiday special out of season, and lists it in season", async () => {
+    live.source = {
+      async board(game, period, pace) {
+        live.asked.push(`${game}-${period}-${pace}`);
+        return { key: "k", endsAt: Date.UTC(2026, 11, 20), entries: [], of: 0 };
+      },
+    };
+    // Saturday, December 19, 2026: Christmas is on, Halloween is not.
+    vi.setSystemTime(Date.UTC(2026, 11, 19, 0, 12));
+    await page();
+    const games = () => within(screen.getByRole("combobox", { name: "Game" })).getAllByRole("option").map((o) => o.textContent);
+    expect(games()).toContain("Grandma's Grudge");
+    expect(games()).not.toContain("Graveyard Shuffle");
+    expect(live.asked).not.toContain("graveyard-shuffle-daily-main");
+    cleanup();
+    // Saturday, October 24, 2026: Halloween is on, Christmas is not.
+    vi.setSystemTime(Date.UTC(2026, 9, 24, 12));
+    await page();
+    expect(games()).toContain("Graveyard Shuffle");
+    expect(games()).not.toContain("Grandma's Grudge");
+  });
+
+  test("a board the service does not know shows no scores, not an error", async () => {
+    live.source = {
+      async board() {
+        return { key: "k", endsAt: Date.UTC(2026, 10, 14), entries: [], of: 0 };
+      },
+    };
+    // Every other board is there; one answers "not found".
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) =>
+        url.includes("/belfry-weekly/")
+          ? new Response('{"error":"not-found"}', { status: 404 })
+          : new Response(JSON.stringify({ key: "2026-W46", entries: [], of: 0 }), { status: 200 }),
+      ),
+    );
+    await page();
+    fireEvent.click(screen.getByRole("button", { name: "This week" }));
+    expect(await screen.findAllByText(/^No scores yet\./)).toHaveLength(2);
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("All games, this week");
+    expect(document.body.textContent).not.toContain("The scores could not be read.");
   });
 
   test("a board the service cannot answer says so", async () => {
