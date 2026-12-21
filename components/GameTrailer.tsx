@@ -3,7 +3,6 @@ import { worldTourMedia } from "@/lib/santas-world-tour-release";
 const trailers = {
   "santas-world-tour": {
     title: "Santa’s World Tour",
-    duration: 73,
     src: worldTourMedia.trailer,
     audio: worldTourMedia.trailerAudio,
     transcriptHref: worldTourMedia.trailerTranscript,
@@ -53,11 +52,12 @@ const trailers = {
 
 export function GameTrailer({ id }: { id: keyof typeof trailers }) {
   const trailer = trailers[id];
-  const { title, duration, src } = trailer;
+  const { title, src } = trailer;
   const hasCaptionTrack = "transcript" in trailer;
+  const heading = `${title} trailer${"duration" in trailer ? ` (${trailer.duration} seconds)` : ""}`;
   return (
     <section className="mx-auto my-8 max-w-3xl">
-      <h2 id="trailer" className="mb-4 text-2xl font-bold">{title} trailer ({duration} seconds)</h2>
+      <h2 id="trailer" className="mb-4 text-2xl font-bold">{heading}</h2>
       <video
         aria-labelledby="trailer"
         className="aspect-video w-full rounded-xl bg-black"
