@@ -8,17 +8,19 @@ describe("santas-world-tour release manifest", () => {
     expect(worldTourRelease?.releaseHref).toBe("https://github.com/orinks-games/santas-world-tour/releases/tag/v1.0.0");
     expect(worldTourRelease?.downloads.map((d) => d.id)).toEqual(["windows", "macos", "linux"]);
 
+    const checksumHref = "https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/SHA256SUMS.txt";
     const [windows, macos, linux] = worldTourRelease!.downloads;
-    expect(windows.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/christmas-ride-1.0.0-windows-x64.zip");
-    expect(windows.checksumHref).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/SHA256SUMS.txt");
+    expect(windows.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/santas-world-tour-1.0.0-windows-x64.zip");
+    expect(windows.sha256).toBe("b9034c83cde572168797ec732ad73b191545c780c038c1c553f086b07a6a590f");
+    expect(windows.checksumHref).toBe(checksumHref);
 
-    expect(macos.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/christmas-ride-1.0.0-macos-arm64.zip");
-    expect(macos.sha256).toBe("201de676f78926718d8708bb5f333ecf77534bd6773a665209d60fe2dc3f20f5");
-    expect(macos.checksumHref).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/SHA256SUMS-macos.txt");
+    expect(macos.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/santas-world-tour-1.0.0-macos-arm64.zip");
+    expect(macos.sha256).toBe("b6c1df7b05c0aaca0322679d8fe58553286e226f61d92c960e7fe3ec0ecae9d3");
+    expect(macos.checksumHref).toBe(checksumHref);
 
-    expect(linux.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/christmas-ride-1.0.0-linux-x64.tar.gz");
-    expect(linux.sha256).toBe("27b1c313bb4311aebd659c178ac1cdd343ef4c4f0619f9bf100f86bbd4e0a8bb");
-    expect(linux.checksumHref).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/SHA256SUMS-linux.txt");
+    expect(linux.href).toBe("https://github.com/orinks-games/santas-world-tour/releases/download/v1.0.0/santas-world-tour-1.0.0-linux-x64.tar.gz");
+    expect(linux.sha256).toBe("f1df77ce8c1295ccdd1c3e8b21ad56e7c27a7e4323b57fb568a3a8e3e4eb3604");
+    expect(linux.checksumHref).toBe(checksumHref);
   });
 
   test("rejects unverified, empty, or malformed manifests", () => {
@@ -37,10 +39,10 @@ describe("santas-world-tour release manifest", () => {
         id: "linux",
         label: "Linux x64",
         format: "tar.gz",
-        filename: "christmas-ride-1.0.0-linux-x64.exe",
+        filename: "santas-world-tour-1.0.0-linux-x64.exe",
         bytes: 100,
-        sha256: "27b1c313bb4311aebd659c178ac1cdd343ef4c4f0619f9bf100f86bbd4e0a8bb",
-        checksumFile: "SHA256SUMS-linux.txt",
+        sha256: "f1df77ce8c1295ccdd1c3e8b21ad56e7c27a7e4323b57fb568a3a8e3e4eb3604",
+        checksumFile: "SHA256SUMS.txt",
         note: "Note.",
       }],
     })).toBeNull();

@@ -7,31 +7,31 @@
       "id": "windows",
       "label": "Windows x64",
       "format": "ZIP",
-      "filename": "christmas-ride-1.0.0-windows-x64.zip",
-      "bytes": 358578771,
-      "sha256": "ccbb93e6da7bb375f7d4a8c1ead0b8dbdc0ddd86f863704c04832c67477c585a",
+      "filename": "santas-world-tour-1.0.0-windows-x64.zip",
+      "bytes": 358749671,
+      "sha256": "b9034c83cde572168797ec732ad73b191545c780c038c1c553f086b07a6a590f",
       "checksumFile": "SHA256SUMS.txt",
-      "note": "Extract the ZIP and run christmas-ride.exe."
+      "note": "Extract the ZIP and run santas-world-tour.exe."
     },
     {
       "id": "macos",
       "label": "macOS (Apple Silicon)",
       "format": "ZIP",
-      "filename": "christmas-ride-1.0.0-macos-arm64.zip",
-      "bytes": 358153199,
-      "sha256": "201de676f78926718d8708bb5f333ecf77534bd6773a665209d60fe2dc3f20f5",
-      "checksumFile": "SHA256SUMS-macos.txt",
-      "note": "Signed and notarized for Apple Silicon (arm64)."
+      "filename": "santas-world-tour-1.0.0-macos-arm64.zip",
+      "bytes": 358157887,
+      "sha256": "b6c1df7b05c0aaca0322679d8fe58553286e226f61d92c960e7fe3ec0ecae9d3",
+      "checksumFile": "SHA256SUMS.txt",
+      "note": "Signed and notarized for Apple Silicon (arm64). Extract the ZIP and open Santa's World Tour.app."
     },
     {
       "id": "linux",
       "label": "Linux x64",
       "format": "tar.gz",
-      "filename": "christmas-ride-1.0.0-linux-x64.tar.gz",
-      "bytes": 360269671,
-      "sha256": "27b1c313bb4311aebd659c178ac1cdd343ef4c4f0619f9bf100f86bbd4e0a8bb",
-      "checksumFile": "SHA256SUMS-linux.txt",
-      "note": "Extract the tar.gz archive on x86_64 Linux."
+      "filename": "santas-world-tour-1.0.0-linux-x64.tar.gz",
+      "bytes": 360269790,
+      "sha256": "f1df77ce8c1295ccdd1c3e8b21ad56e7c27a7e4323b57fb568a3a8e3e4eb3604",
+      "checksumFile": "SHA256SUMS.txt",
+      "note": "Extract the tar.gz archive and run santas-world-tour on x86_64 Linux."
     }
   ]
 }
