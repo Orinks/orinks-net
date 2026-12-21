@@ -45,7 +45,9 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
       </Section>
 
       <GameSpotlights locale={locale} />
-      <RecentUpdates locale={locale} />
+      {/* Last.fm now requires a paid Pro plan for the API key owner (HTTP 403,
+          error 33), so Music updates lists recent Spotify playlist adds instead. */}
+      <RecentUpdates includeLastFmTracks={false} includeSpotifyPlaylists locale={locale} />
 
       <section className="py-8" aria-labelledby="featured-projects">
         <h2 className="mb-4 text-2xl font-bold text-ink" id="featured-projects">
