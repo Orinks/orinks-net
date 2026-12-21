@@ -1,4 +1,13 @@
+import { worldTourMedia } from "@/lib/santas-world-tour-release";
+
 const trailers = {
+  "santas-world-tour": {
+    title: "Santa’s World Tour",
+    duration: 73,
+    src: worldTourMedia.trailer,
+    audio: worldTourMedia.trailerAudio,
+    transcriptHref: worldTourMedia.trailerTranscript,
+  },
   "primeplay-tv": {
     title: "PrimePlay TV",
     duration: 18,
@@ -43,7 +52,9 @@ const trailers = {
 };
 
 export function GameTrailer({ id }: { id: keyof typeof trailers }) {
-  const { title, duration, src, transcript } = trailers[id];
+  const trailer = trailers[id];
+  const { title, duration, src } = trailer;
+  const hasCaptionTrack = "transcript" in trailer;
   return (
     <section className="mx-auto my-8 max-w-3xl">
       <h2 id="trailer" className="mb-4 text-2xl font-bold">{title} trailer ({duration} seconds)</h2>
@@ -53,19 +64,24 @@ export function GameTrailer({ id }: { id: keyof typeof trailers }) {
         controls
         playsInline
         preload="none"
-        poster={`/game-previews/${id}-trailer.jpg`}
+        poster={hasCaptionTrack ? `/game-previews/${id}-trailer.jpg` : undefined}
         src={src}
         width={1280}
         height={720}
       >
-        <track kind="captions" srcLang="en" label="English" src={`/game-previews/${id}.vtt`} />
+        {hasCaptionTrack && <track kind="captions" srcLang="en" label="English" src={`/game-previews/${id}.vtt`} />}
       </video>
-      <details className="mt-3">
+      {hasCaptionTrack ? <details className="mt-3">
         <summary className="w-fit cursor-pointer py-1 font-semibold text-sky-800 underline">Trailer transcript</summary>
         <div className="mt-3 space-y-3 leading-7">
-          {transcript}
+          {trailer.transcript}
         </div>
-      </details>
+      </details> : (
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+          <a className="font-semibold text-action underline" href={trailer.audio}>Trailer audio (MP3)</a>
+          <a className="font-semibold text-action underline" href={trailer.transcriptHref}>Trailer transcript</a>
+        </div>
+      )}
     </section>
   );
 }

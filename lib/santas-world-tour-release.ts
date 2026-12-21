@@ -7,7 +7,6 @@ export const worldTour = {
 };
 
 export const worldTourMedia = {
-  gameplay: "/santas-world-tour-media/Around-the-world-in-game.mp3",
   trailer: "/santas-world-tour-media/World-Tour-trailer.mp4",
   trailerAudio: "/santas-world-tour-media/World-Tour-trailer.mp3",
   trailerTranscript: "/santas-world-tour-media/World-Tour-trailer-transcript.txt",
