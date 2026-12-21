@@ -133,6 +133,7 @@
 .ride-features { display: grid; gap: 1.4rem; margin-bottom: var(--edge); }
 .ride-features section { border-top: 1px solid #785d51; padding-top: 1.25rem; }
 .ride-finale { background: #392436; padding: var(--edge); border-radius: .75rem; margin-top: var(--edge); }
+.ride p.ride-credits { margin-top: var(--edge); }
 .ride [tabindex="-1"] { scroll-margin-top: 1.5rem; }
 
 @media (max-width: 46rem) {

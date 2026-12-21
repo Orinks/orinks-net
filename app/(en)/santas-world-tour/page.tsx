@@ -44,7 +44,9 @@ export default function SantaWorldTourPage() {
             <>
               <p className="ride-meta">Stable release 1.0.0 · Windows x64 ZIP · {worldTourRelease.size}</p>
               <p><a href={worldTourRelease.href}>Download Santa’s World Tour 1.0.0 for Windows x64</a></p>
-              <p>Extract the ZIP before starting the game.</p>
+              <p>Extract the entire ZIP and open <code>christmas-ride.exe</code> from the extracted folder. If you use a screen reader, start it first.</p>
+              <p>Choose <strong>New game</strong> for your first tour. Press <kbd>F1</kbd> for help with the current screen and your active bindings.</p>
+              <p><a href="https://github.com/orinks-games/santas-world-tour/blob/4cf25ab29e13b0547ba16fd2b8728dc24710e442/PLAYER.md">Read the spoiler-free player guide</a> for keyboard and controller controls, captions, screen-reader output, and braille.</p>
               <details>
                 <summary>Release details and SHA-256 checksum</summary>
                 <p><a href={worldTourRelease.releaseHref}>View release 1.0.0 on GitHub</a></p>
@@ -74,6 +76,7 @@ export default function SantaWorldTourPage() {
           <div dangerouslySetInnerHTML={{ __html: worldTourIntro }} />
         </div>
         <div dangerouslySetInnerHTML={{ __html: worldTourStory }} />
+        <p className="ride-credits"><a href="https://github.com/orinks-games/santas-world-tour/blob/4cf25ab29e13b0547ba16fd2b8728dc24710e442/CREDITS.md">Read the game’s credits and licensing notices</a></p>
         {worldTourRelease && <WorldTourMediaControls />}
       </div>
     </div>

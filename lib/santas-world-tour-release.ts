@@ -27,8 +27,7 @@ type ReleaseInput = {
 export function parseWorldTourRelease(input: unknown) {
   if (!input || typeof input !== "object") return null;
   const { repository, tag, filename, bytes, sha256, mediaVerified } = input as ReleaseInput;
-  if (typeof repository !== "string" || !/^orinks-games\/[a-z0-9][a-z0-9-]*$/i.test(repository)
-    || repository.toLowerCase() === "orinks-games/santas-midnight-ride"
+  if (repository !== "orinks-games/santas-world-tour"
     || typeof tag !== "string" || !/^v?1\.0\.0$/.test(tag)
     || typeof filename !== "string" || !/^[a-z0-9][a-z0-9._-]*\.zip$/i.test(filename)
     || typeof bytes !== "number" || !Number.isSafeInteger(bytes) || bytes <= 0
