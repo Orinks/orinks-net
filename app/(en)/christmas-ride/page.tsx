@@ -20,14 +20,16 @@ export default async function Page() {
   const { readFile } = await import("node:fs/promises");
   const { resolve } = await import("node:path");
   const folder = resolve(process.cwd(), "drafts/christmas-ride");
-  const [markup, css, player] = await Promise.all(
-    ["landing.html", "landing.css", "player.js"].map((file) => readFile(resolve(folder, file), "utf8")),
-  );
+  const [{ legacyPreviewMarkup }, css, player] = await Promise.all([
+    import("@/drafts/christmas-ride/landing"),
+    readFile(resolve(folder, "landing.css"), "utf8"),
+    readFile(resolve(folder, "player.js"), "utf8"),
+  ]);
   return (
     <>
       <div className="ride" id="christmas-ride-draft">
         <style dangerouslySetInnerHTML={{ __html: css }} />
-        <div dangerouslySetInnerHTML={{ __html: markup }} />
+        <div dangerouslySetInnerHTML={{ __html: legacyPreviewMarkup }} />
       </div>
       <Script id="christmas-ride-player" strategy="afterInteractive">
         {player}

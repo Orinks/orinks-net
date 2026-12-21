@@ -94,6 +94,9 @@
 .ride-listen input { width: 100%; min-width: 0; color: inherit; font: inherit; margin-top: .35rem; }
 .ride-listen input::file-selector-button { font: inherit; margin-right: .4rem; }
 .ride-listen audio { display: block; width: 100%; margin: .8rem 0; }
+.ride-download { margin-bottom: var(--edge); }
+.ride-download summary { cursor: pointer; }
+.ride-download summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 .ride-trailer { margin-top: 1rem; }
 .ride-trailer summary { cursor: pointer; font-weight: 700; }
 .ride-trailer summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }

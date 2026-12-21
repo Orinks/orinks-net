@@ -4,6 +4,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
 import { getTranslator, type MessageKey } from "@/lib/i18n/messages";
+import { worldTour, worldTourRelease } from "@/lib/santas-world-tour-release";
 import { gameSummaries, type GameSummary } from "@/lib/site";
 
 /** The text of a game's summary or link in the page's language. */
@@ -21,6 +22,7 @@ export function GamesPage({ locale = "en" }: { locale?: Locale }) {
       <PageHeader title={t("title")} intro={t("intro")} />
       <GameSpotlights locale={locale} />
       <div className="grid gap-4 py-8 md:grid-cols-2">
+        {worldTourRelease && <WorldTourCard locale={locale} />}
         {gameSummaries.map((game) => {
           const primary = linkTo(locale, game.primaryHref, t(game.primaryKey, { game: game.title }));
           const details = linkTo(locale, game.href, t("card.details", { game: game.title }));
@@ -53,5 +55,21 @@ export function GamesPage({ locale = "en" }: { locale?: Locale }) {
         })}
       </div>
     </>
+  );
+}
+
+function WorldTourCard({ locale }: { locale: Locale }) {
+  const t = getTranslator(locale, "games");
+  const details = linkTo(locale, worldTour.href, t("card.details", { game: worldTour.title }));
+  const downloads = linkTo(locale, `${worldTour.href}#download`, t("card.downloads", { game: worldTour.title }));
+  return (
+    <article className="rounded-lg border border-line bg-white p-5">
+      <h2 className="text-xl font-bold text-ink" lang={locale === "en" ? undefined : "en"}>{worldTour.title}</h2>
+      <p className="mt-2 leading-7 text-slate-700" lang={locale === "en" ? undefined : "en"}>{worldTour.summary}</p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <ButtonLink href={downloads.href}>{downloads.label}</ButtonLink>
+        <ButtonLink href={details.href} variant="secondary">{details.label}</ButtonLink>
+      </div>
+    </article>
   );
 }

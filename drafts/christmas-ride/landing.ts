@@ -1,15 +1,5 @@
-<header class="ride-cover">
-  <div class="ride-title">
-    <p class="ride-kicker">In development</p>
-    <h1 id="christmas-ride-title">Santa’s World Tour</h1>
-    <p class="ride-lede">One night. A whole world to visit. And a sleigh with two wheels.</p>
-    <p class="ride-platform">A free, single-player adventure. The current preview is for Windows. macOS and Linux versions are planned.</p>
-    <div class="ride-links">
-      <a class="ride-primary" href="#preview-title">Hear the game</a>
-      <a href="#transcript-title">Read transcript</a>
-    </div>
-  </div>
-  <svg class="ride-art" viewBox="0 0 560 410" aria-hidden="true" focusable="false">
+// Shared, authored markup for the legacy offline export and the launch page.
+export const coverArt = `<svg class="ride-art" viewBox="0 0 560 410" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="ride-sky" x2="0" y2="1">
         <stop stop-color="#101935">
@@ -122,11 +112,21 @@
       <circle cx="88" cy="-44" r="2" fill="#17213b">
       </circle>
     </g>
-  </svg>
-</header>
-<div class="ride-content">
-  <div class="ride-intro">
-    <section class="ride-listen" aria-labelledby="preview-title">
+  </svg>`;
+
+const previewHeader = `<header class="ride-cover">
+  <div class="ride-title">
+    <p class="ride-kicker">In development</p>
+    <h1 id="christmas-ride-title">Santa’s World Tour</h1>
+    <p class="ride-lede">One night. A whole world to visit. And a sleigh with two wheels.</p>
+    <p class="ride-platform">A free, single-player adventure. The current preview is for Windows. macOS and Linux versions are planned.</p>
+    <div class="ride-links">
+      <a class="ride-primary" href="#preview-title">Hear the game</a>
+      <a href="#transcript-title">Read transcript</a>
+    </div>
+  </div>`;
+
+const previewPlayer = `<section class="ride-listen" aria-labelledby="preview-title">
       <h2 id="preview-title" tabindex="-1">Gameplay preview</h2>
       <p class="ride-meta">Eight snippets in 94 seconds, including a few puzzle clues.</p>
       <audio id="ride-audio" aria-labelledby="preview-title" controls="" preload="auto" hidden="">
@@ -139,13 +139,14 @@
       <noscript>
         <p>Enable JavaScript to listen, or read the transcript below.</p>
       </noscript>
-    </section>
-    <div class="ride-story">
+    </section>`;
+
+export const worldTourIntro = `<div class="ride-story">
       <p>It’s Christmas Eve, and you’re Santa Claus. Your trusty sleigh has been transformed into a magical, self-driving motorbike capable of cruising through city streets, soaring over mountains and crossing oceans.</p>
       <p>With Pip, your onboard navigation assistant, keeping you company, it’s time to make your annual trip around the world. And this year, some of those Christmas letters are going to take a little more thought.</p>
-    </div>
-  </div>
-  <div class="ride-features">
+    </div>`;
+
+export const worldTourStory = `<div class="ride-features">
     <section>
       <h2>Every delivery tells a story</h2>
       <p>In Auckland, a little girl wants her grandfather to hear when the family comes through the garden gate. In Sydney, a Christmas pavlova needs to reach the last ferry. In Montréal, a boy wants you to draw something on the ice for his sister, who's stuck at home with a cold. And somewhere in Vienna, an elderly toymaker remembers a Christmas you may have forgotten.</p>
@@ -160,7 +161,7 @@
     <section>
       <h2>A Christmas adventure worth hearing</h2>
       <p>Follow the voices of people you meet around the world, with an original festive score for the journey. Choose your route and take on optional errands. You can turn on live weather, which is off by default. Come back for another Christmas to hear from old friends and see which letters return.</p>
-      <p>The game supports keyboard controls and screen readers, and includes graphical scenes.</p>
+      <p>The game includes voiced dialogue, captions, and graphical scenes. You can play with a keyboard and use a screen reader or a refreshable braille display.</p>
     </section>
   </div>
   <section class="ride-transcript" aria-labelledby="transcript-title">
@@ -243,5 +244,15 @@
   <section class="ride-finale">
     <h2>There’s always time for one more delivery</h2>
     <p>Christmas comes once a year. The people you meet along the way might stay with you a little longer.</p>
-  </section>
-</div>
+  </section>`;
+
+export const legacyPreviewMarkup = `${previewHeader}
+${coverArt}
+</header>
+<div class="ride-content">
+  <div class="ride-intro">
+    ${previewPlayer}
+    ${worldTourIntro}
+  </div>
+  ${worldTourStory}
+</div>`;

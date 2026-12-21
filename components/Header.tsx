@@ -5,6 +5,7 @@ import { LanguageList } from "@/components/i18n/LanguageList";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
 import { getTranslator } from "@/lib/i18n/messages";
+import { worldTour, worldTourRelease } from "@/lib/santas-world-tour-release";
 import { gameModNav, gamesNav, navItems, projectNav, site } from "@/lib/site";
 
 const disclosureNav = {
@@ -14,7 +15,7 @@ const disclosureNav = {
   },
   "/games": {
     overviewKey: "nav.gamesOverview",
-    links: gamesNav,
+    links: worldTourRelease ? [...gamesNav, { href: worldTour.href, label: worldTour.title }] : gamesNav,
   },
   "/projects": {
     overviewKey: "nav.projectsOverview",
