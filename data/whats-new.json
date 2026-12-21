@@ -2,6 +2,19 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-21-santas-world-tour-macos-linux",
+      "date": "2026-12-21",
+      "project": "Santa’s World Tour",
+      "title": "Santa’s World Tour adds macOS and Linux downloads",
+      "body": [
+        "Version 1.0.0 is now available for Apple Silicon Macs (signed and notarized) and x64 Linux alongside the Windows build."
+      ],
+      "link": {
+        "href": "/santas-world-tour#download",
+        "label": "Download Santa’s World Tour for Windows, macOS, and Linux"
+      }
+    },
+    {
       "id": "2026-12-21-santas-world-tour-windows",
       "date": "2026-12-21",
       "project": "Santa’s World Tour",

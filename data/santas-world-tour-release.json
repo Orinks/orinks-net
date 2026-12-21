@@ -1,8 +1,37 @@
 {
   "repository": "orinks-games/santas-world-tour",
   "tag": "v1.0.0",
-  "filename": "christmas-ride-1.0.0-windows-x64.zip",
-  "bytes": 358578771,
-  "sha256": "ccbb93e6da7bb375f7d4a8c1ead0b8dbdc0ddd86f863704c04832c67477c585a",
-  "mediaVerified": true
+  "mediaVerified": true,
+  "downloads": [
+    {
+      "id": "windows",
+      "label": "Windows x64",
+      "format": "ZIP",
+      "filename": "christmas-ride-1.0.0-windows-x64.zip",
+      "bytes": 358578771,
+      "sha256": "ccbb93e6da7bb375f7d4a8c1ead0b8dbdc0ddd86f863704c04832c67477c585a",
+      "checksumFile": "SHA256SUMS.txt",
+      "note": "Extract the ZIP and run christmas-ride.exe."
+    },
+    {
+      "id": "macos",
+      "label": "macOS (Apple Silicon)",
+      "format": "ZIP",
+      "filename": "christmas-ride-1.0.0-macos-arm64.zip",
+      "bytes": 358153199,
+      "sha256": "201de676f78926718d8708bb5f333ecf77534bd6773a665209d60fe2dc3f20f5",
+      "checksumFile": "SHA256SUMS-macos.txt",
+      "note": "Signed and notarized for Apple Silicon (arm64)."
+    },
+    {
+      "id": "linux",
+      "label": "Linux x64",
+      "format": "tar.gz",
+      "filename": "christmas-ride-1.0.0-linux-x64.tar.gz",
+      "bytes": 360269671,
+      "sha256": "27b1c313bb4311aebd659c178ac1cdd343ef4c4f0619f9bf100f86bbd4e0a8bb",
+      "checksumFile": "SHA256SUMS-linux.txt",
+      "note": "Extract the tar.gz archive on x86_64 Linux."
+    }
+  ]
 }
