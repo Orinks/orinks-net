@@ -111,7 +111,7 @@ export async function getRecentUpdateCategories({
   if (includeLastFmTracks || includeSpotifyPlaylists) {
     categories.push({
       id: "music",
-      defaultOpen: includeSpotifyPlaylists && !includeCode,
+      defaultOpen: includeSpotifyPlaylists,
       items: sortByNewest(musicItems).slice(0, includeSpotifyPlaylists ? 10 : 5),
       unavailableKey: includeSpotifyPlaylists
         ? "updates.spotifyUnavailable"
