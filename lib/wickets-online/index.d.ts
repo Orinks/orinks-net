@@ -31,6 +31,8 @@ export const ROOM_KINDS: Record<string, unknown>;
 export const GRACE_MS: number;
 /** The read route that lists the boards open now. */
 export const BOARDS: string;
+/** The read route that hands out every open challenge's seed at once. */
+export const SEEDS: string;
 /** Hour 0 of a round seed. */
 export const ROUND_EPOCH: number;
 /** How long a round's seed can be posted from, after it was made. */

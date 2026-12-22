@@ -2,6 +2,20 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-22-wickets-leaderboards-fourteen-more",
+      "date": "2026-12-22",
+      "project": "Wicket's",
+      "title": "Wicket's leaderboards for 14 more games",
+      "body": [
+        "Daily, weekly and monthly boards are open for Basket Run, Birdsong Trail, Firefly Meadow, Harvest Feast, Lamplighter, Lantern Lake, Larkfield, Little Rapids, Mantel Clocks, Nevermore Manor, Rooftop Garden, Slow Kettle, Stargazer and Tide Pools.",
+        "Posting to them needs Wicket's 1.10.1. Mantel Clocks is in the beta."
+      ],
+      "link": {
+        "href": "/wickets/leaderboards",
+        "label": "See the Wicket's leaderboards"
+      }
+    },
+    {
       "id": "2026-12-21-santas-world-tour-macos-linux",
       "date": "2026-12-21",
       "project": "Santa’s World Tour",
