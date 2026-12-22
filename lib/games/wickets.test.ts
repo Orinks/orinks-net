@@ -129,12 +129,15 @@ describe("Wicket's", () => {
       "cupids-quiver-monthly",
       "dragon-dance-daily",
       "liberty-lights-monthly",
+      "mantel-clocks-weekly-relaxed",
+      "lamplighter-daily",
+      "seeds",
       "boards",
     ]) {
       expect(kinds).toContain(kind);
     }
     expect(kinds).not.toContain("graveyard-shuffle-daily");
-    expect(kinds).toHaveLength(128);
+    expect(kinds).toHaveLength(186);
   });
 
   test("cannot be built without its seed secret", () => {

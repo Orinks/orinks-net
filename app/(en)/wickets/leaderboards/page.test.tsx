@@ -120,25 +120,41 @@ describe("on the live site", () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 503 })));
     await page();
     expect(live.asked).toEqual([
+      "basket-run-daily-main",
       "belfry-daily-main",
+      "birdsong-trail-daily-main",
       "clover-jig-daily-main",
+      "cold-snap-daily-main",
       "cupids-quiver-daily-main",
+      "dead-mans-hand-daily-main",
       "dragon-dance-daily-main",
       "dustfall-daily-main",
+      "firefly-meadow-daily-main",
       "fireside-patience-daily-main",
       "freewheel-daily-main",
+      "harvest-feast-daily-main",
+      "lamplighter-daily-main",
+      "lantern-lake-daily-main",
+      "larkfield-daily-main",
       "liberty-lights-daily-main",
+      "little-rapids-daily-main",
+      "mantel-clocks-daily-main",
       "neon-rail-daily-main",
+      "haunted-hallways-daily-main",
       "order-up-daily-main",
       "pantry-mouse-daily-main",
       "pebbles-daily-main",
       "midnight-lanes-daily-main",
       "riverboat-dice-daily-main",
+      "rooftop-garden-daily-main",
       "safecracker-daily-main",
       "signal-box-daily-main",
+      "slow-kettle-daily-main",
       "soft-landing-daily-main",
       "sonar-dive-daily-main",
+      "stargazer-daily-main",
       "the-echo-daily-main",
+      "tide-pools-daily-main",
       "tightrope-daily-main",
       "winter-wonderland-daily-main",
     ]);
@@ -242,30 +258,46 @@ describe("on the preview", () => {
     const select = screen.getByRole("combobox", { name: "Game" });
     expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual([
       "All games",
+      "Basket Run",
       "Belfry",
+      "Birdsong Trail",
       "Clover Jig",
+      "Cold Snap",
       "Cupid's Quiver",
+      "Dead Man's Hand",
       "Dragon Dance",
       "Dustfall",
+      "Firefly Meadow",
       "Fireside Patience",
       "Freewheel",
       "Grandma's Grudge",
       "Graveyard Shuffle",
+      "Harvest Feast",
+      "Lamplighter",
+      "Lantern Lake",
+      "Larkfield",
       "Liberty Lights",
+      "Little Rapids",
+      "Mantel Clocks",
       "Neon Rail: Black Sky Run",
+      "Nevermore Manor",
       "Order Up!",
       "Pantry Mouse",
       "Pebbles",
       "Pin Deck",
       "Riverboat Dice",
+      "Rooftop Garden",
       "Safecracker",
       "Signal Box",
       "Sleigh Night",
+      "Slow Kettle",
       "Snow Duty",
       "Snowfall Skate",
       "Soft Landing",
       "Sonar Dive",
+      "Stargazer",
       "The Echo",
+      "Tide Pools",
       "Tightrope",
       "Winter Wonderland",
     ]);
@@ -293,7 +325,7 @@ describe("on the preview", () => {
       ago: 0,
       pace: "main",
     });
-    expect(choiceFrom({ game: "lantern-lake", board: "yearly" })).toEqual({
+    expect(choiceFrom({ game: "not-a-game", board: "yearly" })).toEqual({
       game: "all",
       period: "daily",
       ago: 0,
@@ -312,7 +344,7 @@ describe("on the preview", () => {
     expect(visibleGames(games, false).map((g) => g.id)).toEqual(["belfry"]);
     expect(visibleGames(games, true).map((g) => g.id)).toEqual(["belfry", "cold-snap"]);
     // Asked for by address, a game not listed shows the overview.
-    await page({ game: "cold-snap" });
+    await page({ game: "not-a-game" });
     expect(screen.getByRole("combobox", { name: "Game" })).toHaveValue("all");
     expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("All games, today");
   });
@@ -398,7 +430,7 @@ describe("on the preview", () => {
     await expect(WicketsGameLeaderboardsPage({ params: Promise.resolve({ game: "sonar-dive" }) })).rejects.toThrow(
       REDIRECT("/wickets/leaderboards?game=sonar-dive"),
     );
-    await expect(WicketsGameLeaderboardsPage({ params: Promise.resolve({ game: "lantern-lake" }) })).rejects.toThrow(
+    await expect(WicketsGameLeaderboardsPage({ params: Promise.resolve({ game: "not-a-game" }) })).rejects.toThrow(
       NOT_FOUND,
     );
   });

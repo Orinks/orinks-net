@@ -57,6 +57,20 @@ const TOP_SCORE: Record<WicketsGameId, [number, number]> = {
   "cupids-quiver": [600, 1_200],
   "dragon-dance": [3_000, 6_000],
   "liberty-lights": [5_000, 9_000],
+  "basket-run": [600, 1_200],
+  "birdsong-trail": [300, 700],
+  "firefly-meadow": [200, 500],
+  "harvest-feast": [2_000, 4_000],
+  lamplighter: [800, 1_600],
+  "lantern-lake": [200, 500],
+  larkfield: [200, 500],
+  "little-rapids": [1_000, 2_000],
+  "mantel-clocks": [2_500, 4_000],
+  "haunted-hallways": [1_500, 3_000],
+  "rooftop-garden": [200, 500],
+  "slow-kettle": [300, 700],
+  stargazer: [300, 700],
+  "tide-pools": [1_000, 2_000],
 };
 
 /** How many players a board holds: [fewest, most]. */
