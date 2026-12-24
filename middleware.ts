@@ -30,6 +30,7 @@ export const config = {
     "/games/connect/:path*",
     "/games/testers/:path*",
     "/games/moderation/:path*",
+    "/studio-bridge/:path*",
     "/freight-fate/online/setup/:path*",
     "/freight-fate/suggest-a-station/:path*",
     "/:lang(es|fr|de|pt-br|it|ru|pl|zh-cn|ja|tr|vi)/sign-in/:path*",

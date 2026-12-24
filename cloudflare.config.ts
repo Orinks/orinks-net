@@ -44,6 +44,9 @@ export default defineConfig(({ mode }) => {
         // Hearken games' rooms: matches and chat between players, one
         // object per game, in SQLite (lib/games/rooms-object.js).
         GameRooms: exports.durableObject({ storage: "sqlite" }),
+        // Studio Bridge: each user's computers and the connection to one
+        // (lib/studio-bridge/bridge-object.js).
+        StudioBridge: exports.durableObject({ storage: "sqlite" }),
       },
       // Keep this at or below the date the installed workerd supports.
       compatibilityDate: "2026-10-23",
@@ -68,6 +71,10 @@ export default defineConfig(({ mode }) => {
         GAME_ROOMS: bindings.durableObject({
           worker: production ? "orinks-net" : "orinks-net-preview",
           exportName: "GameRooms",
+        }),
+        STUDIO_BRIDGE: bindings.durableObject({
+          worker: production ? "orinks-net" : "orinks-net-preview",
+          exportName: "StudioBridge",
         }),
 
         // Workers AI. Two users: the paper's writers, through the signed
