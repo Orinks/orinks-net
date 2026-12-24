@@ -58,7 +58,9 @@ test("select all, then decline everything, ends on nothing waiting", async () =>
   render(<StationReviewClient token="tok" />);
   fireEvent.click(await screen.findByRole("button", { name: "Select all" }));
   fireEvent.click(screen.getByRole("button", { name: "Decline 3 stations" }));
-  expect(await screen.findByRole("heading", { name: "Nothing is waiting for review" })).toHaveFocus();
+  // Focus follows a moment after the heading appears.
+  const done = await screen.findByRole("heading", { name: "Nothing is waiting for review" });
+  await waitFor(() => expect(done).toHaveFocus());
   expect(screen.getByText("Declined 2 stations. 1 station had already been decided.")).toBeInTheDocument();
 });
 
