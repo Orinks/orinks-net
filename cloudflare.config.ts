@@ -44,8 +44,6 @@ export default defineConfig(({ mode }) => {
         // Hearken games' rooms: matches and chat between players, one
         // object per game, in SQLite (lib/games/rooms-object.js).
         GameRooms: exports.durableObject({ storage: "sqlite" }),
-        // Only the preview ever had it. Remove this once the preview deploys.
-        ...(production ? {} : { StudioBridge: exports.durableObject({ state: "deleted" }) }),
       },
       // Keep this at or below the date the installed workerd supports.
       compatibilityDate: "2026-10-23",
