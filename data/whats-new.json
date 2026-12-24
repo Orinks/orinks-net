@@ -2,20 +2,6 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
-      "id": "2026-12-23-studio-bridge",
-      "date": "2026-12-23",
-      "draft": true,
-      "project": "Hearken",
-      "title": "Make Hearken games from Claude and ChatGPT",
-      "body": [
-        "Studio Bridge connects AI apps to Hearken on your own computer. Add the connector to Claude, ChatGPT or another app, sign in with your orinks.net account, and turn on Studio Bridge in Hearken Studio. The app can then make a game, change it, test it, play it and pack a release."
-      ],
-      "link": {
-        "href": "/studio-bridge",
-        "label": "Set up Studio Bridge for your computer"
-      }
-    },
-    {
       "id": "2026-12-21-santas-world-tour-macos-linux",
       "date": "2026-12-21",
       "project": "Santa’s World Tour",
