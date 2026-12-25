@@ -2,7 +2,7 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { convexTest } from "convex-test";
 import schema from "./schema";
-import { api } from "./_generated/api";
+import { api, internal } from "./_generated/api";
 import type { Doc } from "./_generated/dataModel";
 import { hashDeviceCode } from "./freightFateActivation";
 import { FREIGHT_FATE_ACHIEVEMENT_IDS } from "./freightFateProfileCatalog";
@@ -65,7 +65,7 @@ async function connect(t: T, guest: { driverId: string; tokenHash: string }, dis
 
 type Table =
   | "freightFateDriverEvents" | "freightFateAchievements" | "freightFateDrivers" | "freightFateDeviceTokens"
-  | "freightFatePresence";
+  | "freightFatePresence" | "freightFatePresenceBeats" | "freightFateStationSuggestions";
 async function rows<N extends Table>(t: T, table: N): Promise<Doc<N>[]> {
   return await t.run(async (ctx) => (await ctx.db.query(table).collect()) as Doc<N>[]);
 }
@@ -270,5 +270,104 @@ describe("cloud backups", () => {
       driverId: guest.driverId, driverTokenHash: guest.tokenHash,
     });
     expect(listed).toMatchObject({ ok: false, reason: "account_required" });
+  });
+});
+
+describe("unused guest expiry", () => {
+  const DAY = 24 * 60 * 60 * 1000;
+
+  async function account(t: T, driverId: string, at: number) {
+    await t.run(async (ctx) => {
+      await ctx.db.insert("freightFateDrivers", {
+        driverId, displayName: "Night Hauler", authSubject: `user_${driverId}`, visibility: "public",
+        createdAt: at, updatedAt: at,
+      });
+    });
+  }
+
+  test("deletes a guest unused for 90 days, with its tokens and board rows, and keeps recent guests and accounts", async () => {
+    const t = setup();
+    const old = await makeGuest(t, "Copper Fox 12");
+    await share(t, old);
+    await goOnDuty(t, old);
+    await account(t, "keeper-1", NOW);
+
+    // 89 days later: still kept.
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 89 * DAY }))
+      .toMatchObject({ deleted: 0, done: true });
+
+    // A second guest made later is still in use when the first is 91 days old.
+    vi.setSystemTime(NOW + 60 * DAY);
+    const recent = await t.mutation(api.freightFateGuests.createGuest, {
+      clientKey: "203.0.113.9", name: "Silver Wolf 7", now: NOW + 60 * DAY,
+    });
+    expect(recent.ok).toBe(true);
+
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 91 * DAY }))
+      .toMatchObject({ deleted: 1, done: true });
+    const drivers = await rows(t, "freightFateDrivers");
+    expect(drivers.map((d) => d.driverId)).not.toContain(old.driverId);
+    expect(drivers).toHaveLength(2);
+    for (const table of ["freightFateDeviceTokens", "freightFatePresence", "freightFatePresenceBeats"] as const) {
+      const left = await rows(t, table);
+      expect(left.some((row) => row.driverId === old.driverId)).toBe(false);
+    }
+  });
+
+  test("a guest whose computer used its token lately is kept", async () => {
+    const t = setup();
+    const guest = await makeGuest(t);
+    await t.run(async (ctx) => {
+      const device = await ctx.db.query("freightFateDeviceTokens")
+        .withIndex("by_driver_id", (q) => q.eq("driverId", guest.driverId)).first();
+      await ctx.db.patch(device!._id, { lastUsedAt: NOW + 80 * DAY });
+    });
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 100 * DAY }))
+      .toMatchObject({ deleted: 0 });
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 171 * DAY }))
+      .toMatchObject({ deleted: 1 });
+  });
+
+  test("a guest that was renamed lately is kept", async () => {
+    const t = setup();
+    const guest = await makeGuest(t);
+    await t.mutation(api.freightFateGuests.renameGuest, {
+      driverId: guest.driverId, driverTokenHash: guest.tokenHash, name: "Silver Wolf 7", now: NOW + 50 * DAY,
+    });
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 120 * DAY }))
+      .toMatchObject({ deleted: 0 });
+  });
+
+  test("an old account driver is never deleted, even if marked guest by mistake", async () => {
+    const t = setup();
+    await account(t, "old-account", NOW - 400 * DAY);
+    await t.run(async (ctx) => {
+      await ctx.db.insert("freightFateDrivers", {
+        driverId: "odd-account", displayName: "Odd One", authSubject: "user_odd", guest: true,
+        visibility: "private", createdAt: NOW - 400 * DAY, updatedAt: NOW - 400 * DAY,
+      });
+    });
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW })).toMatchObject({ deleted: 0 });
+    expect(await rows(t, "freightFateDrivers")).toHaveLength(2);
+  });
+
+  test("station suggestions of an expired guest lose its driver ID", async () => {
+    const t = setup();
+    const guest = await makeGuest(t);
+    await t.run(async (ctx) => {
+      const base = {
+        driverId: guest.driverId, kind: "web" as const, streamFormat: "mp3", catalogChecked: true, createdAt: NOW,
+      };
+      await ctx.db.insert("freightFateStationSuggestions", {
+        ...base, name: "Declined FM", streamUrl: "https://s.example/d", streamKey: "s.example/d", status: "declined",
+      });
+      await ctx.db.insert("freightFateStationSuggestions", {
+        ...base, name: "Waiting FM", streamUrl: "https://s.example/p", streamKey: "s.example/p", status: "pending",
+      });
+    });
+    expect(await t.mutation(internal.freightFateGuests.expireUnusedGuests, { now: NOW + 91 * DAY }))
+      .toMatchObject({ deleted: 1 });
+    const left = await rows(t, "freightFateStationSuggestions");
+    expect(left.map((row) => [row.name, row.driverId])).toEqual([["Declined FM", undefined]]);
   });
 });
