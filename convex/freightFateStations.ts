@@ -421,15 +421,16 @@ async function digestRow(
   ctx: QueryCtx,
   row: Doc<"freightFateStationSuggestions">,
 ): Promise<StationDigestRow> {
-  const driver = await ctx.db
+  const suggester = row.driverId;
+  const driver = suggester === undefined ? null : await ctx.db
     .query("freightFateDrivers")
-    .withIndex("by_driver_id", (q) => q.eq("driverId", row.driverId))
+    .withIndex("by_driver_id", (q) => q.eq("driverId", suggester))
     .first();
   return {
     id: row._id,
     createdAt: row.createdAt,
-    displayName: driver?.displayName ?? row.driverId,
-    driverId: row.driverId,
+    displayName: driver?.displayName ?? row.driverId ?? "",
+    driverId: row.driverId ?? "",
     kind: row.kind,
     name: row.name,
     streamUrl: row.streamUrl,
@@ -529,7 +530,8 @@ async function decide(
   decision: ReviewDecision,
   now: number,
 ) {
-  await ctx.db.patch(row._id, { status: decision, decidedAt: now });
+  // Decided: keep the station and its stream, drop who suggested it.
+  await ctx.db.patch(row._id, { status: decision, decidedAt: now, driverId: undefined });
   if (decision === "accepted" && row.kind === "terrestrial" && row.callSign) {
     await ctx.scheduler.runAfter(0, internal.freightFateStationPlacement.placeStation, { id: row._id });
   }
@@ -843,4 +845,32 @@ export const decideStationFromPage = httpAction(async (ctx, request) => {
     ? "<p>It is on the dial from players' next launch. Its transmitter is being looked up in the licence records (the FCC's, or Canada's for a Canadian station); once found, it plays on the AM and FM band near home. If the record does not list it, it plays everywhere, the way web radio does.</p>"
     : "<p>It is on the dial from players' next launch.</p>";
   return page(`Accepted: ${result.name}`, next);
+});
+
+// -- dropping the suggester from decided rows -------------------------------------------
+
+/**
+ * One-time backfill: decided suggestions (accepted or declined) made before
+ * decisions started dropping the suggester still carry the driver ID. Removes
+ * it and keeps the rest of the row. Safe to run again.
+ *
+ *   npx convex run freightFateStations:dropSuggesterFromDecidedStations --prod
+ */
+export const dropSuggesterFromDecidedStations = internalMutation({
+  args: {},
+  handler: async (ctx) => {
+    let cleared = 0;
+    for (const status of ["accepted", "declined"] as const) {
+      const rows = await ctx.db
+        .query("freightFateStationSuggestions")
+        .withIndex("by_status", (q) => q.eq("status", status))
+        .collect();
+      for (const row of rows) {
+        if (row.driverId === undefined) continue;
+        await ctx.db.patch(row._id, { driverId: undefined });
+        cleared += 1;
+      }
+    }
+    return { cleared };
+  },
 });

@@ -429,3 +429,66 @@ describe("the station digest and its links", () => {
     expect(late).toEqual({ decided: [], held: [] });
   });
 });
+
+describe("decided suggestions and the suggester", () => {
+  test("accepting or declining drops the driver ID and keeps the stream", async () => {
+    for (const decision of ["accepted", "declined"] as const) {
+      const t = setup();
+      await seedDriver(t);
+      await suggest(t, webStation);
+      const row = await onlyRow(t);
+      expect(row.driverId).toBe(DRIVER);
+      await t.mutation(internal.freightFateStations.decideStationSuggestion, {
+        id: row._id, decision, createdAt: row.createdAt, now: NOW + 1,
+      });
+      const decided = await onlyRow(t);
+      expect(decided.status).toBe(decision);
+      expect(decided.driverId).toBeUndefined();
+      expect(decided.streamKey).toBe("s.example/live");
+      expect(decided.name).toBe("Night Owl Radio");
+    }
+  });
+
+  test("a declined stream still cannot be suggested again", async () => {
+    const t = setup();
+    await seedDriver(t);
+    await suggest(t, webStation);
+    const row = await onlyRow(t);
+    await t.mutation(internal.freightFateStations.decideStationSuggestion, {
+      id: row._id, decision: "declined", createdAt: row.createdAt, now: NOW + 1,
+    });
+    expect(await admit(t, { now: NOW + 2 })).toMatchObject({ ok: false, reason: "already_declined" });
+  });
+
+  test("the backfill clears decided rows only, and a second run changes nothing", async () => {
+    const t = setup();
+    await seedDriver(t);
+    await t.run(async (ctx) => {
+      for (const [status, key] of [["declined", "a"], ["accepted", "b"], ["pending", "c"]] as const) {
+        await ctx.db.insert("freightFateStationSuggestions", {
+          ...webStation, driverId: DRIVER, streamUrl: `https://s.example/${key}`, streamKey: `s.example/${key}`,
+          status, createdAt: NOW,
+        });
+      }
+    });
+    expect(await t.mutation(internal.freightFateStations.dropSuggesterFromDecidedStations, {})).toEqual({ cleared: 2 });
+    const rows = await t.run(async (ctx) => ctx.db.query("freightFateStationSuggestions").collect());
+    expect(rows.find((r) => r.status === "pending")?.driverId).toBe(DRIVER);
+    expect(rows.filter((r) => r.status !== "pending").every((r) => r.driverId === undefined)).toBe(true);
+    expect(await t.mutation(internal.freightFateStations.dropSuggesterFromDecidedStations, {})).toEqual({ cleared: 0 });
+  });
+
+  test("the review list still names who suggested a waiting station", async () => {
+    const t = setup();
+    await seedDriver(t);
+    await suggest(t, webStation);
+    process.env.FREIGHT_FATE_REVIEW_SECRET = "s".repeat(40);
+    const token = (await signStationBatch({ issuedAt: NOW + 1000, expiresAt: NOW + 60_000 }))!;
+    const listed = await t.action(api.freightFateStations.reviewStationBatch, { token });
+    expect(listed.ok).toBe(true);
+    if (listed.ok) {
+      expect(listed.stations).toHaveLength(1);
+      expect(listed.stations[0].facts).toContainEqual(["Suggested by", `Night Owl (${DRIVER})`]);
+    }
+  });
+});
