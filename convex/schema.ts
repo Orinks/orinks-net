@@ -928,7 +928,10 @@ export default defineSchema({
   // the game downloads (freightFateStations.listCommunityStations).
   // Declined rows stay so the same stream is not suggested again.
   freightFateStationSuggestions: defineTable({
-    driverId: v.string(),
+    // Who suggested it, while it waits for review. Removed once the owner
+    // accepts or declines it (freightFateStations.decide); the row stays so
+    // the same stream is not suggested again.
+    driverId: v.optional(v.string()),
     kind: v.union(v.literal("terrestrial"), v.literal("web")),
     name: v.string(),
     streamUrl: v.string(),
