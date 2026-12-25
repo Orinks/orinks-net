@@ -91,6 +91,13 @@ export function FreightFatePrivacyPage({ locale = "en" }: { locale?: Locale }) {
         <p>{t("privacy.delete1")}</p>
       </Section>
       <Section>
+        <p>
+          <Link className={textLink} href="/freight-fate/privacy" hrefLang="en">
+            Freight Fate privacy policy
+          </Link>
+        </p>
+      </Section>
+      <Section>
         <p>{t.rich("privacy.back", { setup: (chunks) => <Link href={setup}>{chunks}</Link> })}</p>
       </Section>
     </div>
