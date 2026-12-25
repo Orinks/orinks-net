@@ -147,4 +147,13 @@ crons.daily(
   {},
 );
 
+// Guest drivers nobody has used for 90 days are deleted with their tokens
+// and board status. Daily, one page of drivers at a time.
+crons.interval(
+  "drop unused Freight Fate guest drivers",
+  { hours: 24 },
+  internal.freightFateGuests.expireUnusedGuests,
+  {},
+);
+
 export default crons;

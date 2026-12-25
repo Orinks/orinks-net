@@ -19,7 +19,11 @@
 // (retireGuest).
 
 import { ConvexError, v } from "convex/values";
-import { mutation } from "./_generated/server";
+import { internalMutation, mutation } from "./_generated/server";
+import { internal } from "./_generated/api";
+import type { Doc } from "./_generated/dataModel";
+import { purgePaperDriver } from "./freightFatePaper";
+import { purgeDispatchForDriver } from "./freightFateDispatch";
 import type { MutationCtx, QueryCtx } from "./_generated/server";
 import { consumeFreightFateWrite } from "./freightFateRateLimit";
 import { acceptDriverToken, displayNameTaken, mintDeviceTokenRow } from "./freightFate";
@@ -168,3 +172,97 @@ export async function retireGuest(ctx: MutationCtx, guestId: string, accountDriv
   await ctx.db.delete(guest._id);
   return true;
 }
+
+// -- unused guests ------------------------------------------------------------------
+
+// A guest driver nobody has used for this long is deleted, with its tokens,
+// board status and other rows. Using it means any call the game makes with
+// its token, a rename, or time on the drivers board.
+export const GUEST_UNUSED_MS = 90 * 24 * 60 * 60 * 1000;
+const GUEST_SCAN_PAGE = 200;
+
+/** The latest sign of use on a guest, from its own row and its computers and board clock. */
+async function guestLastUsed(ctx: QueryCtx, guest: Doc<"freightFateDrivers">) {
+  let last = Math.max(guest.createdAt, guest.updatedAt, guest.lastOnDutyAt ?? 0);
+  const devices = await ctx.db
+    .query("freightFateDeviceTokens")
+    .withIndex("by_driver_id", (q) => q.eq("driverId", guest.driverId))
+    .collect();
+  for (const device of devices) last = Math.max(last, device.createdAt, device.lastUsedAt ?? 0);
+  const beats = await ctx.db
+    .query("freightFatePresenceBeats")
+    .withIndex("by_driver_id", (q) => q.eq("driverId", guest.driverId))
+    .collect();
+  for (const beat of beats) last = Math.max(last, beat.updatedAt);
+  return last;
+}
+
+/**
+ * Deletes one unused guest and everything keyed to it. Station suggestions it
+ * made stay, so the same stream is not suggested again, but lose its driver
+ * ID. Never touches a driver with an account.
+ */
+async function deleteUnusedGuest(ctx: MutationCtx, guest: Doc<"freightFateDrivers">, now: number) {
+  const guestId = guest.driverId;
+  await purgeDispatchForDriver(ctx, guestId, now);
+  await purgePaperDriver(ctx, guestId);
+  const suggestions = await ctx.db
+    .query("freightFateStationSuggestions")
+    .withIndex("by_driver_created", (q) => q.eq("driverId", guestId))
+    .collect();
+  for (const row of suggestions) {
+    // Still waiting for review: nothing decided yet, so it goes with the guest.
+    if (row.status === "pending") await ctx.db.delete(row._id);
+    else await ctx.db.patch(row._id, { driverId: undefined });
+  }
+  const owned = await Promise.all([
+    ctx.db.query("freightFateDeviceTokens").withIndex("by_driver_id", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFatePresence").withIndex("by_driver_id", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFatePresenceBeats").withIndex("by_driver_id", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateSaves").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateSaveContent").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateRejectedUploads").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateIntegrityObservations").withIndex("by_driver_slot", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateDriverEvents").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateAchievements").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateMeaningfulPlayOperations").withIndex("by_driver_operation", (q) => q.eq("driverId", guestId)).collect(),
+    ctx.db.query("freightFateProfileSnapshots").withIndex("by_driver", (q) => q.eq("driverId", guestId)).collect(),
+  ]);
+  for (const rows of owned) for (const row of rows) await ctx.db.delete(row._id);
+  await ctx.db.delete(guest._id);
+}
+
+/**
+ * Daily sweep: deletes guest drivers unused for 90 days. Reads the drivers
+ * table one page at a time and schedules the next page, so one run stays
+ * small. Account drivers are never deleted here.
+ *
+ *   npx convex run freightFateGuests:expireUnusedGuests --prod
+ */
+export const expireUnusedGuests = internalMutation({
+  args: {
+    now: v.optional(v.number()),
+    cursor: v.optional(v.union(v.string(), v.null())),
+  },
+  handler: async (ctx, args) => {
+    const now = args.now ?? Date.now();
+    const cutoff = now - GUEST_UNUSED_MS;
+    const page = await ctx.db
+      .query("freightFateDrivers")
+      .paginate({ numItems: GUEST_SCAN_PAGE, cursor: args.cursor ?? null });
+    let deleted = 0;
+    for (const driver of page.page) {
+      if (driver.guest !== true || driver.authSubject !== undefined) continue;
+      if ((await guestLastUsed(ctx, driver)) > cutoff) continue;
+      await deleteUnusedGuest(ctx, driver, now);
+      deleted += 1;
+    }
+    if (!page.isDone) {
+      await ctx.scheduler.runAfter(0, internal.freightFateGuests.expireUnusedGuests, {
+        now,
+        cursor: page.continueCursor,
+      });
+    }
+    return { deleted, done: page.isDone };
+  },
+});
