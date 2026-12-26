@@ -774,7 +774,8 @@ describe("driver name moderation", () => {
 
     const renamed = await t.mutation(internal.freightFateAdmin.forceRename, { driverId });
     expect(renamed.driverId).toBe(driverId); // id untouched without regenerateId
-    expect(renamed.displayName).toBe(`Driver ${driverId.slice(-4)}`);
+    // The id's last four, or plain "Driver" when those read as a blocked word.
+    expect([`Driver ${driverId.slice(-4)}`, "Driver"]).toContain(renamed.displayName);
 
     const flagged = await as.query(api.freightFate.getMyDriver, {});
     expect(flagged!.needsRename).toBe(true);
@@ -789,6 +790,30 @@ describe("driver name moderation", () => {
     const cleared = await as.query(api.freightFate.getMyDriver, {});
     expect(cleared!.needsRename).toBe(false);
     expect(cleared!.displayName).toBe("Reformed Hauler");
+  });
+
+  test("forceRename falls back to plain Driver when the id's last four are blocked", async () => {
+    const t = setup();
+    const now = Date.now();
+    // Random hex once ended an id in "455d", which the screen reads as a
+    // blocked word, and the rename threw instead of renaming.
+    await t.run(async (ctx) => {
+      await ctx.db.insert("freightFateDrivers", {
+        driverId: "hauler-a1b2455d",
+        displayName: "Hauler",
+        visibility: "public",
+        authSubject: OTHER,
+        driverTokenHash: "irrelevant",
+        sharingConsentVersion: SHARING_CONSENT_VERSION,
+        sharingConsentedAt: now,
+        createdAt: now,
+        updatedAt: now,
+      });
+    });
+    const renamed = await t.mutation(internal.freightFateAdmin.forceRename, {
+      driverId: "hauler-a1b2455d",
+    });
+    expect(renamed.displayName).toBe("Driver");
   });
 
   test("forceRename with regenerateId rewrites the slug and cascades to journal events", async () => {
