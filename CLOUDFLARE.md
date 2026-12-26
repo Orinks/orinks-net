@@ -263,8 +263,9 @@ only in the browser to trim it.
   project filesystem and cannot compile WebAssembly from bytes at run time, so
   once a game is registered the modules would have to be imported as Worker
   modules. No game is registered today, so the route only answers 404.
-- Sign-in itself: the production Clerk key only works on orinks.net, and no
-  development key was available. The middleware and the signed-out pages work.
+- Signed-in Convex features on the preview. It signs in with Clerk's
+  development instance, because the production key only works on orinks.net,
+  and production Convex does not accept those accounts.
 - POST routes (game saves, events, presence, contact, notifications) were not
   exercised, to avoid writing to production Convex. `/api/problem-reports`
   was, against the production-mode build in the local runtime with a fake
@@ -297,7 +298,8 @@ this workflow is the only pipeline that deploys the Convex backend. The
 workflow needs repository secrets `CLOUDFLARE_API_TOKEN`, `CONVEX_DEPLOY_KEY`
 and repository variables `CLOUDFLARE_ACCOUNT_ID`, `NEXT_PUBLIC_CONVEX_URL`,
 `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`,
-`NEXT_PUBLIC_VAPID_PUBLIC_KEY`.
+`NEXT_PUBLIC_VAPID_PUBLIC_KEY`. The preview's Clerk publishable key is in the
+workflow itself, and its `CLERK_SECRET_KEY` is the development instance's.
 
 ## DNS
 

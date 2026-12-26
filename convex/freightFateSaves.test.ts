@@ -161,9 +161,9 @@ describe("validated private cloud revisions", () => {
   test("rejects invalid content without creating a revision", async () => {
     const t = setup();
     const auth = await provisionedDriver(t);
-    const invalid = { ...validProfile(), money: 1_000_000 };
+    const invalid = { ...validProfile(), fatigue: 1_000 };
     await expect(upload(t, auth, invalid)).resolves.toMatchObject({
-      ok: false, reason: "impossible_money",
+      ok: false, reason: "invalid_range",
     });
     const listed = await t.query(api.freightFateSaves.listSaves, auth);
     expect(listed).toMatchObject({ ok: true, saves: [] });
@@ -192,24 +192,23 @@ describe("validated private cloud revisions", () => {
     expect(await flagOf()).toBeNull();
     expect(await evidence()).toHaveLength(0);
 
-    // Money the career never earned is rejected and retained -- but the
-    // account is NOT branded. Screening rejects; humans convict.
-    await expect(upload(t, auth, { ...validProfile(), money: 1_000_000 }))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_money" });
+    // A refused upload is retained -- but the account is NOT branded.
+    // Screening rejects; humans convict.
+    await expect(upload(t, auth, { ...validProfile(), fatigue: 1_000 }))
+      .resolves.toMatchObject({ ok: false, reason: "invalid_range" });
     expect(await flagOf()).toBeNull();
-    expect(await evidence()).toMatchObject([{ reason: "impossible_money" }]);
+    expect(await evidence()).toMatchObject([{ reason: "invalid_range" }]);
 
     // A second, different rejection is kept alongside the first.
-    const inflatedXp = validProfile();
-    inflatedXp.career.total_miles = 100;
-    await expect(upload(t, auth, inflatedXp))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_xp" });
+    const badCity = { ...validProfile(), current_city: "" };
+    await expect(upload(t, auth, badCity))
+      .resolves.toMatchObject({ ok: false, reason: "invalid_city" });
     expect(await flagOf()).toBeNull();
     expect(await evidence()).toHaveLength(2);
 
     // Retrying the same rejected payload does not grow the table.
-    await expect(upload(t, auth, inflatedXp))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_xp" });
+    await expect(upload(t, auth, badCity))
+      .resolves.toMatchObject({ ok: false, reason: "invalid_city" });
     expect(await evidence()).toHaveLength(2);
 
     // Honest cloud backups keep working throughout.
@@ -441,11 +440,11 @@ describe("validated private cloud revisions", () => {
     // alone, the second driver's evidence would be swallowed by the first
     // driver's row -- and a shared save doing the rounds would go unrecorded
     // for everyone but whoever uploaded it first.
-    const shared = { ...validProfile(), money: 1_000_000 };
+    const shared = { ...validProfile(), fatigue: 1_000 };
     await expect(upload(t, one, shared))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_money" });
+      .resolves.toMatchObject({ ok: false, reason: "invalid_range" });
     await expect(upload(t, two, shared))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_money" });
+      .resolves.toMatchObject({ ok: false, reason: "invalid_range" });
 
     expect(await t.query(internal.freightFateAdmin.listRejectedUploads, {}))
       .toHaveLength(2);
@@ -455,6 +454,96 @@ describe("validated private cloud revisions", () => {
     expect(await t.query(internal.freightFateAdmin.listRejectedUploads, {
       driverId: two.driverId,
     })).toHaveLength(1);
+  });
+
+  test("a backup over the money ceiling is held for review, not refused", async () => {
+    const t = setup();
+    const auth = await provisionedDriver(t);
+    await t.mutation(api.freightFate.setProfileSharing, { ...auth, enabled: true, now: Date.now() });
+    const reviews = async () =>
+      await t.query(internal.freightFateAdmin.listIntegrityObservations, {});
+    const snapshot = async () => await t.run(async (ctx) =>
+      await ctx.db.query("freightFateProfileSnapshots")
+        .withIndex("by_driver", (q) => q.eq("driverId", auth.driverId)).unique());
+    let op = 0;
+    const play = () => meaningful(`op-${++op}`, Date.now());
+
+    await expect(upload(t, auth, validProfile(), null, play()))
+      .resolves.toMatchObject({ ok: true, revision: 1 });
+    expect(await snapshot()).toMatchObject({ sourceRevision: 1 });
+
+    // Over the ceiling: the backup is stored and the player keeps it, but
+    // the public profile stays on the last clean revision.
+    const over = { ...validProfile(), money: 1_000_000 };
+    const held = await upload(t, auth, over, 1, play());
+    expect(held).toMatchObject({ ok: true, revision: 2, heldForReview: true });
+    expect(await snapshot()).toMatchObject({ sourceRevision: 1 });
+    expect(await t.query(internal.freightFateAdmin.listRejectedUploads, {})).toHaveLength(0);
+    expect(await reviews()).toMatchObject([{
+      status: "pending",
+      heldReason: "impossible_money",
+      heldDetail: expect.stringContaining("1,000,000 dollars"),
+    }]);
+    const [waiting] = await t.query(internal.freightFateReview.listReviewDigest, {});
+    expect(waiting).toMatchObject({ heldReason: "impossible_money", isNew: true });
+
+    // Restoring the held backup works.
+    await expect(t.action(anyApi.freightFateSaveActions.downloadValidatedSave, {
+      ...auth, saveName: "Road Star", now: Date.now(),
+    })).resolves.toMatchObject({ ok: true, revision: 2 });
+
+    // Accepted: later backups publish even while the money is still over.
+    await t.mutation(internal.freightFateSaves.decideIntegrityReview, {
+      id: waiting.id, decision: "accepted",
+    });
+    const accepted = await upload(t, auth, { ...over, money: 999_000 }, 2, play());
+    expect(accepted).toMatchObject({ ok: true, revision: 3 });
+    expect(accepted.heldForReview).toBeUndefined();
+    expect(await snapshot()).toMatchObject({ sourceRevision: 3 });
+
+    // A clean backup settles the review; the next hold is a new one.
+    await expect(upload(t, auth, validProfile(), 3, play()))
+      .resolves.toMatchObject({ ok: true, revision: 4 });
+    expect(await reviews()).toMatchObject([{ status: "resolved", heldReason: null }]);
+    await expect(upload(t, auth, over, 4, play()))
+      .resolves.toMatchObject({ ok: true, revision: 5, heldForReview: true });
+    expect(await reviews()).toMatchObject([{ status: "pending", heldReason: "impossible_money" }]);
+    expect(await snapshot()).toMatchObject({ sourceRevision: 4 });
+
+    // Declined: the career stops backing up.
+    const [again] = await t.query(internal.freightFateReview.listReviewDigest, {});
+    await t.mutation(internal.freightFateSaves.decideIntegrityReview, {
+      id: again.id, decision: "declined",
+    });
+    await expect(uploadReviewAware(t, auth, over, 5))
+      .resolves.toMatchObject({ ok: false, reason: "review_declined" });
+  });
+
+  test("a hold on a career accepted only for its mark starts a new review", async () => {
+    const t = setup();
+    const auth = await provisionedDriver(t);
+    const marked = { ...validProfile(), integrity_modified: true };
+    await uploadReviewAware(t, auth, marked);
+    const [waiting] = await t.query(internal.freightFateReview.listReviewDigest, {});
+    await t.mutation(internal.freightFateSaves.decideIntegrityReview, {
+      id: waiting.id, decision: "accepted",
+    });
+    // Accepting the mark said nothing about the money.
+    await expect(uploadReviewAware(t, auth, { ...marked, money: 1_000_000 }, 1))
+      .resolves.toMatchObject({ ok: true, revision: 2, heldForReview: true });
+    expect(await t.query(internal.freightFateAdmin.listIntegrityObservations, {}))
+      .toMatchObject([{ status: "pending", heldReason: "impossible_money" }]);
+  });
+
+  test("XP the miles cannot support is held the same way", async () => {
+    const t = setup();
+    const auth = await provisionedDriver(t);
+    const inflatedXp = validProfile();
+    inflatedXp.career.total_miles = 100;
+    await expect(upload(t, auth, inflatedXp))
+      .resolves.toMatchObject({ ok: true, revision: 1, heldForReview: true });
+    expect(await t.query(internal.freightFateAdmin.listIntegrityObservations, {}))
+      .toMatchObject([{ status: "pending", heldReason: "impossible_xp" }]);
   });
 
   test("gear a career was granted rather than bought is not invented money", async () => {
@@ -474,8 +563,8 @@ describe("validated private cloud revisions", () => {
   test("retained evidence is pruned once its review window has passed", async () => {
     const t = setup();
     const auth = await provisionedDriver(t);
-    await expect(upload(t, auth, { ...validProfile(), money: 1_000_000 }))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_money" });
+    await expect(upload(t, auth, { ...validProfile(), fatigue: 1_000 }))
+      .resolves.toMatchObject({ ok: false, reason: "invalid_range" });
     expect(await t.query(internal.freightFateAdmin.listRejectedUploads, {}))
       .toHaveLength(1);
 
@@ -737,9 +826,10 @@ describe("validated private cloud revisions", () => {
       .resolves.toMatchObject({ ok: true, revision: 2 });
     expect(await selected()).toMatchObject({ publicSaveName: "Main", snapshot: { sourceSaveName: "Main" } });
 
-    const rejected = Object.assign(validProfile(), { name: "Rejected", money: 1_000_000 });
-    await expect(upload(t, auth, rejected, null, meaningful("op-rejected", now + 4), now + 4))
-      .resolves.toMatchObject({ ok: false, reason: "impossible_money" });
+    // Held for review: stored, but it cannot take the shared career.
+    const held = Object.assign(validProfile(), { name: "Held", money: 1_000_000 });
+    await expect(upload(t, auth, held, null, meaningful("op-held", now + 4), now + 4))
+      .resolves.toMatchObject({ ok: true, revision: 1, heldForReview: true });
     expect(await selected()).toMatchObject({ publicSaveName: "Main", snapshot: { sourceSaveName: "Main" } });
 
     await t.mutation(api.freightFate.setProfileSharing, { ...auth, enabled: false, now: now + 5 });

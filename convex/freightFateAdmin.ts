@@ -36,7 +36,12 @@ export const forceRename = internalMutation({
       throw new Error(`No driver with id "${args.driverId}".`);
     }
 
-    const displayName = args.newName?.trim().replace(/\s+/g, " ").slice(0, 48) || `Driver ${driver.driverId.slice(-4)}`;
+    // The default borrows the id's last four characters, which are random
+    // hex and now and then read as a blocked word ("455d"); plain "Driver"
+    // stands in then, so a rename never fails on a name nobody chose.
+    const borrowed = `Driver ${driver.driverId.slice(-4)}`;
+    const displayName = args.newName?.trim().replace(/\s+/g, " ").slice(0, 48)
+      || (screenDisplayName(borrowed).ok ? borrowed : "Driver");
     const replacementVerdict = screenDisplayName(displayName);
     if (!replacementVerdict.ok) {
       throw new Error(`Replacement name "${displayName}" fails screening (${replacementVerdict.reason}).`);
@@ -307,6 +312,8 @@ export const listIntegrityObservations = internalQuery({
         observations: row.observations,
         status: row.status ?? "pending",
         decidedAt: row.decidedAt ?? null,
+        heldReason: row.heldReason ?? null,
+        heldDetail: row.heldDetail ?? null,
       }))
       .sort((a, b) => b.lastObservedAt - a.lastObservedAt);
   },

@@ -6,9 +6,25 @@ export const MAX_SHARED_PROFILE_BYTES = 256 * 1024;
 
 type JsonObject = Record<string, unknown>;
 
+// An arithmetic check that failed on a save which is otherwise sound. With
+// holdArithmetic the upload is stored and held for the owner's review rather
+// than refused: both rules have accused honest drivers before (the
+// owner-operator start, unbooked detention pay), and a refusal cost the
+// player their backup while the arithmetic was wrong.
+export type ArithmeticHold = {
+  reason: "impossible_xp" | "impossible_money";
+  // One plain line for the review digest: what the save holds and what its
+  // record allows.
+  detail: string;
+};
+
 export type SharedProfileValidation =
-  | { ok: true; payload: JsonObject }
+  | { ok: true; payload: JsonObject; held?: ArithmeticHold }
   | { ok: false; reason: string; message: string };
+
+export type SharedProfileValidationOptions = {
+  holdArithmetic?: boolean;
+};
 
 // Condition lived flat on the profile through save version 4 and moved into
 // truck_conditions in version 5. Both shapes are still in players' hands, so
@@ -308,7 +324,12 @@ function validateOptionalDrivingRecord(payload: JsonObject) {
     || ("review_started_h" in record && !finite(record.review_started_h, 0, 10_000_000)));
 }
 
-export function validateSharedProfile(value: unknown, saveName: string): SharedProfileValidation {
+export function validateSharedProfile(
+  value: unknown,
+  saveName: string,
+  options: SharedProfileValidationOptions = {},
+): SharedProfileValidation {
+  let held: ArithmeticHold | undefined;
   const payload = object(value);
   if (!payload || !safeJson(payload)) {
     return failure("invalid_schema", "The cloud backup is not a supported profile document.");
@@ -460,7 +481,13 @@ export function validateSharedProfile(value: unknown, saveName: string): SharedP
     + (career.total_miles as number) * terms.xpPerMileMax
     + ARITHMETIC_SLACK;
   if ((career.xp as number) > xpCeiling) {
-    return failure("impossible_xp", "The cloud backup experience is not supported by its recorded miles.");
+    if (!options.holdArithmetic) {
+      return failure("impossible_xp", "The cloud backup experience is not supported by its recorded miles.");
+    }
+    held = {
+      reason: "impossible_xp",
+      detail: `${wholeNumber(career.xp as number)} XP; its miles and deliveries allow ${wholeNumber(xpCeiling)}.`,
+    };
   }
   // Every dollar held has to trace to starting cash, lifetime earnings, or an
   // outstanding advance. Spending only ever lowers money, so this holds for
@@ -473,10 +500,19 @@ export function validateSharedProfile(value: unknown, saveName: string): SharedP
   // everyone who took that step. A career that launders invented money
   // through the garage is left to offline forensics, which is what has
   // actually caught every real edit so far.
-  if ((payload.money as number)
-    > terms.startingMoneyMax + (career.total_earnings as number)
-      + (payload.pay_advance as number) + ARITHMETIC_SLACK) {
-    return failure("impossible_money", "The cloud backup money exceeds what the career has earned.");
+  const moneyCeiling = terms.startingMoneyMax + (career.total_earnings as number)
+    + (payload.pay_advance as number) + ARITHMETIC_SLACK;
+  if ((payload.money as number) > moneyCeiling) {
+    if (!options.holdArithmetic) {
+      return failure("impossible_money", "The cloud backup money exceeds what the career has earned.");
+    }
+    // Money is the stronger signal of the two, so it names the hold when
+    // both fail.
+    held = {
+      reason: "impossible_money",
+      detail: `${wholeNumber(payload.money as number)} dollars; its start, earnings and advance allow ${
+        wholeNumber(moneyCeiling)}.`,
+    };
   }
 
   const market = object(payload.market);
@@ -526,5 +562,9 @@ export function validateSharedProfile(value: unknown, saveName: string): SharedP
     || !(payload.dispatch_board_cache === null || object(payload.dispatch_board_cache))) {
     return failure("invalid_schema", "The cloud backup trip or dispatch data is not valid.");
   }
-  return { ok: true, payload };
+  return held ? { ok: true, payload, held } : { ok: true, payload };
+}
+
+function wholeNumber(value: number) {
+  return Math.floor(value).toLocaleString("en-US");
 }

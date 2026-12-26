@@ -9,6 +9,7 @@ import { signSharedProfile } from "./freightFateSharedProfileSigning";
 import {
   MAX_SHARED_PROFILE_BYTES,
   SHARED_PROFILE_VALIDATOR_VERSION,
+  type SharedProfileValidationOptions,
   validateSharedProfile,
 } from "./freightFateSharedProfileValidation";
 import { validateMeaningfulPlay } from "./freightFateMeaningfulPlay";
@@ -20,7 +21,12 @@ function signingConfig() {
   return { privateKey, keyId };
 }
 
-function decodeAndValidate(content: ArrayBuffer, saveName: string, expectedHash: string) {
+function decodeAndValidate(
+  content: ArrayBuffer,
+  saveName: string,
+  expectedHash: string,
+  options: SharedProfileValidationOptions = {},
+) {
   const bytes = Buffer.from(content);
   if (createHash("sha256").update(bytes).digest("hex") !== expectedHash) {
     return { ok: false as const, reason: "hash_mismatch" };
@@ -33,9 +39,9 @@ function decodeAndValidate(content: ArrayBuffer, saveName: string, expectedHash:
   } catch {
     return { ok: false as const, reason: "invalid_schema" };
   }
-  const validation = validateSharedProfile(payload, saveName);
+  const validation = validateSharedProfile(payload, saveName, options);
   if (!validation.ok) return validation;
-  return { ok: true as const, payload: validation.payload };
+  return { ok: true as const, payload: validation.payload, held: validation.held };
 }
 
 function signPayload(payload: Record<string, unknown>, now: number) {
@@ -79,7 +85,14 @@ export const uploadValidatedSave = action({
     if (!authorized) return { ok: false, reason: "unauthorized" };
     const meaningfulPlay = validateMeaningfulPlay(args.meaningfulPlay, now);
     if (!meaningfulPlay.ok) return { ok: false, reason: "invalid_meaningful_play" };
-    const validation = decodeAndValidate(args.content, args.saveName, args.contentHash);
+    // A money or XP check that fails holds the backup for review instead of
+    // refusing it (see the integrity review below).
+    const validation = decodeAndValidate(
+      args.content,
+      args.saveName,
+      args.contentHash,
+      { holdArithmetic: true },
+    );
     if (!validation.ok) {
       // The arithmetic reasons used to stamp a sticky integrityFlag here, which
       // hid the driver from every public surface until a human cleared it. The
@@ -123,8 +136,15 @@ export const uploadValidatedSave = action({
     // gate above, so it backs up as usual and waits in the owner's daily
     // digest (freightFateReview.ts). Declined, it is refused; accepted, the
     // reply tells the game to clear its mark.
+    //
+    // A backup that failed a money or XP check waits in the same digest,
+    // stored but not published. Those checks used to refuse the upload,
+    // which cost honest players their backups whenever the arithmetic was
+    // wrong (unbooked detention pay, 2026-12-25).
     let clearIntegrityFlag = false;
-    if (validation.payload.integrity_modified === true) {
+    let publish = true;
+    const held = validation.held;
+    if (validation.payload.integrity_modified === true || held) {
       const review = await ctx.runMutation(anyApi.freightFateSaves.recordIntegrityObservation, {
         driverId: args.driverId,
         driverTokenHash: args.driverTokenHash,
@@ -135,10 +155,13 @@ export const uploadValidatedSave = action({
         summary: args.summary,
         clientVersion: args.clientVersion,
         copiedFrom: args.copiedFrom,
+        ...(held ? { held: { reason: held.reason, detail: held.detail } } : {}),
         now,
       });
       if (review === null) return { ok: false, reason: "unauthorized" };
-      clearIntegrityFlag = review === "accepted";
+      clearIntegrityFlag = review.status === "accepted"
+        && validation.payload.integrity_modified === true;
+      publish = review.publish;
     }
     const signed = signPayload(validation.payload, now);
     if (!signed) return { ok: false, reason: "signing_unavailable" };
@@ -156,6 +179,8 @@ export const uploadValidatedSave = action({
         ...signed,
         payload: validation.payload,
         ...(meaningfulPlay.value === undefined ? {} : { meaningfulPlay: meaningfulPlay.value }),
+        ...(held ? { held: true } : {}),
+        ...(publish ? {} : { publish: false }),
       },
     );
     if (stored.ok !== true) {
@@ -236,7 +261,14 @@ export const downloadValidatedSave = action({
       revision: args.revision,
     });
     if (!result.ok) return result;
-    const validation = decodeAndValidate(result.content, result.row.saveName, result.row.contentHash);
+    // A backup held for review is the player's to restore, so a failed
+    // money or XP check does not stop the download.
+    const validation = decodeAndValidate(
+      result.content,
+      result.row.saveName,
+      result.row.contentHash,
+      { holdArithmetic: true },
+    );
     if (!validation.ok) return { ok: false, reason: validation.reason };
     let signed = result.row.sig && result.row.keyId && result.row.signedAt && result.row.validatorVersion
       ? {

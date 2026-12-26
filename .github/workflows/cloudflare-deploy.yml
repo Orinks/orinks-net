@@ -20,8 +20,8 @@ name: Cloudflare deploy
 # deploy key).
 # Repository variables: CLOUDFLARE_ACCOUNT_ID, NEXT_PUBLIC_CONVEX_URL (preview
 # builds only; production gets it from convex deploy),
-# NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY, NEXT_PUBLIC_TURNSTILE_SITE_KEY,
-# NEXT_PUBLIC_VAPID_PUBLIC_KEY.
+# NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY (production builds only),
+# NEXT_PUBLIC_TURNSTILE_SITE_KEY, NEXT_PUBLIC_VAPID_PUBLIC_KEY.
 
 on:
   push:
@@ -87,7 +87,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           CONVEX_DEPLOY_KEY: ${{ (inputs.target || (github.ref == 'refs/heads/dev' && 'preview' || 'production')) == 'production' && secrets.CONVEX_DEPLOY_KEY || '' }}
           NEXT_PUBLIC_CONVEX_URL: ${{ vars.NEXT_PUBLIC_CONVEX_URL }}
-          NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY }}
+          # The preview signs in with Clerk's development instance: the
+          # production key only works on orinks.net. This key is public.
+          NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: ${{ env.TARGET == 'preview' && 'pk_test_Y2hhbXBpb24tbW9zcXVpdG8tNzMuY2xlcmsuYWNjb3VudHMuZGV2JA' || vars.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY }}
           NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.NEXT_PUBLIC_TURNSTILE_SITE_KEY }}
           NEXT_PUBLIC_VAPID_PUBLIC_KEY: ${{ vars.NEXT_PUBLIC_VAPID_PUBLIC_KEY }}
         run: node scripts/cloudflare-build.mjs --target "$TARGET"
