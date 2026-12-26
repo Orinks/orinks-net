@@ -621,6 +621,12 @@ export default defineSchema({
     // copy of an unmarked backup the server already stored. Listed once in
     // the next digest, with no links.
     autoAccepted: v.optional(v.boolean()),
+    // Set when the latest backup failed a money or XP check: the backup is
+    // stored but not published until the owner accepts (see
+    // freightFateSaves.recordIntegrityObservation). An accepted hold keeps
+    // publishing until a backup passes both checks and settles the review.
+    heldReason: v.optional(v.string()),
+    heldDetail: v.optional(v.string()),
   })
     .index("by_driver_slot", ["driverId", "saveName"])
     .index("by_status", ["status", "lastObservedAt"])

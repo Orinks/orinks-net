@@ -341,15 +341,19 @@ export const recordRejectedUpload = internalMutation({
   },
 });
 
-// A validated upload that arrived carrying the client's own
-// "changed outside the game" mark. The mark is raised by an honest copy to a
-// second computer as readily as by an edit, so a marked career is accepted
-// until the owner decides otherwise: it backs up as usual, and its one
-// review row per slot lands in the daily digest (freightFateReviewDigest.ts).
-// Returns the slot's review status:
+// A validated upload that needs the owner: it arrived carrying the client's
+// own "changed outside the game" mark, or it failed a money or XP check (a
+// hold). The mark is raised by an honest copy to a second computer as
+// readily as by an edit, and both arithmetic checks have accused honest
+// drivers before, so neither is a verdict. Either way the backup is stored
+// and the player keeps it; its one review row per slot lands in the daily
+// digest (freightFateReviewDigest.ts). A marked backup publishes while it
+// waits. A held one does not: its public profile and badges stay as they
+// were until the owner accepts. Returns the slot's review status and
+// whether this backup may publish:
 //
-//   pending  -- stored as usual, waiting in the digest.
-//   accepted -- stored, and the game is told to clear its mark.
+//   pending  -- stored, waiting in the digest (a hold does not publish).
+//   accepted -- stored and published, and the game is told to clear its mark.
 //   declined -- refused, like every backup of a declined slot.
 //
 // A career moved to another computer proves it: the game sends copiedFrom,
@@ -358,11 +362,15 @@ export const recordRejectedUpload = internalMutation({
 // the same driver and career, the move is accepted without the owner. Any
 // change to the file, however small, breaks the match; anything short of
 // an exact match is simply left for the owner, so this can only ever
-// accept, never flag or decline.
+// accept, never flag or decline. A hold is never accepted that way: the
+// arithmetic is about the career, not the computer.
 //
-// A slot whose last review was settled by an unmarked backup (resolved), or
-// that has never been marked, starts a new pending review. Internal only:
-// the action calling it has already run the full validation gate.
+// A slot whose last review was settled by a clean backup (resolved), or
+// that has never needed one, starts a new pending review. So does a hold on
+// a slot accepted only for its mark: accepting a mark said nothing about
+// the money. An accepted hold keeps publishing until a backup passes both
+// checks, which clears the hold. Internal only: the action calling it has
+// already run the full validation gate.
 export const recordIntegrityObservation = internalMutation({
   args: {
     driverId: v.string(),
@@ -374,14 +382,23 @@ export const recordIntegrityObservation = internalMutation({
     summary: v.optional(v.string()),
     clientVersion: v.optional(v.string()),
     copiedFrom: v.optional(v.string()),
+    held: v.optional(v.object({ reason: v.string(), detail: v.string() })),
     now: v.number(),
   },
-  handler: async (ctx, args): Promise<"pending" | "accepted" | "declined" | null> => {
+  handler: async (
+    ctx,
+    args,
+  ): Promise<{ status: "pending" | "accepted" | "declined"; publish: boolean } | null> => {
     const { driver } = await authorizedDriver(ctx, args.driverId, args.driverTokenHash);
     if (!driver) return null;
+    const held = args.held;
+    const answer = (status: "pending" | "accepted" | "declined") => ({
+      status,
+      publish: status === "accepted" || (status === "pending" && !held),
+    });
     const seen = await integrityReviewRow(ctx, args.driverId, args.saveName);
-    // The latest marked payload, kept for the reviewer: the stored revision
-    // it matches is pruned once ten newer ones exist.
+    // The latest payload, kept for the reviewer: the stored revision it
+    // matches is pruned once ten newer ones exist.
     const latest = {
       saveVersion: args.saveVersion,
       contentHash: args.contentHash,
@@ -389,8 +406,10 @@ export const recordIntegrityObservation = internalMutation({
       lastObservedAt: args.now,
       content: args.content,
       summary: args.summary,
+      heldReason: held?.reason.slice(0, 32),
+      heldDetail: held?.detail.slice(0, 200),
     };
-    const proven = args.copiedFrom !== undefined &&
+    const proven = !held && args.copiedFrom !== undefined &&
       await provesMove(ctx, args.driverId, args.saveName, args.copiedFrom);
     const moved = { status: "accepted" as const, autoAccepted: true, decidedAt: args.now, content: undefined };
     if (!seen) {
@@ -403,14 +422,14 @@ export const recordIntegrityObservation = internalMutation({
         status: "pending",
         ...(proven ? moved : {}),
       });
-      return proven ? "accepted" : "pending";
+      return answer(proven ? "accepted" : "pending");
     }
     const status = seen.status ?? "pending";
     // A game retrying the same backup is not a second observation.
     const repeat = seen.contentHash === args.contentHash;
-    if (status === "resolved") {
+    if (status === "resolved" || (status === "accepted" && held && !seen.heldReason)) {
       // A new review: the digest lists it as new, and the old decision no
-      // longer speaks for a career that has been marked again since.
+      // longer speaks for a career that has needed review again since.
       await ctx.db.patch(seen._id, {
         ...latest,
         firstObservedAt: args.now,
@@ -421,7 +440,7 @@ export const recordIntegrityObservation = internalMutation({
         autoAccepted: undefined,
         ...(proven ? moved : {}),
       });
-      return proven ? "accepted" : "pending";
+      return answer(proven ? "accepted" : "pending");
     }
     if (status === "pending" && proven) {
       await ctx.db.patch(seen._id, {
@@ -429,7 +448,7 @@ export const recordIntegrityObservation = internalMutation({
         observations: repeat ? seen.observations : seen.observations + 1,
         ...moved,
       });
-      return "accepted";
+      return answer("accepted");
     }
     if (!repeat) {
       await ctx.db.patch(seen._id, {
@@ -439,7 +458,7 @@ export const recordIntegrityObservation = internalMutation({
         observations: seen.observations + 1,
       });
     }
-    return status;
+    return answer(status);
   },
 });
 
@@ -525,9 +544,10 @@ export const decideIntegrityReview = internalMutation({
   },
 });
 
-// An unmarked backup of an accepted or pending slot settles its review: the
-// game has cleared its mark, or the player restored an unmarked backup. The
-// next mark starts a new review. A declined slot never backs up, so it
+// A clean backup (unmarked, and passing the money and XP checks) of an
+// accepted or pending slot settles its review: the game has cleared its
+// mark, the balance is back inside what the career earned, or the player
+// restored a clean backup. The next mark or hold starts a new review. A declined slot never backs up, so it
 // never gets here. Called from storeValidatedSave.
 async function settleIntegrityReview(
   ctx: MutationCtx,
@@ -536,7 +556,12 @@ async function settleIntegrityReview(
 ) {
   const row = await integrityReviewRow(ctx, driverId, saveName);
   if (!row || row.status === "resolved" || row.status === "declined") return;
-  await ctx.db.patch(row._id, { status: "resolved", content: undefined });
+  await ctx.db.patch(row._id, {
+    status: "resolved",
+    content: undefined,
+    heldReason: undefined,
+    heldDetail: undefined,
+  });
 }
 
 // Drop retained payloads past the review window. Internal only:
@@ -614,6 +639,13 @@ export const storeValidatedSave = internalMutation({
     validatorVersion: v.number(),
     payload: v.any(),
     meaningfulPlay: v.optional(v.union(v.null(), meaningfulPlayValidator)),
+    // Failed a money or XP check (recordIntegrityObservation). Such a
+    // backup never settles a review.
+    held: v.optional(v.boolean()),
+    // False while a held backup waits for the owner: stored so the player
+    // keeps it, but nothing about it reaches a public surface -- no badges,
+    // no profile, no shared-career selection.
+    publish: v.optional(v.boolean()),
   },
   handler: async (ctx, args) => {
     const now = Date.now();
@@ -718,13 +750,16 @@ export const storeValidatedSave = internalMutation({
     });
 
     const payload = args.payload as Record<string, unknown>;
-    await mergeVerifiedAchievements(ctx, args.driverId, payload, now);
-    if (payload.integrity_modified !== true) {
+    const publish = args.publish !== false;
+    if (publish) {
+      await mergeVerifiedAchievements(ctx, args.driverId, payload, now);
+    }
+    if (args.held !== true && payload.integrity_modified !== true) {
       await settleIntegrityReview(ctx, args.driverId, args.saveName);
     }
 
     let acceptedMeaningful = false;
-    if (args.meaningfulPlay) {
+    if (args.meaningfulPlay && publish) {
       const existingOperation = await ctx.db.query("freightFateMeaningfulPlayOperations")
         .withIndex("by_driver_operation", (q) =>
           q.eq("driverId", args.driverId).eq("operationId", args.meaningfulPlay!.operationId),
@@ -773,6 +808,7 @@ export const storeValidatedSave = internalMutation({
       ok: true as const,
       revision,
       ...(eviction ? { evictedSaveName: eviction.saveName } : {}),
+      ...(publish ? {} : { heldForReview: true as const }),
     };
   },
 });

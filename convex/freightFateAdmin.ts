@@ -307,6 +307,8 @@ export const listIntegrityObservations = internalQuery({
         observations: row.observations,
         status: row.status ?? "pending",
         decidedAt: row.decidedAt ?? null,
+        heldReason: row.heldReason ?? null,
+        heldDetail: row.heldDetail ?? null,
       }))
       .sort((a, b) => b.lastObservedAt - a.lastObservedAt);
   },

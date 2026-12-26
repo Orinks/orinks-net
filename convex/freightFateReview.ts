@@ -120,6 +120,8 @@ export const listReviewDigest = internalQuery({
         isNew: row.notifiedAt === undefined || row.lastObservedAt > row.notifiedAt,
         autoAccepted: row.autoAccepted === true,
         content: row.content ?? null,
+        heldReason: row.heldReason ?? null,
+        heldDetail: row.heldDetail ?? null,
       });
     }
     return rows.sort((a, b) => b.lastObservedAt - a.lastObservedAt);
@@ -143,7 +145,21 @@ type ReviewRow = {
   observations: number;
   status: string;
   firstObservedAt: number;
+  heldReason: string | null;
+  heldDetail: string | null;
 };
+
+// Why a career is waiting, in one line for the digest and the review page.
+export function waitingReason(heldReason: string | null, heldDetail: string | null) {
+  const detail = heldDetail ? ` ${heldDetail}` : "";
+  if (heldReason === "impossible_money") {
+    return `Held: more money than its start, earnings and advance allow.${detail}`;
+  }
+  if (heldReason === "impossible_xp") {
+    return `Held: more XP than its miles and deliveries allow.${detail}`;
+  }
+  return "Marked as changed outside the game.";
+}
 
 export const getReviewRow = internalQuery({
   args: { id: v.id("freightFateIntegrityObservations") },
@@ -162,6 +178,8 @@ export const getReviewRow = internalQuery({
       observations: row.observations,
       status: row.status ?? "pending",
       firstObservedAt: row.firstObservedAt,
+      heldReason: row.heldReason ?? null,
+      heldDetail: row.heldDetail ?? null,
     };
   },
 });
@@ -240,7 +258,9 @@ export const reviewPage = httpAction(async (ctx, request) => {
   }
   const verb = VERB[claim.decision];
   const effect = claim.decision === "accepted"
-    ? "The game clears its mark at its next backup."
+    ? row.heldReason
+      ? "Its next backup updates the driver's public profile and badges."
+      : "The game clears its mark at its next backup."
     : "It stops backing up, and the driver's public profile is hidden.";
   return page(
     `${verb} ${row.saveName}?`,
@@ -248,7 +268,8 @@ export const reviewPage = httpAction(async (ctx, request) => {
 <dt>Driver</dt><dd>${escapeHtml(row.displayName)} (${escapeHtml(row.driverId)})</dd>
 <dt>Career</dt><dd>${escapeHtml(row.saveName)}</dd>
 ${row.summary ? `<dt>Latest backup</dt><dd>${escapeHtml(row.summary)}</dd>` : ""}
-<dt>Marked backups</dt><dd>${row.observations}</dd>
+<dt>Why it is waiting</dt><dd>${escapeHtml(waitingReason(row.heldReason, row.heldDetail))}</dd>
+<dt>Backups waiting</dt><dd>${row.observations}</dd>
 </dl>
 <p>${effect}</p>
 <form method="post">

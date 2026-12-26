@@ -8,7 +8,7 @@ import { internalAction } from "./_generated/server";
 import { internal } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { levelForXp } from "./freightFateProfileProjection";
-import { REVIEW_LINK_TTL_MS, signReviewClaim } from "./freightFateReview";
+import { REVIEW_LINK_TTL_MS, signReviewClaim, waitingReason } from "./freightFateReview";
 
 const RESEND_SEND_URL = "https://api.resend.com/emails";
 
@@ -31,7 +31,7 @@ function day(ms: number) {
 }
 
 // What the reviewer judges: the balance against what the career has ever
-// earned, and how far along it is. Read from the latest marked backup.
+// earned, and how far along it is. Read from the latest backup waiting.
 function careerFacts(content: ArrayBuffer | null) {
   if (!content) return null;
   try {
@@ -62,6 +62,8 @@ type DigestRow = {
   isNew: boolean;
   autoAccepted: boolean;
   content: ArrayBuffer | null;
+  heldReason: string | null;
+  heldDetail: string | null;
 };
 
 export const sendReviewDigest = internalAction({
@@ -105,8 +107,9 @@ export const sendReviewDigest = internalAction({
         facts
           ? `Balance ${facts.money}; lifetime earnings ${facts.earnings}; level ${facts.level ?? "unknown"}; ` +
             `${facts.deliveries ?? "unknown"} deliveries; ${facts.miles ?? "unknown"} miles.`
-          : "The latest marked backup could not be read.",
-        `${row.observations} marked backup${row.observations === 1 ? "" : "s"}, first ${day(row.firstObservedAt)}, latest ${day(row.lastObservedAt)}, build ${row.clientVersion ?? "unknown"}.`,
+          : "The latest backup could not be read.",
+        waitingReason(row.heldReason, row.heldDetail),
+        `${row.observations} backup${row.observations === 1 ? "" : "s"} waiting, first ${day(row.firstObservedAt)}, latest ${day(row.lastObservedAt)}, build ${row.clientVersion ?? "unknown"}.`,
       ];
       text.push([...lines, `Accept: ${accept}`, `Decline: ${decline}`].join("\n"));
       html.push(
@@ -134,10 +137,12 @@ export const sendReviewDigest = internalAction({
       : waiting.length === 0
       ? "No Freight Fate careers are waiting for review."
       : `${waiting.length} Freight Fate career${waiting.length === 1 ? " is" : "s are"} waiting for review. ` +
-      "Each was marked as changed outside the game, which also happens when a player copies a career " +
-      "to another computer. It keeps backing up until you decide. Accept clears its mark; Decline stops " +
-      "its backups and hides the driver's public profile. Links open a confirmation page and " +
-      "expire in 14 days; the next digest carries fresh ones.";
+      "A career waits when it is marked as changed outside the game, which also happens when a player " +
+      "copies a career to another computer, or when it is held because its money or XP is more than " +
+      "its record allows. It keeps backing up until you decide, but a held career's public profile " +
+      "does not update. Accept clears the mark or lifts the hold; Decline stops its backups and hides " +
+      "the driver's public profile. Links open a confirmation page and expire in 14 days; the next " +
+      "digest carries fresh ones.";
     const subject = waiting.length > 0
       ? `Freight Fate: ${waiting.length} career${waiting.length === 1 ? "" : "s"} waiting for review`
       : moved.length > 0
