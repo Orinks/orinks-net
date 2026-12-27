@@ -134,7 +134,7 @@ describe("ReleaseDownloads", () => {
     expect(preview).not.toContain(".aab");
   });
 
-  test("distinguishes all three channels in translated headings and the links list", async () => {
+  test("names the channel in each translated heading and keeps download links short", async () => {
     const release = (tag: string, prerelease: boolean): GitHubRelease => ({
       html_url: `https://github.com/orinks-games/Freight-Fate/releases/tag/${tag}`,
       body: null,
@@ -159,7 +159,7 @@ describe("ReleaseDownloads", () => {
       m[1].replace(/<[^>]+>/g, ""),
     );
     const channels = ["Versión estable", "Última versión beta", "Última versión alfa"];
-    expect(links).toEqual(channels.map((label) => `APK para Android, ${label}`));
+    expect(links).toEqual(["APK para Android", "APK para Android", "APK para Android"]);
     expect(Array.from(markup.matchAll(/<h3 [^>]*id="(?:stable|beta|alpha)">([^<]+)<\/h3>/g), (m) => m[1])).toEqual(channels);
   });
 

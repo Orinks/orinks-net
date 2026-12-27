@@ -7,8 +7,7 @@
       "project": "Freight Fate",
       "title": "Freight Fate has separate Beta and Alpha downloads",
       "body": [
-        "Choose Alpha to try the new truck sounds or Beta to get the regular test build. Each visit checks GitHub for new releases.",
-        "In a screen reader’s links list, each download now names its platform and release channel."
+        "Choose Alpha to try the new truck sounds or Beta to get the regular test build. Each visit checks GitHub for new releases."
       ],
       "link": {
         "href": "/freight-fate/downloads",

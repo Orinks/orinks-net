@@ -61,12 +61,7 @@ function formatDate(t: DownloadsT, date: string | null) {
   }).format(new Date(date));
 }
 
-// Keep the platform first when browsing links outside their release headings.
-function ChannelSuffix({ label }: { label?: string }) {
-  return label ? <span className="sr-only">, {label}</span> : null;
-}
-
-function DownloadList({ release, t, channel }: { release: GitHubRelease; t: DownloadsT; channel?: string }) {
+function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT }) {
   const downloadable = selectedDownloadAssets(release.assets);
   const assets = listedDownloadAssets(downloadable);
   // The hidden updater copy's downloads are real installs, so they still count.
@@ -75,10 +70,7 @@ function DownloadList({ release, t, channel }: { release: GitHubRelease; t: Down
   if (assets.length === 0) {
     return (
       <p>
-        <a href={release.html_url}>
-          {onGitHub(t, t("release.assetsOnGitHub"))}
-          <ChannelSuffix label={channel} />
-        </a>
+        <a href={release.html_url}>{onGitHub(t, t("release.assetsOnGitHub"))}</a>
       </p>
     );
   }
@@ -93,7 +85,6 @@ function DownloadList({ release, t, channel }: { release: GitHubRelease; t: Down
               href={asset.browser_download_url}
             >
               {assetLabel(t, asset.name)}
-              <ChannelSuffix label={channel} />
             </a>
           </li>
         ))}
@@ -125,13 +116,11 @@ function Notes({
   headingLevel,
   title,
   t,
-  channel,
 }: {
   release: GitHubRelease;
   headingLevel: 3 | 4 | 5;
   title: string;
   t: DownloadsT;
-  channel?: string;
 }) {
   // Release notes are written in English. On a translated page they are
   // marked so, once for the whole block, and the disclosure says so.
@@ -151,7 +140,7 @@ function Notes({
       <p className="mt-5 text-sm leading-6 text-slate-700">
         {t("release.notesFailed")}{" "}
         <a className="font-semibold text-action underline" href={release.html_url}>
-          {onGitHub(t, t("release.notesOnGitHub", { title: channel ?? title }))}
+          {onGitHub(t, t("release.notesOnGitHub", { title }))}
         </a>
         .
       </p>
@@ -162,7 +151,6 @@ function Notes({
     <details className="mt-5 rounded-md border border-line bg-white p-4">
       <summary className="cursor-pointer list-none font-semibold text-ink [&::-webkit-details-marker]:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 focus-visible:ring-offset-2">
         {translated ? t("release.notesInEnglish") : t("release.notes")}
-        <ChannelSuffix label={channel} />
       </summary>
       <div
         className="prose mt-4 max-w-none text-sm leading-6 text-slate-700"
@@ -203,15 +191,14 @@ function ReleaseCard({ release, channel, heading, t }: {
         {t("release.published", { date: formatDate(t, release.published_at) })}
       </p>
       <div className="mt-4">
-        <DownloadList release={release} t={t} channel={label} />
+        <DownloadList release={release} t={t} />
       </div>
       <div className="mt-4">
         <ButtonLink href={release.html_url} variant="secondary">
           {onGitHub(t, t("release.viewFull"))}
-          <ChannelSuffix label={label} />
         </ButtonLink>
       </div>
-      <Notes headingLevel={heading ? 4 : 3} release={release} t={t} title={title} channel={label} />
+      <Notes headingLevel={heading ? 4 : 3} release={release} t={t} title={title} />
     </article>
   );
 }
