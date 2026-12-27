@@ -7,8 +7,7 @@ import { pageLocale } from "@/lib/i18n/route";
 
 type PageProps = { params: Promise<{ lang: string }> };
 
-// Same window as the English page, which explains it.
-export const revalidate = 300;
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { lang } = await params;

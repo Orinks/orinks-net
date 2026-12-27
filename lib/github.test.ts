@@ -256,43 +256,48 @@ describe("finding the stable release behind a wall of snapshots", () => {
     expect(groups.nightlies.map((r) => r.tag_name)).toEqual([snapshots[0].tag_name, alpha.tag_name]);
   });
 
-  test("offers the latest published beta and alpha independently, only after stable", async () => {
+  test("rechecks Freight Fate on every visit and updates the three channels independently", async () => {
     const at = (tag: string, prerelease: boolean, published_at: string) => ({
       ...release(tag, prerelease),
       published_at,
     });
-    const stable = at("v1.9.0", false, "2026-10-04T16:03:50Z");
-    const serve = (list: unknown[]) =>
-      vi.spyOn(globalThis, "fetch").mockImplementation(async (input) => {
-        const url = String(input);
-        if (url.endsWith("/releases/latest")) {
-          return new Response(JSON.stringify(stable), { status: 200 });
-        }
-        if (url.includes("/releases?")) {
-          return new Response(JSON.stringify(list), { status: 200 });
-        }
-        return new Response("<p></p>", { status: 200 });
-      });
-
-    serve([
+    let stable = at("v1.9.0", false, "2026-10-04T16:03:50Z");
+    let list = [
       stable,
       at("1.9-tester-20261004", true, "2026-10-04T04:16:00Z"),
       at("alpha-20261004051000", true, "2026-10-04T05:10:00Z"),
-    ]);
+    ];
+    const unchanged: string[] = [];
+    vi.spyOn(globalThis, "fetch").mockImplementation(async (input, options) => {
+      const latest = String(input).endsWith("/releases/latest");
+      const tag = latest ? stable.tag_name : list[0].tag_name;
+      const etag = `"${latest ? "stable" : "list"}-${tag}"`;
+      if (new Headers(options?.headers).get("if-none-match") === etag) {
+        unchanged.push(tag);
+        return new Response(null, { status: 304 });
+      }
+      return Response.json(latest ? stable : list, { headers: { etag } });
+    });
     expect((await getReleaseGroups("Freight-Fate")).nightlies).toEqual([]);
 
-    vi.restoreAllMocks();
-    cacheStore.clear();
-    serve([
+    // No timer, cache clear or release notification between these requests.
+    list = [
       { ...at("2.0-tester-20261008", true, "2026-10-08T04:16:00Z"), draft: true },
       at("alpha-20261007041600", true, "2026-10-07T04:16:00Z"),
       at("1.9-tester-20261006", true, "2026-10-06T04:16:00Z"),
       at("alpha-20261006041800", true, "2026-10-06T04:18:00Z"),
       at("1.9-tester-20261005", true, "2026-10-05T04:16:00Z"),
       stable,
-    ]);
+    ];
     const groups = await getReleaseGroups("Freight-Fate");
     expect(groups.nightlies.map((r) => r.tag_name)).toEqual(["1.9-tester-20261006", "alpha-20261007041600"]);
+    expect(unchanged).toEqual(["v1.9.0"]);
+
+    stable = at("v1.9.1", false, "2026-10-06T12:00:00Z");
+    const refreshed = await getReleaseGroups("Freight-Fate");
+    expect(refreshed.stable?.tag_name).toBe("v1.9.1");
+    expect(refreshed.nightlies.map((r) => r.tag_name)).toEqual(["alpha-20261007041600"]);
+    expect(unchanged).toEqual(["v1.9.0", "2.0-tester-20261008"]);
   });
 
   test("skips a snapshot with no user-facing changes", async () => {

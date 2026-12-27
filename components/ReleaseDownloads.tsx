@@ -296,10 +296,8 @@ export async function ReleaseDownloads({
     );
   } catch (error) {
     console.error("Unable to load GitHub releases", error);
-    // Keep this render out of the page cache. Stored, it would stand in for
-    // the downloads page until the page's own revalidate window ran out
-    // (five minutes on Freight Fate's), long after GitHub had recovered. The
-    // next visitor asks again; github.ts already spaces those asks out.
+    // Keep the error page out of the page cache. github.ts already backs off
+    // after a failed lookup.
     noStore();
 
     return (

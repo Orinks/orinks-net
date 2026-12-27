@@ -1,11 +1,8 @@
 import { FreightFateDownloadsPage } from "@/components/pages/FreightFateDownloadsPage";
 import { languageAlternates } from "@/lib/i18n/pages";
 
-// Rebuilt at most every five minutes rather than on every visit. A published
-// release purges the release data it reads (app/api/notifications/send), so a
-// new build still shows up straight away; the interval only bounds anything
-// that skipped that notification.
-export const revalidate = 300;
+// Check GitHub on every visit, including releases without a site notification.
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "Freight Fate Downloads",

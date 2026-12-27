@@ -72,10 +72,8 @@ export function repoSlug(repo: string) {
 
 export const githubReleasesCacheTag = "github-releases";
 
-// How long a release lookup is reused. A published release revalidates the
-// tag at once (app/api/notifications/send), so this only bounds how late a
-// release that skipped the notification shows up; a minute made every page
-// that lists releases call GitHub again sixty times an hour.
+// Other products and the activity feed reuse release lookups. Freight Fate's
+// downloads page checks GitHub directly even when no notification was sent.
 export const GITHUB_RELEASES_REVALIDATE_SECONDS = 600;
 
 // After GitHub refuses or fails a lookup, this instance waits this long before
@@ -125,40 +123,44 @@ export function resetGitHubFallbackForTests() {
   lastGood.clear();
 }
 
-const releasePageSize = 20;
-const getCachedReleases = unstable_cache(
-  async (repo: string, page = 1): Promise<GitHubRelease[]> => withGitHubFallback(`releases:${repo}:${page}`, async () => {
-    const query = `per_page=${releasePageSize}${page === 1 ? "" : `&page=${page}`}`;
-    const response = await fetch(`https://api.github.com/repos/${repoSlug(repo)}/releases?${query}`, {
-      headers: githubHeaders(),
-      cache: "no-store",
-    });
+// Keep the validator with the exact answer it describes. On a healthy visit
+// only GitHub can say the previous response is still current (HTTP 304).
+async function releaseFeed<T>(repo: string, path: string, read: (response: Response) => Promise<T>) {
+  const url = `https://api.github.com/repos/${repoSlug(repo)}/releases${path}`;
+  const previous = lastGood.get(url) as { etag: string | null; data: T } | undefined;
+  const result = await withGitHubFallback(url, async () => {
+    const headers = githubHeaders();
+    if (previous?.etag) headers["If-None-Match"] = previous.etag;
+    const response = await fetch(url, { headers, cache: "no-store" });
+    if (response.status === 304 && previous?.etag) return previous;
+    return { etag: response.headers.get("etag"), data: await read(response) };
+  });
+  return result.data;
+}
 
+const releasePageSize = 20;
+function loadReleases(repo: string, page = 1) {
+  const query = `?per_page=${releasePageSize}${page === 1 ? "" : `&page=${page}`}`;
+  return releaseFeed<GitHubRelease[]>(repo, query, async (response) => {
     if (!response.ok) {
       throw new Error(`GitHub releases request failed for ${repo}: ${response.status}`);
     }
 
     return response.json() as Promise<GitHubRelease[]>;
-  }),
+  });
+}
+
+const getCachedReleases = unstable_cache(
+  loadReleases,
   [githubReleasesCacheTag],
   { revalidate: GITHUB_RELEASES_REVALIDATE_SECONDS, tags: [githubReleasesCacheTag] },
 );
 
-const getCachedLatestStable = unstable_cache(
-  async (repo: string): Promise<GitHubRelease | null> => withGitHubFallback(`latest:${repo}`, async () => {
-    // GitHub's own "latest" endpoint, not the first full release on a page of
-    // recent ones. Freight Fate publishes a preview snapshot every night, and
-    // on 2026-09-20 the 21st of them pushed v1.8.8.1 out of the 20-release
-    // window: the downloads page said "No stable release was found on GitHub"
-    // while that release sat on GitHub with all five of its assets, and every
-    // player looking for the stable game saw nothing to download. A bigger
-    // window would only have been a longer fuse -- this endpoint answers with
-    // the newest published non-prerelease however many snapshots precede it.
-    const response = await fetch(`https://api.github.com/repos/${repoSlug(repo)}/releases/latest`, {
-      headers: githubHeaders(),
-      cache: "no-store",
-    });
-
+function loadLatestStable(repo: string) {
+  return releaseFeed<GitHubRelease | null>(repo, "/latest", async (response) => {
+    // A long run of snapshots can push stable off the first page of releases.
+    // The dedicated latest endpoint still finds it.
+    //
     // A repo that has only ever published prereleases has no latest release,
     // and that is a 404 rather than an error worth failing the page over.
     if (response.status === 404) {
@@ -170,7 +172,11 @@ const getCachedLatestStable = unstable_cache(
     }
 
     return response.json() as Promise<GitHubRelease>;
-  }),
+  });
+}
+
+const getCachedLatestStable = unstable_cache(
+  loadLatestStable,
   [githubReleasesCacheTag],
   { revalidate: GITHUB_RELEASES_REVALIDATE_SECONDS, tags: [githubReleasesCacheTag] },
 );
@@ -384,7 +390,7 @@ async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished:
     );
     if (newest.size === 2 || reachedStable || page.length < releasePageSize || number >= 5) break;
     try {
-      page = await getCachedReleases("Freight-Fate", number + 1);
+      page = await loadReleases("Freight-Fate", number + 1);
     } catch (error) {
       // A failed older page should never hide the downloads we already have.
       console.warn("Could not load older Freight Fate releases", error);
@@ -395,9 +401,10 @@ async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished:
 }
 
 export async function getReleaseGroups(repo: string) {
+  const live = repo === "Freight-Fate";
   const [releases, latestStable] = await Promise.all([
-    getReleases(repo),
-    getLatestStableRelease(repo),
+    live ? loadReleases(repo) : getReleases(repo),
+    live ? loadLatestStable(repo) : getLatestStableRelease(repo),
   ]);
   // The scan stays as a fallback: an old `nightly-*` tag published as a full
   // release would come back from the latest endpoint, and it is not what the
@@ -407,7 +414,7 @@ export async function getReleaseGroups(repo: string) {
   // Keep a single snapshot for other products. Freight Fate publishes two
   // independent channels, each with its own downloads and release notes.
   const stablePublished = stable?.published_at ? Date.parse(stable.published_at) : null;
-  const nightlies = repo === "Freight-Fate"
+  const nightlies = live
     ? await freightFateSnapshots(releases, stablePublished)
     : releases
         .filter((release) => !release.draft && !isStable(release))
