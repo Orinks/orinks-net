@@ -1,3 +1,4 @@
+import freightFateBackup from "@/data/freight-fate-release-fallback.json";
 import downloadsText from "@/messages/en/downloads.json";
 import { unstable_cache } from "next/cache";
 
@@ -90,10 +91,15 @@ const lastGood = new Map<string, unknown>();
  * A failure hands back the most recent answer this instance had for the same
  * key, so a page keeps its download links through a GitHub outage instead of
  * losing them. With nothing to fall back on it throws, which leaves the Data
- * Cache's own stale entry in place. Either way the key then backs off, so the
- * next render does not knock on a door that just said no.
+ * Cache's own stale entry in place. Live downloads only back off on a rate
+ * limit so a transient network error never starts a five-minute wait.
  */
-export async function withGitHubFallback<T>(key: string, load: () => Promise<T>, now = Date.now()): Promise<T> {
+export async function withGitHubFallback<T>(
+  key: string,
+  load: () => Promise<T>,
+  now = Date.now(),
+  retryDelay = () => GITHUB_FAILURE_BACKOFF_MS,
+): Promise<T> {
   const blockedUntil = failedUntil.get(key);
   if (blockedUntil !== undefined && now < blockedUntil) {
     if (lastGood.has(key)) {
@@ -108,7 +114,8 @@ export async function withGitHubFallback<T>(key: string, load: () => Promise<T>,
     lastGood.set(key, value);
     return value;
   } catch (error) {
-    failedUntil.set(key, now + GITHUB_FAILURE_BACKOFF_MS);
+    const delay = retryDelay();
+    if (delay > 0) failedUntil.set(key, now + delay);
     if (lastGood.has(key)) {
       console.warn(`GitHub lookup ${key} failed; serving the last good answer`, error);
       return lastGood.get(key) as T;
@@ -128,13 +135,23 @@ export function resetGitHubFallbackForTests() {
 async function releaseFeed<T>(repo: string, path: string, read: (response: Response) => Promise<T>) {
   const url = `https://api.github.com/repos/${repoSlug(repo)}/releases${path}`;
   const previous = lastGood.get(url) as { etag: string | null; data: T } | undefined;
+  const live = repo === "Freight-Fate";
+  let delay = live ? 0 : GITHUB_FAILURE_BACKOFF_MS;
   const result = await withGitHubFallback(url, async () => {
-    const headers = githubHeaders();
+    // Include GitHub's rendered release notes to avoid extra Markdown requests.
+    const headers = githubHeaders(live ? "application/vnd.github.full+json" : undefined);
     if (previous?.etag) headers["If-None-Match"] = previous.etag;
     const response = await fetch(url, { headers, cache: "no-store" });
     if (response.status === 304 && previous?.etag) return previous;
+    if (live && (response.status === 403 || response.status === 429)) {
+      const retry = Number(response.headers.get("retry-after")) * 1000;
+      const reset = response.headers.get("x-ratelimit-remaining") === "0"
+        ? Number(response.headers.get("x-ratelimit-reset")) * 1000 - Date.now()
+        : 0;
+      delay = Math.max(retry, reset, 0) || 60_000;
+    }
     return { etag: response.headers.get("etag"), data: await read(response) };
-  });
+  }, Date.now(), () => delay);
   return result.data;
 }
 
@@ -400,12 +417,25 @@ async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished:
   return [newest.get("beta"), newest.get("alpha")].filter((r): r is GitHubRelease => Boolean(r));
 }
 
+// Only consult the deployment copy when the corresponding live request
+// failed and this Worker has never received a successful answer for it.
+async function freightFateReleases() {
+  const [page, latest] = await Promise.allSettled([
+    loadReleases("Freight-Fate"),
+    loadLatestStable("Freight-Fate"),
+  ]);
+  const backup: GitHubRelease[] = freightFateBackup;
+  const releases = page.status === "fulfilled" ? page.value : backup;
+  const stable = latest.status === "fulfilled" ? latest.value : releases.find(isStable) ?? backup.find(isStable);
+  if (page.status === "rejected" && !releases.length && !stable) throw page.reason;
+  return [releases, stable] as const;
+}
+
 export async function getReleaseGroups(repo: string) {
   const live = repo === "Freight-Fate";
-  const [releases, latestStable] = await Promise.all([
-    live ? loadReleases(repo) : getReleases(repo),
-    live ? loadLatestStable(repo) : getLatestStableRelease(repo),
-  ]);
+  const [releases, latestStable] = live
+    ? await freightFateReleases()
+    : await Promise.all([getReleases(repo), getLatestStableRelease(repo)]);
   // The scan stays as a fallback: an old `nightly-*` tag published as a full
   // release would come back from the latest endpoint, and it is not what the
   // downloads page means by stable.
@@ -428,10 +458,11 @@ export async function getReleaseGroups(repo: string) {
 
   const releasesWithRenderedNotes = await Promise.all(
     [stable, ...nightlies].filter((release): release is GitHubRelease => Boolean(release)).map(
-      async (release) => ({
-        ...release,
-        body_html: await renderMarkdown(stripSnapshotPreamble(release.body), repo),
-      }),
+      async (release) => {
+        const body = stripSnapshotPreamble(release.body);
+        const html = live && body === release.body ? release.body_html : null;
+        return { ...release, body_html: html || await renderMarkdown(body, repo) };
+      },
     ),
   );
   const renderedNotesByTag = new Map(

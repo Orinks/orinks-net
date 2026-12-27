@@ -81,6 +81,26 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/fetch-hearken-rules.mjs
 
+      # A new Worker has no previous response if GitHub rate-limits its first
+      # request. Bundle only public release fields, never the API credential.
+      - name: Save public Freight Fate downloads for GitHub outages
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint=repos/orinks-games/Freight-Fate/releases
+          accept='Accept: application/vnd.github.full+json'
+          gh api -H "$accept" "$endpoint/latest" > "$RUNNER_TEMP/ff-stable.json"
+          gh api -H "$accept" "$endpoint?per_page=100" > "$RUNNER_TEMP/ff-recent.json"
+          jq -esc '
+            .[0] as $stable |
+            [$stable, (.[1][] | select(.prerelease and .published_at > $stable.published_at))] |
+            map(select(.draft == false and .published_at != null) |
+              {tag_name, name, html_url, published_at, prerelease, body, body_html,
+               assets: [.assets[] | select(.state == "uploaded") | {name, browser_download_url, download_count}]}) |
+            select(length > 0)
+          ' "$RUNNER_TEMP/ff-stable.json" "$RUNNER_TEMP/ff-recent.json" > data/freight-fate-release-fallback.json
+
       - name: Build and deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

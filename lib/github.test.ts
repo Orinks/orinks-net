@@ -7,6 +7,8 @@ const cacheCalls = vi.hoisted(
 // this file guards against was storing a *failed* render, which a pass-through
 // mock cannot tell apart from a successful one.
 const cacheStore = vi.hoisted(() => new Map<string, unknown>());
+const deploymentReleases = vi.hoisted(() => [] as import("./github").GitHubRelease[]);
+vi.mock("@/data/freight-fate-release-fallback.json", () => ({ default: deploymentReleases }));
 
 vi.mock("next/cache", () => ({
   unstable_cache: <Args extends unknown[], Result>(
@@ -192,6 +194,7 @@ describe("finding the stable release behind a wall of snapshots", () => {
   beforeEach(() => {
     vi.restoreAllMocks();
     cacheStore.clear();
+    deploymentReleases.length = 0;
     resetGitHubFallbackForTests();
   });
 
@@ -254,6 +257,27 @@ describe("finding the stable release behind a wall of snapshots", () => {
 
     expect(groups.stable?.tag_name).toBe("v1.8.8.1");
     expect(groups.nightlies.map((r) => r.tag_name)).toEqual([snapshots[0].tag_name, alpha.tag_name]);
+  });
+
+  test("a cold Worker can still show downloads during an outage and recover on the next visit", async () => {
+    const stable = { ...release("v1.9.0", false), published_at: "2026-09-01T00:00:00Z" };
+    const beta = { ...release("2.0-tester-20260921", true), body: "News", body_html: "<p>News</p>" };
+    const alpha = release("alpha-20260921080000", true);
+    deploymentReleases.push(stable, beta, alpha);
+    const api = vi.spyOn(globalThis, "fetch")
+      .mockImplementationOnce(async () => new Response(null, { status: 503 }))
+      .mockImplementationOnce(async () => new Response(null, { status: 503 }))
+      .mockImplementation(async (input) => Response.json(
+        String(input).endsWith("/latest") ? stable : [{ ...alpha, tag_name: "alpha-20260921100000" }, stable],
+      ));
+
+    const offline = await getReleaseGroups("Freight-Fate");
+    expect(offline.stable?.tag_name).toBe(stable.tag_name);
+    expect(offline.nightlies.map((r) => r.tag_name)).toEqual([beta.tag_name, alpha.tag_name]);
+    expect(offline.nightlies[0].body_html).toBe(beta.body_html);
+    expect(api).toHaveBeenCalledTimes(2);
+    const recovered = await getReleaseGroups("Freight-Fate");
+    expect(recovered.nightlies.map((r) => r.tag_name)).toEqual(["alpha-20260921100000"]);
   });
 
   test("rechecks Freight Fate on every visit and updates the three channels independently", async () => {
