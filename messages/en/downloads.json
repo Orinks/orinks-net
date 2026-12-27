@@ -1,7 +1,7 @@
 {
   "meta.title": "Freight Fate Downloads",
   "title": "Freight Fate Downloads",
-  "intro": "Stable releases and preview snapshots for Freight Fate.",
+  "intro": "Choose Stable for regular play, Beta to test the next release, or Alpha to try experimental changes.",
   "platforms": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",
   "manualLink": "Read the Freight Fate player manual",
   "soundtrack.title": "Soundtrack",
@@ -27,6 +27,7 @@
   "release.noStable": "No stable release was found on GitHub.",
   "release.latest.nightly": "Latest nightly build",
   "release.latest.beta": "Latest beta release",
+  "release.latest.alpha": "Latest alpha release",
   "release.latest.preview": "Latest preview snapshot",
   "release.full.nightly": "Full nightly build: {title}",
   "release.full.beta": "Full beta release: {title}",

@@ -3,6 +3,7 @@ import { ButtonLink } from "@/components/ButtonLink";
 import { BuildNotificationSignup } from "@/components/BuildNotificationSignup";
 import {
   getReleaseGroups,
+  freightFateChannel,
   downloadAssetKind,
   listedDownloadAssets,
   releaseTitle,
@@ -60,7 +61,12 @@ function formatDate(t: DownloadsT, date: string | null) {
   }).format(new Date(date));
 }
 
-function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT }) {
+// Keep the platform first when browsing links outside their release headings.
+function ChannelSuffix({ label }: { label?: string }) {
+  return label ? <span className="sr-only">, {label}</span> : null;
+}
+
+function DownloadList({ release, t, channel }: { release: GitHubRelease; t: DownloadsT; channel?: string }) {
   const downloadable = selectedDownloadAssets(release.assets);
   const assets = listedDownloadAssets(downloadable);
   // The hidden updater copy's downloads are real installs, so they still count.
@@ -69,7 +75,10 @@ function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT })
   if (assets.length === 0) {
     return (
       <p>
-        <a href={release.html_url}>{onGitHub(t, t("release.assetsOnGitHub"))}</a>
+        <a href={release.html_url}>
+          {onGitHub(t, t("release.assetsOnGitHub"))}
+          <ChannelSuffix label={channel} />
+        </a>
       </p>
     );
   }
@@ -84,6 +93,7 @@ function DownloadList({ release, t }: { release: GitHubRelease; t: DownloadsT })
               href={asset.browser_download_url}
             >
               {assetLabel(t, asset.name)}
+              <ChannelSuffix label={channel} />
             </a>
           </li>
         ))}
@@ -115,11 +125,13 @@ function Notes({
   headingLevel,
   title,
   t,
+  channel,
 }: {
   release: GitHubRelease;
   headingLevel: 3 | 4 | 5;
   title: string;
   t: DownloadsT;
+  channel?: string;
 }) {
   // Release notes are written in English. On a translated page they are
   // marked so, once for the whole block, and the disclosure says so.
@@ -139,7 +151,7 @@ function Notes({
       <p className="mt-5 text-sm leading-6 text-slate-700">
         {t("release.notesFailed")}{" "}
         <a className="font-semibold text-action underline" href={release.html_url}>
-          {onGitHub(t, t("release.notesOnGitHub", { title }))}
+          {onGitHub(t, t("release.notesOnGitHub", { title: channel ?? title }))}
         </a>
         .
       </p>
@@ -150,6 +162,7 @@ function Notes({
     <details className="mt-5 rounded-md border border-line bg-white p-4">
       <summary className="cursor-pointer list-none font-semibold text-ink [&::-webkit-details-marker]:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 focus-visible:ring-offset-2">
         {translated ? t("release.notesInEnglish") : t("release.notes")}
+        <ChannelSuffix label={channel} />
       </summary>
       <div
         className="prose mt-4 max-w-none text-sm leading-6 text-slate-700"
@@ -164,6 +177,45 @@ function prereleaseTitle(release: GitHubRelease, kind: PrereleaseKind) {
   return releaseTitle(release).replace(/^Developer snapshot\b/u, PRERELEASE_NAME[kind]);
 }
 
+function ReleaseCard({ release, channel, heading, t }: {
+  release: GitHubRelease;
+  channel?: "stable" | "beta" | "alpha";
+  heading: boolean;
+  t: DownloadsT;
+}) {
+  const Heading = heading ? "h3" : "h2";
+  const label = channel && (channel === "stable" ? t("release.stable") : t(`release.latest.${channel}`));
+  const title = releaseTitle(release);
+  return (
+    <article className={`rounded-lg border border-line p-5 ${release.prerelease ? "bg-white" : "bg-soft-green"}`}>
+      {label ? (
+        <>
+          <Heading className="text-xl font-bold text-ink" id={channel}>{label}</Heading>
+          <p className="mt-1 font-semibold" lang="en">{title}</p>
+        </>
+      ) : (
+        <>
+          <p className="font-semibold text-emerald-900">{t("release.stable")}</p>
+          <Heading className="mt-1 text-xl font-bold text-ink" lang="en">{title}</Heading>
+        </>
+      )}
+      <p className="mt-1 text-sm text-slate-700">
+        {t("release.published", { date: formatDate(t, release.published_at) })}
+      </p>
+      <div className="mt-4">
+        <DownloadList release={release} t={t} channel={label} />
+      </div>
+      <div className="mt-4">
+        <ButtonLink href={release.html_url} variant="secondary">
+          {onGitHub(t, t("release.viewFull"))}
+          <ChannelSuffix label={label} />
+        </ButtonLink>
+      </div>
+      <Notes headingLevel={heading ? 4 : 3} release={release} t={t} title={title} channel={label} />
+    </article>
+  );
+}
+
 export async function ReleaseDownloads({
   repo,
   productName,
@@ -175,6 +227,7 @@ export async function ReleaseDownloads({
   const t = getTranslator(locale, "downloads");
   const GroupHeading = heading ? "h3" : "h2";
   const ReleaseHeading = heading ? "h4" : "h3";
+  const separateChannels = repo === "Freight-Fate";
 
   try {
     const { stable, nightlies } = await getReleaseGroups(repo);
@@ -189,35 +242,25 @@ export async function ReleaseDownloads({
             <h2 id={`${repo.toLowerCase()}-downloads`} className="text-2xl font-bold text-ink">
               {t("release.download", { product: productName })}
             </h2>
-            {stable && nightlies.length > 0 ? (
+            {!separateChannels && stable && nightlies.length > 0 ? (
               <p className="mt-2 max-w-3xl text-slate-700">{t(`release.choose.${prerelease}`)}</p>
             ) : null}
           </div>
         ) : null}
-        {buildNotifications ? <BuildNotificationSignup productName={productName} /> : null}
+        {buildNotifications && !separateChannels ? <BuildNotificationSignup productName={productName} /> : null}
 
         {stable ? (
-          <article className="rounded-lg border border-line bg-soft-green p-5">
-            <p className="font-semibold text-emerald-900">{t("release.stable")}</p>
-            <GroupHeading className="mt-1 text-xl font-bold text-ink">{releaseTitle(stable)}</GroupHeading>
-            <p className="mt-1 text-sm text-slate-700">
-              {t("release.published", { date: formatDate(t, stable.published_at) })}
-            </p>
-            <div className="mt-4">
-              <DownloadList release={stable} t={t} />
-            </div>
-            <div className="mt-4">
-              <ButtonLink href={stable.html_url} variant="secondary">
-                {onGitHub(t, t("release.viewFull"))}
-              </ButtonLink>
-            </div>
-            <Notes headingLevel={heading ? 4 : 3} release={stable} t={t} title={releaseTitle(stable)} />
-          </article>
+          <ReleaseCard release={stable} channel={separateChannels ? "stable" : undefined} heading={heading} t={t} />
         ) : nightlies.length === 0 ? (
           <p>{t("release.noStable")}</p>
         ) : null}
 
-        {nightlies.length > 0 ? (
+        {separateChannels ? nightlies.map((release) => {
+          const channel = freightFateChannel(release.tag_name);
+          return channel ? (
+            <ReleaseCard key={release.tag_name} release={release} channel={channel} heading={heading} t={t} />
+          ) : null;
+        }) : nightlies.length > 0 ? (
           <div>
             <GroupHeading className="mb-3 text-xl font-bold text-ink">{t(`release.latest.${prerelease}`)}</GroupHeading>
             <div className="space-y-4">
@@ -248,6 +291,7 @@ export async function ReleaseDownloads({
             </div>
           </div>
         ) : null}
+        {buildNotifications && separateChannels ? <BuildNotificationSignup productName={productName} /> : null}
       </section>
     );
   } catch (error) {

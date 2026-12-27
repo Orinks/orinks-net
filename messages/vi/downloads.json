@@ -8,8 +8,8 @@
     "t": "Tải Freight Fate"
   },
   "intro": {
-    "en": "Stable releases and preview snapshots for Freight Fate.",
-    "t": "Các bản ổn định và bản xem trước của Freight Fate."
+    "en": "Choose Stable for regular play, Beta to test the next release, or Alpha to try experimental changes.",
+    "t": "Chọn bản ổn định để chơi hằng ngày, bản beta để thử phiên bản sắp phát hành hoặc bản alpha để thử các thay đổi còn trong giai đoạn thử nghiệm."
   },
   "platforms": {
     "en": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",
@@ -110,6 +110,10 @@
   "release.latest.beta": {
     "en": "Latest beta release",
     "t": "Bản beta mới nhất"
+  },
+  "release.latest.alpha": {
+    "en": "Latest alpha release",
+    "t": "Bản alpha mới nhất"
   },
   "release.latest.preview": {
     "en": "Latest preview snapshot",

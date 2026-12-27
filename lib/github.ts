@@ -15,6 +15,7 @@ export type GitHubRelease = {
   html_url: string;
   published_at: string | null;
   prerelease: boolean;
+  draft?: boolean;
   assets: GitHubAsset[];
 };
 
@@ -124,9 +125,11 @@ export function resetGitHubFallbackForTests() {
   lastGood.clear();
 }
 
+const releasePageSize = 20;
 const getCachedReleases = unstable_cache(
-  async (repo: string): Promise<GitHubRelease[]> => withGitHubFallback(`releases:${repo}`, async () => {
-    const response = await fetch(`https://api.github.com/repos/${repoSlug(repo)}/releases?per_page=20`, {
+  async (repo: string, page = 1): Promise<GitHubRelease[]> => withGitHubFallback(`releases:${repo}:${page}`, async () => {
+    const query = `per_page=${releasePageSize}${page === 1 ? "" : `&page=${page}`}`;
+    const response = await fetch(`https://api.github.com/repos/${repoSlug(repo)}/releases?${query}`, {
       headers: githubHeaders(),
       cache: "no-store",
     });
@@ -352,7 +355,44 @@ export function hasNoUserFacingChanges(body: string | null) {
 }
 
 const isStable = (release: GitHubRelease) =>
-  !release.prerelease && !release.tag_name.toLowerCase().startsWith("nightly");
+  !release.draft && !release.prerelease && !release.tag_name.toLowerCase().startsWith("nightly");
+
+/** Freight Fate tags both channels as prereleases. The title can change. */
+export function freightFateChannel(tag: string) {
+  if (/^alpha-/i.test(tag)) return "alpha";
+  if (/^\d+(?:\.\d+)+-tester-/i.test(tag)) return "beta";
+}
+
+async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished: number | null) {
+  const newest = new Map<"beta" | "alpha", GitHubRelease>();
+  let page = firstPage;
+  // Usually both are on page one. A run of builds on one channel can push the
+  // other off that page. Stop at stable and bound the work on a single visit.
+  for (let number = 1; ; number++) {
+    for (const release of page) {
+      if (!release.prerelease || release.draft || !release.published_at) continue;
+      const channel = freightFateChannel(release.tag_name);
+      if (!channel || hasNoUserFacingChanges(release.body)) continue;
+      const published = Date.parse(release.published_at);
+      const current = newest.get(channel)?.published_at;
+      if (published > (stablePublished ?? 0) && (!current || published > Date.parse(current))) {
+        newest.set(channel, release);
+      }
+    }
+    const reachedStable = page.some(
+      (release) => release.published_at && Date.parse(release.published_at) <= (stablePublished ?? 0),
+    );
+    if (newest.size === 2 || reachedStable || page.length < releasePageSize || number >= 5) break;
+    try {
+      page = await getCachedReleases("Freight-Fate", number + 1);
+    } catch (error) {
+      // A failed older page should never hide the downloads we already have.
+      console.warn("Could not load older Freight Fate releases", error);
+      break;
+    }
+  }
+  return [newest.get("beta"), newest.get("alpha")].filter((r): r is GitHubRelease => Boolean(r));
+}
 
 export async function getReleaseGroups(repo: string) {
   const [releases, latestStable] = await Promise.all([
@@ -364,20 +404,20 @@ export async function getReleaseGroups(repo: string) {
   // downloads page means by stable.
   const stable =
     latestStable && isStable(latestStable) ? latestStable : releases.find(isStable);
-  // Only a snapshot newer than the stable release is worth offering, and only
-  // the newest one: older snapshots are behind what stable players already have.
-  // One that changed nothing a player notices is skipped, so a quiet night
-  // never offers a copy of the stable game.
+  // Keep a single snapshot for other products. Freight Fate publishes two
+  // independent channels, each with its own downloads and release notes.
   const stablePublished = stable?.published_at ? Date.parse(stable.published_at) : null;
-  const nightlies = releases
-    .filter((release) => release.prerelease || release.tag_name.toLowerCase().startsWith("nightly"))
-    .filter(
-      (release) =>
-        stablePublished === null ||
-        (release.published_at !== null && Date.parse(release.published_at) > stablePublished),
-    )
-    .filter((release) => !hasNoUserFacingChanges(release.body))
-    .slice(0, 1);
+  const nightlies = repo === "Freight-Fate"
+    ? await freightFateSnapshots(releases, stablePublished)
+    : releases
+        .filter((release) => !release.draft && !isStable(release))
+        .filter(
+          (release) =>
+            stablePublished === null ||
+            (release.published_at !== null && Date.parse(release.published_at) > stablePublished),
+        )
+        .filter((release) => !hasNoUserFacingChanges(release.body))
+        .slice(0, 1);
 
   const releasesWithRenderedNotes = await Promise.all(
     [stable, ...nightlies].filter((release): release is GitHubRelease => Boolean(release)).map(

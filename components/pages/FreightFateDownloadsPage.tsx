@@ -23,7 +23,6 @@ export function FreightFateDownloadsPage({ locale = "en" }: { locale?: Locale })
         locale={locale}
         productName="Freight Fate"
         repo="Freight-Fate"
-        prerelease="preview"
       />
       <Section title={t("soundtrack.title")}>
         <p>{t("soundtrack.body")}</p>

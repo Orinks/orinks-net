@@ -8,8 +8,8 @@
     "t": "Freight Fate 下载"
   },
   "intro": {
-    "en": "Stable releases and preview snapshots for Freight Fate.",
-    "t": "Freight Fate 的稳定版和预览版。"
+    "en": "Choose Stable for regular play, Beta to test the next release, or Alpha to try experimental changes.",
+    "t": "平时游玩请选择稳定版。想提前体验下一版本，请选择 Beta 版。想尝试实验性改动，请选择 Alpha 版。"
   },
   "platforms": {
     "en": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",
@@ -109,7 +109,11 @@
   },
   "release.latest.beta": {
     "en": "Latest beta release",
-    "t": "最新测试版"
+    "t": "最新 Beta 版"
+  },
+  "release.latest.alpha": {
+    "en": "Latest alpha release",
+    "t": "最新 Alpha 版"
   },
   "release.latest.preview": {
     "en": "Latest preview snapshot",

@@ -68,7 +68,7 @@ describe("ReleaseDownloads", () => {
           body_html: "<h2>Preview changes</h2><h3>Details</h3>",
           name: "Developer snapshot test",
           prerelease: true,
-          tag_name: "nightly-test",
+          tag_name: "alpha-20261227034458",
         },
       ],
     });
@@ -78,7 +78,9 @@ describe("ReleaseDownloads", () => {
     );
 
     expect(markup).toContain("<h4>Stable changes</h4><h5>Details</h5>");
-    expect(markup).toContain("<h5>Preview changes</h5><h6>Details</h6>");
+    expect(markup).toContain("<h4>Preview changes</h4><h5>Details</h5>");
+    expect(markup).toContain("Latest alpha release");
+    expect(markup).not.toContain("Latest beta release");
   });
 
   test("links the published Android APK only in its own preview and counts it once", async () => {
@@ -117,20 +119,22 @@ describe("ReleaseDownloads", () => {
     });
 
     const markup = renderToStaticMarkup(
-      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate", prerelease: "preview" }),
+      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate" }),
     );
     const [stable, preview] = markup.split("</article>");
     expect(stable).not.toContain(".apk");
     expect(stable).toContain("Total downloads: 2");
     expect(preview).toContain(`href="${root}/download/${tag}/${apk}"`);
-    expect(preview.match(/>Android APK<\/a>/g)).toHaveLength(1);
+    expect(preview.match(/>Android APK</g)).toHaveLength(1);
+    expect(preview).toContain("Latest beta release");
+    expect(preview).not.toContain("Latest alpha release");
     expect(preview).not.toContain("Android ARM64 APK");
     expect(preview).toContain("Total downloads: 12");
     expect(preview).not.toContain(".sha256");
     expect(preview).not.toContain(".aab");
   });
 
-  test("keeps translated APK links short in both release sections", async () => {
+  test("distinguishes all three channels in translated headings and the links list", async () => {
     const release = (tag: string, prerelease: boolean): GitHubRelease => ({
       html_url: `https://github.com/orinks-games/Freight-Fate/releases/tag/${tag}`,
       body: null,
@@ -145,16 +149,18 @@ describe("ReleaseDownloads", () => {
       }],
     });
     getReleaseGroupsMock.mockResolvedValue({
-      stable: release("v2.0.1", false),
-      nightlies: [release("2.0-tester-20261218", true)],
+      stable: release("v1.9.9", false),
+      nightlies: [release("2.0-tester-20261226", true), release("alpha-20261227034458", true)],
     });
     const markup = renderToStaticMarkup(
-      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate", prerelease: "preview", locale: "es" }),
+      await ReleaseDownloads({ productName: "Freight Fate", repo: "Freight-Fate", locale: "es" }),
     );
     const links = Array.from(markup.matchAll(/<a [^>]*href="[^"]+\.apk"[^>]*>(.*?)<\/a>/g), (m) =>
       m[1].replace(/<[^>]+>/g, ""),
     );
-    expect(links).toEqual(["APK para Android", "APK para Android"]);
+    const channels = ["Versión estable", "Última versión beta", "Última versión alfa"];
+    expect(links).toEqual(channels.map((label) => `APK para Android, ${label}`));
+    expect(Array.from(markup.matchAll(/<h3 [^>]*id="(?:stable|beta|alpha)">([^<]+)<\/h3>/g), (m) => m[1])).toEqual(channels);
   });
 
   test("lists the Apple Silicon zip once and still counts the updater copy's downloads", async () => {
