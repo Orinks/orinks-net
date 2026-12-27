@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getVisitCount, incrementVisitCount } from "@/lib/convex";
+import { isAutomatedRequest } from "@/lib/crawler";
 
 export async function GET() {
   try {
@@ -27,9 +28,10 @@ export async function GET() {
   }
 }
 
-export async function POST() {
+export async function POST(request: Request) {
   try {
-    const counts = await incrementVisitCount();
+    // A crawler gets the counts without adding to them.
+    const counts = isAutomatedRequest(request) ? await getVisitCount() : await incrementVisitCount();
 
     if (counts == null) {
       return NextResponse.json({ error: "Convex is not configured.", durable: false }, { status: 503 });
