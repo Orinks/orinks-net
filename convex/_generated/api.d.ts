@@ -10,6 +10,7 @@
 
 import type * as accountDeletion from "../accountDeletion.js";
 import type * as boosts from "../boosts.js";
+import type * as connect from "../connect.js";
 import type * as crons from "../crons.js";
 import type * as freightFate from "../freightFate.js";
 import type * as freightFateActivation from "../freightFateActivation.js";
@@ -79,6 +80,7 @@ import type {
 declare const fullApi: ApiFromModules<{
   accountDeletion: typeof accountDeletion;
   boosts: typeof boosts;
+  connect: typeof connect;
   crons: typeof crons;
   freightFate: typeof freightFate;
   freightFateActivation: typeof freightFateActivation;

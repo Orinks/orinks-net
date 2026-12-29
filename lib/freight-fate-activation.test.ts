@@ -18,6 +18,8 @@ vi.mock("@/lib/convex", () => ({
 
 import {
   FREIGHT_FATE_ACTIVATION_INTERVAL_S,
+  FREIGHT_FATE_CONNECT_PATH,
+  freightFateConnectUris,
   hashFreightFateToken,
   pollFreightFateActivation,
   startFreightFateActivation,
@@ -187,5 +189,29 @@ describe("pollFreightFateActivation", () => {
   test("answers null when online is not configured", async () => {
     mocks.client = null;
     await expect(pollFreightFateActivation({ deviceCode })).resolves.toBeNull();
+  });
+});
+
+describe("freightFateConnectUris", () => {
+  test("the game is still sent to /activate, with no hint", () => {
+    expect(FREIGHT_FATE_CONNECT_PATH).toBe("/activate");
+    expect(freightFateConnectUris({ siteOrigin: "https://orinks.net", locale: "es", formattedCode: "WKQR-3468" })).toEqual({
+      verification_uri: "https://orinks.net/es/activate",
+      verification_uri_complete: "https://orinks.net/es/activate?code=WKQR-3468",
+    });
+  });
+
+  test("the shared page's address carries the Freight Fate hint beside the code", () => {
+    expect(
+      freightFateConnectUris({
+        siteOrigin: "https://orinks.net",
+        locale: "en",
+        formattedCode: "WKQR-3468",
+        path: "/games/connect",
+      }),
+    ).toEqual({
+      verification_uri: "https://orinks.net/games/connect",
+      verification_uri_complete: "https://orinks.net/games/connect?code=WKQR-3468&game=freight-fate",
+    });
   });
 });

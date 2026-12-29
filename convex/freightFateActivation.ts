@@ -2,6 +2,8 @@ import { mutation, query, internalMutation } from "./_generated/server";
 import { ConvexError, v } from "convex/values";
 import { consumeFreightFateWrite } from "./freightFateRateLimit";
 import type { Doc } from "./_generated/dataModel";
+import type { MutationCtx, QueryCtx } from "./_generated/server";
+import type { UserIdentity } from "convex/server";
 import {
   displayNameTaken,
   driverIdFromName,
@@ -97,6 +99,22 @@ export const ACTIVATION_CLAIM_LIMIT = 10;
 // once; the hourly cron picks up whatever is left over.
 export const ACTIVATION_SWEEP_BATCH = 200;
 
+// Whether a code is live in either table: Freight Fate's own, or the shared
+// game codes in gamesActivations. Both kinds are typed into the same box on
+// the shared connect page, so one code must never mean two computers.
+export async function userCodeInUse(ctx: QueryCtx, userCode: string) {
+  const ours = await ctx.db
+    .query("freightFateActivations")
+    .withIndex("by_user_code", (q) => q.eq("userCode", userCode))
+    .first();
+  if (ours) return true;
+  const shared = await ctx.db
+    .query("gamesActivations")
+    .withIndex("by_user_code", (q) => q.eq("userCode", userCode))
+    .first();
+  return shared !== null;
+}
+
 export const startActivation = mutation({
   // machineKey is the game's opaque name for the computer asking. It rides
   // the activation to the device row so that connecting the same PC again
@@ -125,15 +143,13 @@ export const startActivation = mutation({
     }
 
     // Retry on collision rather than failing: a duplicate among live codes is
-    // rare, and a player should never see an error for one.
+    // rare, and a player should never see an error for one. A code must be
+    // free among the shared game codes too, since the shared connect page
+    // takes both kinds and looks there first.
     let userCode = "";
     for (let attempt = 0; attempt < 5; attempt++) {
       const candidate = mintUserCode();
-      const clash = await ctx.db
-        .query("freightFateActivations")
-        .withIndex("by_user_code", (q) => q.eq("userCode", candidate))
-        .unique();
-      if (!clash) {
+      if (!(await userCodeInUse(ctx, candidate))) {
         userCode = candidate;
         break;
       }
@@ -163,6 +179,210 @@ export const startActivation = mutation({
   },
 });
 
+// The body of a Freight Fate claim, shared by claimActivation below and by
+// the shared connect page's claimCode (convex/connect.ts). The caller has
+// already found the signed-in identity.
+//
+// fallbackName: a name to create the driver from when the account has none,
+// no name was typed and the code carries no guest to adopt. It is held to the
+// driver name rules like a typed one, but when it fails the answer is
+// "name_needed", since the player never chose it. claimActivation never
+// passes one, so its answers are unchanged.
+export async function claimFreightFateCode(
+  ctx: MutationCtx,
+  identity: UserIdentity,
+  args: { userCode: string; label?: string; displayName?: string; fallbackName?: string },
+) {
+  // The server's clock, never the browser's. The page used to send its own,
+  // so a computer clock more than ten minutes fast made every fresh code
+  // look expired (suspected in Freight Fate issues 605 and 606,
+  // 2026-11-12). Date.now() is fixed for the length of a mutation.
+  const now = Date.now();
+
+  const driver = await ctx.db
+    .query("freightFateDrivers")
+    .withIndex("by_auth_subject", (q) => q.eq("authSubject", identity.subject))
+    .unique();
+
+  // A code a guest asked for, claimed by an account with no driver yet:
+  // the guest becomes the account's driver, name and all, so there is
+  // nothing to ask for. Peeking at the code costs rate-limit budget first,
+  // or "no_driver" versus a claim would let a caller probe codes for free.
+  const code = normalizeUserCode(args.userCode);
+  let adopting: Doc<"freightFateDrivers"> | null = null;
+  let spent = false;
+  let typedName = args.displayName;
+  let fromFallback = false;
+  if (!driver && !typedName) {
+    const allowed = await consumeFreightFateWrite(ctx, {
+      scope: "activation_claim",
+      driverId: identity.subject,
+      now,
+      limit: ACTIVATION_CLAIM_LIMIT,
+    });
+    if (!allowed) {
+      return { ok: false as const, code: "rate_limited" as const };
+    }
+    spent = true;
+    const peek = code
+      ? await ctx.db
+          .query("freightFateActivations")
+          .withIndex("by_user_code", (q) => q.eq("userCode", code))
+          .unique()
+      : null;
+    if (peek && peek.status === "pending" && peek.expiresAt > now && peek.guestDriverId) {
+      adopting = await guestDriver(ctx, peek.guestDriverId);
+    }
+    // No guest to adopt: a name the caller found elsewhere (the account's
+    // player name, on the shared connect page) stands in for a typed one.
+    if (!adopting && args.fallbackName) {
+      typedName = args.fallbackName;
+      fromFallback = true;
+    }
+    // No driver and nothing to create one from: the page's signal to show
+    // the name field.
+    if (!adopting && !typedName) {
+      return { ok: false as const, code: "no_driver" as const };
+    }
+  }
+
+  // Ordering below is the whole point of doing this in one mutation:
+  // every read and check happens before any write, so a validation
+  // failure -- returned, never thrown -- can never leave a half-created
+  // driver or a claimed row behind. Convex mutations are serializable
+  // transactions, which is what makes that guarantee free.
+
+  // 1. Rate limit. Guessing is the attack this stops: a caller hammering
+  // codes until one lands. Keyed by driver id when there is one; a
+  // brand-new account has none yet, so the Clerk subject stands in.
+  // (Already spent above when there was no driver and no typed name.)
+  if (!spent) {
+    const allowed = await consumeFreightFateWrite(ctx, {
+      scope: "activation_claim",
+      driverId: driver ? driver.driverId : identity.subject,
+      now,
+      limit: ACTIVATION_CLAIM_LIMIT,
+    });
+    if (!allowed) {
+      return { ok: false as const, code: "rate_limited" as const };
+    }
+  }
+
+  // 2. Code lookup. Unknown, already claimed, and expired are one error on
+  // purpose: telling a stranger which of those a code is would let them
+  // probe for live ones.
+  const row = code
+    ? await ctx.db
+        .query("freightFateActivations")
+        .withIndex("by_user_code", (q) => q.eq("userCode", code))
+        .unique()
+    : null;
+  if (!row || row.status !== "pending" || row.expiresAt <= now) {
+    return { ok: false as const, code: "unknown_code" as const };
+  }
+
+  // 3. Device cap. Checked here rather than at redeem so the player learns
+  // about the cap while they are still looking at a browser that can
+  // explain it. A brand-new driver has no computers yet, so this can only
+  // ever trip for an account that already has one.
+  //
+  // A computer already on the list does not count against it: redeeming
+  // replaces that row rather than adding one, so refusing here would lock
+  // a player out of the very PC they are already signed in on.
+  const replacing = driver
+    ? await findDeviceRowForMachine(ctx, driver.driverId, row.machineKey)
+    : null;
+  const deviceCount = driver
+    ? (
+        await ctx.db
+          .query("freightFateDeviceTokens")
+          .withIndex("by_driver_id", (q) => q.eq("driverId", driver.driverId))
+          .collect()
+      ).length
+    : 0;
+  if (!replacing && deviceCount >= MAX_DEVICE_TOKENS) {
+    return { ok: false as const, code: "too_many_computers" as const };
+  }
+
+  // 4. Name screening -- only when there is a driver to create. An
+  // existing driver ignores a supplied name entirely: renaming someone's
+  // driver is not a side effect activating a computer should ever have.
+  let displayName: string | null = null;
+  if (!driver && !adopting) {
+    displayName = normalizeDisplayName(typedName!);
+    const verdict = screenDisplayName(displayName);
+    // A name the player never typed is not theirs to be told off for:
+    // when it fails, ask for one instead.
+    if (!verdict.ok) {
+      return fromFallback
+        ? { ok: false as const, code: "name_needed" as const }
+        : { ok: false as const, code: "name_rejected" as const, reason: verdict.reason };
+    }
+    if (await displayNameTaken(ctx, displayName, identity.subject)) {
+      return fromFallback
+        ? { ok: false as const, code: "name_needed" as const }
+        : { ok: false as const, code: "name_taken" as const };
+    }
+  }
+
+  // Everything above is validation. From here on, only writes -- and only
+  // because every check that could fail has already run.
+
+  let driverId: string;
+  if (driver) {
+    driverId = driver.driverId;
+  } else if (adopting) {
+    // The guest row becomes the account's driver. Its sharing choice was
+    // made in the game under the same consent wording, so it stands.
+    driverId = adopting.driverId;
+    await ctx.db.patch(adopting._id, {
+      authSubject: identity.subject,
+      guest: undefined,
+      updatedAt: now,
+    });
+  } else {
+    // Mirrors provisionDriver's brand-new-driver insert. Visibility starts
+    // private: a public-sharing consent decision does not belong on a
+    // first-run page someone did not choose to land on.
+    let candidateId = driverIdFromName(displayName!);
+    for (let attempt = 0; attempt < 5; attempt += 1) {
+      const clash = await ctx.db
+        .query("freightFateDrivers")
+        .withIndex("by_driver_id", (q) => q.eq("driverId", candidateId))
+        .unique();
+      if (!clash) {
+        break;
+      }
+      candidateId = driverIdFromName(displayName!);
+    }
+    driverId = candidateId;
+    await ctx.db.insert("freightFateDrivers", {
+      driverId,
+      displayName: displayName!,
+      visibility: "private",
+      authSubject: identity.subject,
+      createdAt: now,
+      updatedAt: now,
+    });
+  }
+
+  // Bounded by createdAt as well as by now: the late-claim fix -- a claim
+  // at T+9:59 still gets its full collection window -- never stretches a
+  // row past one TTL plus one collection window after it was created, so
+  // the sweep always collects it.
+  await ctx.db.patch(row._id, {
+    status: "claimed",
+    driverId,
+    label: args.label,
+    expiresAt: Math.min(
+      now + ACTIVATION_COLLECTION_MS,
+      row.createdAt + ACTIVATION_TTL_MS + ACTIVATION_COLLECTION_MS,
+    ),
+  });
+
+  return { ok: true as const };
+}
+
 export const claimActivation = mutation({
   args: {
     userCode: v.string(),
@@ -179,184 +399,23 @@ export const claimActivation = mutation({
     now: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    // The server's clock, never the browser's. The page used to send its own,
-    // so a computer clock more than ten minutes fast made every fresh code
-    // look expired (suspected in Freight Fate issues 605 and 606,
-    // 2026-11-12). Date.now() is fixed for the length of a mutation.
-    const now = Date.now();
     const identity = await ctx.auth.getUserIdentity();
     if (!identity) {
       // Two different failures the page words differently: signed out, versus
       // signed in with no driver set up yet.
       return { ok: false as const, code: "not_signed_in" as const };
     }
-
-    const driver = await ctx.db
-      .query("freightFateDrivers")
-      .withIndex("by_auth_subject", (q) => q.eq("authSubject", identity.subject))
-      .unique();
-
-    // A code a guest asked for, claimed by an account with no driver yet:
-    // the guest becomes the account's driver, name and all, so there is
-    // nothing to ask for. Peeking at the code costs rate-limit budget first,
-    // or "no_driver" versus a claim would let a caller probe codes for free.
-    const code = normalizeUserCode(args.userCode);
-    let adopting: Doc<"freightFateDrivers"> | null = null;
-    if (!driver && !args.displayName) {
-      const allowed = await consumeFreightFateWrite(ctx, {
-        scope: "activation_claim",
-        driverId: identity.subject,
-        now,
-        limit: ACTIVATION_CLAIM_LIMIT,
-      });
-      if (!allowed) {
-        return { ok: false as const, code: "rate_limited" as const };
-      }
-      const peek = code
-        ? await ctx.db
-            .query("freightFateActivations")
-            .withIndex("by_user_code", (q) => q.eq("userCode", code))
-            .unique()
-        : null;
-      if (peek && peek.status === "pending" && peek.expiresAt > now && peek.guestDriverId) {
-        adopting = await guestDriver(ctx, peek.guestDriverId);
-      }
-      // No driver and nothing to create one from: the page's signal to show
-      // the name field.
-      if (!adopting) {
-        return { ok: false as const, code: "no_driver" as const };
-      }
-    }
-
-    // Ordering below is the whole point of doing this in one mutation:
-    // every read and check happens before any write, so a validation
-    // failure -- returned, never thrown -- can never leave a half-created
-    // driver or a claimed row behind. Convex mutations are serializable
-    // transactions, which is what makes that guarantee free.
-
-    // 1. Rate limit. Guessing is the attack this stops: a caller hammering
-    // codes until one lands. Keyed by driver id when there is one; a
-    // brand-new account has none yet, so the Clerk subject stands in.
-    // (Already spent above when adopting a guest.)
-    if (!adopting) {
-      const allowed = await consumeFreightFateWrite(ctx, {
-        scope: "activation_claim",
-        driverId: driver ? driver.driverId : identity.subject,
-        now,
-        limit: ACTIVATION_CLAIM_LIMIT,
-      });
-      if (!allowed) {
-        return { ok: false as const, code: "rate_limited" as const };
-      }
-    }
-
-    // 2. Code lookup. Unknown, already claimed, and expired are one error on
-    // purpose: telling a stranger which of those a code is would let them
-    // probe for live ones.
-    const row = code
-      ? await ctx.db
-          .query("freightFateActivations")
-          .withIndex("by_user_code", (q) => q.eq("userCode", code))
-          .unique()
-      : null;
-    if (!row || row.status !== "pending" || row.expiresAt <= now) {
-      return { ok: false as const, code: "unknown_code" as const };
-    }
-
-    // 3. Device cap. Checked here rather than at redeem so the player learns
-    // about the cap while they are still looking at a browser that can
-    // explain it. A brand-new driver has no computers yet, so this can only
-    // ever trip for an account that already has one.
-    //
-    // A computer already on the list does not count against it: redeeming
-    // replaces that row rather than adding one, so refusing here would lock
-    // a player out of the very PC they are already signed in on.
-    const replacing = driver
-      ? await findDeviceRowForMachine(ctx, driver.driverId, row.machineKey)
-      : null;
-    const deviceCount = driver
-      ? (
-          await ctx.db
-            .query("freightFateDeviceTokens")
-            .withIndex("by_driver_id", (q) => q.eq("driverId", driver.driverId))
-            .collect()
-        ).length
-      : 0;
-    if (!replacing && deviceCount >= MAX_DEVICE_TOKENS) {
-      return { ok: false as const, code: "too_many_computers" as const };
-    }
-
-    // 4. Name screening -- only when there is a driver to create. An
-    // existing driver ignores a supplied name entirely: renaming someone's
-    // driver is not a side effect activating a computer should ever have.
-    let displayName: string | null = null;
-    if (!driver && !adopting) {
-      displayName = normalizeDisplayName(args.displayName!);
-      const verdict = screenDisplayName(displayName);
-      if (!verdict.ok) {
-        return { ok: false as const, code: "name_rejected" as const, reason: verdict.reason };
-      }
-      if (await displayNameTaken(ctx, displayName, identity.subject)) {
-        return { ok: false as const, code: "name_taken" as const };
-      }
-    }
-
-    // Everything above is validation. From here on, only writes -- and only
-    // because every check that could fail has already run.
-
-    let driverId: string;
-    if (driver) {
-      driverId = driver.driverId;
-    } else if (adopting) {
-      // The guest row becomes the account's driver. Its sharing choice was
-      // made in the game under the same consent wording, so it stands.
-      driverId = adopting.driverId;
-      await ctx.db.patch(adopting._id, {
-        authSubject: identity.subject,
-        guest: undefined,
-        updatedAt: now,
-      });
-    } else {
-      // Mirrors provisionDriver's brand-new-driver insert. Visibility starts
-      // private: a public-sharing consent decision does not belong on a
-      // first-run page someone did not choose to land on.
-      let candidateId = driverIdFromName(displayName!);
-      for (let attempt = 0; attempt < 5; attempt += 1) {
-        const clash = await ctx.db
-          .query("freightFateDrivers")
-          .withIndex("by_driver_id", (q) => q.eq("driverId", candidateId))
-          .unique();
-        if (!clash) {
-          break;
-        }
-        candidateId = driverIdFromName(displayName!);
-      }
-      driverId = candidateId;
-      await ctx.db.insert("freightFateDrivers", {
-        driverId,
-        displayName: displayName!,
-        visibility: "private",
-        authSubject: identity.subject,
-        createdAt: now,
-        updatedAt: now,
-      });
-    }
-
-    // Bounded by createdAt as well as by now: the late-claim fix -- a claim
-    // at T+9:59 still gets its full collection window -- never stretches a
-    // row past one TTL plus one collection window after it was created, so
-    // the sweep always collects it.
-    await ctx.db.patch(row._id, {
-      status: "claimed",
-      driverId,
+    const result = await claimFreightFateCode(ctx, identity, {
+      userCode: args.userCode,
       label: args.label,
-      expiresAt: Math.min(
-        now + ACTIVATION_COLLECTION_MS,
-        row.createdAt + ACTIVATION_TTL_MS + ACTIVATION_COLLECTION_MS,
-      ),
+      displayName: args.displayName,
     });
-
-    return { ok: true as const };
+    // "name_needed" answers only a fallback name, and none is passed here.
+    // The /activate page knows "no_driver" as its signal to ask for a name.
+    if (!result.ok && result.code === "name_needed") {
+      return { ok: false as const, code: "no_driver" as const };
+    }
+    return result;
   },
 });
 

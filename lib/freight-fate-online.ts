@@ -620,6 +620,37 @@ export async function setFreightFateProfileSharing(input: {
 // Poll spacing the game starts from; it backs off from here on its own.
 export const FREIGHT_FATE_ACTIVATION_INTERVAL_S = 3;
 
+// The page the game sends a player to with its code. Every released build
+// speaks and opens whatever address this builds, so changing it moves every
+// installed game at once. It stays "/activate" until the shared connect page
+// takes Freight Fate codes; the switch is this one line.
+export const FREIGHT_FATE_CONNECT_PATH = "/activate";
+
+// Freight Fate's own page, which needs no hint about which game is asking.
+const FREIGHT_FATE_OWN_PAGE = "/activate";
+
+// The two addresses the game is given. The shared page takes every game's
+// codes, so the address the game opens tells it this one is Freight Fate's,
+// and the page can offer "Name this computer". A code typed by hand carries
+// no hint and needs none.
+export function freightFateConnectUris(input: {
+  siteOrigin: string;
+  locale: Locale;
+  formattedCode: string;
+  path?: string;
+}) {
+  const path = input.path ?? FREIGHT_FATE_CONNECT_PATH;
+  const verificationUri = `${input.siteOrigin}${localeHref(input.locale, path).href}`;
+  const query = new URLSearchParams({ code: input.formattedCode });
+  if (path !== FREIGHT_FATE_OWN_PAGE) {
+    query.set("game", "freight-fate");
+  }
+  return {
+    verification_uri: verificationUri,
+    verification_uri_complete: `${verificationUri}?${query.toString()}`,
+  };
+}
+
 export async function startFreightFateActivation(input: {
   clientKey: string;
   siteOrigin: string;
@@ -652,12 +683,14 @@ export async function startFreightFateActivation(input: {
   // against, so the dash the game speaks and the dash the page forgives can
   // never drift apart.
   const formatted = formatUserCode(started.userCode);
-  const verificationUri = `${input.siteOrigin}${localeHref(input.locale ?? "en", "/activate").href}`;
   return {
     device_code: started.deviceCode,
     user_code: formatted,
-    verification_uri: verificationUri,
-    verification_uri_complete: `${verificationUri}?code=${formatted}`,
+    ...freightFateConnectUris({
+      siteOrigin: input.siteOrigin,
+      locale: input.locale ?? "en",
+      formattedCode: formatted,
+    }),
     expires_in: Math.max(0, Math.round((started.expiresAt - Date.now()) / 1000)),
     interval: FREIGHT_FATE_ACTIVATION_INTERVAL_S,
   };
