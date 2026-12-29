@@ -6,7 +6,7 @@ export const metadata = {
   alternates: languageAlternates("/games/connect"),
 };
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ code?: string }> }) {
-  const { code } = await searchParams;
-  return <ConnectGamePage code={code ?? ""} />;
+export default async function Page({ searchParams }: { searchParams: Promise<{ code?: string; game?: string }> }) {
+  const { code, game } = await searchParams;
+  return <ConnectGamePage code={code ?? ""} game={game} />;
 }

@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "Введите код, который произносит игра, чтобы подключить её к вашему аккаунту orinks.net."
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "Ввести код Freight Fate"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "Подключение игр недоступно"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Этот код не распознан или уже истёк. Код действует десять минут. Начните подключение в игре заново, чтобы услышать новый код."
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "Введите код, который произносит игра."
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "Сначала войдите, затем введите код ещё раз."
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "Выберите имя игрока, затем введите код ещё раз."
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "Слишком много попыток. Подождите минуту и попробуйте снова."
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "Подключено максимальное число компьютеров. Отключите один, на котором вы больше не играете, вернитесь на эту страницу и введите код ещё раз. Код действует десять минут."
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "Выберите имя игрока"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "Выберите имя водителя"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "Проверьте код"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "От 3 до 48 символов, из них не меньше трёх букв. Игры могут показывать его другим игрокам."
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "Выберите имя игрока, чтобы завершить подключение."
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "Выберите имя водителя, чтобы завершить подключение Freight Fate."
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "Название этого компьютера (необязательно)"
   },
   "loading": {
     "en": "Loading your account…",

@@ -14,3 +14,7 @@ export function validatePlayerName(trimmed: string): PlayerNameError | null {
   if ((trimmed.match(/\p{L}/gu) ?? []).length < 3) return PLAYER_NAME_ERRORS.letters;
   return null;
 }
+
+// Freight Fate's id in the `game` hint and in claim answers. It is not in
+// GAMES (lib/games/registry.ts): its accounts are its own drivers.
+export const FREIGHT_FATE = "freight-fate";

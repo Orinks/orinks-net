@@ -34,9 +34,11 @@ export type ClaimCodeResult =
         | "rate_limited"
         | "unknown_code"
         | "too_many_computers"
-        | "name_taken"
-        | "name_needed";
+        | "name_taken";
     }
+  // The account has no player or driver to claim for. `game` says which, so
+  // the page can ask for a player name or a driver name.
+  | { ok: false; code: "name_needed"; game: string }
   | { ok: false; code: "name_rejected"; reason: "blocked" | "needs_letters" };
 
 export const claimCode = mutation({
@@ -89,14 +91,14 @@ export const claimCode = mutation({
         if (shared.status !== "pending" || shared.expiresAt <= now) {
           return { ok: false as const, code: "unknown_code" as const };
         }
-        return { ok: false as const, code: "name_needed" as const };
+        return { ok: false as const, code: "name_needed" as const, game: shared.game };
       }
       const result = await ctx.runMutation(api.games.claimActivation, {
         userCode: args.userCode,
         displayName: args.displayName,
       });
       if (!result.ok && result.code === "no_player") {
-        return { ok: false as const, code: "name_needed" as const };
+        return { ok: false as const, code: "name_needed" as const, game: shared.game };
       }
       return result;
     }
@@ -121,10 +123,11 @@ export const claimCode = mutation({
       label: args.label,
       displayName: args.displayName,
       fallbackName,
+      deadCodeFirst: true,
     });
     if (!result.ok) {
-      if (result.code === "no_driver") {
-        return { ok: false as const, code: "name_needed" as const };
+      if (result.code === "no_driver" || result.code === "name_needed") {
+        return { ok: false as const, code: "name_needed" as const, game: FREIGHT_FATE_GAME };
       }
       return result;
     }

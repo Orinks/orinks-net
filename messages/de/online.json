@@ -208,12 +208,12 @@
     "t": "Dein Fahrer wird eingerichtet."
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Fahrer bereit. Die Profilfreigabe ist an. Um Freight Fate zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/activate ein."
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Fahrer bereit. Die Profilfreigabe ist an. Um Freight Fate zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/connect ein."
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Fahrer bereit. Die Profilfreigabe ist aus. Um Freight Fate zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/activate ein."
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Fahrer bereit. Die Profilfreigabe ist aus. Um Freight Fate zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/connect ein."
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "Alle Computer werden abgemeldet."
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Erledigt. Alle Computer sind abgemeldet. Jeder muss neu aktiviert werden: Öffne Freight Fate, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/activate ein."
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Erledigt. Alle Computer sind abgemeldet. Jeder muss neu aktiviert werden: Öffne Freight Fate, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/connect ein."
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "Abmelden"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Um einen Computer hinzuzufügen, öffne Freight Fate, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/activate ein."
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Um einen Computer hinzuzufügen, öffne Freight Fate, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/connect ein."
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "Ändere deinen Fahrernamen oder die Profilfreigabe. Die Tokens deiner Computer verwaltest du weiter unten."
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Leg deinen Fahrer an. Um Freight Fate danach damit zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/activate ein."
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Leg deinen Fahrer an. Um Freight Fate danach damit zu verbinden, öffne das Spiel, wähle „{menuItem}“ und gib den Code, den es dir nennt, unter {host}/connect ein."
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

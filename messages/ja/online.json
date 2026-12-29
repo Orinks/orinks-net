@@ -208,12 +208,12 @@
     "t": "ドライバーを設定しています。"
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "ドライバーの準備ができました。プロフィールの共有はオンです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "ドライバーの準備ができました。プロフィールの共有はオンです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/connect で入力してください。"
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "ドライバーの準備ができました。プロフィールの共有はオフです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "ドライバーの準備ができました。プロフィールの共有はオフです。Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/connect で入力してください。"
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "すべてのコンピューターからログアウトしています。"
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "完了しました。すべてのコンピューターからログアウトしました。それぞれもう一度アクティベートが必要です。Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "完了しました。すべてのコンピューターからログアウトしました。それぞれもう一度アクティベートが必要です。Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/connect で入力してください。"
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "ログアウト"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "コンピューターを追加するには、Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "コンピューターを追加するには、Freight Fate を開いて「{menuItem}」を選び、表示されたコードを {host}/connect で入力してください。"
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "ドライバー名やプロフィールの共有を変更できます。コンピューターごとのトークンは下で管理します。"
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "ドライバーを作成してください。そのあと Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/activate で入力してください。"
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "ドライバーを作成してください。そのあと Freight Fate を接続するには、ゲームを開いて「{menuItem}」を選び、表示されたコードを {host}/connect で入力してください。"
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

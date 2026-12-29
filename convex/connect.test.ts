@@ -115,6 +115,7 @@ describe("a Freight Fate code on the shared page", () => {
     expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode })).toEqual({
       ok: false,
       code: "name_needed",
+      game: "freight-fate",
     });
     expect(await drivers(t)).toHaveLength(1);
 
@@ -134,6 +135,7 @@ describe("a Freight Fate code on the shared page", () => {
     expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode })).toEqual({
       ok: false,
       code: "name_needed",
+      game: "freight-fate",
     });
     expect(
       await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode, displayName: "!!!" }),
@@ -145,6 +147,35 @@ describe("a Freight Fate code on the shared page", () => {
     expect((await drivers(t)).map((d) => d.displayName)).toEqual(["Night Hauler"]);
     // No player is made for a Freight Fate code.
     expect(await t.run(async (ctx) => await ctx.db.query("gamesPlayers").collect())).toHaveLength(0);
+  });
+
+  test("a dead code on an account with neither is refused before a name is asked", async () => {
+    const t = setup();
+    const started = await startFreightFate(t);
+    vi.setSystemTime(NOW + 10 * 60_000 + 1);
+    const before = await spentUnits(t);
+    expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode })).toEqual({
+      ok: false,
+      code: "unknown_code",
+    });
+    expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: "WKQR-3468" })).toEqual({
+      ok: false,
+      code: "unknown_code",
+    });
+    expect(await spentUnits(t)).toBe(before + 2);
+    // /activate's claim still answers as it always has.
+    expect(
+      await signedIn(t).mutation(api.freightFateActivation.claimActivation, { userCode: "WKQR-3468" }),
+    ).toEqual({ ok: false, code: "no_driver" });
+  });
+
+  test("a name typed for a hand-typed code is held to the driver rules", async () => {
+    const t = setup();
+    await makeDriver(t, "user_someoneelse", "Night Hauler");
+    const started = await startFreightFate(t);
+    expect(
+      await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode, displayName: "night hauler" }),
+    ).toEqual({ ok: false, code: "name_taken" });
   });
 
   test("a code typed by hand lists the computer as My computer, and one connecting again keeps its name", async () => {
@@ -265,6 +296,7 @@ describe("a shared game code on the shared page", () => {
     expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode })).toEqual({
       ok: false,
       code: "name_needed",
+      game: "wickets",
     });
     expect(
       await signedIn(t).mutation(api.connect.claimCode, { userCode: started.userCode, displayName: "Ada Lovelace" }),

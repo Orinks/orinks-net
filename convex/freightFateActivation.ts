@@ -188,10 +188,21 @@ export const startActivation = mutation({
 // driver name rules like a typed one, but when it fails the answer is
 // "name_needed", since the player never chose it. claimActivation never
 // passes one, so its answers are unchanged.
+//
+// deadCodeFirst: with no driver and no name, a dead code answers
+// "unknown_code" rather than "no_driver", so a page that asks for the name
+// only when the server does never asks for one the code cannot use. The
+// rate limit is already spent by then. claimActivation keeps "no_driver".
 export async function claimFreightFateCode(
   ctx: MutationCtx,
   identity: UserIdentity,
-  args: { userCode: string; label?: string; displayName?: string; fallbackName?: string },
+  args: {
+    userCode: string;
+    label?: string;
+    displayName?: string;
+    fallbackName?: string;
+    deadCodeFirst?: boolean;
+  },
 ) {
   // The server's clock, never the browser's. The page used to send its own,
   // so a computer clock more than ten minutes fast made every fresh code
@@ -230,7 +241,11 @@ export async function claimFreightFateCode(
           .withIndex("by_user_code", (q) => q.eq("userCode", code))
           .unique()
       : null;
-    if (peek && peek.status === "pending" && peek.expiresAt > now && peek.guestDriverId) {
+    const live = peek !== null && peek.status === "pending" && peek.expiresAt > now;
+    if (args.deadCodeFirst && !live) {
+      return { ok: false as const, code: "unknown_code" as const };
+    }
+    if (live && peek.guestDriverId) {
       adopting = await guestDriver(ctx, peek.guestDriverId);
     }
     // No guest to adopt: a name the caller found elsewhere (the account's
