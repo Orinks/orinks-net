@@ -169,7 +169,7 @@ function build(
         client,
         secret,
         game: id,
-        connectUrl: `${process.env.VERCEL_ENV === "production" ? site.url : origin}/games/connect`,
+        connectUrl: `${process.env.VERCEL_ENV === "production" ? site.url : origin}/connect`,
       }),
       saves: convexSaves(client, secret, id),
     },
@@ -200,7 +200,7 @@ export function roomsServiceFor(
     client,
     secret,
     game: id,
-    connectUrl: `${process.env.VERCEL_ENV === "production" ? site.url : origin}/games/connect`,
+    connectUrl: `${process.env.VERCEL_ENV === "production" ? site.url : origin}/connect`,
   });
   const accounts = rememberedAccounts(stores.accounts);
   try {
