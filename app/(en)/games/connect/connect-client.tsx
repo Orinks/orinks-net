@@ -4,6 +4,7 @@ import { useUser } from "@clerk/nextjs";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { AccountControls } from "@/components/AccountControls";
 import { usePageT } from "@/components/i18n/PageMessages";
 import { Section } from "@/components/Section";
@@ -43,6 +44,16 @@ const focusRing =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-action-dark";
 
 type FocusTarget = "code" | "name" | "alert" | "done";
+
+// The address as it is now, not as the server rendered it: Back after the
+// setup page link re-renders with the old server props, but the address
+// keeps what keepCodeInAddress put there. `typed=1` marks a code the player
+// typed, so it is not read out as one the game sent.
+function liveAddress() {
+  if (typeof window === "undefined") return null;
+  const query = new URLSearchParams(window.location.search);
+  return { code: query.get("code"), typed: query.get("typed") === "1", game: query.get("game") };
+}
 
 // The form alone, with `claim` passed in so tests need no Convex or Clerk.
 // Follows the Freight Fate activation page (app/(en)/activate), which went
@@ -84,7 +95,14 @@ export default function ConnectClient({
   const doneTitleId = useId();
   const doneBodyId = useId();
 
-  const [code, setCode] = useState(initialCode);
+  // Where the code came from, settled at first paint.
+  const [start] = useState(() => {
+    const live = liveAddress();
+    if (live?.code) return { code: live.code, fromGame: !live.typed };
+    return { code: initialCode, fromGame: Boolean(initialCode) };
+  });
+  const receivedCode = start.fromGame ? start.code : "";
+  const [code, setCode] = useState(start.code);
   const [nameKind, setNameKind] = useState<NameKind | null>(upfrontName);
   // Set when the server asked: the field then says why it appeared.
   const [nameAsked, setNameAsked] = useState(false);
@@ -95,6 +113,9 @@ export default function ConnectClient({
   // is atomic, and a link arriving a render later would repeat it.
   const [error, setError] = useState<{ text: string; linkText?: string } | null>(null);
   const [invalidCode, setInvalidCode] = useState(false);
+  // Once a code is turned down, the format hint stays, even while the
+  // correction is typed.
+  const [codeRejected, setCodeRejected] = useState(false);
   const [busy, setBusy] = useState(false);
   const [connected, setConnected] = useState<string | null>(null);
   // Focus moves after the render that mounts its target, never in the same
@@ -136,16 +157,25 @@ export default function ConnectClient({
   function showCodeError(text: string) {
     setError({ text });
     setInvalidCode(true);
+    setCodeRejected(true);
     focus("code");
   }
 
   // The setup page link leaves this page. Back should find the code again,
   // and the hint with it, even for a code typed by hand.
+  // Next's router ignores a replaceState whose state is its own, so null.
   function keepCodeInAddress(game: string) {
+    const typedCode = code.trim();
+    if (!typedCode) return;
     const url = new URL(window.location.href);
-    url.searchParams.set("code", code.trim());
+    url.searchParams.set("code", typedCode);
     url.searchParams.set("game", game);
-    window.history.replaceState(window.history.state, "", url);
+    if (typedCode === receivedCode) {
+      url.searchParams.delete("typed");
+    } else {
+      url.searchParams.set("typed", "1");
+    }
+    window.history.replaceState(null, "", url);
   }
 
   async function onSubmit(event: React.FormEvent) {
@@ -153,7 +183,9 @@ export default function ConnectClient({
     if (busy) {
       return;
     }
-    setError(null);
+    // Cleared in its own render, so the same message given twice is still
+    // a change the alert announces.
+    flushSync(() => setError(null));
     setInvalidCode(false);
     setNameError(null);
 
@@ -232,7 +264,7 @@ export default function ConnectClient({
 
   // The format hint helps someone typing the code: shown when the game did
   // not hand it over, and again once a code has been turned down.
-  const showHint = !initialCode || invalidCode;
+  const showHint = !receivedCode || codeRejected;
   // The alert describes the code only when the problem is the code.
   const describedBy = [invalidCode ? errorId : null, showHint ? hintId : null].filter(Boolean).join(" ") || undefined;
   const nameDescribedBy = [nameAsked ? nameReasonId : null, nameError ? nameErrorId : null, nameHintId]
@@ -246,7 +278,7 @@ export default function ConnectClient({
       ? t("formTitleDriverName")
       : nameKind === "player"
         ? t("formTitleName")
-        : initialCode
+        : receivedCode
           ? t("formTitleCheck")
           : t("formTitleEnter");
 
@@ -300,8 +332,8 @@ export default function ConnectClient({
         <form className="max-w-xl space-y-5 rounded border border-line bg-white p-5" noValidate onSubmit={onSubmit}>
           <h2 className="text-2xl font-bold text-ink">{formTitle}</h2>
 
-          {initialCode ? (
-            <p className="text-slate-800">{t("receivedCode", { code: initialCode })}</p>
+          {receivedCode ? (
+            <p className="text-slate-800">{t("receivedCode", { code: receivedCode })}</p>
           ) : null}
 
           <div className="space-y-2">
@@ -377,7 +409,11 @@ export default function ConnectClient({
                 {nameKind === "driver"
                   ? online.rich("name.hint", {
                       rules: (chunks) => (
-                        <Link className={focusRing} href={localeHref(t.locale, NAME_RULES_HREF).href}>
+                        <Link
+                          className={focusRing}
+                          href={localeHref(t.locale, NAME_RULES_HREF).href}
+                          onClick={() => keepCodeInAddress(FREIGHT_FATE)}
+                        >
                           {chunks}
                         </Link>
                       ),
@@ -494,13 +530,16 @@ export function ConnectGate({
   // the player, and the account has nothing to name the new player or driver
   // from. A Freight Fate driver is named after the account's player when
   // there is one, so only an account with neither is asked.
+  // The live address, for the same reason as in ConnectClient.
+  const live = resolved ? liveAddress() : null;
+  const hint = live?.game && Object.hasOwn(titles, live.game) ? live.game : game;
   const upfrontName: NameKind | null = !resolved
     ? null
-    : game === FREIGHT_FATE
+    : hint === FREIGHT_FATE
       ? me === null && driver === null
         ? "driver"
         : null
-      : game !== null && me === null
+      : hint !== null && me === null
         ? "player"
         : null;
 
@@ -511,7 +550,7 @@ export function ConnectGate({
         <p className="text-slate-800">{t("checking")}</p>
       ) : (
         <ConnectClient
-          askComputer={game === FREIGHT_FATE}
+          askComputer={hint === FREIGHT_FATE}
           claim={claim}
           initialCode={initialCode}
           prefillName={user?.username ?? user?.firstName ?? ""}

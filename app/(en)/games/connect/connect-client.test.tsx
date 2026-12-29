@@ -28,6 +28,7 @@ vi.mock("@/components/AccountControls", () => ({ AccountControls: () => null }))
 import ConnectClient, { ConnectGate, type ClaimFn } from "./connect-client";
 
 beforeEach(() => {
+  window.history.replaceState(null, "", "/games/connect");
   store.player = null;
   store.driver = null;
   store.claim = vi.fn();
@@ -74,6 +75,49 @@ describe("connecting a game", () => {
     expect(screen.getByRole("alert")).toHaveTextContent("Enter the code your game is speaking.");
     expect(field).toHaveAttribute("aria-invalid", "true");
     expect(claim).not.toHaveBeenCalled();
+  });
+
+  test("the format hint stays while a turned-down code is corrected", async () => {
+    render(<ConnectClient claim={failing({ ok: false, code: "unknown_code" })} initialCode="WKQR-3468" />);
+    submit();
+    const field = screen.getByLabelText("Code");
+    await waitFor(() => expect(field).toHaveAttribute("aria-invalid", "true"));
+    fireEvent.change(field, { target: { value: "WKQR-346" } });
+    expect(field).not.toHaveAttribute("aria-invalid");
+    expect(field).toHaveAccessibleDescription(expect.stringContaining("Eight letters and numbers"));
+  });
+
+  test("the same message twice is cleared in between, so the alert announces it again", async () => {
+    render(<ConnectClient claim={vi.fn()} initialCode="" />);
+    submit();
+    const alert = screen.getByRole("alert");
+    await waitFor(() => expect(alert).toHaveTextContent("Enter the code"));
+    // Without the clearing render, React would find the same text and leave
+    // the alert untouched, and a screen reader would say nothing.
+    const records: MutationRecord[] = [];
+    const observer = new MutationObserver((batch) => records.push(...batch));
+    observer.observe(alert, { childList: true, characterData: true, subtree: true });
+    submit();
+    await waitFor(() => expect(records.some((record) => record.addedNodes.length > 0)).toBe(true));
+    observer.disconnect();
+    expect(records.some((record) => record.removedNodes.length > 0)).toBe(true);
+    expect(alert).toHaveTextContent("Enter the code");
+  });
+
+  test("a code put back in the address after the player typed it is not read as the game's", () => {
+    window.history.replaceState(null, "", "/games/connect?code=WKQR-3468&game=freight-fate&typed=1");
+    render(<ConnectClient claim={vi.fn()} initialCode="" />);
+    expect(screen.getByLabelText("Code")).toHaveValue("WKQR-3468");
+    expect(screen.getByRole("heading", { name: "Enter your code" })).toBeInTheDocument();
+    expect(screen.queryByText(/Your game sent/)).toBeNull();
+    expect(screen.getByLabelText("Code")).toHaveAccessibleDescription(expect.stringContaining("Eight letters"));
+  });
+
+  test("the live address wins over the props the server rendered with", () => {
+    window.history.replaceState(null, "", "/games/connect?code=CQYX-NKGX&game=freight-fate");
+    render(<ConnectClient claim={vi.fn()} initialCode="" />);
+    expect(screen.getByLabelText("Code")).toHaveValue("CQYX-NKGX");
+    expect(screen.getByText("Your game sent CQYX-NKGX.")).toBeInTheDocument();
   });
 
   test("an error that is not about the code is not read as the code's description", async () => {
@@ -166,7 +210,6 @@ describe("Freight Fate's computers", () => {
   });
 
   test("ten computers: the sentence and the setup page link land together, and the address keeps the code", async () => {
-    window.history.replaceState(null, "", "/games/connect");
     render(<ConnectClient claim={failing({ ok: false, code: "too_many_computers" })} initialCode="" />);
     fireEvent.change(screen.getByLabelText("Code"), { target: { value: "WKQR-3468" } });
     submit();
@@ -177,8 +220,10 @@ describe("Freight Fate's computers", () => {
       "/freight-fate/online/setup",
     );
     await waitFor(() => expect(alert).toHaveFocus());
-    expect(new URL(window.location.href).searchParams.get("code")).toBe("WKQR-3468");
-    expect(new URL(window.location.href).searchParams.get("game")).toBe("freight-fate");
+    const address = new URL(window.location.href).searchParams;
+    expect(address.get("code")).toBe("WKQR-3468");
+    expect(address.get("game")).toBe("freight-fate");
+    expect(address.get("typed")).toBe("1");
   });
 });
 
@@ -208,6 +253,12 @@ describe("the gate", () => {
     render(<ConnectGate game="wickets" initialCode="WKQR-3468" titles={titles} />);
     expect(screen.getByLabelText("Player name")).toHaveValue("ada");
     expect(screen.queryByLabelText(/Name this computer/)).toBeNull();
+  });
+
+  test("the hint in the live address counts, so Back finds the Freight Fate fields again", () => {
+    window.history.replaceState(null, "", "/games/connect?code=WKQR-3468&game=freight-fate&typed=1");
+    render(<ConnectGate game={null} initialCode="" titles={titles} />);
+    expect(screen.getByLabelText("Name this computer (optional)")).toBeInTheDocument();
   });
 
   test("claims through the one mutation for any code", async () => {
