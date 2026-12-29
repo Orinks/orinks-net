@@ -156,8 +156,8 @@ test("no remaining control promises a token", () => {
 // sandbox talks to the dev branch's), and the address was hardcoded, so a
 // preview told players to enter their code on a host that never minted it.
 test("the connect instruction names the host serving the page", () => {
-  expect(connectInstructions("orinks-net-git-dev-orinks-projects.vercel.app")).toContain("orinks-net-git-dev-orinks-projects.vercel.app/activate");
-  expect(connectInstructions("orinks.net")).toContain("orinks.net/activate");
+  expect(connectInstructions("orinks-net-git-dev-orinks-projects.vercel.app")).toContain("orinks-net-git-dev-orinks-projects.vercel.app/connect");
+  expect(connectInstructions("orinks.net")).toContain("orinks.net/connect");
 });
 
 // The regression guard that matters: the quoted words are the game's own

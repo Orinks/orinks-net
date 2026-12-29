@@ -208,12 +208,12 @@
     "t": "Настраиваем водителя."
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Водитель готов. Публикация профиля включена. Чтобы подключить Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/activate."
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Водитель готов. Публикация профиля включена. Чтобы подключить Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/connect."
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Водитель готов. Публикация профиля выключена. Чтобы подключить Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/activate."
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Водитель готов. Публикация профиля выключена. Чтобы подключить Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/connect."
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "Отключаем все компьютеры."
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Готово. Все компьютеры отключены. Каждый нужно активировать заново: откройте Freight Fate, выберите «{menuItem}» и введите полученный код на {host}/activate."
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Готово. Все компьютеры отключены. Каждый нужно активировать заново: откройте Freight Fate, выберите «{menuItem}» и введите полученный код на {host}/connect."
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "Отключить"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Чтобы добавить компьютер, откройте Freight Fate, выберите «{menuItem}» и введите полученный код на {host}/activate."
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Чтобы добавить компьютер, откройте Freight Fate, выберите «{menuItem}» и введите полученный код на {host}/connect."
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "Измените имя водителя или публикацию профиля. Токенами каждого компьютера можно управлять ниже."
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Создайте водителя. Затем, чтобы подключить к нему Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/activate."
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Создайте водителя. Затем, чтобы подключить к нему Freight Fate, откройте игру, выберите «{menuItem}» и введите полученный код на {host}/connect."
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

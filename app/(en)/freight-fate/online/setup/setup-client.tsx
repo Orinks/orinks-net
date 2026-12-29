@@ -188,7 +188,7 @@ function DriverSetup() {
   const [initialized, setInitialized] = useState(false);
   // The same site answers on more than one host: the game's agent sandbox
   // talks to the dev branch's preview, where "enter the code at
-  // orinks.net/activate" sends the player to a page their code was never
+  // orinks.net/connect" sends the player to a page their code was never
   // minted on. A plain mount effect,
   // deliberately -- gating it on the driver query would let an announcement
   // beat it and speak the wrong address.

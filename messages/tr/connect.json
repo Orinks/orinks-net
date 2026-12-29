@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "Oyunu orinks.net hesabınıza bağlamak için oyununuzun söylediği kodu girin."
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "Freight Fate kodu gir"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "Oyun bağlama kullanılamıyor"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Bu kod tanınmadı veya süresi doldu. Kodlar on dakika geçerlidir. Yeni bir kod duymak için oyunda bağlanmayı yeniden başlatın."
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "Oyununuzun söylediği kodu girin."
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "Önce giriş yapın, sonra kodunuzu yeniden girin."
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "Bir oyuncu adı seçin, sonra kodunuzu yeniden girin."
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "Çok fazla deneme yapıldı. Bir dakika bekleyip yeniden deneyin."
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "Bağlanabilecek en fazla sayıda bilgisayara ulaştınız. Artık oynamadığınız bir bilgisayardan çıkış yapın, sonra bu sayfaya dönüp kodunuzu yeniden girin. Kodlar on dakika geçerlidir."
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "Bir oyuncu adı seçin"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "Bir şoför adı seçin"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "Kodunuzu kontrol edin"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "En az üçü harf olmak üzere 3 ile 48 karakter. Oyunlar bunu diğer oyunculara gösterebilir."
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "Bağlanmayı bitirmek için bir oyuncu adı seçin."
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "Freight Fate bağlantısını bitirmek için bir şoför adı seçin."
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "Bu bilgisayarın adı (isteğe bağlı)"
   },
   "loading": {
     "en": "Loading your account…",

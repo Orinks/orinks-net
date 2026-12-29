@@ -208,12 +208,12 @@
     "t": "正在设置你的司机。"
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "司机已就绪。主页分享已开启。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "司机已就绪。主页分享已开启。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/connect 输入游戏给出的激活码。"
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "司机已就绪。主页分享已关闭。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "司机已就绪。主页分享已关闭。要连接 Freight Fate，请打开游戏，选择“{menuItem}”，然后在 {host}/connect 输入游戏给出的激活码。"
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "正在注销所有电脑。"
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "完成。所有电脑都已注销，每台都需要重新激活：打开 Freight Fate，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "完成。所有电脑都已注销，每台都需要重新激活：打开 Freight Fate，选择“{menuItem}”，然后在 {host}/connect 输入游戏给出的激活码。"
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "注销"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "要添加电脑，请打开 Freight Fate，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "要添加电脑，请打开 Freight Fate，选择“{menuItem}”，然后在 {host}/connect 输入游戏给出的激活码。"
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "修改你的司机名字或主页分享。每台电脑的令牌在下面管理。"
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "创建你的司机身份。之后要把 Freight Fate 连接到它，请打开游戏，选择“{menuItem}”，然后在 {host}/activate 输入游戏给出的激活码。"
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "创建你的司机身份。之后要把 Freight Fate 连接到它，请打开游戏，选择“{menuItem}”，然后在 {host}/connect 输入游戏给出的激活码。"
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

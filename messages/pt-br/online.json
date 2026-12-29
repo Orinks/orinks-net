@@ -208,12 +208,12 @@
     "t": "Configurando seu motorista."
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Motorista pronto. O compartilhamento do perfil está ligado. Para conectar o Freight Fate, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/activate."
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Motorista pronto. O compartilhamento do perfil está ligado. Para conectar o Freight Fate, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/connect."
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Motorista pronto. O compartilhamento do perfil está desligado. Para conectar o Freight Fate, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/activate."
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Motorista pronto. O compartilhamento do perfil está desligado. Para conectar o Freight Fate, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/connect."
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "Desconectando todos os computadores."
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Pronto. Todos os computadores foram desconectados. Cada um precisa ser ativado de novo: abra o Freight Fate, escolha “{menuItem}” e digite o código que ele der em {host}/activate."
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Pronto. Todos os computadores foram desconectados. Cada um precisa ser ativado de novo: abra o Freight Fate, escolha “{menuItem}” e digite o código que ele der em {host}/connect."
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "Desconectar"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Para adicionar um computador, abra o Freight Fate, escolha “{menuItem}” e digite o código que ele der em {host}/activate."
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Para adicionar um computador, abra o Freight Fate, escolha “{menuItem}” e digite o código que ele der em {host}/connect."
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "Mude o nome do seu motorista ou o compartilhamento do perfil. Os tokens de cada um dos seus computadores ficam mais abaixo."
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Crie a identidade do seu motorista. Depois, para conectar o Freight Fate a ela, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/activate."
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Crie a identidade do seu motorista. Depois, para conectar o Freight Fate a ela, abra o jogo, escolha “{menuItem}” e digite o código que ele der em {host}/connect."
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

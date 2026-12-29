@@ -208,12 +208,12 @@
     "t": "Đang thiết lập tài xế của bạn."
   },
   "setup.createdSharingOn": {
-    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang bật. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+    "en": "Driver ready. Profile sharing is on. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang bật. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/connect."
   },
   "setup.createdSharingOff": {
-    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang tắt. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+    "en": "Driver ready. Profile sharing is off. To connect Freight Fate, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Tài xế đã sẵn sàng. Chia sẻ hồ sơ đang tắt. Để liên kết Freight Fate, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/connect."
   },
   "setup.savedSharingOn": {
     "en": "Changes saved. Profile sharing is on.",
@@ -240,8 +240,8 @@
     "t": "Đang đăng xuất mọi máy tính."
   },
   "setup.rotatedAll": {
-    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Xong. Đã đăng xuất mọi máy tính. Mỗi máy cần được kích hoạt lại: mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+    "en": "Done. Every computer is signed out. Each one needs activating again: open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Xong. Đã đăng xuất mọi máy tính. Mỗi máy cần được kích hoạt lại: mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/connect."
   },
   "setup.rotateAllFailed": {
     "en": "Signing out all computers failed. Nothing changed. Please try again.",
@@ -332,8 +332,8 @@
     "t": "Đăng xuất"
   },
   "setup.addComputer": {
-    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Để thêm máy tính, hãy mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+    "en": "To add a computer, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Để thêm máy tính, hãy mở Freight Fate, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/connect."
   },
   "setup.rotateHelp": {
     "en": "If a token may have leaked, sign out everything at once: every computer stops posting, and each one — including this one — will need activating again.",
@@ -356,8 +356,8 @@
     "t": "Đổi tên tài xế hoặc Chia sẻ hồ sơ. Token của từng máy tính được quản lý bên dưới."
   },
   "setup.createIntro": {
-    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/activate.",
-    "t": "Tạo danh tính tài xế. Sau đó, để liên kết Freight Fate với nó, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/activate."
+    "en": "Create your driver identity. Then, to connect Freight Fate to it, open Freight Fate, choose \"{menuItem},\" and enter the code it gives you at {host}/connect.",
+    "t": "Tạo danh tính tài xế. Sau đó, để liên kết Freight Fate với nó, hãy mở trò chơi, chọn “{menuItem}” và nhập mã nó đưa ra tại {host}/connect."
   },
   "setup.required": {
     "en": "Fields marked with * are required.",

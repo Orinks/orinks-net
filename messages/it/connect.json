@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "Scrivi il codice che il tuo gioco sta pronunciando per collegarlo al tuo account orinks.net."
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "Scrivi un codice di Freight Fate"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "Non è possibile collegare giochi"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Questo codice non è stato riconosciuto oppure è scaduto. I codici durano dieci minuti. Ricomincia il collegamento nel gioco per sentire un nuovo codice."
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "Scrivi il codice che il tuo gioco sta pronunciando."
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "Prima accedi, poi scrivi di nuovo il codice."
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "Scegli un nome giocatore, poi scrivi di nuovo il codice."
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "Troppi tentativi. Aspetta un minuto e riprova."
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "Hai collegato il numero massimo di computer. Disconnettine uno su cui non giochi più, torna su questa pagina e scrivi di nuovo il codice. I codici durano dieci minuti."
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "Scegli un nome giocatore"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "Scegli un nome dell’autista"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "Controlla il codice"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "Da 3 a 48 caratteri, con almeno tre lettere. I giochi possono mostrarlo agli altri giocatori."
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "Scegli un nome giocatore per completare il collegamento."
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "Scegli un nome dell’autista per completare il collegamento di Freight Fate."
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "Nome di questo computer (facoltativo)"
   },
   "loading": {
     "en": "Loading your account…",

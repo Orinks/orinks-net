@@ -5,7 +5,7 @@ import { getTranslator } from "@/lib/i18n/messages";
 import { languageAlternates } from "@/lib/i18n/pages";
 import { pageLocale } from "@/lib/i18n/route";
 
-type PageProps = { params: Promise<{ lang: string }>; searchParams: Promise<{ code?: string }> };
+type PageProps = { params: Promise<{ lang: string }>; searchParams: Promise<{ code?: string; game?: string }> };
 
 export async function generateMetadata({ params }: Pick<PageProps, "params">): Promise<Metadata> {
   const { lang } = await params;
@@ -18,6 +18,6 @@ export async function generateMetadata({ params }: Pick<PageProps, "params">): P
 
 export default async function Page({ params, searchParams }: PageProps) {
   const locale = await pageLocale(params);
-  const { code } = await searchParams;
-  return <ConnectGamePage code={code ?? ""} locale={locale} />;
+  const { code, game } = await searchParams;
+  return <ConnectGamePage code={code ?? ""} game={game} locale={locale} />;
 }

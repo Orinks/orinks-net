@@ -28,8 +28,8 @@ describe("finding the Connect a game page", () => {
     expect(screen.getByRole("link", { name: "Conectar un juego" })).toHaveAttribute("href", "/es/games/connect");
   });
 
-  test("it sends Freight Fate codes to their own page", () => {
+  test("it takes Freight Fate codes itself, with no link away to /activate", () => {
     render(<ConnectGamePage code="" />);
-    expect(screen.getByRole("link", { name: "Enter a Freight Fate code" })).toHaveAttribute("href", "/activate");
+    expect(screen.queryByRole("link", { name: "Enter a Freight Fate code" })).toBeNull();
   });
 });

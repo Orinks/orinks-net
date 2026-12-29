@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "Nhập mã mà trò chơi đọc cho bạn để liên kết nó với tài khoản orinks.net."
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "Nhập mã Freight Fate"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "Không dùng được liên kết trò chơi"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "Mã này không được nhận ra hoặc đã hết hạn. Mã có hiệu lực trong mười phút. Hãy bắt đầu liên kết lại trong trò chơi để nghe mã mới."
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "Nhập mã mà trò chơi đọc cho bạn."
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "Hãy đăng nhập trước, rồi nhập lại mã."
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "Hãy chọn tên người chơi, rồi nhập lại mã."
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "Quá nhiều lần thử. Hãy đợi một phút rồi thử lại."
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "Bạn đã đạt số máy tính tối đa có thể liên kết. Hãy đăng xuất một máy tính bạn không còn chơi, rồi quay lại trang này và nhập lại mã. Mã có hiệu lực trong mười phút."
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "Chọn tên người chơi"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "Chọn tên tài xế"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "Kiểm tra mã"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "Từ 3 đến 48 ký tự, trong đó ít nhất ba chữ cái. Trò chơi có thể hiển thị tên này cho người chơi khác."
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "Chọn tên người chơi để hoàn tất liên kết."
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "Chọn tên tài xế để hoàn tất liên kết Freight Fate."
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "Tên máy tính này (không bắt buộc)"
   },
   "loading": {
     "en": "Loading your account…",

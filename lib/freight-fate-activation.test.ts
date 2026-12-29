@@ -18,6 +18,8 @@ vi.mock("@/lib/convex", () => ({
 
 import {
   FREIGHT_FATE_ACTIVATION_INTERVAL_S,
+  FREIGHT_FATE_CONNECT_PATH,
+  freightFateConnectUris,
   hashFreightFateToken,
   pollFreightFateActivation,
   startFreightFateActivation,
@@ -78,15 +80,15 @@ describe("startFreightFateActivation", () => {
     expect(started).toMatchObject({
       device_code: "a".repeat(64),
       user_code: "WKQR-3468",
-      verification_uri: "https://orinks.net/activate",
-      verification_uri_complete: "https://orinks.net/activate?code=WKQR-3468",
+      verification_uri: "https://orinks.net/connect",
+      verification_uri_complete: "https://orinks.net/connect?code=WKQR-3468&game=freight-fate",
       interval: FREIGHT_FATE_ACTIVATION_INTERVAL_S,
     });
     expect(started!.expires_in).toBeGreaterThan(0);
     expect(started!.expires_in).toBeLessThanOrEqual(600);
   });
 
-  test("points at the activation page in the game's language when given one", async () => {
+  test("points at the connect address in the game's language when given one", async () => {
     mocks.mutation.mockResolvedValue({
       deviceCode: "a".repeat(64),
       userCode: "WKQR3468",
@@ -94,11 +96,11 @@ describe("startFreightFateActivation", () => {
     });
 
     const cases = [
-      [undefined, "https://orinks.net/activate"],
-      ["en", "https://orinks.net/activate"],
-      ["pl", "https://orinks.net/pl/activate"],
-      ["pt-br", "https://orinks.net/pt-br/activate"],
-      ["zh-cn", "https://orinks.net/zh-cn/activate"],
+      [undefined, "https://orinks.net/connect"],
+      ["en", "https://orinks.net/connect"],
+      ["pl", "https://orinks.net/pl/connect"],
+      ["pt-br", "https://orinks.net/pt-br/connect"],
+      ["zh-cn", "https://orinks.net/zh-cn/connect"],
     ] as const;
     for (const [locale, uri] of cases) {
       const started = await startFreightFateActivation({
@@ -107,7 +109,7 @@ describe("startFreightFateActivation", () => {
         ...(locale ? { locale } : {}),
       });
       expect(started!.verification_uri).toBe(uri);
-      expect(started!.verification_uri_complete).toBe(`${uri}?code=WKQR-3468`);
+      expect(started!.verification_uri_complete).toBe(`${uri}?code=WKQR-3468&game=freight-fate`);
     }
   });
 
@@ -187,5 +189,33 @@ describe("pollFreightFateActivation", () => {
   test("answers null when online is not configured", async () => {
     mocks.client = null;
     await expect(pollFreightFateActivation({ deviceCode })).resolves.toBeNull();
+  });
+});
+
+describe("freightFateConnectUris", () => {
+  test("the game is sent to /connect, with the Freight Fate hint", () => {
+    expect(FREIGHT_FATE_CONNECT_PATH).toBe("/connect");
+    expect(freightFateConnectUris({ siteOrigin: "https://orinks.net", locale: "en", formattedCode: "WKQR-3468" })).toEqual({
+      verification_uri: "https://orinks.net/connect",
+      verification_uri_complete: "https://orinks.net/connect?code=WKQR-3468&game=freight-fate",
+    });
+  });
+
+  test("/connect keeps the game's language, though it is a forward and not a page", () => {
+    for (const locale of ["pl", "ja"] as const) {
+      expect(freightFateConnectUris({ siteOrigin: "https://orinks.net", locale, formattedCode: "WKQR-3468" })).toEqual({
+        verification_uri: `https://orinks.net/${locale}/connect`,
+        verification_uri_complete: `https://orinks.net/${locale}/connect?code=WKQR-3468&game=freight-fate`,
+      });
+    }
+  });
+
+  test("set back to /activate, the game gets its own page again, with no hint", () => {
+    expect(
+      freightFateConnectUris({ siteOrigin: "https://orinks.net", locale: "es", formattedCode: "WKQR-3468", path: "/activate" }),
+    ).toEqual({
+      verification_uri: "https://orinks.net/es/activate",
+      verification_uri_complete: "https://orinks.net/es/activate?code=WKQR-3468",
+    });
   });
 });

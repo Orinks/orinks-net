@@ -17,7 +17,7 @@ import type { MutationCtx, QueryCtx } from "./_generated/server";
 import { ConvexError, v } from "convex/values";
 import { internal } from "./_generated/api";
 import { consumeFreightFateWrite } from "./freightFateRateLimit";
-import { formatUserCode, mintUserCode, normalizeUserCode } from "./freightFateActivation";
+import { formatUserCode, mintUserCode, normalizeUserCode, userCodeInUse } from "./freightFateActivation";
 import { sameText } from "./freightFateReview";
 import { screenDisplayName } from "./moderation";
 import { purgeGamesSaves } from "./gamesSaves";
@@ -236,14 +236,11 @@ export const startActivation = mutation({
   handler: async (ctx, args) => {
     requireServer(args.secret);
     checkGame(args.game);
+    // Free in both tables: the connect page takes Freight Fate's codes too.
     let userCode = "";
     for (let attempt = 0; attempt < 5; attempt++) {
       const candidate = mintUserCode();
-      const clash = await ctx.db
-        .query("gamesActivations")
-        .withIndex("by_user_code", (q) => q.eq("userCode", candidate))
-        .unique();
-      if (!clash) {
+      if (!(await userCodeInUse(ctx, candidate))) {
         userCode = candidate;
         break;
       }

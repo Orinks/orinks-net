@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "ゲームが読み上げるコードを入力して、ゲームを orinks.net アカウントにつなぎます。"
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "Freight Fate のコードを入力"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "ゲームを接続できません"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "そのコードは認識できないか、期限が切れています。コードの有効期限は 10 分です。ゲームで接続をやり直して、新しいコードを聞いてください。"
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "ゲームが読み上げるコードを入力してください。"
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "先にログインしてから、もう一度コードを入力してください。"
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "プレイヤー名を選んでから、もう一度コードを入力してください。"
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "試行回数が多すぎます。1 分待ってから、もう一度試してください。"
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "つなげられるコンピューターの数が上限に達しています。もう遊ばないコンピューターを 1 台ログアウトしてから、このページに戻ってもう一度コードを入力してください。コードの有効期限は 10 分です。"
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "プレイヤー名を選ぶ"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "ドライバー名を選ぶ"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "コードを確認"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "3〜48 文字で、文字を 3 つ以上含めてください。ゲームによっては、ほかのプレイヤーに表示されます。"
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "接続を終えるには、プレイヤー名を選んでください。"
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "Freight Fate の接続を終えるには、ドライバー名を選んでください。"
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "このコンピューターの名前（任意）"
   },
   "loading": {
     "en": "Loading your account…",

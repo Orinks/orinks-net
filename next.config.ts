@@ -33,6 +33,18 @@ export function connectRedirects() {
   }));
 }
 
+// Freight Fate's own code page, /activate, is now the Connect a game page
+// too: every Freight Fate build since 1.9 opens /activate?code=..., so the
+// address stays for good. Straight to the page, not through /connect, and
+// with the hint that says the code is Freight Fate's. The code goes along.
+export function activateRedirects() {
+  return ["", "/es", "/fr", "/de", "/pt-br", "/it", "/ru", "/pl", "/zh-cn", "/ja", "/tr", "/vi"].map((prefix) => ({
+    source: `${prefix}/activate`,
+    destination: `${prefix}/games/connect?game=freight-fate`,
+    permanent: false,
+  }));
+}
+
 const nextConfig: NextConfig = {
   // Hearken games' published rules modules are read from disk by the games
   // route (lib/games/service.ts), so they ship with that function.
@@ -73,6 +85,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       ...connectRedirects(),
+      ...activateRedirects(),
       {
         source: "/grimatonics",
         destination: "/channel-3000/grimatonics",

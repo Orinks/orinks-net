@@ -11,10 +11,6 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "输入你的游戏读出的代码，把游戏连接到你的 orinks.net 账号。"
   },
-  "freightFate": {
-    "en": "Enter a Freight Fate code",
-    "t": "输入 Freight Fate 的代码"
-  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "目前无法连接游戏"
@@ -27,17 +23,21 @@
     "en": "That code was not recognized, or it has expired. Codes last ten minutes. Start connecting again in the game to hear a new code.",
     "t": "无法识别这个代码，或者它已经过期。代码的有效期是十分钟。请在游戏里重新开始连接，听取新的代码。"
   },
+  "error.blankCode": {
+    "en": "Enter the code your game is speaking.",
+    "t": "请输入你的游戏读出的代码。"
+  },
   "error.notSignedIn": {
     "en": "Sign in first, then enter your code again.",
     "t": "请先登录，然后重新输入代码。"
   },
-  "error.noPlayer": {
-    "en": "Choose a player name, then enter your code again.",
-    "t": "请先选择一个玩家名字，然后重新输入代码。"
-  },
   "error.rateLimited": {
     "en": "Too many attempts. Wait a minute, then try again.",
     "t": "尝试次数太多。请等一分钟后再试。"
+  },
+  "error.tooManyComputers": {
+    "en": "You have connected the maximum number of computers. Sign out one you no longer play on, then come back to this page and enter your code again. Codes last ten minutes.",
+    "t": "你连接的电脑已达到上限。请注销一台不再用来玩游戏的电脑，然后回到这个页面重新输入代码。代码的有效期是十分钟。"
   },
   "error.generic": {
     "en": "Something went wrong. Try again in a moment.",
@@ -91,6 +91,10 @@
     "en": "Choose a player name",
     "t": "选择玩家名字"
   },
+  "formTitleDriverName": {
+    "en": "Choose a driver name",
+    "t": "选择司机名字"
+  },
   "formTitleCheck": {
     "en": "Check your code",
     "t": "核对你的代码"
@@ -118,6 +122,18 @@
   "nameHint": {
     "en": "3 to 48 characters, including at least three letters. Games may show it to other players.",
     "t": "3 到 48 个字符，至少包含三个字母或文字。游戏可能会把它显示给其他玩家。"
+  },
+  "error.nameNeededPlayer": {
+    "en": "Choose a player name to finish connecting.",
+    "t": "选择一个玩家名字来完成连接。"
+  },
+  "error.nameNeededDriver": {
+    "en": "Choose a driver name to finish connecting Freight Fate.",
+    "t": "选择一个司机名字来完成 Freight Fate 的连接。"
+  },
+  "computerLabelOptional": {
+    "en": "Name this computer (optional)",
+    "t": "给这台电脑起名（可选）"
   },
   "loading": {
     "en": "Loading your account…",

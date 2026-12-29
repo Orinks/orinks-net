@@ -68,8 +68,9 @@ export function convexStores(input: {
           user_code: started.userCode,
           verify_url: input.connectUrl,
           // The same page with the code filled in, which the game opens in
-          // the player's browser.
-          verify_url_complete: `${input.connectUrl}?code=${encodeURIComponent(started.userCode)}`,
+          // the player's browser. The game's id goes along, so the page can
+          // ask a new player for a name before the first submit.
+          verify_url_complete: `${input.connectUrl}?code=${encodeURIComponent(started.userCode)}&game=${encodeURIComponent(game)}`,
           expires_in: started.expiresIn,
           interval: 5,
         };
