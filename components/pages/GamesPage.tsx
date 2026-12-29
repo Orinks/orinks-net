@@ -21,9 +21,11 @@ export function GamesPage({ locale = "en" }: { locale?: Locale }) {
   return (
     <>
       <PageHeader title={t("title")} intro={t("intro")} />
-      <ButtonLink href={connect.href} variant="secondary">
-        {connect.label}
-      </ButtonLink>
+      <div className="pt-6">
+        <ButtonLink href={connect.href} variant="secondary">
+          {connect.label}
+        </ButtonLink>
+      </div>
       <GameSpotlights locale={locale} />
       <div className="grid gap-4 py-8 md:grid-cols-2">
         {worldTourRelease && <WorldTourCard locale={locale} />}
