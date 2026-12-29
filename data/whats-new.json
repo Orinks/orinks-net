@@ -2,6 +2,20 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-29-freight-fate-connect-page",
+      "date": "2026-12-29",
+      "project": "Site",
+      "title": "Freight Fate connects through the Connect a game page",
+      "body": [
+        "Setting up a computer in Freight Fate now opens orinks.net/connect, the same page Wicket's uses, with the code filled in. Links to the old activation page lead there too.",
+        "An account with a Wicket's player but no driver gets a driver with the player's name. If that name is taken, the page asks for a driver name."
+      ],
+      "link": {
+        "href": "/games/connect",
+        "label": "Open the Connect a game page"
+      }
+    },
+    {
       "id": "2026-12-28-freight-fate-playlist-songs",
       "date": "2026-12-28",
       "project": "Freight Fate",
