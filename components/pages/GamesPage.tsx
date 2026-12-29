@@ -17,9 +17,15 @@ function gameText(locale: Locale, game: GameSummary, key: string) {
 export function GamesPage({ locale = "en" }: { locale?: Locale }) {
   const t = getTranslator(locale, "games");
   const translated = locale !== "en";
+  const connect = linkTo(locale, "/games/connect", getTranslator(locale, "connect")("title"));
   return (
     <>
       <PageHeader title={t("title")} intro={t("intro")} />
+      <div className="pt-6">
+        <ButtonLink href={connect.href} variant="secondary">
+          {connect.label}
+        </ButtonLink>
+      </div>
       <GameSpotlights locale={locale} />
       <div className="grid gap-4 py-8 md:grid-cols-2">
         {worldTourRelease && <WorldTourCard locale={locale} />}

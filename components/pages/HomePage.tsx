@@ -15,6 +15,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
   const taglines = getMessages(locale, "projects") as Record<string, string>;
   const projects = linkTo(locale, "/projects", t("browseProjects"));
   const games = linkTo(locale, "/games", t("browseGames"));
+  const connect = linkTo(locale, "/games/connect", getTranslator(locale, "connect")("title"));
 
   return (
     <>
@@ -40,6 +41,9 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
           <ButtonLink href={projects.href}>{projects.label}</ButtonLink>
           <ButtonLink href={games.href} variant="secondary">
             {games.label}
+          </ButtonLink>
+          <ButtonLink href={connect.href} variant="secondary">
+            {connect.label}
           </ButtonLink>
         </div>
       </Section>

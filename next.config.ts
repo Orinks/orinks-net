@@ -22,6 +22,17 @@ export function presenceRewrites(convexUrl = process.env.CONVEX_URL ?? process.e
   ];
 }
 
+// /connect is the short address games speak and open; the page is
+// /games/connect. The code in the query goes along. Keep the languages in
+// step with lib/i18n/locales.ts (next.config.test.ts checks).
+export function connectRedirects() {
+  return ["", "/es", "/fr", "/de", "/pt-br", "/it", "/ru", "/pl", "/zh-cn", "/ja", "/tr", "/vi"].map((prefix) => ({
+    source: `${prefix}/connect`,
+    destination: `${prefix}/games/connect`,
+    permanent: false,
+  }));
+}
+
 const nextConfig: NextConfig = {
   // Hearken games' published rules modules are read from disk by the games
   // route (lib/games/service.ts), so they ship with that function.
@@ -61,6 +72,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...connectRedirects(),
       {
         source: "/grimatonics",
         destination: "/channel-3000/grimatonics",

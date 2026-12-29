@@ -19,6 +19,7 @@ export function WicketsPage({ locale = "en" }: { locale?: Locale }) {
   const t = getTranslator(locale, "wickets");
   const downloads = linkTo(locale, "/wickets/downloads", t("download"));
   const boards = linkTo(locale, "/wickets/leaderboards", t("leaderboards"));
+  const connect = linkTo(locale, "/games/connect", getTranslator(locale, "connect")("title"));
   const releases = linkTo(locale, "https://github.com/orinks-games/wickets/releases", t("releases"));
   return (
     <>
@@ -32,6 +33,7 @@ export function WicketsPage({ locale = "en" }: { locale?: Locale }) {
         <div className="mt-6 flex flex-wrap gap-3">
           <ButtonLink href={downloads.href}>{downloads.label}</ButtonLink>
           <ButtonLink href={boards.href}>{boards.label}</ButtonLink>
+          <ButtonLink href={connect.href}>{connect.label}</ButtonLink>
         </div>
         <div className="mt-4">
           <a href={releases.href}>{releases.label}</a>

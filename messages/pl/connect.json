@@ -11,6 +11,10 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "Wpisz kod, który podaje twoja gra, żeby połączyć ją z kontem orinks.net."
   },
+  "freightFate": {
+    "en": "Enter a Freight Fate code",
+    "t": "Wpisz kod z Freight Fate"
+  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "Łączenie gier jest niedostępne"

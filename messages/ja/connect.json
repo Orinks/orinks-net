@@ -11,6 +11,10 @@
     "en": "Enter the code your game is speaking to connect it to your orinks.net account.",
     "t": "ゲームが読み上げるコードを入力して、ゲームを orinks.net アカウントにつなぎます。"
   },
+  "freightFate": {
+    "en": "Enter a Freight Fate code",
+    "t": "Freight Fate のコードを入力"
+  },
   "unavailable.title": {
     "en": "Connecting games is unavailable",
     "t": "ゲームを接続できません"
