@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 
-import { updatePlaylists } from "@/lib/playlists";
+import { playlistUrl, updatePlaylists } from "@/lib/playlists";
 import { setSpotifyCacheStoreForTests } from "@/lib/spotify-cache";
 import {
   SPOTIFY_FAILURE_COOLDOWN_SECONDS,
@@ -63,16 +63,35 @@ describe("cached Spotify playlist updates", () => {
     vi.unstubAllEnvs();
   });
 
-  test("a fresh copy is served without calling Spotify again", async () => {
+  test("a fresh copy is served for three hours without calling Spotify again", async () => {
     const fetchMock = mockSpotify(() => itemsResponse("Song A"));
+    const threeHours = 3 * 60 * 60_000;
+    expect(SPOTIFY_UPDATES_FRESH_SECONDS * 1000).toBe(threeHours);
 
     const first = await getSpotifyPlaylistTrackUpdates(START);
+    expect(first).toEqual(
+      updatePlaylists.map((playlist) => ({
+        title: "Song A",
+        description: `Artist added to ${playlist.title}.`,
+        href: "https://open.spotify.com/track/x",
+        playlistId: playlist.id,
+        playlistTitle: playlist.title,
+        source: "Spotify",
+        publishedAt: "2026-11-01T00:00:00Z",
+        kind: "playlist-track",
+      })),
+    );
     expect(first).toHaveLength(updatePlaylists.length);
-    expect(playlistCalls(fetchMock)).toBe(updatePlaylists.length);
+    expect(playlistCalls(fetchMock)).toBe(updatePlaylists.length * 2);
 
-    const again = await getSpotifyPlaylistTrackUpdates(START + (SPOTIFY_UPDATES_FRESH_SECONDS - 60) * 1000);
-    expect(again).toEqual(first);
-    expect(fetchMock).toHaveBeenCalledTimes(updatePlaylists.length + 1);
+    for (const elapsed of [45 * 60_000, threeHours - 1]) {
+      const again = await getSpotifyPlaylistTrackUpdates(START + elapsed);
+      expect(again).toEqual(first);
+      expect(fetchMock).toHaveBeenCalledTimes(updatePlaylists.length * 2 + 1);
+    }
+
+    await getSpotifyPlaylistTrackUpdates(START + threeHours);
+    expect(fetchMock).toHaveBeenCalledTimes((updatePlaylists.length * 2 + 1) * 2);
   });
 
   test("a 429 serves the last good copy, keeps it, and waits out Retry-After", async () => {
@@ -100,6 +119,121 @@ describe("cached Spotify playlist updates", () => {
     );
     const recovered = await getSpotifyPlaylistTrackUpdates(stale + 3 * 60 * 60_000);
     expect(recovered[0]?.title).toBe("Song B");
+  });
+
+  function song(name: string, minute: number, type = "track") {
+    return {
+      added_at: new Date(Date.UTC(2026, 10, 1, 0, minute)).toISOString(),
+      item: { name, type, artists: [{ name: "Artist" }] },
+    };
+  }
+
+  function mockPlaylists(data: (id: string) => ReturnType<typeof song>[]) {
+    return mockSpotify((input) => {
+      const url = new URL(input);
+      const id = url.pathname.split("/")[3];
+      const items = data(id ?? "");
+      if (url.searchParams.get("fields") === "total") {
+        return new Response(JSON.stringify({ total: items.length }));
+      }
+      const offset = Number(url.searchParams.get("offset") ?? 0);
+      const limit = Number(url.searchParams.get("limit") ?? 50);
+      return new Response(JSON.stringify({ total: items.length, items: items.slice(offset, offset + limit) }));
+    });
+  }
+
+  test.each([0, 1, 10, 50, 51, 214])("with %i items, reads at most the last 50 of each playlist", async (size) => {
+    const firstId = updatePlaylists[0]?.id;
+    const items = Array.from({ length: size }, (_, i) => song(`Song ${i}`, i));
+    const fetchMock = mockPlaylists((id) => (id === firstId ? items : []));
+
+    const result = await getSpotifyPlaylistTrackUpdates(START);
+    const expected = items.slice(-50).reverse();
+    expect(result.map((item) => item.title)).toEqual(expected.map((item) => item.item.name));
+    expect(result.map((item) => item.publishedAt)).toEqual(expected.map((item) => item.added_at));
+
+    const urls = fetchMock.mock.calls
+      .map(([input]: [unknown, ...unknown[]]) => String(input))
+      .filter((url) => url.includes("/v1/playlists/"))
+      .map((url) => new URL(url));
+    expect(urls).toHaveLength(updatePlaylists.length + (size > 0 ? 1 : 0));
+    for (const playlist of updatePlaylists) {
+      const calls = urls.filter((url) => url.pathname === `/v1/playlists/${playlist.id}/items`);
+      expect(Object.fromEntries(calls[0]!.searchParams)).toEqual({ fields: "total", limit: "1", market: "US" });
+      if (playlist.id === firstId && size > 0) {
+        expect(calls).toHaveLength(2);
+        expect(Object.fromEntries(calls[1]!.searchParams)).toEqual({
+          fields: "total,items(added_at,item(name,type,external_urls.spotify,artists(name)))",
+          limit: "50",
+          market: "US",
+          offset: String(Math.max(0, size - 50)),
+        });
+      } else {
+        expect(calls).toHaveLength(1);
+      }
+    }
+  });
+
+  test("sorts the tail by when songs were added and skips non-tracks and unavailable items", async () => {
+    const firstId = updatePlaylists[0]?.id;
+    mockSpotify((input) => {
+      const url = new URL(input);
+      if (!url.pathname.includes(firstId ?? "missing")) {
+        return new Response(JSON.stringify({ total: 0 }));
+      }
+      if (url.searchParams.get("fields") === "total") {
+        return new Response(JSON.stringify({ total: 5 }));
+      }
+      return new Response(
+        JSON.stringify({
+          total: 5,
+          items: [
+            song("Newest", 30),
+            song("Older", 10),
+            song("Podcast", 40, "episode"),
+            { added_at: "2026-11-02T00:00:00Z", item: null },
+            { added_at: null, item: { name: "Undated", type: "track" } },
+          ],
+        }),
+      );
+    });
+
+    const result = await getSpotifyPlaylistTrackUpdates(START);
+    expect(result.map((item) => item.title)).toEqual(["Newest", "Older"]);
+    expect(result[0]?.href).toBe(playlistUrl(firstId ?? ""));
+  });
+
+  test("a 429 on the tail request keeps the last good copy and starts the cooldown", async () => {
+    const fetchMock = mockSpotify((input) =>
+      new URL(input).searchParams.get("fields") === "total"
+        ? new Response(JSON.stringify({ total: 120 }))
+        : itemsResponse("Song A"),
+    );
+    const good = await getSpotifyPlaylistTrackUpdates(START);
+
+    fetchMock.mockImplementation(async (input) => {
+      const url = String(input);
+      if (url.includes("accounts.spotify.com")) return tokenResponse();
+      return new URL(url).searchParams.get("fields") === "total"
+        ? new Response(JSON.stringify({ total: 120 }))
+        : quotaResponse("3600");
+    });
+    const stale = START + SPOTIFY_UPDATES_FRESH_SECONDS * 1000;
+    expect(await getSpotifyPlaylistTrackUpdates(stale)).toEqual(good);
+    const calls = fetchMock.mock.calls.length;
+    expect(await getSpotifyPlaylistTrackUpdates(stale + 30 * 60_000)).toEqual(good);
+    expect(fetchMock.mock.calls.length).toBe(calls);
+  });
+
+  test("a missing total keeps the last good copy instead of replacing it", async () => {
+    const fetchMock = mockSpotify(() => itemsResponse("Song A"));
+    const good = await getSpotifyPlaylistTrackUpdates(START);
+    fetchMock.mockImplementation(async (input) =>
+      String(input).includes("accounts.spotify.com")
+        ? tokenResponse()
+        : new Response(JSON.stringify({})),
+    );
+    expect(await getSpotifyPlaylistTrackUpdates(START + SPOTIFY_UPDATES_FRESH_SECONDS * 1000)).toEqual(good);
   });
 
   test("with no good copy a 429 returns nothing and holds off for the default cooldown", async () => {

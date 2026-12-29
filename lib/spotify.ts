@@ -136,33 +136,39 @@ async function getSpotifyAccessToken() {
 async function getPlaylistTrackUpdates(accessToken: string, playlist: (typeof playlists)[number]) {
   const fields =
     "total,items(added_at,item(name,type,external_urls.spotify,artists(name)))";
-  const items: SpotifyPlaylistItem[] = [];
+  const init: RequestInit = {
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+    },
+    // Cached as a whole result below, not per request.
+    cache: "no-store",
+  };
+  const url = `${SPOTIFY_API_URL}/playlists/${playlist.id}/items`;
 
-  for (let offset = 0; ; offset += 50) {
-    const params = new URLSearchParams({
-      fields,
-      limit: "50",
-      market: "US",
-      offset: offset.toString(),
-    });
-
-    const data = await spotifyFetch<SpotifyPlaylistItemsResponse>(
-      `${SPOTIFY_API_URL}/playlists/${playlist.id}/items?${params}`,
-      {
-        headers: {
-          Authorization: `Bearer ${accessToken}`,
-        },
-        // Cached as a whole result below, not per request.
-        cache: "no-store",
-      },
-    );
-
-    items.push(...(data.items ?? []));
-
-    if (items.length >= (data.total ?? 0) || (data.items ?? []).length === 0) {
-      break;
-    }
+  const countParams = new URLSearchParams({
+    fields: "total",
+    limit: "1",
+    market: "US",
+  });
+  const count = await spotifyFetch<SpotifyPlaylistItemsResponse>(`${url}?${countParams}`, init);
+  const total = count.total;
+  if (typeof total !== "number" || !Number.isInteger(total) || total < 0) {
+    throw new Error("Spotify playlist response did not include a valid total.");
   }
+  if (total === 0) {
+    return [];
+  }
+
+  // Spotify appends new items to the end by default. The results are sorted
+  // by added_at below; a manually reordered playlist can hold newer items earlier.
+  const params = new URLSearchParams({
+    fields,
+    limit: "50",
+    market: "US",
+    offset: Math.max(0, total - 50).toString(),
+  });
+  const data = await spotifyFetch<SpotifyPlaylistItemsResponse>(`${url}?${params}`, init);
+  const items = (data.items ?? []).slice(-50);
 
   return items.flatMap((item): SpotifyPlaylistTrackUpdate[] => {
     const track = item.item;
@@ -232,7 +238,7 @@ async function fetchSpotifyPlaylistTrackUpdates(): Promise<PlaylistUpdatesResult
 export const SPOTIFY_UPDATES_CACHE_KEY = "orinks:spotify:playlist-updates:v1";
 export const SPOTIFY_COOLDOWN_CACHE_KEY = "orinks:spotify:cooldown:v1";
 // A good copy is fresh for this long; after that Spotify is asked again.
-export const SPOTIFY_UPDATES_FRESH_SECONDS = 45 * 60;
+export const SPOTIFY_UPDATES_FRESH_SECONDS = 3 * 60 * 60;
 // A good copy is kept this long to ride out a Spotify outage or quota block.
 export const SPOTIFY_UPDATES_STALE_SECONDS = 7 * 24 * 60 * 60;
 // Without a Retry-After header, wait this long after a failure.
