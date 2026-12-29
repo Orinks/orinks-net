@@ -7,8 +7,8 @@
       "project": "Site",
       "title": "Freight Fate connects through the Connect a game page",
       "body": [
-        "Setting up a computer in Freight Fate now opens orinks.net/connect, the same page Wicket's uses, with the code filled in. Links to the old activation page lead there too.",
-        "An account with a Wicket's player but no driver gets a driver with the player's name. If that name is taken, the page asks for a driver name."
+        "Freight Fate now sends you to orinks.net/connect to enter your code, the same page Wicket's uses. You do not need a new version of the game, and the old orinks.net/activate address leads to the same page.",
+        "Computers you have already connected stay connected. If your account has a Wicket's player but no Freight Fate driver, your driver gets the player's name, and you can change it on the Freight Fate setup page."
       ],
       "link": {
         "href": "/games/connect",
