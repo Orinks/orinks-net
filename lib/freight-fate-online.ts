@@ -622,9 +622,21 @@ export const FREIGHT_FATE_ACTIVATION_INTERVAL_S = 3;
 
 // The page the game sends a player to with its code. Every released build
 // speaks and opens whatever address this builds, so changing it moves every
-// installed game at once. It stays "/activate" until the shared connect page
-// takes Freight Fate codes; the switch is this one line.
-export const FREIGHT_FATE_CONNECT_PATH = "/activate";
+// installed game at once. "/connect" is the short address Hearken games speak
+// too, a forward to the Connect a game page (next.config.ts). Setting it back
+// to "/activate" sends players to Freight Fate's own page again.
+export const FREIGHT_FATE_CONNECT_PATH = "/connect";
+
+// Forwards that exist in every language (connectRedirects in next.config.ts)
+// but are not pages, so localeHref would leave them in English.
+const FORWARDED_IN_EVERY_LANGUAGE = new Set(["/connect"]);
+
+function connectHref(locale: Locale, path: string) {
+  if (FORWARDED_IN_EVERY_LANGUAGE.has(path)) {
+    return locale === "en" ? path : `/${locale}${path}`;
+  }
+  return localeHref(locale, path).href;
+}
 
 // Freight Fate's own page, which needs no hint about which game is asking.
 const FREIGHT_FATE_OWN_PAGE = "/activate";
@@ -640,7 +652,7 @@ export function freightFateConnectUris(input: {
   path?: string;
 }) {
   const path = input.path ?? FREIGHT_FATE_CONNECT_PATH;
-  const verificationUri = `${input.siteOrigin}${localeHref(input.locale, path).href}`;
+  const verificationUri = `${input.siteOrigin}${connectHref(input.locale, path)}`;
   const query = new URLSearchParams({ code: input.formattedCode });
   if (path !== FREIGHT_FATE_OWN_PAGE) {
     query.set("game", "freight-fate");

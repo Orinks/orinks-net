@@ -272,6 +272,26 @@ describe("a shared game code on the shared page", () => {
     const players = await t.run(async (ctx) => await ctx.db.query("gamesPlayers").collect());
     expect(players.map((p) => p.displayName)).toEqual(["Ada Lovelace"]);
   });
+
+  test("a dead code on an account with no player is refused before a name is asked", async () => {
+    const t = setup();
+    const expired = await startShared(t, "wickets");
+    const claimed = await startShared(t, "wickets");
+    await makePlayer(t, "user_other", "Bo Peep");
+    await signedIn(t, "user_other").mutation(api.connect.claimCode, { userCode: claimed.userCode });
+    vi.setSystemTime(NOW + 10 * 60_000 + 1);
+    const before = await spentUnits(t);
+    expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: expired.userCode })).toEqual({
+      ok: false,
+      code: "unknown_code",
+    });
+    vi.setSystemTime(NOW);
+    expect(await signedIn(t).mutation(api.connect.claimCode, { userCode: claimed.userCode })).toEqual({
+      ok: false,
+      code: "unknown_code",
+    });
+    expect(await spentUnits(t)).toBe(before + 2);
+  });
 });
 
 describe("the rate limit", () => {
@@ -345,32 +365,48 @@ describe("the rate limit", () => {
   });
 });
 
+// Makes the first code drawn repeat `taken`, and every later draw fresh.
+function repeatOnce(taken: string) {
+  let calls = 0;
+  const fake = (array: Uint8Array) => {
+    calls += 1;
+    if (calls === 1 && array.length === taken.length) {
+      for (let i = 0; i < array.length; i += 1) array[i] = ACTIVATION_ALPHABET.indexOf(taken[i]);
+      return array;
+    }
+    for (let i = 0; i < array.length; i += 1) array[i] = (i * 7 + calls) % 256;
+    return array;
+  };
+  const spy = vi
+    .spyOn(globalThis.crypto, "getRandomValues")
+    .mockImplementation(fake as unknown as typeof crypto.getRandomValues);
+  return { calls: () => calls, restore: () => spy.mockRestore() };
+}
+
 describe("minting", () => {
   test("a Freight Fate code is never one a shared game code already holds", async () => {
     const t = setup();
-    const shared = await startShared(t);
-    const taken = shared.userCode.replace("-", "");
-    const crypto = globalThis.crypto;
-    // The first draw repeats the shared code; the second is fresh.
-    let calls = 0;
-    const fake = (array: Uint8Array) => {
-      calls += 1;
-      if (calls === 1 && array.length === taken.length) {
-        for (let i = 0; i < array.length; i += 1) array[i] = ACTIVATION_ALPHABET.indexOf(taken[i]);
-        return array;
-      }
-      for (let i = 0; i < array.length; i += 1) array[i] = (i * 7 + calls) % 256;
-      return array;
-    };
-    const spy = vi
-      .spyOn(crypto, "getRandomValues")
-      .mockImplementation(fake as unknown as typeof crypto.getRandomValues);
+    const taken = (await startShared(t)).userCode.replace("-", "");
+    const draws = repeatOnce(taken);
     try {
       const started = await startFreightFate(t);
       expect(started.userCode).not.toBe(taken);
-      expect(calls).toBeGreaterThanOrEqual(2);
+      expect(draws.calls()).toBeGreaterThanOrEqual(2);
     } finally {
-      spy.mockRestore();
+      draws.restore();
+    }
+  });
+
+  test("a shared game code is never one a Freight Fate code already holds", async () => {
+    const t = setup();
+    const taken = (await startFreightFate(t)).userCode;
+    const draws = repeatOnce(taken);
+    try {
+      const started = await startShared(t);
+      expect(started.userCode.replace("-", "")).not.toBe(taken);
+      expect(draws.calls()).toBeGreaterThanOrEqual(2);
+    } finally {
+      draws.restore();
     }
   });
 });

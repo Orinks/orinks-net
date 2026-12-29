@@ -32,3 +32,17 @@ describe("/connect", () => {
     }
   });
 });
+
+describe("/activate", () => {
+  test("leads straight to the Connect a game page with the Freight Fate hint, in every language", async () => {
+    const redirects = await nextConfig.redirects!();
+    for (const { id } of LOCALES) {
+      const prefix = id === "en" ? "" : `/${id}`;
+      expect(redirects).toContainEqual({
+        source: `${prefix}/activate`,
+        destination: `${prefix}/games/connect?game=freight-fate`,
+        permanent: false,
+      });
+    }
+  });
+});

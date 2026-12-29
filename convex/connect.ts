@@ -85,6 +85,10 @@ export const claimCode = mutation({
         if (!allowed) {
           return { ok: false as const, code: "rate_limited" as const };
         }
+        // A dead code is said so now, not after the player has typed a name.
+        if (shared.status !== "pending" || shared.expiresAt <= now) {
+          return { ok: false as const, code: "unknown_code" as const };
+        }
         return { ok: false as const, code: "name_needed" as const };
       }
       const result = await ctx.runMutation(api.games.claimActivation, {
