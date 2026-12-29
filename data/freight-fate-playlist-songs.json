@@ -1,0 +1,1718 @@
+{
+  "source": "orinks-games/Freight-Fate 7d7ebb5cd",
+  "playlist": "3nDfYlTVy4D1jmxrQfelKS",
+  "songs": [
+    {
+      "achievementId": "thrifty_run",
+      "song": "Drivin' My Life Away",
+      "artist": "Eddie Rabbitt",
+      "achievement": "Driving Your Life Away",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "ten_deliveries",
+      "song": "Truckin'",
+      "artist": "Grateful Dead",
+      "achievement": "What a Long, Strange Haul",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "eastbound_delivery",
+      "song": "East Bound and Down",
+      "artist": "Jerry Reed",
+      "achievement": "East Bound and Down",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 85"
+    },
+    {
+      "achievementId": "first_dispatch",
+      "song": "Convoy",
+      "artist": "C.W. McCall",
+      "achievement": "Breaker, Breaker",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hooked_a_bad_one",
+      "song": "Willin'",
+      "artist": "Little Feat",
+      "achievement": "You Get What You Get",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_on_time",
+      "song": "Six Days on the Road",
+      "artist": "Dave Dudley",
+      "achievement": "Six Days, Right on Time",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 94"
+    },
+    {
+      "achievementId": "westbound_delivery",
+      "song": "West Bound and Down",
+      "artist": "Jerry Reed",
+      "achievement": "West Bound and Down",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "route_refuel",
+      "song": "Keep On Truckin'",
+      "artist": "Eddie Kendricks",
+      "achievement": "Keep On Truckin'",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hazard_avoided",
+      "song": "Diesel Smoke, Dangerous Curves",
+      "artist": "Doye O'Dell",
+      "achievement": "Diesel Smoke, Dangerous Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "three_trucks",
+      "song": "Eighteen Wheels and a Dozen Roses",
+      "artist": "Kathy Mattea",
+      "achievement": "A Yard of Your Own",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 77"
+    },
+    {
+      "achievementId": "first_pickup",
+      "song": "Roll On (Eighteen Wheeler)",
+      "artist": "Alabama",
+      "achievement": "Roll On",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 59"
+    },
+    {
+      "achievementId": "fleet_flagship",
+      "song": "Phantom 309",
+      "artist": "Red Sovine",
+      "achievement": "First Pick of the Yard",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 77"
+    },
+    {
+      "achievementId": "slept_on_route",
+      "song": "Sleeper, Five-By-Two",
+      "artist": "Red Simpson",
+      "achievement": "Five-by-Two",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "max_gross_load",
+      "song": "Roll On Big Mama",
+      "artist": "Joe Stampley",
+      "achievement": "Roll On, Big Mama",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "mountain_clean",
+      "song": "Wolf Creek Pass",
+      "artist": "C.W. McCall",
+      "achievement": "Wolf Creek Pass",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "roadside_fix",
+      "song": "Bus' Breakdown",
+      "artist": "Dale Watson & Ray Benson",
+      "achievement": "Breakdown",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fifty_deliveries",
+      "song": "Big Wheels in the Moonlight",
+      "artist": "Dan Seals",
+      "achievement": "Big Wheels Rolling",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "clean_delivery",
+      "song": "Girl on the Billboard",
+      "artist": "Del Reeves",
+      "achievement": "Pretty as a Billboard",
+      "hidden": false,
+      "billboard": "Billboard"
+    },
+    {
+      "achievementId": "level_five",
+      "song": "Truck Drivin' Son-of-a-Gun",
+      "artist": "Dave Dudley",
+      "achievement": "Son of a Gun",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "thousand_miles",
+      "song": "White Line Fever",
+      "artist": "Merle Haggard",
+      "achievement": "White Line Fever",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "jake_only_descent",
+      "song": "Black Bear Road",
+      "artist": "C.W. McCall",
+      "achievement": "Black Bear Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "toll_paid",
+      "song": "A Dime at a Time",
+      "artist": "Del Reeves",
+      "achievement": "A Dime at a Time",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "new_england_delivery",
+      "song": "A Tombstone Every Mile",
+      "artist": "Dick Curless",
+      "achievement": "Haynesville Woods",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "grueling_clean",
+      "song": "There Ain't No Easy Run",
+      "artist": "Dave Dudley",
+      "achievement": "No Easy Run",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_drop_hook",
+      "song": "Giddyup Go",
+      "artist": "Red Sovine",
+      "achievement": "Drop It and Hook It",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "five_hundred_deliveries",
+      "song": "Looking at the World Through a Windshield",
+      "artist": "Del Reeves",
+      "achievement": "The World Through a Windshield",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "inspection",
+      "song": "C.B. Savage",
+      "artist": "Rod Hart",
+      "achievement": "Smokey at the Scale",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "owner_operator_buyin",
+      "song": "I'm a Truck",
+      "artist": "Red Simpson",
+      "achievement": "Your Name on the Title",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "tank_load",
+      "song": "Nitro Express",
+      "artist": "Red Simpson",
+      "achievement": "Nitro Express",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "three_hundred_deliveries",
+      "song": "Roll Truck Roll",
+      "artist": "Red Simpson",
+      "achievement": "Roll Truck Roll",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_delivery",
+      "song": "Truck Drivin' Man",
+      "artist": "Terry Fell",
+      "achievement": "Truck Driving Man",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_rest_stop",
+      "song": "Truck Stop Cutie",
+      "artist": "The Willis Brothers",
+      "achievement": "Truck Stop Sweetheart",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fleet_upgrade",
+      "song": "Truckin' Man",
+      "artist": "Dale Watson",
+      "achievement": "Newer Iron",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "bobtail_done",
+      "song": "Give Me 40 Acres",
+      "artist": "The Willis Brothers",
+      "achievement": "Forty Acres to Turn Around",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 90"
+    },
+    {
+      "achievementId": "sleep_before_exhaustion",
+      "song": "Mama Hated Diesels",
+      "artist": "Commander Cody and His Lost Planet Airmen",
+      "achievement": "Mama Warned You",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "manual_driver",
+      "song": "Gear Shiftin'",
+      "artist": "Pete Drake",
+      "achievement": "Gear Shifting",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "heavy_hauler",
+      "song": "Big Wheel Cannonball",
+      "artist": "Dick Curless",
+      "achievement": "Big Wheel Cannonball",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "five_tractors",
+      "song": "Semi-Truck",
+      "artist": "Commander Cody and His Lost Planet Airmen",
+      "achievement": "Whatever the Yard Has Free",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_day",
+      "song": "I'm a Trucker",
+      "artist": "The Franklin County Trucking Company",
+      "achievement": "First Day",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 44"
+    },
+    {
+      "achievementId": "restart_at_home",
+      "song": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "achievement": "Take Me Home, Country Roads",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "night_shift_regular",
+      "song": "Night Moves",
+      "artist": "Bob Seger",
+      "achievement": "Night Moves",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 94"
+    },
+    {
+      "achievementId": "max_level",
+      "song": "Highwayman",
+      "artist": "The Highwaymen",
+      "achievement": "Highwayman",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "alaska_highway_whole",
+      "song": "The Long and Winding Road",
+      "artist": "The Beatles",
+      "achievement": "The Long and Winding Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "five_deliveries",
+      "song": "On the Road Again",
+      "artist": "Willie Nelson",
+      "achievement": "On the Road Again",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 35"
+    },
+    {
+      "achievementId": "long_haul",
+      "song": "Life Is a Highway",
+      "artist": "Tom Cochrane",
+      "achievement": "Life Is a Highway",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "radio_three_states",
+      "song": "Radar Love",
+      "artist": "Golden Earring",
+      "achievement": "Radar Love",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fuel_fumes",
+      "song": "Running on Empty",
+      "artist": "Jackson Browne",
+      "achievement": "Running on Empty",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "twenty_five_cities",
+      "song": "Travelin' Man",
+      "artist": "Ricky Nelson",
+      "achievement": "Travelin' Man",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "home_return",
+      "song": "Homeward Bound",
+      "artist": "Simon & Garfunkel",
+      "achievement": "Homeward Bound",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hundred_deliveries",
+      "song": "Call Me the Breeze",
+      "artist": "Lynyrd Skynyrd",
+      "achievement": "Keep On Rolling",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 95"
+    },
+    {
+      "achievementId": "winslow_arrival",
+      "song": "Take It Easy",
+      "artist": "Eagles",
+      "achievement": "A Corner in Winslow",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 40"
+    },
+    {
+      "achievementId": "baton_rouge_arrival",
+      "song": "Me and Bobby McGee",
+      "artist": "Kris Kristofferson",
+      "achievement": "Baton Rouge with a Paycheck",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "coast_to_coast",
+      "song": "Fantastic Voyage",
+      "artist": "Coolio",
+      "achievement": "Fantastic Voyage",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_thirty",
+      "song": "King of the Road",
+      "artist": "Roger Miller",
+      "achievement": "King of the Road",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 70"
+    },
+    {
+      "achievementId": "spring_weight_load",
+      "song": "Travelin' Light",
+      "artist": "J.J. Cale",
+      "achievement": "Travelin' Light",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "no_toll_long",
+      "song": "Free Ride",
+      "artist": "The Edgar Winter Group",
+      "achievement": "Free Ride",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_three",
+      "song": "Turn the Page",
+      "artist": "Bob Seger",
+      "achievement": "Turn the Page",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 94"
+    },
+    {
+      "achievementId": "three_regions",
+      "song": "Wherever I May Roam",
+      "artist": "Metallica",
+      "achievement": "Wherever You May Roam",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_thirty_five",
+      "song": "Further On Up the Road",
+      "artist": "Eric Clapton",
+      "achievement": "Further On Up the Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fifty_five_mph",
+      "song": "I Can't Drive 55",
+      "artist": "Sammy Hagar",
+      "achievement": "Can't Drive 55",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "fifty_thousand_miles",
+      "song": "Prisoner of the Highway",
+      "artist": "Ronnie Milsap",
+      "achievement": "Prisoner of the Highway",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "state_crossing",
+      "song": "Promised Land",
+      "artist": "Chuck Berry",
+      "achievement": "Promised Land",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "ten_thousand_miles",
+      "song": "Long White Line",
+      "artist": "Sturgill Simpson",
+      "achievement": "Long White Line",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "bakersfield_arrival",
+      "song": "Streets of Bakersfield",
+      "artist": "Dwight Yoakam & Buck Owens",
+      "achievement": "Streets of Bakersfield",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "perfect_streak",
+      "song": "When You're Hot, You're Hot",
+      "artist": "Jerry Reed",
+      "achievement": "When You're Hot",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "southbound_run",
+      "song": "Southbound",
+      "artist": "The Allman Brothers Band",
+      "achievement": "Southbound",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 75"
+    },
+    {
+      "achievementId": "all_regions",
+      "song": "I've Been Everywhere",
+      "artist": "Hank Snow",
+      "achievement": "Been Everywhere",
+      "hidden": false,
+      "billboard": "Billboard"
+    },
+    {
+      "achievementId": "speed_limit_saint",
+      "song": "Highway Patrol",
+      "artist": "Junior Brown",
+      "achievement": "Nothing for the Highway Patrol",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "seventy_five_cities",
+      "song": "Still Is Still Moving to Me",
+      "artist": "Willie Nelson",
+      "achievement": "Still Moving",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "traffic_slowing",
+      "song": "Traffic Jam",
+      "artist": "James Taylor",
+      "achievement": "Traffic Jam",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fifteen_states",
+      "song": "500 Miles Away from Home",
+      "artist": "Bobby Bare",
+      "achievement": "Fifteen State Lines",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "lubbock_arrival",
+      "song": "Texas in My Rear View Mirror",
+      "artist": "Mac Davis",
+      "achievement": "Lubbock in the Rearview",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 20"
+    },
+    {
+      "achievementId": "half_million_miles",
+      "song": "Miles and Miles of Texas",
+      "artist": "Asleep at the Wheel",
+      "achievement": "Miles and Miles",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "multi_leg_haul",
+      "song": "I'm Movin' On",
+      "artist": "Hank Snow",
+      "achievement": "Movin' On",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_upgrade",
+      "song": "Hot Rod Lincoln",
+      "artist": "Charlie Ryan",
+      "achievement": "Souped Up",
+      "hidden": false,
+      "billboard": "Billboard on California 99 and Interstate 5"
+    },
+    {
+      "achievementId": "spotless_long",
+      "song": "Clean Getaway",
+      "artist": "Caroline Spence",
+      "achievement": "Clean Getaway",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "route66_run",
+      "song": "(Get Your Kicks on) Route 66",
+      "artist": "Bobby Troup",
+      "achievement": "Kicks on 66",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 40"
+    },
+    {
+      "achievementId": "return_trip",
+      "song": "You Drive Back",
+      "artist": "Aaron McDonnell",
+      "achievement": "Right Back Where You Started",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "construction_zone",
+      "song": "Forty Miles of Bad Road",
+      "artist": "Duane Eddy",
+      "achievement": "Forty Miles of Bad Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hundred_k_miles",
+      "song": "Spread My Ashes on the Highway",
+      "artist": "Bob Wayne",
+      "achievement": "Leave Me on the Interstate",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "deadline_squeaker",
+      "song": "Comin' In Hot",
+      "artist": "Brennen Leigh & Asleep At The Wheel",
+      "achievement": "Coming In Hot",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "multi_state",
+      "song": "Hard, Hard Traveling Man",
+      "artist": "Dick Curless",
+      "achievement": "Hard Traveling",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "quarter_million_miles",
+      "song": "Endless Highway",
+      "artist": "The Band",
+      "achievement": "Endless Highway",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "air_ready",
+      "song": "Under Pressure",
+      "artist": "Queen & David Bowie",
+      "achievement": "Under Pressure",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_fifteen",
+      "song": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "achievement": "Halfway There",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "dawn_run",
+      "song": "Here Comes the Sun",
+      "artist": "The Beatles",
+      "achievement": "Here Comes the Sun",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hundred_grand",
+      "song": "Money",
+      "artist": "Pink Floyd",
+      "achievement": "Money",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "top_reputation",
+      "song": "Respect",
+      "artist": "Aretha Franklin",
+      "achievement": "Respect",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hundred_fifty_cities",
+      "song": "Around the World",
+      "artist": "Daft Punk",
+      "achievement": "Around the World",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "detention_paid",
+      "song": "(Sittin' On) The Dock of the Bay",
+      "artist": "Otis Redding",
+      "achievement": "Sitting at the Dock",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 80"
+    },
+    {
+      "achievementId": "half_million_earned",
+      "song": "Money, Money, Money",
+      "artist": "ABBA",
+      "achievement": "Money, Money, Money",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "storm_driving",
+      "song": "Riders on the Storm",
+      "artist": "The Doors",
+      "achievement": "Riders on the Storm",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "friday_thirteenth",
+      "song": "Superstition",
+      "artist": "Stevie Wonder",
+      "achievement": "Superstition",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "eighty_eight_mph",
+      "song": "The Power of Love",
+      "artist": "Huey Lewis and the News",
+      "achievement": "Where We're Going, We Need Roads",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "sixty_nine_mph",
+      "song": "Summer of '69",
+      "artist": "Bryan Adams",
+      "achievement": "Summer of Sixty-Nine",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "lcv_load",
+      "song": "Long Train Runnin'",
+      "artist": "The Doobie Brothers",
+      "achievement": "Long Train Running",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "predictive_crest",
+      "song": "Ain't No Mountain High Enough",
+      "artist": "Marvin Gaye & Tammi Terrell",
+      "achievement": "No Mountain High Enough",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "long_day_run",
+      "song": "A Hard Day's Night",
+      "artist": "The Beatles",
+      "achievement": "A Hard Day's Night",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "detroit_run",
+      "song": "Detroit Rock City",
+      "artist": "KISS",
+      "achievement": "Detroit Rock City",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "deadhorse_delivery",
+      "song": "Top of the World",
+      "artist": "Carpenters",
+      "achievement": "Top of the World",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "radio_dial_wanderer",
+      "song": "Yesterday Once More",
+      "artist": "The Carpenters",
+      "achievement": "Worked the Whole Dial",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "carrier_rehired",
+      "song": "Get Back",
+      "artist": "The Beatles",
+      "achievement": "Get Back",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "christmas_delivery",
+      "song": "Hard Candy Christmas",
+      "artist": "Dolly Parton",
+      "achievement": "Hard Candy Christmas",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "dalton_winter",
+      "song": "Cold as Ice",
+      "artist": "Foreigner",
+      "achievement": "Cold as Ice",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "scale_regular",
+      "song": "The Weight",
+      "artist": "The Band",
+      "achievement": "The Weight, Five Times",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 78"
+    },
+    {
+      "achievementId": "thirty_states",
+      "song": "America",
+      "artist": "Simon & Garfunkel",
+      "achievement": "Thirty States and Counting",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "georgia_arrival",
+      "song": "Midnight Train to Georgia",
+      "artist": "Gladys Knight & the Pips",
+      "achievement": "Midnight Freight to Georgia",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 85"
+    },
+    {
+      "achievementId": "sacramento_arrival",
+      "song": "Folsom Prison Blues",
+      "artist": "Johnny Cash",
+      "achievement": "Past Folsom, Rolling Free",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "amarillo_arrival",
+      "song": "Amarillo by Morning",
+      "artist": "George Strait",
+      "achievement": "Amarillo by Morning",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "jackson_arrival",
+      "song": "Jackson",
+      "artist": "Johnny Cash & June Carter",
+      "achievement": "Going to Jackson",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "twenty_five_grand",
+      "song": "One Piece at a Time",
+      "artist": "Johnny Cash",
+      "achievement": "One Load at a Time",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "hazmat_load",
+      "song": "Handle with Care",
+      "artist": "Traveling Wilburys",
+      "achievement": "Handle with Care",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "carrier_step_up",
+      "song": "Takin' Care of Business",
+      "artist": "Bachman-Turner Overdrive",
+      "achievement": "Takin' Care of Business",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "five_hundred_mile_run",
+      "song": "I'm Gonna Be (500 Miles)",
+      "artist": "The Proclaimers",
+      "achievement": "And Five Hundred More",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "trainer_ride_along",
+      "song": "Teach Your Children",
+      "artist": "Crosby, Stills, Nash & Young",
+      "achievement": "Teacher in the Sleeper",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "superior_november",
+      "song": "The Wreck of the Edmund Fitzgerald",
+      "artist": "Gordon Lightfoot",
+      "achievement": "The Wreck of the Edmund Fitzgerald",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_ticket",
+      "song": "Sounds Like Something I'd Do",
+      "artist": "Drake Milligan",
+      "achievement": "Yeah, Officer, That Was Me",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_customs",
+      "song": "Borderline",
+      "artist": "Madonna",
+      "achievement": "Borderline",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "wichita_arrival",
+      "song": "Wichita Lineman",
+      "artist": "Glen Campbell",
+      "achievement": "Wichita, On the Line",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 35"
+    },
+    {
+      "achievementId": "new_year_run",
+      "song": "What Are You Doing New Year's Eve?",
+      "artist": "Frank Loesser",
+      "achievement": "Working Through the Countdown",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "midnight_delivery",
+      "song": "After Midnight",
+      "artist": "J.J. Cale",
+      "achievement": "After Midnight",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "texas_triangle",
+      "song": "All My Ex's Live in Texas",
+      "artist": "George Strait",
+      "achievement": "All Your Loads Live in Texas",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "securement_load",
+      "song": "Chain Gang",
+      "artist": "Sam Cooke",
+      "achievement": "Chained and Checked",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_forty",
+      "song": "End of the Line",
+      "artist": "Traveling Wilburys",
+      "achievement": "End of the Line",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "one_for_the_road",
+      "song": "One for My Baby (and One More for the Road)",
+      "artist": "Frank Sinatra",
+      "achievement": "One for the Road",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "rain_driver",
+      "song": "Who'll Stop the Rain",
+      "artist": "Creedence Clearwater Revival",
+      "achievement": "Who'll Stop the Rain",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "tulsa_arrival",
+      "song": "Tulsa Time",
+      "artist": "Don Williams",
+      "achievement": "Tulsa Time",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 44"
+    },
+    {
+      "achievementId": "authority_active",
+      "song": "A Country Boy Can Survive",
+      "artist": "Hank Williams Jr.",
+      "achievement": "Under Your Own Numbers",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "whittier_tunnel",
+      "song": "Tunnel of Love",
+      "artist": "Bruce Springsteen",
+      "achievement": "Tunnel of Love",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_twenty_five",
+      "song": "Are You Sure Hank Done It This Way",
+      "artist": "Waylon Jennings",
+      "achievement": "Your Own Numbers",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 20"
+    },
+    {
+      "achievementId": "every_province",
+      "song": "This Land Is Your Land",
+      "artist": "Woody Guthrie",
+      "achievement": "This Land Is Your Land",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 40"
+    },
+    {
+      "achievementId": "refused_the_trailer",
+      "song": "Take This Job and Shove It",
+      "artist": "Johnny Paycheck",
+      "achievement": "Take This Trailer and Shove It",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "jersey_delivery",
+      "song": "Jersey Giant",
+      "artist": "Elle King",
+      "achievement": "Jersey Giant",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 95"
+    },
+    {
+      "achievementId": "never_fought_the_law",
+      "song": "I Fought the Law",
+      "artist": "The Bobby Fuller Four",
+      "achievement": "Never Fought the Law",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "vegas_arrival",
+      "song": "Viva Las Vegas",
+      "artist": "Elvis Presley",
+      "achievement": "Viva Las Vegas",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 15"
+    },
+    {
+      "achievementId": "doubles_load",
+      "song": "Double Trouble",
+      "artist": "Lynyrd Skynyrd",
+      "achievement": "Double Trouble",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "cattle_load",
+      "song": "Rawhide",
+      "artist": "Frankie Laine",
+      "achievement": "Rawhide",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "low_visibility",
+      "song": "Foggy Mountain Breakdown",
+      "artist": "Flatt & Scruggs",
+      "achievement": "Foggy Mountain Haul",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 81"
+    },
+    {
+      "achievementId": "restart_34",
+      "song": "Sunday Mornin' Comin' Down",
+      "artist": "Johnny Cash",
+      "achievement": "Sunday Morning Coming Down",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "chattanooga_arrival",
+      "song": "Chattanooga Choo Choo",
+      "artist": "Glenn Miller",
+      "achievement": "Chattanooga Choo Choo",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 24"
+    },
+    {
+      "achievementId": "phoenix_arrival",
+      "song": "By the Time I Get to Phoenix",
+      "artist": "Glen Campbell",
+      "achievement": "By the Time You Got to Phoenix",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "montana_delivery",
+      "song": "Wild Montana Skies",
+      "artist": "John Denver",
+      "achievement": "Wild Montana Skies",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "both_coasts_canada",
+      "song": "Northwest Passage",
+      "artist": "Stan Rogers",
+      "achievement": "Northwest Passage",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "canada_delivery",
+      "song": "Across the Border",
+      "artist": "Bruce Springsteen",
+      "achievement": "Across the Border",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "new_orleans_arrival",
+      "song": "City of New Orleans",
+      "artist": "Steve Goodman",
+      "achievement": "City of New Orleans",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 55"
+    },
+    {
+      "achievementId": "sixteen_tons",
+      "song": "Sixteen Tons",
+      "artist": "Tennessee Ernie Ford",
+      "achievement": "Sixteen Tons",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 64"
+    },
+    {
+      "achievementId": "alaska_delivery",
+      "song": "North to Alaska",
+      "artist": "Johnny Horton",
+      "achievement": "North to Alaska",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "carrier_first_week",
+      "song": "Workin' for a Livin'",
+      "artist": "Huey Lewis and the News",
+      "achievement": "Workin' for a Livin'",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "cattle_ten",
+      "song": "Cattle Call",
+      "artist": "Eddy Arnold",
+      "achievement": "Cattle Call",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "heavy_haul_load",
+      "song": "Big Bad John",
+      "artist": "Jimmy Dean",
+      "achievement": "Big John",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "virginia_line",
+      "song": "Russell County Line",
+      "artist": "49 Winchester",
+      "achievement": "Russell County Line",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "quebec_winter",
+      "song": "Mon Pays",
+      "artist": "Gilles Vigneault",
+      "achievement": "Mon Pays",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "winter_delivery",
+      "song": "If We Make It Through December",
+      "artist": "Merle Haggard",
+      "achievement": "Made It Through December",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "memphis_arrival",
+      "song": "Memphis, Tennessee",
+      "artist": "Chuck Berry",
+      "achievement": "Memphis, Tennessee",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "dropped_the_bad_one",
+      "song": "Move It On Over",
+      "artist": "Hank Williams",
+      "achievement": "Move It On Over",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 65"
+    },
+    {
+      "achievementId": "muskogee_arrival",
+      "song": "Okie From Muskogee",
+      "artist": "Merle Haggard",
+      "achievement": "Proud in Muskogee",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 40, Oklahoma 351, and US 69"
+    },
+    {
+      "achievementId": "month_on_road",
+      "song": "Thirty Days",
+      "artist": "Chuck Berry",
+      "achievement": "Thirty Days",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "radio_faded_out",
+      "song": "W.O.L.D.",
+      "artist": "Harry Chapin",
+      "achievement": "Somewhere in the Static",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "el_paso_arrival",
+      "song": "El Paso City",
+      "artist": "Marty Robbins",
+      "achievement": "El Paso City",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "saginaw_arrival",
+      "song": "Saginaw, Michigan",
+      "artist": "Lefty Frizzell",
+      "achievement": "Saginaw, Michigan",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 75"
+    },
+    {
+      "achievementId": "alberta_delivery",
+      "song": "Alberta Bound",
+      "artist": "Gordon Lightfoot",
+      "achievement": "Alberta Bound",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "kansas_city_arrival",
+      "song": "Kansas City",
+      "artist": "Wilbert Harrison",
+      "achievement": "Kansas City",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "appreciation_week",
+      "song": "I Thank You",
+      "artist": "Sam & Dave",
+      "achievement": "Somebody Said Thank You",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "brake_smoke",
+      "song": "Smoke! Smoke! Smoke! (That Cigarette)",
+      "artist": "Tex Williams",
+      "achievement": "Smoke, Smoke, Smoke",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "million_miles",
+      "song": "A Million Miles Away",
+      "artist": "The Plimsouls",
+      "achievement": "A Million Miles Away",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "level_ten",
+      "song": "Forty Hour Week (For a Livin')",
+      "artist": "Alabama",
+      "achievement": "Forty Hour Week",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "radio_fringe_catch",
+      "song": "Mexican Radio",
+      "artist": "Wall of Voodoo",
+      "achievement": "Mexican Radio",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "every_fleet_tier",
+      "song": "Step by Step",
+      "artist": "Eddie Rabbitt",
+      "achievement": "Step by Step",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "fairbanks_spring",
+      "song": "When It's Springtime in Alaska (It's Forty Below)",
+      "artist": "Johnny Horton",
+      "achievement": "When It's Springtime in Alaska",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "two_hundred_deliveries",
+      "song": "Long Game",
+      "artist": "Emily Nenni",
+      "achievement": "The Long Game",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "winter_or_wind",
+      "song": "Four Strong Winds",
+      "artist": "Ian & Sylvia",
+      "achievement": "Four Strong Winds",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "reefer_load",
+      "song": "Cold, Cold Heart",
+      "artist": "Hank Williams",
+      "achievement": "Cold, Cold Freight",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "true_north_run",
+      "song": "True North",
+      "artist": "Caroline Spence",
+      "achievement": "True North",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "abilene_arrival",
+      "song": "Abilene",
+      "artist": "George Hamilton IV",
+      "achievement": "Abilene",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 20"
+    },
+    {
+      "achievementId": "meridian_classmate",
+      "song": "Back in the Saddle Again",
+      "artist": "Gene Autry",
+      "achievement": "Back in the Saddle",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "waco_survivor",
+      "song": "Don't Let Me Die in Waco",
+      "artist": "Croy and the Boys",
+      "achievement": "Made It to Waco",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 35"
+    },
+    {
+      "achievementId": "houston_arrival",
+      "song": "Houston (Means I'm One Day Closer to You)",
+      "artist": "Larry Gatlin & The Gatlin Brothers",
+      "achievement": "One Day Closer to Houston",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "fort_worth_arrival",
+      "song": "Does Fort Worth Ever Cross Your Mind",
+      "artist": "George Strait",
+      "achievement": "Fort Worth Crossed Your Mind",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "dakota_delivery",
+      "song": "The Black Hills of Dakota",
+      "artist": "Doris Day",
+      "achievement": "Black Hills of Dakota",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "pnw_delivery",
+      "song": "Western White Pines",
+      "artist": "Colby Acuff",
+      "achievement": "Western White Pines",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 90"
+    },
+    {
+      "achievementId": "saskatoon_delivery",
+      "song": "Runnin' Back to Saskatoon",
+      "artist": "The Guess Who",
+      "achievement": "Runnin' Back to Saskatoon",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "wyoming_delivery",
+      "song": "Land of the Buffalo",
+      "artist": "Chancey Williams",
+      "achievement": "Land of the Buffalo",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 90"
+    },
+    {
+      "achievementId": "april_first",
+      "song": "April's Fool",
+      "artist": "Bo Hazard",
+      "achievement": "Nobody's Fool",
+      "hidden": true,
+      "billboard": null
+    },
+    {
+      "achievementId": "four_seasons",
+      "song": "Seasons of My Heart",
+      "artist": "George Jones",
+      "achievement": "All Four Seasons",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "sudbury_saturday",
+      "song": "Sudbury Saturday Night",
+      "artist": "Stompin' Tom Connors",
+      "achievement": "Sudbury Saturday Night",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "san_antonio_arrival",
+      "song": "New San Antonio Rose",
+      "artist": "Bob Wills & His Texas Playboys",
+      "achievement": "San Antonio Rose",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 35"
+    },
+    {
+      "achievementId": "big_payday",
+      "song": "Big Boss Man",
+      "artist": "Jimmy Reed",
+      "achievement": "Big Boss Pay",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "self_paid_course",
+      "song": "Working Man's Ph.D.",
+      "artist": "Aaron Tippin",
+      "achievement": "Working Man's Ph.D.",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_late",
+      "song": "Runnin' Behind",
+      "artist": "Tracy Lawrence",
+      "achievement": "Running Behind",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "weather_collector",
+      "song": "Storms Never Last",
+      "artist": "Waylon Jennings & Jessi Colter",
+      "achievement": "Storms Never Last",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "quarter_million_bank",
+      "song": "Breaking the Bank",
+      "artist": "Alex Miller",
+      "achievement": "Breaking the Bank",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "gulf_coast_by_two",
+      "song": "Biloxi By Two",
+      "artist": "Ellis Bullard",
+      "achievement": "Gulf Coast by Two",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "rep_ninety",
+      "song": "Struttin' My Stuff",
+      "artist": "Elvin Bishop",
+      "achievement": "Strutting Your Stuff",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "farm_load",
+      "song": "On The Ranch",
+      "artist": "Emily Nenni",
+      "achievement": "On the Ranch",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "nova_scotia_out",
+      "song": "Farewell to Nova Scotia",
+      "artist": "Traditional",
+      "achievement": "Farewell to Nova Scotia",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "port_load",
+      "song": "Harbor Lights",
+      "artist": "The Platters",
+      "achievement": "Harbor Lights",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "laredo_arrival",
+      "song": "Streets of Laredo",
+      "artist": "Marty Robbins",
+      "achievement": "Streets of Laredo",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 10"
+    },
+    {
+      "achievementId": "garage_repair",
+      "song": "Handy Man",
+      "artist": "Jimmy Jones",
+      "achievement": "Handy Man",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "deep_repair",
+      "song": "Rock Bottom",
+      "artist": "Alex Williams",
+      "achievement": "Up from Rock Bottom",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "desert_summer",
+      "song": "Cool Water",
+      "artist": "Sons of the Pioneers",
+      "achievement": "Cool Water",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "first_delivery_drop",
+      "song": "Release Me",
+      "artist": "Ray Price",
+      "achievement": "Release Me",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "laredo_transfer",
+      "song": "South of the Border",
+      "artist": "Gene Autry",
+      "achievement": "South of the Border",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "all_terrain_route",
+      "song": "Roller Coaster",
+      "artist": "Ellis Bullard",
+      "achievement": "Roller Coaster",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "high_value_load",
+      "song": "Diamonds",
+      "artist": "Amanda Fields",
+      "achievement": "Diamonds in the Dry Van",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "break_taken",
+      "song": "A Cup of Coffee",
+      "artist": "Ramblin' Jack Elliott",
+      "achievement": "Coffee Break, Driver",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "coffee_regular",
+      "song": "Forty Cups of Coffee",
+      "artist": "Ella Mae Morse",
+      "achievement": "Forty Cups of Coffee",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "second_ticket",
+      "song": "Should've Known Better",
+      "artist": "Erin Viancourt",
+      "achievement": "Should've Known Better",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "jam_and_cones",
+      "song": "You Ain't Going Nowhere",
+      "artist": "Christian Parker",
+      "achievement": "You Ain't Going Nowhere",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "norcal_giants",
+      "song": "Redwood",
+      "artist": "Andrew Gabbard",
+      "achievement": "Among the Redwoods",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 5"
+    },
+    {
+      "achievementId": "nashville_delivery",
+      "song": "Ten Year Town",
+      "artist": "Curtis Grimes",
+      "achievement": "Ten Year Town",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 65"
+    },
+    {
+      "achievementId": "birmingham_morning",
+      "song": "Birmingham, AL 8:30AM",
+      "artist": "Andrea and Mud",
+      "achievement": "Birmingham, 8:30 AM",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 65"
+    },
+    {
+      "achievementId": "all_upgrades",
+      "song": "Whatever Happened To The Cadillac",
+      "artist": "Dale Watson",
+      "achievement": "Fully Loaded",
+      "hidden": false,
+      "billboard": null
+    },
+    {
+      "achievementId": "kentucky_delivery",
+      "song": "Kentucky Blue",
+      "artist": "Brit Taylor",
+      "achievement": "Kentucky Blue",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 64"
+    },
+    {
+      "achievementId": "appalachia_delivery",
+      "song": "Back to the Holler",
+      "artist": "Dirty Grass Soul",
+      "achievement": "Back to the Holler",
+      "hidden": false,
+      "billboard": "Billboard on Interstate 77"
+    }
+  ]
+}

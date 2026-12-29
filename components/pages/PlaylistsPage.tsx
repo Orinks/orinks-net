@@ -1,6 +1,9 @@
+import Link from "next/link";
+
 import { PageHeader } from "@/components/PageHeader";
 import { RecentUpdates } from "@/components/RecentUpdates";
 import type { Locale } from "@/lib/i18n/locales";
+import { linkTo } from "@/lib/i18n/links";
 import { getTranslator, type Translator } from "@/lib/i18n/messages";
 import { embedUrl, featuredPlaylists, playlistUrl, snapshotPlaylists, type Playlist } from "@/lib/playlists";
 
@@ -14,6 +17,21 @@ function nameLang(t: PagesT) {
 
 function description(t: PagesT, playlist: Playlist) {
   return t(`playlist.${playlist.id}` as Parameters<PagesT>[0]);
+}
+
+const FREIGHT_FATE_PLAYLIST_ID = "3nDfYlTVy4D1jmxrQfelKS";
+
+// The song list with each song's Freight Fate achievement is an English-only
+// page, so a translated playlists page says so in the link.
+function SongsLink({ t }: { t: PagesT }) {
+  const link = linkTo(t.locale, "/freight-fate/songs", "See what each song is tied to in Freight Fate");
+  return (
+    <p className="mt-2">
+      <Link className="font-semibold text-action hover:text-action-dark" href={link.href}>
+        {link.label}
+      </Link>
+    </p>
+  );
 }
 
 function OpenLink({ playlist, t }: { playlist: Playlist; t: PagesT }) {
@@ -37,6 +55,7 @@ function PlaylistEmbed({ playlist, t }: { playlist: Playlist; t: PagesT }) {
         </h2>
         <p className="mt-2 leading-7 text-slate-700">{description(t, playlist)}</p>
         <OpenLink playlist={playlist} t={t} />
+        {playlist.id === FREIGHT_FATE_PLAYLIST_ID ? <SongsLink t={t} /> : null}
       </div>
       {playlist.embed !== false ? (
         <iframe
