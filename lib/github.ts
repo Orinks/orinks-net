@@ -380,32 +380,34 @@ export function hasNoUserFacingChanges(body: string | null) {
 const isStable = (release: GitHubRelease) =>
   !release.draft && !release.prerelease && !release.tag_name.toLowerCase().startsWith("nightly");
 
-/** Freight Fate tags both channels as prereleases. The title can change. */
+/** Freight Fate tags its test channels as prereleases. The title can change. */
 export function freightFateChannel(tag: string) {
   if (/^alpha-/i.test(tag)) return "alpha";
   if (/^\d+(?:\.\d+)+-tester-/i.test(tag)) return "beta";
 }
 
+// Testers are on the beta channel. Alpha builds stay on GitHub, but the
+// downloads page lists only the newest beta.
 async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished: number | null) {
-  const newest = new Map<"beta" | "alpha", GitHubRelease>();
+  let newest: GitHubRelease | undefined;
+  let newestAt = 0;
   let page = firstPage;
-  // Usually both are on page one. A run of builds on one channel can push the
-  // other off that page. Stop at stable and bound the work on a single visit.
+  // Usually the beta is on page one. A run of other builds can push it off
+  // that page. Stop at stable and bound the work on a single visit.
   for (let number = 1; ; number++) {
     for (const release of page) {
       if (!release.prerelease || release.draft || !release.published_at) continue;
-      const channel = freightFateChannel(release.tag_name);
-      if (!channel || hasNoUserFacingChanges(release.body)) continue;
+      if (freightFateChannel(release.tag_name) !== "beta" || hasNoUserFacingChanges(release.body)) continue;
       const published = Date.parse(release.published_at);
-      const current = newest.get(channel)?.published_at;
-      if (published > (stablePublished ?? 0) && (!current || published > Date.parse(current))) {
-        newest.set(channel, release);
+      if (published > (stablePublished ?? 0) && published > newestAt) {
+        newest = release;
+        newestAt = published;
       }
     }
     const reachedStable = page.some(
       (release) => release.published_at && Date.parse(release.published_at) <= (stablePublished ?? 0),
     );
-    if (newest.size === 2 || reachedStable || page.length < releasePageSize || number >= 5) break;
+    if (newest || reachedStable || page.length < releasePageSize || number >= 5) break;
     try {
       page = await loadReleases("Freight-Fate", number + 1);
     } catch (error) {
@@ -414,7 +416,7 @@ async function freightFateSnapshots(firstPage: GitHubRelease[], stablePublished:
       break;
     }
   }
-  return [newest.get("beta"), newest.get("alpha")].filter((r): r is GitHubRelease => Boolean(r));
+  return newest ? [newest] : [];
 }
 
 // Only consult the deployment copy when the corresponding live request
