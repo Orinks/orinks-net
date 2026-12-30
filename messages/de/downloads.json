@@ -8,8 +8,8 @@
     "t": "Freight Fate herunterladen"
   },
   "intro": {
-    "en": "Choose Stable for regular play, Beta to test the next release, or Alpha to try experimental changes.",
-    "t": "Wähle die stabile Version zum Spielen, die Betaversion zum Testen der nächsten Veröffentlichung oder die Alphaversion für experimentelle Änderungen."
+    "en": "Choose Stable for regular play, or Beta to test the next release.",
+    "t": "Wähle die stabile Version zum Spielen oder die Betaversion zum Testen der nächsten Veröffentlichung."
   },
   "platforms": {
     "en": "Freight Fate runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). Linux builds come as archives or AppImages. Some releases also include an APK for Android ARM64. Back up your careers before trying a preview.",

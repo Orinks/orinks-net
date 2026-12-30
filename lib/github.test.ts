@@ -229,23 +229,23 @@ describe("finding the stable release behind a wall of snapshots", () => {
     await expect(getLatestStableRelease("Freight-Fate")).resolves.toBeNull();
   });
 
-  test("finds stable and alpha behind a full page of Freight Fate betas", async () => {
+  test("finds stable and the beta behind a full page of Freight Fate alphas", async () => {
     // The outage this guards: a preview snapshot every night pushed v1.8.8.1
     // past the 20 releases the list request returns, and the downloads page
     // told every player there was no stable game to download.
     const snapshots = Array.from({ length: 20 }, (_, index) => ({
-      ...release(`1.9-tester-202609${30 - index}`, true),
+      ...release(`alpha-202609${30 - index}000000`, true),
       published_at: `2026-09-${30 - index}T00:00:00Z`,
     }));
     const stable = { ...release("v1.8.8.1", false), published_at: "2026-08-30T00:00:00Z" };
-    const alpha = { ...release("alpha-20260902123456", true), published_at: "2026-09-02T12:34:56Z" };
+    const beta = { ...release("1.9-tester-20260902", true), published_at: "2026-09-02T12:34:56Z" };
     vi.spyOn(globalThis, "fetch").mockImplementation(async (input) => {
       const url = String(input);
       if (url.endsWith("/releases/latest")) {
         return new Response(JSON.stringify(stable), { status: 200 });
       }
       if (url.includes("&page=2")) {
-        return new Response(JSON.stringify([alpha, stable]), { status: 200 });
+        return new Response(JSON.stringify([beta, stable]), { status: 200 });
       }
       if (url.includes("/releases?")) {
         return new Response(JSON.stringify(snapshots), { status: 200 });
@@ -256,7 +256,7 @@ describe("finding the stable release behind a wall of snapshots", () => {
     const groups = await getReleaseGroups("Freight-Fate");
 
     expect(groups.stable?.tag_name).toBe("v1.8.8.1");
-    expect(groups.nightlies.map((r) => r.tag_name)).toEqual([snapshots[0].tag_name, alpha.tag_name]);
+    expect(groups.nightlies.map((r) => r.tag_name)).toEqual([beta.tag_name]);
   });
 
   test("a cold Worker can still show downloads during an outage and recover on the next visit", async () => {
@@ -268,19 +268,19 @@ describe("finding the stable release behind a wall of snapshots", () => {
       .mockImplementationOnce(async () => new Response(null, { status: 503 }))
       .mockImplementationOnce(async () => new Response(null, { status: 503 }))
       .mockImplementation(async (input) => Response.json(
-        String(input).endsWith("/latest") ? stable : [{ ...alpha, tag_name: "alpha-20260921100000" }, stable],
+        String(input).endsWith("/latest") ? stable : [alpha, { ...beta, tag_name: "2.0-tester-20260922" }, stable],
       ));
 
     const offline = await getReleaseGroups("Freight-Fate");
     expect(offline.stable?.tag_name).toBe(stable.tag_name);
-    expect(offline.nightlies.map((r) => r.tag_name)).toEqual([beta.tag_name, alpha.tag_name]);
+    expect(offline.nightlies.map((r) => r.tag_name)).toEqual([beta.tag_name]);
     expect(offline.nightlies[0].body_html).toBe(beta.body_html);
     expect(api).toHaveBeenCalledTimes(2);
     const recovered = await getReleaseGroups("Freight-Fate");
-    expect(recovered.nightlies.map((r) => r.tag_name)).toEqual(["alpha-20260921100000"]);
+    expect(recovered.nightlies.map((r) => r.tag_name)).toEqual(["2.0-tester-20260922"]);
   });
 
-  test("rechecks Freight Fate on every visit and updates the three channels independently", async () => {
+  test("rechecks Freight Fate on every visit and updates stable and beta independently", async () => {
     const at = (tag: string, prerelease: boolean, published_at: string) => ({
       ...release(tag, prerelease),
       published_at,
@@ -314,13 +314,13 @@ describe("finding the stable release behind a wall of snapshots", () => {
       stable,
     ];
     const groups = await getReleaseGroups("Freight-Fate");
-    expect(groups.nightlies.map((r) => r.tag_name)).toEqual(["1.9-tester-20261006", "alpha-20261007041600"]);
+    expect(groups.nightlies.map((r) => r.tag_name)).toEqual(["1.9-tester-20261006"]);
     expect(unchanged).toEqual(["v1.9.0"]);
 
     stable = at("v1.9.1", false, "2026-10-06T12:00:00Z");
     const refreshed = await getReleaseGroups("Freight-Fate");
     expect(refreshed.stable?.tag_name).toBe("v1.9.1");
-    expect(refreshed.nightlies.map((r) => r.tag_name)).toEqual(["alpha-20261007041600"]);
+    expect(refreshed.nightlies).toEqual([]);
     expect(unchanged).toEqual(["v1.9.0", "2.0-tester-20261008"]);
   });
 
