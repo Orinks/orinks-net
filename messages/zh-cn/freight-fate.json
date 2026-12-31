@@ -12,12 +12,8 @@
     "t": "下载"
   },
   "manual": {
-    "en": "2.0 beta player manual",
-    "t": "2.0 测试版玩家手册"
-  },
-  "stableManual": {
-    "en": "1.9.9 stable player manual on GitHub",
-    "t": "GitHub 上的 1.9.9 稳定版玩家手册"
+    "en": "Player Manual",
+    "t": "玩家手册"
   },
   "platforms": {
     "en": "Play with a keyboard, controller or touch screen.",

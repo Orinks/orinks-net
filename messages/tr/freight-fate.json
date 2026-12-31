@@ -12,12 +12,8 @@
     "t": "İndir"
   },
   "manual": {
-    "en": "2.0 beta player manual",
-    "t": "2.0 beta oyuncu kılavuzu"
-  },
-  "stableManual": {
-    "en": "1.9.9 stable player manual on GitHub",
-    "t": "GitHub’da 1.9.9 kararlı sürüm oyuncu kılavuzu"
+    "en": "Player Manual",
+    "t": "Oyuncu kılavuzu"
   },
   "platforms": {
     "en": "Play with a keyboard, controller or touch screen.",

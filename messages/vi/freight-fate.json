@@ -12,12 +12,8 @@
     "t": "Tải về"
   },
   "manual": {
-    "en": "2.0 beta player manual",
-    "t": "Hướng dẫn chơi bản beta 2.0"
-  },
-  "stableManual": {
-    "en": "1.9.9 stable player manual on GitHub",
-    "t": "Hướng dẫn chơi bản ổn định 1.9.9 trên GitHub"
+    "en": "Player Manual",
+    "t": "Hướng dẫn người chơi"
   },
   "platforms": {
     "en": "Play with a keyboard, controller or touch screen.",

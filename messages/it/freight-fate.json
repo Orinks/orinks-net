@@ -12,12 +12,8 @@
     "t": "Download"
   },
   "manual": {
-    "en": "2.0 beta player manual",
-    "t": "Manuale della beta 2.0"
-  },
-  "stableManual": {
-    "en": "1.9.9 stable player manual on GitHub",
-    "t": "Manuale della versione stabile 1.9.9 su GitHub"
+    "en": "Player Manual",
+    "t": "Manuale del giocatore"
   },
   "platforms": {
     "en": "Play with a keyboard, controller or touch screen.",

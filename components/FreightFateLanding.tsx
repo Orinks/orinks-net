@@ -1,7 +1,6 @@
 import { ButtonLink } from "@/components/ButtonLink";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
-import { stableManual } from "@/lib/freight-fate-manual";
 import { PAPER_NAME } from "@/lib/freight-fate-paper-page";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
@@ -18,7 +17,7 @@ type FreightFatePitchProps = FreightFateLandingProps & {
   paperLink?: { href: string; label: string } | null;
 };
 
-/** The introduction links to the dedicated downloads page and manuals.
+/** The introduction links to the dedicated downloads page and player manual.
  *
  * The live sections (drivers on duty, driver updates) follow this on the
  * page, and the features in FreightFatePitch come after them, so a returning
@@ -28,7 +27,6 @@ export function FreightFateIntro({ project, locale = "en" }: FreightFateLandingP
   const t = getTranslator(locale, "freight-fate");
   const downloads = linkTo(locale, "/freight-fate/downloads", t("downloads"));
   const manual = linkTo(locale, "/freight-fate/user-manual", t("manual"));
-  const stable = linkTo(locale, stableManual, t("stableManual"));
   return (
     <>
       <PageHeader title={project.title} intro={t("summary")} showSiteName={false} />
@@ -38,9 +36,6 @@ export function FreightFateIntro({ project, locale = "en" }: FreightFateLandingP
         </a>
         <ButtonLink href={manual.href} variant="secondary">
           {manual.label}
-        </ButtonLink>
-        <ButtonLink href={stable.href} variant="secondary">
-          {stable.label}
         </ButtonLink>
       </div>
       <Section>
