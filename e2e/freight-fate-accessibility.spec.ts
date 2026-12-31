@@ -95,7 +95,7 @@ test("keyboard skip navigation and route links remain usable", async ({ page }) 
   await expect(page.locator("main")).toBeFocused();
 });
 
-test("landing page leads with one heading, the 1.9 download, and overview headings", async ({ page }) => {
+test("landing page keeps the game overview before live sections", async ({ page }) => {
   await page.goto("/freight-fate");
   await expect(page.locator("h1")).toHaveCount(1);
   await expect(page.getByRole("heading", { level: 1, name: "Freight Fate" })).toBeVisible();
@@ -103,15 +103,10 @@ test("landing page leads with one heading, the 1.9 download, and overview headin
   const download = page.getByRole("link", { name: "Downloads", exact: true });
   await expect(download).toHaveCount(1);
   await expect(download).toHaveAttribute("href", "/freight-fate/downloads");
-  for (const name of ["Driving and freight", "Career and radio", "Community and source"]) {
-    await expect(page.getByRole("heading", { level: 2, name })).toBeVisible();
-  }
-  await expect(page.locator("main h3")).toHaveCount(0);
-  // The live sections come before the pitch, so a returning player reaches them first.
-  const h2s = await page.locator("main h2").allTextContents();
-  expect(h2s.indexOf("Driver updates")).toBeGreaterThan(-1);
-  expect(h2s.indexOf("Driver updates")).toBeLessThan(h2s.indexOf("Driving and freight"));
-  expect(h2s.at(-1)).toBe("Community and source");
+  await expect(page.getByRole("link", { name: "Player Manual", exact: true })).toHaveAttribute("href", "/freight-fate/user-manual");
+  const headings = await page.locator("main h2").allTextContents();
+  expect(headings.slice(0, 4)).toEqual(["Driving", "Career", "Radio", "Community and source"]);
+  expect(headings.indexOf("Driver updates")).toBeGreaterThan(3);
 });
 
 test("compact updates disclosure is closed by default and uses native keyboard behavior", async ({ page }) => {

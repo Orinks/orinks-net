@@ -70,5 +70,21 @@
   "links.paper": {
     "en": "{paper}, the weekly driver newspaper",
     "t": "{paper}, şoförlerin haftalık gazetesi"
+  },
+  "day.alt": {
+    "en": "View from behind the truck with traffic ahead. The dashboard shows speed and fuel.",
+    "t": "Kamyonun arkasından öndeki trafik görünüyor. Göstergelerde hız ve yakıt seviyesi yer alıyor."
+  },
+  "day.caption": {
+    "en": "Daylight on the highway · 2.0 Beta",
+    "t": "Gündüz otoyolda · 2.0 Beta"
+  },
+  "whitby.alt": {
+    "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
+    "t": "Kamyon sağ şeritte 100 km/sa hızla gidiyor. Tabelada hız sınırı 105 km/sa."
+  },
+  "whitby.caption": {
+    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
+    "t": "Whitby, Ontario yönüne 410 numaralı çıkış · 2.0 Beta"
   }
 }

@@ -2,6 +2,20 @@
   "note": "Curated announcements for the /whats-new page, newest first by date. Validated by lib/whats-new.test.ts and at build time by lib/whats-new.ts — a malformed entry fails CI before any deploy.",
   "entries": [
     {
+      "id": "2026-12-31-freight-fate-road-views",
+      "date": "2026-12-31",
+      "draft": true,
+      "project": "Freight Fate",
+      "title": "Freight Fate shows two highway views",
+      "body": [
+        "The game page now shows two views from the 2.0 Beta. Driving, Career and Radio come before the list of drivers on duty."
+      ],
+      "link": {
+        "href": "/freight-fate",
+        "label": "Explore Freight Fate"
+      }
+    },
+    {
       "id": "2026-12-30-freight-fate-alpha-download-removed",
       "date": "2026-12-30",
       "project": "Freight Fate",

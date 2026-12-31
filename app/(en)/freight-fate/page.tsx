@@ -31,9 +31,9 @@ export default async function FreightFatePage() {
   return (
     <>
       <FreightFateIntro project={project} />
+      <FreightFatePitch paperLink={paper} project={project} />
       <FreightFateDriversBoard />
       <FreightFateUpdates compact limit={5} />
-      <FreightFatePitch paperLink={paper} project={project} />
     </>
   );
 }

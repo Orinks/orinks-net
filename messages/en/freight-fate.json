@@ -16,5 +16,9 @@
   "links.suggestStation": "Suggest a radio station",
   "links.github": "GitHub repository",
   "links.issues": "Report an issue",
-  "links.paper": "{paper}, the weekly driver newspaper"
+  "links.paper": "{paper}, the weekly driver newspaper",
+  "day.alt": "View from behind the truck with traffic ahead. The dashboard shows speed and fuel.",
+  "day.caption": "Daylight on the highway · 2.0 Beta",
+  "whitby.alt": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
+  "whitby.caption": "Exit 410 for Whitby, Ontario · 2.0 Beta"
 }

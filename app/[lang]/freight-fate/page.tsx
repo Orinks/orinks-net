@@ -24,9 +24,9 @@ export default async function Page({ params }: PageProps) {
   return (
     <>
       <FreightFateIntro locale={locale} project={project} />
+      <FreightFatePitch locale={locale} paperLink={paper} project={project} />
       <FreightFateDriversBoard locale={locale} />
       <FreightFateUpdates compact limit={5} locale={locale} />
-      <FreightFatePitch locale={locale} paperLink={paper} project={project} />
     </>
   );
 }

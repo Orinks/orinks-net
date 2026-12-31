@@ -70,5 +70,21 @@
   "links.paper": {
     "en": "{paper}, the weekly driver newspaper",
     "t": "{paper}, le journal hebdomadaire des chauffeurs"
+  },
+  "day.alt": {
+    "en": "View from behind the truck with traffic ahead. The dashboard shows speed and fuel.",
+    "t": "Vue de derrière le camion avec des véhicules devant lui. Le tableau de bord indique la vitesse et le niveau de carburant."
+  },
+  "day.caption": {
+    "en": "Daylight on the highway · 2.0 Beta",
+    "t": "Autoroute de jour · Bêta 2.0"
+  },
+  "whitby.alt": {
+    "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
+    "t": "Le camion roule à 100 km/h sur la voie de droite. Le panneau indique une limite de 105 km/h."
+  },
+  "whitby.caption": {
+    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
+    "t": "Sortie 410 vers Whitby, en Ontario · Bêta 2.0"
   }
 }
