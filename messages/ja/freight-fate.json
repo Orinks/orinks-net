@@ -4,8 +4,8 @@
     "t": "トラックで荷物を引き取り、時間どおりに届けます。"
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate は、全盲・弱視のプレイヤー向けのトラック運転オーディオゲームです。荷物を選んで集荷先へ向かいましょう。給油や一晩の休息が必要になるまでに、どこまで走れるでしょうか。"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate は、全盲・弱視のプレイヤー向けのトラック運転オーディオゲームです。荷物を選び、集荷先まで運転して、時間どおりに届けます。道中の給油や休息、トラックの整備の予定も立てましょう。"
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "1.9.9 安定版プレイヤーマニュアル（GitHub）"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "無料の安定版 1.9.9 は Windows、Apple シリコン搭載 Mac、Linux（x64 または ARM64）で動作します。2.0 ベータ版は Android（ARM64）にも対応しています。"
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "キーボード、コントローラー、タッチスクリーンで遊べます。"
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "2.0 ベータ版での運転"
+    "en": "Driving",
+    "t": "運転"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "GPS が曲がる場所や制限速度の変更を知らせます。高速道路の出口では自分でハンドルを切ることも、車線維持支援をフルにしてトラックに任せることもできます。"
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "キャリアとラジオ"
+    "en": "Career",
+    "t": "キャリア"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "最初は会社のトラックを運転します。キャリアは全40レベル。資格や追加免許を取ると、運べる貨物の種類が増えます。お金を貯めて自分のトラックを買いましょう。"
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "ラジオ"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

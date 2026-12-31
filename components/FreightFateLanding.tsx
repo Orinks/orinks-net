@@ -18,7 +18,7 @@ type FreightFatePitchProps = FreightFateLandingProps & {
   paperLink?: { href: string; label: string } | null;
 };
 
-/** The top of the page: the title, the pitch in one line, and the downloads.
+/** The introduction links to the dedicated downloads page and manuals.
  *
  * The live sections (drivers on duty, driver updates) follow this on the
  * page, and the features in FreightFatePitch come after them, so a returning
@@ -33,7 +33,9 @@ export function FreightFateIntro({ project, locale = "en" }: FreightFateLandingP
     <>
       <PageHeader title={project.title} intro={t("summary")} showSiteName={false} />
       <div className="flex flex-wrap gap-3 pt-8">
-        <ButtonLink href={downloads.href}>{downloads.label}</ButtonLink>
+        <a className="self-center py-2 font-semibold text-action underline" href={downloads.href}>
+          {downloads.label}
+        </a>
         <ButtonLink href={manual.href} variant="secondary">
           {manual.label}
         </ButtonLink>
@@ -66,6 +68,9 @@ export function FreightFatePitch({ project, paperLink, locale = "en" }: FreightF
 
       <Section title={t("career.title")}>
         <p>{t("career.body")}</p>
+      </Section>
+
+      <Section title={t("radio.title")}>
         <p>{t("career.radio")}</p>
       </Section>
 

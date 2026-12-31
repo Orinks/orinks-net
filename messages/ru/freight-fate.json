@@ -4,8 +4,8 @@
     "t": "Управляйте грузовиком, забирайте грузы и доставляйте их вовремя."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate — звуковая игра о работе дальнобойщика для незрячих и слабовидящих игроков. Выберите груз и отправляйтесь на погрузку. Сколько вы успеете проехать до заправки или остановки на ночлег?"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate — звуковая игра о работе дальнобойщика для незрячих и слабовидящих игроков. Выберите груз, отправляйтесь на погрузку и доставьте его вовремя. Заранее решите, где по пути заправиться, отдохнуть и провести техобслуживание грузовика."
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "Руководство игрока для стабильной версии 1.9.9 на GitHub"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "Бесплатная стабильная версия 1.9.9 работает на Windows, компьютерах Mac с процессорами Apple и Linux (x64 или ARM64). Бета-версия 2.0 также работает на Android (ARM64)."
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "Играйте с помощью клавиатуры, геймпада или сенсорного экрана."
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "За рулём в бета-версии 2.0"
+    "en": "Driving",
+    "t": "Вождение"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "GPS предупреждает о поворотах и изменениях ограничения скорости. Съезжайте с шоссе сами или включите полное удержание в полосе, чтобы грузовик сам свернул на съезд."
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "Карьера и радио"
+    "en": "Career",
+    "t": "Карьера"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "Начните с грузовика компании. На 40 уровнях карьеры получайте сертификаты и допуски для перевозки новых видов грузов. Накопите на собственный грузовик."
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "Радио"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

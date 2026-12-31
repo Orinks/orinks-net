@@ -4,8 +4,8 @@
     "t": "Conduce un camión, recoge la carga y entrégala a tiempo."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate es un juego de camiones con audio para personas ciegas o con baja visión. Elige una carga y conduce hasta el punto de recogida. ¿Hasta dónde llegarás antes de tener que repostar o parar a dormir?"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate es un juego de camiones con audio para personas ciegas o con baja visión. Elige una carga, conduce hasta el punto de recogida y entrégala a tiempo. Planifica cuándo repostar, descansar y hacer el mantenimiento del camión durante el viaje."
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "Manual de la versión estable 1.9.9 en GitHub"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "La versión estable 1.9.9 es gratuita y funciona en Windows, Mac con chip de Apple y Linux (x64 o ARM64). La beta 2.0 también funciona en Android (ARM64)."
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "Juega con teclado, mando o pantalla táctil."
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "Conducir en la beta 2.0"
+    "en": "Driving",
+    "t": "Conducción"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "El GPS anuncia los giros y los cambios de límite de velocidad. Toma tú la salida de la autopista o activa la asistencia completa de mantenimiento de carril para que lo haga el camión."
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "Carrera y radio"
+    "en": "Career",
+    "t": "Carrera"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "Empieza con un camión de la empresa. A lo largo de 40 niveles de carrera, consigue certificados y permisos para transportar nuevos tipos de carga. Ahorra para comprar tu propio camión."
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "Radio"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

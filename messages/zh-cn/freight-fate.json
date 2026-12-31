@@ -4,8 +4,8 @@
     "t": "驾驶卡车，提货并按时送达。"
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate 是一款面向盲人和低视力玩家的卡车驾驶音频游戏。选好货物，开车前往提货点。在需要加油或停车过夜之前，你能开多远？"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate 是一款面向盲人和低视力玩家的卡车驾驶音频游戏。选好货物，开车前往提货点，再按时送达。提前安排好沿途的加油、休息和卡车保养时间。"
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "GitHub 上的 1.9.9 稳定版玩家手册"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "免费的 1.9.9 稳定版支持 Windows、搭载 Apple 芯片的 Mac 和 Linux（x64 或 ARM64）。2.0 测试版还支持 Android（ARM64）。"
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "可以使用键盘、手柄或触摸屏玩游戏。"
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "在 2.0 测试版中驾驶卡车"
+    "en": "Driving",
+    "t": "驾驶"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "GPS 会提醒你何时转弯以及限速何时变化。你可以自己驶出高速公路，也可以开启完全车道保持辅助，让卡车自动驶入出口匝道。"
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "职业生涯与电台"
+    "en": "Career",
+    "t": "职业生涯"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "你从驾驶公司的卡车起步。在 40 个职业等级中，你可以获得证书和附加许可，运送更多种类的货物。攒够钱后就能购买自己的卡车。"
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "电台"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

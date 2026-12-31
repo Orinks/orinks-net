@@ -4,8 +4,8 @@
     "t": "Prenez le volant d’un camion, chargez la marchandise et livrez-la à temps."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate est un jeu audio de conduite de poids lourds pour les personnes aveugles et malvoyantes. Choisissez un chargement et rejoignez le lieu de ramassage. Jusqu’où irez-vous avant de devoir faire le plein ou vous arrêter pour la nuit ?"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate est un jeu audio de conduite de poids lourds pour les personnes aveugles et malvoyantes. Choisissez un chargement, allez le chercher et livrez-le à temps. Prévoyez les arrêts pour faire le plein, vous reposer et entretenir votre camion."
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "Manuel de la version stable 1.9.9 sur GitHub"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "La version stable 1.9.9 est gratuite et fonctionne sous Windows, sur les Mac à puce Apple et sous Linux (x64 ou ARM64). La bêta 2.0 fonctionne aussi sous Android (ARM64)."
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "Jouez au clavier, à la manette ou sur écran tactile."
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "Conduire dans la bêta 2.0"
+    "en": "Driving",
+    "t": "Conduite"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "Le GPS annonce les changements de direction et de limitation de vitesse. Prenez vous-même la sortie d’autoroute ou activez le maintien dans la voie au niveau maximal pour que le camion s’en charge."
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "Carrière et radio"
+    "en": "Career",
+    "t": "Carrière"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "Commencez au volant d’un camion de l’entreprise. Au fil des 40 niveaux de carrière, obtenez les certificats et autorisations nécessaires pour transporter de nouvelles marchandises. Économisez pour acheter votre camion."
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "Radio"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

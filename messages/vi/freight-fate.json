@@ -4,8 +4,8 @@
     "t": "Lái xe tải, nhận hàng và giao hàng đúng hạn."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate là trò chơi lái xe tải bằng âm thanh dành cho người mù và người có thị lực kém. Chọn một chuyến hàng rồi lái xe đến điểm nhận. Bạn có thể đi bao xa trước khi phải đổ nhiên liệu hoặc dừng lại nghỉ đêm?"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate là trò chơi lái xe tải bằng âm thanh dành cho người mù và người có thị lực kém. Chọn một chuyến hàng, lái xe đến điểm nhận rồi giao hàng đúng hạn. Hãy tính trước khi nào cần đổ nhiên liệu, nghỉ ngơi và bảo dưỡng xe trên đường."
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "Hướng dẫn chơi bản ổn định 1.9.9 trên GitHub"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "Bản ổn định 1.9.9 miễn phí chạy trên Windows, máy Mac dùng chip Apple và Linux (x64 hoặc ARM64). Bản beta 2.0 cũng chạy trên Android (ARM64)."
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "Chơi bằng bàn phím, tay cầm hoặc màn hình cảm ứng."
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "Lái xe trong bản beta 2.0"
+    "en": "Driving",
+    "t": "Lái xe"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "GPS báo trước các chỗ rẽ và thay đổi giới hạn tốc độ. Bạn có thể tự lái xe ra khỏi đường cao tốc hoặc bật hỗ trợ giữ làn ở mức tối đa để xe tự đi vào lối ra."
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "Sự nghiệp và radio"
+    "en": "Career",
+    "t": "Sự nghiệp"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "Bạn bắt đầu với xe tải của công ty. Qua 40 cấp độ sự nghiệp, hãy lấy chứng chỉ và giấy phép bổ sung để chở các loại hàng mới. Dành dụm tiền để mua xe tải riêng."
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "Radio"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

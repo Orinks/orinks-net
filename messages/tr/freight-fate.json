@@ -4,8 +4,8 @@
     "t": "Kamyon sürün, yükü alın ve zamanında teslim edin."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
-    "t": "Freight Fate, görmeyen ve az gören oyuncular için sesli bir kamyon sürme oyunudur. Yükünüzü seçip yükleme noktasına gidin. Yakıt almadan veya geceyi geçirmek için durmadan önce ne kadar yol alabilirsiniz?"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load, drive to the pickup, and deliver it on time. Plan your fuel, rest and truck maintenance along the way.",
+    "t": "Freight Fate, görmeyen ve az gören oyuncular için sesli bir kamyon sürme oyunudur. Bir yük seçin, yükleme noktasına gidin ve yükü zamanında teslim edin. Yol boyunca ne zaman yakıt alacağınızı, dinleneceğinizi ve kamyonunuza bakım yaptıracağınızı planlayın."
   },
   "downloads": {
     "en": "Downloads",
@@ -20,12 +20,12 @@
     "t": "GitHub’da 1.9.9 kararlı sürüm oyuncu kılavuzu"
   },
   "platforms": {
-    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
-    "t": "Ücretsiz 1.9.9 kararlı sürümü Windows, Apple çipli Mac bilgisayarlar ve Linux (x64 veya ARM64) üzerinde çalışır. 2.0 beta sürümü Android’de (ARM64) de çalışır."
+    "en": "Play with a keyboard, controller or touch screen.",
+    "t": "Klavye, oyun kumandası veya dokunmatik ekranla oynayın."
   },
   "driving.title": {
-    "en": "Driving in the 2.0 beta",
-    "t": "2.0 beta sürümünde sürüş"
+    "en": "Driving",
+    "t": "Sürüş"
   },
   "driving.body": {
     "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
@@ -36,12 +36,16 @@
     "t": "GPS, dönüşleri ve hız sınırı değişikliklerini bildirir. Otoyoldan kendiniz çıkabilir veya şeritte kalma yardımını tam düzeye getirerek çıkışı kamyona bırakabilirsiniz."
   },
   "career.title": {
-    "en": "Career and radio",
-    "t": "Kariyer ve radyo"
+    "en": "Career",
+    "t": "Kariyer"
   },
   "career.body": {
     "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
     "t": "Şirket kamyonuyla başlayın. 40 kariyer seviyesi boyunca yeni yük türlerini taşımak için sertifika ve ek izinler alın. Kendi kamyonunuzu almak için para biriktirin."
+  },
+  "radio.title": {
+    "en": "Radio",
+    "t": "Radyo"
   },
   "career.radio": {
     "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",

@@ -1,7 +1,6 @@
 import { PageHeader } from "@/components/PageHeader";
 import { ReleaseDownloads } from "@/components/ReleaseDownloads";
 import { Section } from "@/components/Section";
-import { stableManual } from "@/lib/freight-fate-manual";
 import { linkTo } from "@/lib/i18n/links";
 import type { Locale } from "@/lib/i18n/locales";
 import { getTranslator } from "@/lib/i18n/messages";
@@ -9,19 +8,16 @@ import { getTranslator } from "@/lib/i18n/messages";
 /** Freight Fate's downloads page, in any language. */
 export function FreightFateDownloadsPage({ locale = "en" }: { locale?: Locale }) {
   const t = getTranslator(locale, "downloads");
-  const game = getTranslator(locale, "freight-fate");
-  const manual = linkTo(locale, "/freight-fate/user-manual", game("manual"));
-  const stable = linkTo(locale, stableManual, game("stableManual"));
+  const manual = linkTo(locale, "/freight-fate/user-manual", t("manualLink"));
 
   return (
     <>
       <PageHeader title={t("title")} intro={t("intro")} />
       <Section>
         <p>{t("platforms")}</p>
-        <ul>
-          <li><a href={manual.href}>{manual.label}</a></li>
-          <li><a href={stable.href}>{stable.label}</a></li>
-        </ul>
+        <p>
+          <a href={manual.href}>{manual.label}</a>
+        </p>
       </Section>
       <ReleaseDownloads
         locale={locale}
