@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "完成二十五次30分钟休息。"
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "山间寒意"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "独自驾驶冷藏车走山路，按时交货，货物零损伤，全程没有超速罚单。"
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "四十英里烂路"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "一单农用货物，已送达。"
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "开饭啦"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "分别运送谷物、生鲜食品和液体食品。每趟都要独自驾驶，按时交货，货物零损伤，且没有超速罚单。"
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "你从港口运出的第一个集装箱。"
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "草原三角"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "分别送货到法戈、温尼伯和萨斯卡通。每趟都要独自驾驶，按时交货，货物零损伤，且没有超速罚单。"
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "没有翻不过的山"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "在75个城市交过货。"
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "轮流驾驶"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "双人驾驶，按时交货，货物零损伤，全程没有超速罚单。搭档必须挣到自己的那份报酬。"
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

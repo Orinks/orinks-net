@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Veinticinco descansos de 30 minutos hechos."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Frío en la montaña"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Entrega una carga refrigerada por una ruta de montaña. Conduce en solitario y llega a tiempo, sin daños en la carga ni multas por exceso de velocidad."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Cuarenta millas de mala carretera"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Una carga agrícola, entregada."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "A poner la mesa"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Entrega grano, alimentos frescos y alimentos líquidos. Haz cada entrega en solitario y a tiempo, sin daños en la carga ni multas por exceso de velocidad."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Tu primer contenedor sacado de un puerto."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Triángulo de las praderas"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Entrega en Fargo, Winnipeg y Saskatoon. Haz cada entrega en solitario y a tiempo, sin daños en la carga ni multas por exceso de velocidad."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "No hay montaña lo bastante alta"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "Entregas en 75 ciudades."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "Turnos al volante"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Entrega en equipo a tiempo, sin daños a la carga ni multas por exceso de velocidad. Tu compañero debe ganarse su parte."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

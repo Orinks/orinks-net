@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Fünfundzwanzig 30-Minuten-Pausen genommen."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Kälte am Berg"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Liefere Kühlfracht über eine Bergstrecke. Fahr allein und komm pünktlich an, ohne Frachtschäden oder Strafzettel wegen zu hohen Tempos."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Vierzig Meilen schlechte Straße"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Eine Ladung landwirtschaftlicher Fracht, zugestellt."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "Tischlein deck dich"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Liefere Getreide, frische und flüssige Lebensmittel. Fahr jede Tour allein und pünktlich, ohne Frachtschäden oder Strafzettel wegen zu hohen Tempos."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Dein erster Container aus einem Hafen gefahren."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Präriedreieck"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Liefere nach Fargo, Winnipeg und Saskatoon. Fahr jede Tour allein und pünktlich, ohne Frachtschäden oder Strafzettel wegen zu hohen Tempos."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "Kein Berg ist zu hoch"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "Lieferungen in 75 Städten."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "Geteiltes Steuer"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Liefere im Team pünktlich, ohne Ladungsschaden oder Strafzettel für zu schnelles Fahren. Dein Beifahrer muss mitverdienen."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

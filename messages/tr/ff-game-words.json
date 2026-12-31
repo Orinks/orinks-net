@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Yirmi beş adet 30 dakikalık mola verildi."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Dağ soğuğu"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Soğutmalı yükü dağ yolundan tek başına ve zamanında teslim et. Yük hasar görmesin, hız cezası alma."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Kırk mil kötü yol"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Bir tarım yükü, teslim edildi."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "Sofrayı kur"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Tahıl, taze gıda ve sıvı gıda ürünleri teslim et. Her seferi tek başına ve zamanında, yüke zarar vermeden ve hız cezası almadan tamamla."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Bir limandan çıkardığın ilk konteyner."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Bozkır üçgeni"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Fargo, Winnipeg ve Saskatoon’a teslimat yap. Her seferi tek başına ve zamanında, yüke zarar vermeden ve hız cezası almadan tamamla."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "Hiçbir Dağ Yeterince Yüksek Değil"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "75 şehirde teslimat."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "Direksiyonu paylaş"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Yükü ekip olarak zamanında, hasarsız ve hız cezası almadan teslim et. İkinci şoför de payını kazanmalı."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

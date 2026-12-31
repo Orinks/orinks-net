@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Двадцать пять 30-минутных перерывов сделано."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Холод в горах"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Доставьте груз в рефрижераторе по горному маршруту в одиночку и в срок, без повреждений груза и штрафов за превышение скорости."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Сорок миль плохой дороги"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Сельскохозяйственный груз, доставлен."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "К столу"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Доставьте зерно, свежие продукты и жидкие пищевые продукты. Каждый рейс — в одиночку и в срок, без повреждений груза и штрафов за превышение скорости."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Твой первый контейнер вывезен из порта."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Треугольник прерий"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Доставьте грузы в Фарго, Виннипег и Саскатун. Каждый рейс — в одиночку и в срок, без повреждений груза и штрафов за превышение скорости."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "Нет такой высокой горы"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "Доставки в 75 городах."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "По очереди за рулём"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Доставьте груз вдвоём в срок, без повреждений груза и штрафов за скорость. Напарник должен заработать свою долю."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

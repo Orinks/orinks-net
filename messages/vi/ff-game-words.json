@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Đã nghỉ đủ hai mươi lăm lần giờ nghỉ 30 phút."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Hơi lạnh trên đèo"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Một mình chở hàng lạnh qua đường núi và giao đúng giờ. Hàng không hư hại và không bị phạt vì chạy quá tốc độ."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Bốn mươi dặm đường xấu"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Giao xong một lô hàng nông trại."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "Dọn bàn ăn"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Giao ngũ cốc, thực phẩm tươi sống và thực phẩm lỏng. Mỗi chuyến đều phải lái một mình, giao đúng giờ, hàng không hư hại và không bị phạt vì chạy quá tốc độ."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Chuyến kéo container đầu tiên rời cảng."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Tam giác thảo nguyên"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Giao hàng đến Fargo, Winnipeg và Saskatoon. Mỗi chuyến đều phải lái một mình, giao đúng giờ, hàng không hư hại và không bị phạt vì chạy quá tốc độ."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "Chẳng ngọn núi nào đủ cao"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "Giao hàng tại 75 thành phố."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "Thay phiên cầm lái"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Giao hàng theo đội đúng giờ, không làm hỏng hàng và không bị phạt vì chạy quá tốc độ. Tài xế phụ phải được chia tiền công."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",

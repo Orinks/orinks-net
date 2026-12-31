@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "Dwadzieścia pięć 30-minutowych przerw zrobionych."
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "Chłód w górach"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "Dostarcz ładunek chłodnią przez góry. Jedź solo i dotrzyj na czas, bez uszkodzeń ładunku i mandatów za prędkość."
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "Czterdzieści mil złej drogi"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "Ładunek rolniczy, dostarczony."
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "Do stołu"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Dostarcz zboże, świeżą żywność i płynne produkty spożywcze. Każdy kurs solo i na czas, bez uszkodzeń ładunku i mandatów za prędkość."
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "Twój pierwszy kontener wywieziony z portu."
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "Trójkąt prerii"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "Dostarcz ładunki do Fargo, Winnipeg i Saskatoon. Każdy kurs solo i na czas, bez uszkodzeń ładunku i mandatów za prędkość."
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "Żadna góra nie jest za wysoka"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "Dostawy w 75 miastach."
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "Zmiana za kierownicą"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "Dostarcz ładunek w załodze na czas, bez uszkodzeń ładunku i mandatów za prędkość. Drugi kierowca musi zarobić swoją część."
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",
