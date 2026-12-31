@@ -1,47 +1,51 @@
 {
   "tagline": {
-    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
-    "t": "一款面向盲人和视障玩家的音频卡车模拟游戏，覆盖美国 600 多座城市。"
+    "en": "Drive a truck, pick up freight and make your deliveries on time.",
+    "t": "驾驶卡车，提货并按时送达。"
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
-    "t": "Freight Fate 是一款面向盲人和视障玩家的音频卡车模拟游戏，覆盖美国 600 多座城市。在真实的公路和街道上驾驶，接下第一单货，开始你的卡车司机生涯。"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
+    "t": "Freight Fate 是一款面向盲人和低视力玩家的卡车驾驶音频游戏。选好货物，开车前往提货点。在需要加油或停车过夜之前，你能开多远？"
   },
   "downloads": {
     "en": "Downloads",
     "t": "下载"
   },
   "manual": {
-    "en": "Player manual",
-    "t": "玩家手册"
+    "en": "2.0 beta player manual",
+    "t": "2.0 测试版玩家手册"
+  },
+  "stableManual": {
+    "en": "1.9.9 stable player manual on GitHub",
+    "t": "GitHub 上的 1.9.9 稳定版玩家手册"
   },
   "platforms": {
-    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
-    "t": "免费，支持 Windows、Apple 芯片的 Mac，以及 x64 或 ARM64 的 Linux。"
+    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
+    "t": "免费的 1.9.9 稳定版支持 Windows、搭载 Apple 芯片的 Mac 和 Linux（x64 或 ARM64）。2.0 测试版还支持 Android（ARM64）。"
   },
   "driving.title": {
-    "en": "Driving and freight",
-    "t": "驾驶与货运"
+    "en": "Driving in the 2.0 beta",
+    "t": "在 2.0 测试版中驾驶卡车"
   },
   "driving.body": {
-    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
-    "t": "驾驶带离合器的十挡手动挡或自动挡卡车，下坡时用发动机制动，在 600 多座城市之间沿真实的车道、匝道和城市街道运货。到港口、铁路货运站、农场和工厂提货。限速遵循各州法律，路上还能收到美国国家气象局的天气报告和各州的道路施工信息。"
+    "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
+    "t": "在美国本土相连的 48 个州、阿拉斯加和加拿大运送货物。经过铁路道口时，留意警铃声，停车让列车先行。"
   },
   "driving.assists": {
-    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
-    "t": "GPS 会提前提醒弯道、坡道和降低的限速。驾驶辅助可以帮你保持车道、过弯、驶出匝道并在装卸平台停车，每一项都能单独调整。"
+    "en": "The GPS calls out turns and speed limit changes. Take the highway exit yourself or turn on full lane keeping so the truck takes it for you.",
+    "t": "GPS 会提醒你何时转弯以及限速何时变化。你可以自己驶出高速公路，也可以开启完全车道保持辅助，让卡车自动驶入出口匝道。"
   },
   "career.title": {
     "en": "Career and radio",
-    "t": "职业与电台"
+    "t": "职业生涯与电台"
   },
   "career.body": {
-    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
-    "t": "从公司卡车起步，或者当车主司机，解锁货运驾照签注，按驾驶工时规划行程，并处理检查、承运商记录和保险。"
+    "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
+    "t": "你从驾驶公司的卡车起步。在 40 个职业等级中，你可以获得证书和附加许可，运送更多种类的货物。攒够钱后就能购买自己的卡车。"
   },
   "career.radio": {
-    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
-    "t": "数千个真实电台会随着行驶进入信号范围，又渐渐消失。游戏也有自己的电台和原创歌曲，你还可以播放自己的歌单，或者听游戏在你开车时创作的音乐。"
+    "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",
+    "t": "驶出电台的覆盖范围后，你可以收听当地电台，切换到 Freight Fate 电台，或播放自己的歌单。"
   },
   "community.title": {
     "en": "Community and source",

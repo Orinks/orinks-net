@@ -1,17 +1,13 @@
 import { ButtonLink } from "@/components/ButtonLink";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
+import { betaManual, betaManualSource, stableManual } from "@/lib/freight-fate-manual";
 import { renderMarkdown } from "@/lib/github";
 import { addManualHeadingIds } from "@/lib/manual-headings";
 
 export const metadata = {
-  title: "Freight Fate Player Manual",
+  title: "Freight Fate 2.0 beta player manual",
 };
-
-const MANUAL_SOURCE_URL =
-  "https://raw.githubusercontent.com/orinks-games/Freight-Fate/beac4c22/docs/user-manual.md";
-const MANUAL_GITHUB_URL =
-  "https://github.com/orinks-games/Freight-Fate/blob/dev/docs/user-manual.md";
 
 export default async function UserManualPage() {
   const manualMarkdown = await getManualMarkdown();
@@ -22,12 +18,15 @@ export default async function UserManualPage() {
   return (
     <>
       <PageHeader
-        title="Freight Fate Player Manual"
+        title="Freight Fate 2.0 beta player manual"
         intro="How to play, from your first delivery to traffic, radio, settings, and career choices."
       />
       <div className="my-6 flex flex-wrap gap-4">
-        <ButtonLink href={MANUAL_GITHUB_URL} variant="secondary">
-          Open the Freight Fate player manual on GitHub
+        <ButtonLink href={betaManual} variant="secondary">
+          Read the 2.0 beta manual on GitHub
+        </ButtonLink>
+        <ButtonLink href={stableManual} variant="secondary">
+          Read the 1.9.9 stable manual on GitHub
         </ButtonLink>
       </div>
       <Section>
@@ -35,7 +34,7 @@ export default async function UserManualPage() {
           <div dangerouslySetInnerHTML={{ __html: manualHtml }} />
         ) : (
           <p>
-            The manual could not be loaded here right now. Use the link above to open it on GitHub.
+            The 2.0 beta manual could not load. Use the 2.0 beta link above to read it on GitHub.
           </p>
         )}
       </Section>
@@ -44,11 +43,11 @@ export default async function UserManualPage() {
 }
 
 async function getManualMarkdown() {
-  const response = await fetch(MANUAL_SOURCE_URL, {
+  const response = await fetch(betaManualSource, {
     next: { revalidate: 900 },
-  });
+  }).catch(() => null);
 
-  if (!response.ok) {
+  if (!response?.ok) {
     return null;
   }
 

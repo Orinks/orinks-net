@@ -1,47 +1,51 @@
 {
   "tagline": {
-    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
-    "t": "目の見えない人、見えにくい人のためのオーディオトラックシミュレーター。舞台はアメリカの 600 以上の都市です。"
+    "en": "Drive a truck, pick up freight and make your deliveries on time.",
+    "t": "トラックで荷物を引き取り、時間どおりに届けます。"
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
-    "t": "Freight Fate は、目の見えない人、見えにくい人のためのオーディオトラックシミュレーターです。舞台はアメリカの 600 以上の都市。実在の高速道路や街の道を走り、最初の積荷を受け取って、トラックドライバーとしてのキャリアを築きましょう。"
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
+    "t": "Freight Fate は、全盲・弱視のプレイヤー向けのトラック運転オーディオゲームです。荷物を選んで集荷先へ向かいましょう。給油や一晩の休息が必要になるまでに、どこまで走れるでしょうか。"
   },
   "downloads": {
     "en": "Downloads",
     "t": "ダウンロード"
   },
   "manual": {
-    "en": "Player manual",
-    "t": "プレイヤーマニュアル"
+    "en": "2.0 beta player manual",
+    "t": "2.0 ベータ版プレイヤーマニュアル"
+  },
+  "stableManual": {
+    "en": "1.9.9 stable player manual on GitHub",
+    "t": "1.9.9 安定版プレイヤーマニュアル（GitHub）"
   },
   "platforms": {
-    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
-    "t": "Windows、Apple シリコン搭載の Mac、x64 または ARM64 の Linux に無料で対応しています。"
+    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
+    "t": "無料の安定版 1.9.9 は Windows、Apple シリコン搭載 Mac、Linux（x64 または ARM64）で動作します。2.0 ベータ版は Android（ARM64）にも対応しています。"
   },
   "driving.title": {
-    "en": "Driving and freight",
-    "t": "運転と貨物"
+    "en": "Driving in the 2.0 beta",
+    "t": "2.0 ベータ版での運転"
   },
   "driving.body": {
-    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
-    "t": "クラッチ付きの 10 速マニュアルかオートマで走り、下り坂ではエンジンブレーキを使い、600 以上の都市を結ぶ実在の車線、ランプ、市街地の道で貨物を運びます。港、鉄道貨物ターミナル、農場、工場で荷物を積み込みます。制限速度は各州の法律に従い、ルート上では米国国立気象局の気象情報と各州の工事情報も入ります。"
+    "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
+    "t": "アメリカ本土の48州、アラスカ、カナダで貨物を運びます。踏切では警報音に耳を傾け、列車が通過するまで停車します。"
   },
   "driving.assists": {
-    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
-    "t": "GPS がこの先のカーブ、勾配、制限速度の低下を知らせます。運転アシストは車線の維持、カーブや出口の走行、荷さばき場での停車を任せられ、それぞれ調整できます。"
+    "en": "The GPS calls out turns and speed limit changes. Take the highway exit yourself or turn on full lane keeping so the truck takes it for you.",
+    "t": "GPS が曲がる場所や制限速度の変更を知らせます。高速道路の出口では自分でハンドルを切ることも、車線維持支援をフルにしてトラックに任せることもできます。"
   },
   "career.title": {
     "en": "Career and radio",
     "t": "キャリアとラジオ"
   },
   "career.body": {
-    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
-    "t": "会社のトラックで始めるか、オーナードライバーとして独立するかを選び、免許付記を取って扱える貨物を増やし、運転時間規制に合わせて計画を立て、検査、運送会社の記録、保険を管理します。"
+    "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
+    "t": "最初は会社のトラックを運転します。キャリアは全40レベル。資格や追加免許を取ると、運べる貨物の種類が増えます。お金を貯めて自分のトラックを買いましょう。"
   },
   "career.radio": {
-    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
-    "t": "走るにつれて、何千もの実在のラジオ局が聞こえてきては遠ざかります。ゲーム独自のオリジナル曲を流す局もあり、自分のプレイリストや、走行中にゲームが作曲する音楽も流せます。"
+    "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",
+    "t": "放送局の電波が届かなくなったら、地元の局や Freight Fate の放送局に切り替えたり、自分のプレイリストを再生したりできます。"
   },
   "community.title": {
     "en": "Community and source",

@@ -1,47 +1,51 @@
 {
   "tagline": {
-    "en": "An audio trucking sim for blind and visually impaired players, across more than 600 American cities.",
-    "t": "Un simulatore audio di camion per giocatori ciechi e ipovedenti, in più di 600 città americane."
+    "en": "Drive a truck, pick up freight and make your deliveries on time.",
+    "t": "Guida un camion, ritira la merce e consegnala in tempo."
   },
   "summary": {
-    "en": "Freight Fate is an audio trucking sim for blind and visually impaired players, across more than 600 American cities. Drive mapped highways and streets, take your first load, and build a trucking career.",
-    "t": "Freight Fate è un simulatore audio di camion per giocatori ciechi e ipovedenti, in più di 600 città americane. Guida su autostrade e strade reali, prendi il tuo primo carico e costruisci la tua carriera da camionista."
+    "en": "Freight Fate is an audio trucking game for blind and visually impaired players. Choose a load and drive to the pickup. How far can you get before you need fuel or a night’s rest?",
+    "t": "Freight Fate è un gioco audio di guida di camion per persone cieche e ipovedenti. Scegli un carico e raggiungi il punto di ritiro. Quanta strada puoi fare prima di dover fare rifornimento o fermarti per la notte?"
   },
   "downloads": {
     "en": "Downloads",
     "t": "Download"
   },
   "manual": {
-    "en": "Player manual",
-    "t": "Manuale del giocatore"
+    "en": "2.0 beta player manual",
+    "t": "Manuale della beta 2.0"
+  },
+  "stableManual": {
+    "en": "1.9.9 stable player manual on GitHub",
+    "t": "Manuale della versione stabile 1.9.9 su GitHub"
   },
   "platforms": {
-    "en": "Free for Windows, Apple Silicon Macs, and Linux on x64 or ARM64.",
-    "t": "Gratis per Windows, Mac con Apple Silicon e Linux su x64 o ARM64."
+    "en": "The free 1.9.9 stable release runs on Windows, Macs with Apple silicon and Linux (x64 or ARM64). The 2.0 beta also runs on Android (ARM64).",
+    "t": "La versione stabile 1.9.9 è gratuita e funziona su Windows, Mac con chip Apple e Linux (x64 o ARM64). La beta 2.0 funziona anche su Android (ARM64)."
   },
   "driving.title": {
-    "en": "Driving and freight",
-    "t": "Guida e merci"
+    "en": "Driving in the 2.0 beta",
+    "t": "Alla guida nella beta 2.0"
   },
   "driving.body": {
-    "en": "Drive a ten-speed manual with a clutch or an automatic, use the engine brake on descents, and haul freight on mapped lanes, ramps, and city streets between more than 600 cities. Pick up at ports, rail ramps, farms, and plants; speed limits follow state laws, and National Weather Service reports and state road-work information are available on the route.",
-    "t": "Guida con il cambio manuale a dieci marce e la frizione o con il cambio automatico, usa il freno motore in discesa e trasporta merci su corsie, rampe e strade cittadine reali tra più di 600 città. Carica nei porti, nei terminal ferroviari, nelle fattorie e negli stabilimenti. I limiti di velocità seguono le leggi di ogni stato, e lungo il percorso trovi i bollettini del Servizio meteorologico nazionale e le informazioni sui cantieri di ogni stato."
+    "en": "Haul freight across the lower 48 states, Alaska and Canada. At railroad crossings, listen for the bell and stop for passing trains.",
+    "t": "Trasporta merci nei 48 stati contigui degli Stati Uniti, in Alaska e in Canada. Ai passaggi a livello, ascolta la campanella e fermati per lasciar passare i treni."
   },
   "driving.assists": {
-    "en": "The GPS warns about bends, grades, and lower speed limits ahead. Driving assists can keep you in your lane, take bends and exits, and stop at the dock, and you can adjust each one.",
-    "t": "Il GPS ti avvisa di curve, pendenze e limiti di velocità più bassi in arrivo. Gli assistenti alla guida possono tenerti in corsia, affrontare curve e uscite e fermarsi alla banchina di carico, e puoi regolare ciascuno di loro."
+    "en": "The GPS calls out turns and speed limit changes. Take the highway exit yourself or turn on full lane keeping so the truck takes it for you.",
+    "t": "Il GPS annuncia le svolte e i cambi di limite di velocità. Prendi tu l’uscita autostradale oppure attiva il mantenimento di corsia al livello massimo per lasciar fare al camion."
   },
   "career.title": {
     "en": "Career and radio",
     "t": "Carriera e radio"
   },
   "career.body": {
-    "en": "Start with a company truck or as an owner-operator, unlock freight endorsements, plan around legal hours, and manage inspections, carrier records, and insurance.",
-    "t": "Comincia con un camion della ditta o da padroncino, ottieni abilitazioni per le merci, organizza le ore di servizio e tieni in ordine controlli, registro della ditta di trasporti e assicurazione."
+    "en": "Start in a company truck. Across 40 career levels, earn certificates and endorsements to haul new kinds of cargo. Save up to buy your own truck.",
+    "t": "Inizia con un camion aziendale. Nei 40 livelli di carriera puoi ottenere certificati e abilitazioni per trasportare nuovi tipi di carico. Metti da parte i soldi per comprare un camion tutto tuo."
   },
   "career.radio": {
-    "en": "Thousands of real radio stations come into range and fade as you travel. The game also has its own stations with original songs, and you can play a personal playlist or music the game composes as you drive.",
-    "t": "Migliaia di vere stazioni radio entrano in portata e sfumano mentre viaggi. Il gioco ha anche stazioni sue con canzoni originali, e puoi ascoltare una tua playlist o la musica che il gioco compone mentre guidi."
+    "en": "As you drive out of range of one station, tune in to a local one, switch to a Freight Fate station or play your own playlist.",
+    "t": "Quando perdi il segnale, sintonizzati su una radio locale, passa a una stazione di Freight Fate o ascolta la tua playlist."
   },
   "community.title": {
     "en": "Community and source",
