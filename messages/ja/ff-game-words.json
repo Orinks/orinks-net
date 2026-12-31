@@ -263,6 +263,14 @@
     "en": "Twenty-five 30-minute breaks taken.",
     "t": "30分休憩を25回取りました。"
   },
+  "achievement.cold_summit": {
+    "en": "Cold on the Mountain",
+    "t": "峠の冷気"
+  },
+  "achievement.cold_summit.description": {
+    "en": "Deliver a refrigerated load over mountain terrain solo, on time, with no cargo damage or speeding tickets.",
+    "t": "冷蔵貨物を山道経由で一人で時間内に届ける。貨物の損傷も速度違反の切符もゼロ。"
+  },
   "achievement.construction_zone": {
     "en": "Forty Miles of Bad Road",
     "t": "40マイルの悪路"
@@ -414,6 +422,14 @@
   "achievement.farm_load.description": {
     "en": "A load of farm freight, delivered.",
     "t": "農産物の積荷を配達しました。"
+  },
+  "achievement.farm_to_table": {
+    "en": "Set the Table",
+    "t": "食卓を整えよう"
+  },
+  "achievement.farm_to_table.description": {
+    "en": "Deliver grain, fresh food and liquid food products. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "穀物、生鮮食品、液体食品をそれぞれ配送する。毎回一人で時間内に届け、貨物の損傷も速度違反の切符もゼロ。"
   },
   "achievement.fifteen_states": {
     "en": "Fifteen State Lines",
@@ -1167,6 +1183,14 @@
     "en": "Your first container hauled out of a port.",
     "t": "港から運び出した最初のコンテナです。"
   },
+  "achievement.prairie_triangle": {
+    "en": "Prairie Triangle",
+    "t": "大草原の三角形"
+  },
+  "achievement.prairie_triangle.description": {
+    "en": "Deliver to Fargo, Winnipeg and Saskatoon. Each load must be solo and on time with no cargo damage or speeding tickets.",
+    "t": "ファーゴ、ウィニペグ、サスカトゥーンに配送する。毎回一人で時間内に届け、貨物の損傷も速度違反の切符もゼロ。"
+  },
   "achievement.predictive_crest": {
     "en": "No Mountain High Enough",
     "t": "越えられない山はない"
@@ -1382,6 +1406,14 @@
   "achievement.seventy_five_cities.description": {
     "en": "Deliveries in 75 cities.",
     "t": "75都市への配達。"
+  },
+  "achievement.share_the_wheel": {
+    "en": "Share the Wheel",
+    "t": "交代で運転"
+  },
+  "achievement.share_the_wheel.description": {
+    "en": "Deliver a team load on time with no cargo damage or speeding tickets. Your co-driver must earn a share.",
+    "t": "二人で時間内に配送する。貨物の損傷も速度違反の切符もゼロ。相棒にも報酬の取り分があること。"
   },
   "achievement.sixteen_tons": {
     "en": "Sixteen Tons",
