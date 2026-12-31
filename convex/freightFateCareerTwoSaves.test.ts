@@ -1,12 +1,13 @@
 /// <reference types="vite/client" />
 import { createHash, generateKeyPairSync } from "node:crypto";
-import { gzipSync } from "node:zlib";
+import { gunzipSync, gzipSync } from "node:zlib";
 import { convexTest } from "convex-test";
 import { anyApi } from "convex/server";
 import { afterEach, beforeEach, describe, expect, test } from "vitest";
 import schema from "./schema";
 import { api } from "./_generated/api";
 import invariants from "../data/freight-fate-profile-invariants.json";
+import careerTwo from "../data/freight-fate-profile-invariants-career-2.json";
 import uploads from "../test-fixtures/freight-fate-career-2-uploads.json";
 
 // Career 2.0 backups as the game sends them: the upload bodies in the fixture
@@ -103,6 +104,25 @@ afterEach(() => {
 });
 
 describe("Career 2.0 cloud backups from the game", () => {
+  test("the release check accepts the new badges and counts only known IDs", async () => {
+    const t = setup();
+    const payload = JSON.parse(gunzipSync(Buffer.from(uploads.saves.regional.content, "base64")).toString());
+    const achievements = ["cold_summit", "farm_to_table", "prairie_triangle", "share_the_wheel"];
+    const check = () => t.query(anyApi.freightFateReleaseCheck.checkCareerTwo, {
+      fixture: JSON.stringify({ ...payload, achievements }),
+      saveName: "Road Star (Career 2)",
+    });
+    expect(await check()).toEqual({
+      ok: true,
+      knownBadges: 4,
+      catalogSha256: createHash("sha256").update(JSON.stringify(careerTwo)).digest("hex"),
+    });
+    achievements.push("unknown_test_badge");
+    expect(await check()).toMatchObject({ ok: true, knownBadges: 4 });
+    achievements.push("cold_summit");
+    expect(await check()).toMatchObject({ ok: false });
+  });
+
   test("a regional driver backs up, lists and restores beside a same-name 1.9 career", async () => {
     const t = setup();
     const auth = await provisionedDriver(t, "user_alaska");
