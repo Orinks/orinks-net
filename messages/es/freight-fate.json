@@ -76,15 +76,15 @@
     "t": "Vista desde detrás del camión con tráfico por delante. El tablero indica la velocidad y el nivel de combustible."
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "Autopista de día · Beta 2.0"
+    "en": "Daylight on the highway",
+    "t": "Autopista de día"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "El camión circula por el carril derecho a 100 km/h. La señal indica un límite de 105 km/h."
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "Salida 410 hacia Whitby, Ontario · Beta 2.0"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "Salida 410 hacia Whitby, Ontario"
   }
 }

@@ -76,15 +76,15 @@
     "t": "Góc nhìn từ phía sau xe tải với các xe khác ở phía trước. Bảng đồng hồ hiển thị tốc độ và mức nhiên liệu."
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "Đường cao tốc ban ngày · Bản beta 2.0"
+    "en": "Daylight on the highway",
+    "t": "Đường cao tốc ban ngày"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "Xe tải đi ở làn bên phải với tốc độ 100 km/h. Biển báo giới hạn tốc độ ở mức 105 km/h."
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "Lối ra 410 đến Whitby, Ontario · Bản beta 2.0"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "Lối ra 410 đến Whitby, Ontario"
   }
 }

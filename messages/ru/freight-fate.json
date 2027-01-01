@@ -76,15 +76,15 @@
     "t": "Вид из-за грузовика на машины впереди. Приборы показывают скорость и уровень топлива."
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "Шоссе днём · Бета-версия 2.0"
+    "en": "Daylight on the highway",
+    "t": "Шоссе днём"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "Грузовик едет по правой полосе со скоростью 100 км/ч. Знак ограничивает скорость до 105 км/ч."
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "Съезд 410 на Уитби, Онтарио · Бета-версия 2.0"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "Съезд 410 на Уитби, Онтарио"
   }
 }

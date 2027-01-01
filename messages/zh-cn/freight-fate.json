@@ -76,15 +76,15 @@
     "t": "从卡车后方看前面的车流。仪表盘显示车速和剩余油量。"
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "白天的高速公路 · 2.0 测试版"
+    "en": "Daylight on the highway",
+    "t": "白天的高速公路"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "卡车在右侧车道以每小时100公里的速度行驶。路边标志限速每小时105公里。"
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "通往安大略省惠特比的410号出口 · 2.0 测试版"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "通往安大略省惠特比的410号出口"
   }
 }

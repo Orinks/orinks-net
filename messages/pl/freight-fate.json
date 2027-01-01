@@ -76,15 +76,15 @@
     "t": "Widok zza ciężarówki na pojazdy z przodu. Wskaźniki pokazują prędkość i poziom paliwa."
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "Autostrada za dnia · Beta 2.0"
+    "en": "Daylight on the highway",
+    "t": "Autostrada za dnia"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "Ciężarówka jedzie prawym pasem z prędkością 100 km/h. Znak wskazuje ograniczenie do 105 km/h."
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "Zjazd 410 na Whitby w Ontario · Beta 2.0"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "Zjazd 410 na Whitby w Ontario"
   }
 }

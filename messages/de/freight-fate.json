@@ -76,15 +76,15 @@
     "t": "Blick hinter dem Lkw auf den vorausfahrenden Verkehr. Die Instrumente zeigen Tempo und Tankfüllstand."
   },
   "day.caption": {
-    "en": "Daylight on the highway · 2.0 Beta",
-    "t": "Autobahn bei Tageslicht · 2.0 Beta"
+    "en": "Daylight on the highway",
+    "t": "Autobahn bei Tageslicht"
   },
   "whitby.alt": {
     "en": "The truck is in the right lane at 100 km/h. The roadside limit is 105 km/h.",
     "t": "Der Lkw fährt rechts mit 100 km/h. Das Schild zeigt 105 km/h als Höchstgeschwindigkeit."
   },
   "whitby.caption": {
-    "en": "Exit 410 for Whitby, Ontario · 2.0 Beta",
-    "t": "Ausfahrt 410 nach Whitby, Ontario · 2.0 Beta"
+    "en": "Exit 410 for Whitby, Ontario",
+    "t": "Ausfahrt 410 nach Whitby, Ontario"
   }
 }
